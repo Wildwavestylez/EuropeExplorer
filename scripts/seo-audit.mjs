@@ -31,8 +31,8 @@ for(const d of active){
    if(!html.includes('breadcrumb')&&!html.includes('BreadcrumbList'))add(d,l,'breadcrumbs-missing-html');
    if(!/<nav[^>]*(breadcrumb|aria-label=["'][^"']*breadcrumb)/i.test(html))add(d,l,'breadcrumbs-visible-missing');
    const h1Position=html.search(/<h1\b/i),upperBreadcrumbs=[...html.matchAll(/<nav\b[^>]*(?:breadcrumb|aria-label=["'][^"']*breadcrumb)[^>]*>/gi)].filter(match=>h1Position>=0&&match.index<h1Position);if(upperBreadcrumbs.length!==1)add(d,l,'upper-breadcrumb-count','expected exactly one before H1, found '+upperBreadcrumbs.length);
-   const upperText=upperBreadcrumbs.map(m=>norm(m[0])).join(' ');if(/(?:europe|europa|evropa)\\s/.test(upperText))add(d,l,'upper-breadcrumb-europe-prefix','redundant Europe-prefix breadcrumb remains');
-   if(/<(?:div|p|section)[^>]*class=["'][^"']*(?:breadcrumb|crumb)[^"']*["'][^>]*>[\\s\\S]*?(?:Europe|Europa|Evropa)\\s*›[\\s\\S]*?<\\/(?:div|p|section)>/i.test(html))add(d,l,'middle-breadcrumb-europe-prefix','redundant Europe-prefix breadcrumb in story');
+   const upperText=upperBreadcrumbs.map(m=>norm(m[0])).join(' ');if(/(?:europe|europa|evropa)\s/.test(upperText))add(d,l,'upper-breadcrumb-europe-prefix','redundant Europe-prefix breadcrumb remains');
+   if(/<(?:div|p|section)[^>]*class=["'][^"']*(?:breadcrumb|crumb)[^"']*["'][^>]*>[\s\S]*?(?:Europe|Europa|Evropa)\\s*›[\\s\\S]*?<\/(?:div|p|section)>/i.test(html))add(d,l,'middle-breadcrumb-europe-prefix','redundant Europe-prefix breadcrumb in story');
    if(!activeRegionalHubIds.has(d.id)&&d.discovery_scope!=='local_cluster'&&!html.includes('destination-discovery')&&!html.includes('west-bohemia-related')&&!html.includes('destination-local-cluster'))add(d,l,'nearest8-missing');
    const hero=html.match(/<img\b[^>]*class=["'][^"']*(?:hero-photo|hero-image)[^"']*["'][^>]*>/i);
    if(hero&&!/\balt=["'][^"']+?["']/i.test(hero[0]))add(d,l,'html-photo-alt-missing');
