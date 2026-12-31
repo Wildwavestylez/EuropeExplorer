@@ -26,7 +26,17 @@ async function api(url){
  }
  throw Error('Wikimedia retry limit exceeded');
 }
-function targetsFromAudit(audit,countryCode){let section=null;const out=[],prefix=countryCode.toLowerCase();for(const line of audit.split(/\r?\n/)){const h=line.match(new RegExp('^### '+countryCode+'/(.*)
+function targetsFromAudit(audit,countryCode){
+ let section=null;const out=[],prefix=countryCode.toLowerCase();
+ for(const line of audit.split(/\r?\n/)){
+  const h=line.match(/^### ([A-Z]{2})\/(.*)$/);
+  if(h){section=h[1]===countryCode?h[2]:null;continue;}
+  if(/^### /.test(line)){section=null;continue;}
+  const m=line.match(new RegExp('^- \\*\\*('+prefix+'-[^ ]+) — ([^*]+)\\*\\* \\[\\*\\] (photo-missing-registry|duplicate-photo)(?: — ('+prefix+'-[^\\s]+))?'));
+  if(section!==null&&m)out.push({id:m[1],name:m[2].trim(),type:m[3],duplicateOf:m[4]||null,area:section});
+ }
+ return out;
+}
 function distanceMeters(lat1,lon1,lat2,lon2){const R=6371000,toRad=x=>x*Math.PI/180,a=toRad(lat2-lat1),b=toRad(lon2-lon1),h=Math.sin(a/2)**2+Math.cos(toRad(lat1))*Math.cos(toRad(lat2))*Math.sin(b/2)**2;return 2*R*Math.asin(Math.sqrt(h));}
 function placeNames(d){return [d.name,...(d.aliases||[]),...Object.values(d.localized_names||{}),d.name+' '+(d.area||''),d.name+' '+(d.region||''),d.name+' '+(d.state||''),d.name+' '+countryName,d.name+' '+({DE:'Deutschland',IT:'Italia',CH:'Schweiz',CZ:'Česko',SI:'Slovenija',HR:'Hrvatska'})[countryCode]].map(norm).filter(x=>x.length>2);}
 function nameMatch(title,d){const t=norm(title),names=placeNames(d);return names.some(n=>t.includes(n)||t.split(' ').some(w=>w===n));}
