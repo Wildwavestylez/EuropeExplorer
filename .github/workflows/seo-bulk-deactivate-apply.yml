@@ -32,7 +32,7 @@ jobs:
         run: npm ci
       - name: Recompute dry-run and enforce reviewed totals
         run: node scripts/seo-bulk-deactivate.mjs
-      - name: Snapshot and pause exactly the 600 reviewed registry IDs
+      - name: Snapshot and pause exactly the 599 unique IDs from 600 reviewed mapped candidates
         run: node scripts/seo-bulk-deactivate-apply.mjs --apply
       - name: Regenerate active spatial and source indexes
         run: |
@@ -64,7 +64,7 @@ jobs:
           npm run geography:source-index:check
           npm run geography:seo-map:check
           npm run sitemap:check
-      - name: Verify all 600 paused IDs excluded and report file counts
+      - name: Verify all 599 unique paused IDs excluded and report file counts
         run: node scripts/seo-bulk-deactivate-apply.mjs --verify
       - name: Refuse source-page deletions
         run: |
