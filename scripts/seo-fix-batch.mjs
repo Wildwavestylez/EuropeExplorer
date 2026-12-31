@@ -132,7 +132,8 @@ async function main(){
   const keys=x=>x.map(t=>t.id+'|'+t.type).sort();
   if(!Array.isArray(reviewed.items)||reviewed.items.length<1||reviewed.items.length>batchSize)throw Error('Reviewed report batch item count invalid');
   for(const item of reviewed.items||[]){const d=registry.destinations.find(x=>x.id===item.id);if(!d||d.country_code!==countryCode||d.source_file!==item.sourceFile||!allTargets.some(t=>t.id===item.id&&t.type===item.type))throw Error('Reviewed dry-run item no longer matches current '+countryName+' audit/registry: '+item.id);}
-  report.items=reviewed.items;report.auditCounts=reviewed.auditCounts;report.summary={...reviewed.summary,applied:0};report.mode='apply';
+  report.items=reviewed.items;report.auditCounts=reviewed.auditCounts;report.summary={...reviewed.summary,applied:0};report.mode='apply';report.manualReviewRejectedIds=[...reviewedRejectIds];
+  for(const item of report.items){if(reviewedRejectIds.has(item.id)&&item.photo){item.photo=null;item.uncertain='manual-review-rejected-non-destination-subject';report.summary.found=Math.max(0,report.summary.found-1);report.summary.uncertain++;}}
   const out=JSON.parse(fs.readFileSync(INDEX,'utf8'));out.photos=out.photos||{};
   for(const item of report.items.filter(x=>x.photo)){
    const d=registry.destinations.find(x=>x.id===item.id),file=path.join(ROOT,d.source_file),p=item.photo;
