@@ -1,0 +1,1854 @@
+{
+  "generatedAt": "2026-12-31T11:33:17.110Z",
+  "mode": "apply",
+  "scope": "87 missing-photo targets from DE/— plus Dachau, and all 4 German duplicate-photo findings; other DE regional-area missing-photo findings intentionally excluded from this batch",
+  "criteria": {
+    "wikiPageimagePriority": [
+      "de",
+      "cs",
+      "en"
+    ],
+    "redirectMustResolveToExactRegistryNameOrAlias": true,
+    "commonsGeosearchRadiusMeters": 2000,
+    "filenameMustContainPlaceName": true,
+    "licenses": [
+      "CC0",
+      "Public domain",
+      "CC BY",
+      "CC BY-SA"
+    ],
+    "minimum": {
+      "width": 1200,
+      "height": 700
+    },
+    "excludedFilenameTypes": [
+      "maps",
+      "logos",
+      "icons",
+      "plans",
+      "diagrams",
+      "schematics"
+    ]
+  },
+  "auditCounts": {
+    "missing": 87,
+    "duplicatePhoto": 4,
+    "expectedMissing": 87,
+    "expectedDuplicate": 4,
+    "mismatch": false
+  },
+  "summary": {
+    "targets": 91,
+    "found": 5,
+    "uncertain": 86,
+    "applied": 5
+  },
+  "items": [
+    {
+      "id": "de-markgraefliches-opernhaus-bayreuth",
+      "name": "Markgräfliches Opernhaus Bayreuth",
+      "type": "duplicate-photo",
+      "duplicateOf": "de-bayreuth",
+      "area": "de-bayreuth",
+      "sourceFile": "seo-pages/places/germany/markgraefliches-opernhaus-bayreuth.js",
+      "coordinates": {
+        "lat": 49.944267,
+        "lon": 11.578863
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "no-safe-name-match-within-2km",
+      "details": [
+        "File:Markgräfliches Opernhaus.jpg",
+        "File:Bayreuth Markgräfliches Opernhaus Fürstenloge (1995).jpg",
+        "File:Markgräfliches Opernhaus Plakette Weltkulturerbe.jpg",
+        "File:Markgräfliches Opernhaus Sanierung Rückseite.jpg",
+        "File:Markgräfliches Opernhaus Sanierung Sandsteinfassade.jpg",
+        "File:Porträtfoto Jutta Ströter-Bender 2013 - Kopie.jpg",
+        "File:Operncafé im Redoutenhaus neben dem Markgräflichen Opernhaus - panoramio.jpg",
+        "File:Das Opernhaus bei Bayreuth - geo.hlipp.de - 15392.jpg",
+        "File:Markgräfliches Opernhaus Bayreuth innen 2020-10-13 3.jpg",
+        "File:Markgräfliches Opernhaus Bayreuth innen 2020-10-13 1.jpg",
+        "File:Markgräfliches Opernhaus Bayreuth innen 2020-10-13 2.jpg",
+        "File:Markgräfliches Opernhaus Bayreuth innen 2020-10-13 4.jpg"
+      ]
+    },
+    {
+      "id": "de-veste-coburg",
+      "name": "Veste Coburg",
+      "type": "duplicate-photo",
+      "duplicateOf": "de-coburg",
+      "area": "de-coburg",
+      "sourceFile": "seo-pages/places/germany/veste-coburg.js",
+      "coordinates": {
+        "lat": 50.263889,
+        "lon": 10.981389
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/1/1f/In_der_Veste_Coburg_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "filePage": "https://commons.wikimedia.org/wiki/File:In_der_Veste_Coburg_-_panoramio.jpg",
+        "author": "holger mohaupt",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "source": "commons-geosearch",
+      "fileTitle": "File:In der Veste Coburg - panoramio.jpg",
+      "dimensions": {
+        "width": 1550,
+        "height": 1163
+      },
+      "uncertain": null,
+      "details": null
+    },
+    {
+      "id": "de-kz-gedenkstaette-dachau",
+      "name": "KZ-Gedenkstätte Dachau",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "de-dachau",
+      "sourceFile": "seo-pages/places/germany/kz-gedenkstaette-dachau.js",
+      "coordinates": {
+        "lat": 48.2678,
+        "lon": 11.4677
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "no-safe-name-match-within-2km",
+      "details": [
+        "File:Dachau-WM.jpg",
+        "File:2444 - KZ Dachau - Appellplatz.JPG",
+        "File:2460 - KZ Dachau - Schubraum.JPG",
+        "File:2464 - KZ Dachau - Das Häftlingsbad.JPG",
+        "File:Dachau - Appellplatz.png",
+        "File:16JUN2005 Munich 089.jpg",
+        "File:D-BY-Dachau - KZ-Gedenkstätte Dachau 3149.JPG",
+        "File:Monumento en Dachau.jpg",
+        "File:Ehemalige Häftlingsbaracken 5.jpg",
+        "File:KZ Dachau - 01.JPG",
+        "File:KZ-Gedenkstätte Dachau, Jourhaus, Innenseite, 6.jpeg",
+        "File:06.06.2010. Dachau - KZ Gedenkstätte - panoramio (2).jpg"
+      ]
+    },
+    {
+      "id": "de-passau-dom-st-stephan",
+      "name": "Passau – Dom St. Stephan",
+      "type": "duplicate-photo",
+      "duplicateOf": "de-passau",
+      "area": "de-passau",
+      "sourceFile": "seo-pages/places/germany/passau-dom-st-stephan.js",
+      "coordinates": {
+        "lat": 48.57478,
+        "lon": 13.46335
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "no-safe-name-match-within-2km",
+      "details": [
+        "File:Passauer Christkindlmarkt.jpg",
+        "File:Passau Domplatz 8.jpg",
+        "File:Schöffberger (5637535464).jpg",
+        "File:Dom St. Stephan Passau Westfassade 01.jpg",
+        "File:Passau Max-Denkmal-03.JPG",
+        "File:Passau Domplatz 5.jpg",
+        "File:Domplatz 6 Passau.jpg",
+        "File:West facade of Passau cathedral 20190724 DSC0715 (48374251672).jpg",
+        "File:18.9.20 Passau 006 (50357243726).jpg",
+        "File:18.9.20 Passau 002 (50357384422).jpg",
+        "File:18.9.20 Passau 081 (50358511832).jpg",
+        "File:18.9.20 Passau 080 (50358369317).jpg"
+      ]
+    },
+    {
+      "id": "de-alfeld-leine",
+      "name": "Alfeld (Leine)",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/alfeld-leine.js",
+      "coordinates": {
+        "lat": 51.9857,
+        "lon": 9.8194
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "no-safe-name-match-within-2km",
+      "details": [
+        "File:Alfeld Leine Hochwasser - panoramio.jpg",
+        "File:Leinstraße 3, 1, Alfeld, Landkreis Hildesheim.jpg",
+        "File:Leinstraße 1, 1, Alfeld, Landkreis Hildesheim.jpg",
+        "File:Sedanstraße 13, 4, Alfeld, Landkreis Hildesheim.jpg",
+        "File:Sedanstraße 15, 3, Alfeld, Landkreis Hildesheim.jpg",
+        "File:Sedanstraße 20, 1, Alfeld, Landkreis Hildesheim.jpg",
+        "File:Sedanstraße 21, 1, Alfeld, Landkreis Hildesheim.jpg",
+        "File:Sedanstraße 22, 1, Alfeld, Landkreis Hildesheim.jpg",
+        "File:Sedanstraße 25, 1, Alfeld, Landkreis Hildesheim.jpg",
+        "File:Planstraße, 1, Alfeld, Landkreis Hildesheim.jpg",
+        "File:Kriegerdenkmal, 1, Auf der Hackelmasch, Alfeld, Landkreis Hildesheim.jpg",
+        "File:Kriegerdenkmal, 2, Auf der Hackelmasch, Alfeld, Landkreis Hildesheim.jpg"
+      ]
+    },
+    {
+      "id": "de-arnsberg",
+      "name": "Arnsberg",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/arnsberg.js",
+      "coordinates": {
+        "lat": 51.3967,
+        "lon": 8.0647
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/7/76/Sauerland_Arnsberg_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Sauerland_Arnsberg_2.jpg",
+        "author": "PaulT (Gunther Tschuch)",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "source": "commons-geosearch",
+      "fileTitle": "File:Sauerland Arnsberg 2.jpg",
+      "dimensions": {
+        "width": 1728,
+        "height": 1312
+      },
+      "uncertain": null,
+      "details": null
+    },
+    {
+      "id": "de-attendorn",
+      "name": "Attendorn",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/attendorn.js",
+      "coordinates": {
+        "lat": 51.1275,
+        "lon": 7.9034
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Attendorn_St._Johannes_Baptist_1951.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Attendorn_St._Johannes_Baptist_1951.jpg",
+        "author": "Manfred Niermann",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "source": "commons-geosearch",
+      "fileTitle": "File:Attendorn St. Johannes Baptist 1951.jpg",
+      "dimensions": {
+        "width": 1253,
+        "height": 1288
+      },
+      "uncertain": null,
+      "details": null
+    },
+    {
+      "id": "de-aurich",
+      "name": "Aurich",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/aurich.js",
+      "coordinates": {
+        "lat": 53.4698,
+        "lon": 7.482
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/8/80/Sous-Turm_Aurich_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Sous-Turm_Aurich_1.jpg",
+        "author": "Gerd Fahrenhorst",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      },
+      "source": "commons-geosearch",
+      "fileTitle": "File:Sous-Turm Aurich 1.jpg",
+      "dimensions": {
+        "width": 1668,
+        "height": 2965
+      },
+      "uncertain": null,
+      "details": null
+    },
+    {
+      "id": "de-bad-belzig",
+      "name": "Bad Belzig",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/bad-belzig.js",
+      "coordinates": {
+        "lat": 52.1369,
+        "lon": 12.587
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "multiple-eligible-commons-files",
+      "details": [
+        "File:Belzig,Burg Eisenhardt der Bergfried (Butterturm).jpg",
+        "File:Belzig,St.Bricciuskirche.JPG",
+        "File:Bad Belzig Postmeilensäule.JPG",
+        "File:Belzig Burg Eisenhardt - panoramio - Gottfried Hoffmann -… (2).jpg",
+        "File:Bad Belzig, Kursächsische Distanzsäule (1).jpg"
+      ]
+    },
+    {
+      "id": "de-bad-bentheim",
+      "name": "Bad Bentheim",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/bad-bentheim.js",
+      "coordinates": {
+        "lat": 52.3025,
+        "lon": 7.157
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "no-safe-name-match-within-2km",
+      "details": [
+        "File:Herrgott von Bentheim.jpg",
+        "File:Blik Bad Bentheim Kruittoren.jpg",
+        "File:Wachttoren Kasteel Bentheim.jpg",
+        "File:Toren Katharinenkirche Kasteel Bentheim.JPG",
+        "File:Kanon Kasteel Bentheim.JPG",
+        "File:Burg Bentheim, Bad Bentheim - panoramio.jpg",
+        "File:48455 Bad Bentheim, Germany - panoramio (3).jpg",
+        "File:48455 Bad Bentheim, Germany - panoramio (6).jpg",
+        "File:48455 Bad Bentheim, Germany - panoramio (7).jpg",
+        "File:Schlosspark Bentheim 1.jpg",
+        "File:48455 Bad Bentheim, Germany - panoramio (9).jpg",
+        "File:48455 Bad Bentheim, Germany - panoramio (10).jpg"
+      ]
+    },
+    {
+      "id": "de-bad-harzburg",
+      "name": "Bad Harzburg",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/bad-harzburg.js",
+      "coordinates": {
+        "lat": 51.8827,
+        "lon": 10.5595
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "no-safe-name-match-within-2km",
+      "details": [
+        "File:Radau Bad Harzburg.jpg",
+        "File:Motorradparken Bad Harzburg Nordmannstraße.jpg",
+        "File:Bad Harzburg Rathaus, Mai 2019.jpg",
+        "File:Bad Harzburg, Haus Herzog-Wilhelm-Straße 61.JPG",
+        "File:Bad Harzburg, Haus Herzog-Wilhelm-Straße 59.JPG",
+        "File:20221003 xl 154347076-Hotel Braunschweiger Hof.jpg",
+        "File:20221003 xl 154347076-Hotel Braunschweiger Hof 2.jpg",
+        "File:20221003 xl 154347076-Hotel Braunschweiger Hof 3.jpg",
+        "File:20221003 xl 154347076-Hotel Braunschweiger Hof 4.jpg",
+        "File:20221004 xl 081701747-Museum in der Remise.jpg",
+        "File:Herzog-Julius-Straße 28, 2, Bad Harzburg, Landkreis Goslar.jpg",
+        "File:Herzog-Julius-Straße 28, 3, Bad Harzburg, Landkreis Goslar.jpg"
+      ]
+    },
+    {
+      "id": "de-bad-liebenstein",
+      "name": "Bad Liebenstein",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/bad-liebenstein.js",
+      "coordinates": {
+        "lat": 50.8158,
+        "lon": 10.3515
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "no-safe-name-match-within-2km",
+      "details": [
+        "File:WAK BALI 069.JPG",
+        "File:Friedenskirche,Bad Liebenstein.jpg",
+        "File:Thuringia BadLiebenstein asv2020-07 img05 Postamt.jpg",
+        "File:Thuringia BadLiebenstein asv2020-07 img06 Postamt.jpg",
+        "File:Thuringia BadLiebenstein asv2020-07 img07 Elisabethpark.jpg",
+        "File:Bad-Liebenstein-Friedenskirche-Innen-IMG 8054-9x3B-360x180G-PanoS-18-08-2023.jpg",
+        "File:Bad-Liebenstein-Friedenskirche-vSüdWest-DSC00865-x3B-18-08-2023.jpg",
+        "File:Bad-Liebenstein-Elisabethpark-großer-Teich-vonSüden-IMG 8174-8x3B-360x180G-PanoS-18-08-2023.jpg",
+        "File:Bad Liebenstein Infotafel Touristische Angebote zu Park und Schloss Altenstein.jpg",
+        "File:Bad Liebenstein Infotafel Touristische Angebote zu Welness im Kurort.jpg",
+        "File:Bad Liebenstein Friedenskirche Orgel (03).JPG",
+        "File:Bad Liebenstein Friedenskirche Orgel (04).JPG"
+      ]
+    },
+    {
+      "id": "de-bad-pyrmont",
+      "name": "Bad Pyrmont",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/bad-pyrmont.js",
+      "coordinates": {
+        "lat": 51.9853,
+        "lon": 9.252
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "no-safe-name-match-within-2km",
+      "details": [
+        "File:Kur park - panoramio.jpg",
+        "File:Bad Pyrmont Kurpark - panoramio (1).jpg",
+        "File:Kurpark in Bad Pyrmont.jpg",
+        "File:Bad Pyrmont, Im Kurpark.jpg",
+        "File:Bad Pyrmont, Deutschland (Unsplash CoD2Q92UaEg).jpg",
+        "File:Bad Pyrmont, Deutschland (Unsplash dJVU4jXV1Q8).jpg",
+        "File:Bad Pyrmont, Germany - panoramio (2).jpg",
+        "File:Bad Pyrmont, Germany - panoramio (4).jpg",
+        "File:Bad Pyrmont, Germany - panoramio (12).jpg",
+        "File:Bad Pyrmont, Germany - panoramio (19).jpg",
+        "File:Bad Pyrmont, Germany - panoramio (20).jpg",
+        "File:Bad Pyrmont, Germany - panoramio (21).jpg"
+      ]
+    },
+    {
+      "id": "de-bad-salzungen",
+      "name": "Bad Salzungen",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/bad-salzungen.js",
+      "coordinates": {
+        "lat": 50.8159,
+        "lon": 10.2331
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Bad_salzungen_Gradierwerk_pavillion.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Bad_salzungen_Gradierwerk_pavillion.jpg",
+        "author": "Laserlicht",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "source": "commons-geosearch",
+      "fileTitle": "File:Bad salzungen Gradierwerk pavillion.jpg",
+      "dimensions": {
+        "width": 1600,
+        "height": 1200
+      },
+      "uncertain": null,
+      "details": null
+    },
+    {
+      "id": "de-bad-zwischenahn",
+      "name": "Bad Zwischenahn",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/bad-zwischenahn.js",
+      "coordinates": {
+        "lat": 53.1833,
+        "lon": 8.0167
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "no-safe-name-match-within-2km",
+      "details": [
+        "File:Windmühle in Bad Zwischenahn.jpg",
+        "File:Museum Ammerländer Bauernhaus.jpg",
+        "File:Einraumhaus.jpg",
+        "File:Schafstall im Museum Ammerländer Bauernhaus, Bad Zwischenahn.jpg",
+        "File:Zwischenahn Scheune Museum 1250847.jpg",
+        "File:Spieker Ammerländer Bauernhaus (32703180523).jpg",
+        "File:Ammerländer Buurnhus Bad Zwischenahn.jpg",
+        "File:Spieker Ammerländer Bauernhaus (203664529).jpeg",
+        "File:Бад Цвишенан, Цвишенановское зеро.jpg",
+        "File:Бад Цвишенан, Музей под открытым небом.jpg",
+        "File:Бад Цвишенан, Ветряная мельница.jpg",
+        "File:Galerieholländermühle in Bad Zwischenahn.jpg"
+      ]
+    },
+    {
+      "id": "de-bielefeld",
+      "name": "Bielefeld",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/bielefeld.js",
+      "coordinates": {
+        "lat": 52.02,
+        "lon": 8.53
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "api-error:API HTTP 429",
+      "details": null
+    },
+    {
+      "id": "de-bitterfeld-wolfen",
+      "name": "Bitterfeld-Wolfen",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/bitterfeld-wolfen.js",
+      "coordinates": {
+        "lat": 51.6236,
+        "lon": 12.33
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "api-error:API HTTP 429",
+      "details": null
+    },
+    {
+      "id": "de-bleicherode",
+      "name": "Bleicherode",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/bleicherode.js",
+      "coordinates": {
+        "lat": 51.4392,
+        "lon": 10.5688
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "api-error:API HTTP 429",
+      "details": null
+    },
+    {
+      "id": "de-bochum",
+      "name": "Bochum",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/bochum.js",
+      "coordinates": {
+        "lat": 51.4818,
+        "lon": 7.2162
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "api-error:API HTTP 429",
+      "details": null
+    },
+    {
+      "id": "de-celle",
+      "name": "Celle",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/celle.js",
+      "coordinates": {
+        "lat": 52.623,
+        "lon": 10.0805
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "api-error:API HTTP 429",
+      "details": null
+    },
+    {
+      "id": "de-chemnitz",
+      "name": "Chemnitz",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/chemnitz.js",
+      "coordinates": {
+        "lat": 50.8322,
+        "lon": 12.9252
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "api-error:API HTTP 429",
+      "details": null
+    },
+    {
+      "id": "de-cloppenburg",
+      "name": "Cloppenburg",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/cloppenburg.js",
+      "coordinates": {
+        "lat": 52.847,
+        "lon": 8.045
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "api-error:API HTTP 429",
+      "details": null
+    },
+    {
+      "id": "de-cuxhaven",
+      "name": "Cuxhaven",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/cuxhaven.js",
+      "coordinates": {
+        "lat": 53.8617,
+        "lon": 8.6947
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "api-error:API HTTP 429",
+      "details": null
+    },
+    {
+      "id": "de-delmenhorst",
+      "name": "Delmenhorst",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/delmenhorst.js",
+      "coordinates": {
+        "lat": 53.0511,
+        "lon": 8.6309
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "api-error:API HTTP 429",
+      "details": null
+    },
+    {
+      "id": "de-diepholz",
+      "name": "Diepholz",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/diepholz.js",
+      "coordinates": {
+        "lat": 52.604,
+        "lon": 8.372
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "api-error:API HTTP 429",
+      "details": null
+    },
+    {
+      "id": "de-dingolfing",
+      "name": "Dingolfing",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/dingolfing.js",
+      "coordinates": {
+        "lat": 48.6312,
+        "lon": 12.4965
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "api-error:API HTTP 429",
+      "details": null
+    },
+    {
+      "id": "de-dortmund",
+      "name": "Dortmund",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/dortmund.js",
+      "coordinates": {
+        "lat": 51.5136,
+        "lon": 7.4653
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "api-error:API HTTP 429",
+      "details": null
+    },
+    {
+      "id": "de-eisenach",
+      "name": "Eisenach",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/eisenach.js",
+      "coordinates": {
+        "lat": 50.9747,
+        "lon": 10.3161
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "api-error:API HTTP 429",
+      "details": null
+    },
+    {
+      "id": "de-emden",
+      "name": "Emden",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/emden.js",
+      "coordinates": {
+        "lat": 53.3667,
+        "lon": 7.2059
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "api-error:API HTTP 429",
+      "details": null
+    },
+    {
+      "id": "de-eschwege",
+      "name": "Eschwege",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/eschwege.js",
+      "coordinates": {
+        "lat": 51.1881,
+        "lon": 10.0539
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "api-error:API HTTP 429",
+      "details": null
+    },
+    {
+      "id": "de-frankfurt-am-main",
+      "name": "Frankfurt am Main",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/frankfurt-am-main.js",
+      "coordinates": {
+        "lat": 50.1106,
+        "lon": 8.6821
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "api-error:API HTTP 429",
+      "details": null
+    },
+    {
+      "id": "de-friesoythe",
+      "name": "Friesoythe",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/friesoythe.js",
+      "coordinates": {
+        "lat": 53.02,
+        "lon": 7.855
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "api-error:API HTTP 429",
+      "details": null
+    },
+    {
+      "id": "de-fuerstenwalde-spree",
+      "name": "Fürstenwalde/Spree",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/fuerstenwalde-spree.js",
+      "coordinates": {
+        "lat": 52.3583,
+        "lon": 14.0639
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "api-error:API HTTP 429",
+      "details": null
+    },
+    {
+      "id": "de-garbsen",
+      "name": "Garbsen",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/garbsen.js",
+      "coordinates": {
+        "lat": 52.425,
+        "lon": 9.598
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "api-error:API HTTP 429",
+      "details": null
+    },
+    {
+      "id": "de-gotha",
+      "name": "Gotha",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/gotha.js",
+      "coordinates": {
+        "lat": 50.9481,
+        "lon": 10.7017
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "api-error:API HTTP 429",
+      "details": null
+    },
+    {
+      "id": "de-hagen",
+      "name": "Hagen",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/hagen.js",
+      "coordinates": {
+        "lat": 51.3584,
+        "lon": 7.4738
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "api-error:API HTTP 429",
+      "details": null
+    },
+    {
+      "id": "de-hameln",
+      "name": "Hameln",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/hameln.js",
+      "coordinates": {
+        "lat": 52.1048,
+        "lon": 9.3565
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "api-error:API HTTP 429",
+      "details": null
+    },
+    {
+      "id": "de-hamm",
+      "name": "Hamm",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/hamm.js",
+      "coordinates": {
+        "lat": 51.6803,
+        "lon": 7.8209
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "api-error:API HTTP 429",
+      "details": null
+    },
+    {
+      "id": "de-hannover",
+      "name": "Hannover",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/hannover.js",
+      "coordinates": {
+        "lat": 52.3676,
+        "lon": 9.7373
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "api-error:API HTTP 429",
+      "details": null
+    },
+    {
+      "id": "de-herne",
+      "name": "Herne",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/herne.js",
+      "coordinates": {
+        "lat": 51.5383,
+        "lon": 7.219
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "api-error:API HTTP 429",
+      "details": null
+    },
+    {
+      "id": "de-hildesheim",
+      "name": "Hildesheim",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/hildesheim.js",
+      "coordinates": {
+        "lat": 52.1529,
+        "lon": 9.9431
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "api-error:API HTTP 429",
+      "details": null
+    },
+    {
+      "id": "de-holzminden",
+      "name": "Holzminden",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/holzminden.js",
+      "coordinates": {
+        "lat": 51.8277,
+        "lon": 9.445
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "api-error:API HTTP 429",
+      "details": null
+    },
+    {
+      "id": "de-horb-am-neckar",
+      "name": "Horb am Neckar",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/horb-am-neckar.js",
+      "coordinates": {
+        "lat": 48.445,
+        "lon": 8.6914
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "api-error:API HTTP 429",
+      "details": null
+    },
+    {
+      "id": "de-ingolstadt",
+      "name": "Ingolstadt",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/ingolstadt.js",
+      "coordinates": {
+        "lat": 48.7636,
+        "lon": 11.425
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "api-error:API HTTP 429",
+      "details": null
+    },
+    {
+      "id": "de-iserlohn",
+      "name": "Iserlohn",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/iserlohn.js",
+      "coordinates": {
+        "lat": 51.3743,
+        "lon": 7.6973
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "api-error:API HTTP 429",
+      "details": null
+    },
+    {
+      "id": "de-jever",
+      "name": "Jever",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/jever.js",
+      "coordinates": {
+        "lat": 53.5742,
+        "lon": 7.9003
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "api-error:API HTTP 429",
+      "details": null
+    },
+    {
+      "id": "de-kerpen",
+      "name": "Kerpen",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/kerpen.js",
+      "coordinates": {
+        "lat": 50.87194,
+        "lon": 6.69611
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "api-error:API HTTP 429",
+      "details": null
+    },
+    {
+      "id": "de-korbach",
+      "name": "Korbach",
+      "type": "duplicate-photo",
+      "duplicateOf": "de-frankenberg-eder",
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/korbach.js",
+      "coordinates": {
+        "lat": 51.275,
+        "lon": 8.873
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "api-error:API HTTP 429",
+      "details": null
+    },
+    {
+      "id": "de-krefeld",
+      "name": "Krefeld",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/krefeld.js",
+      "coordinates": {
+        "lat": 51.3369,
+        "lon": 6.5619
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "api-error:API HTTP 429",
+      "details": null
+    },
+    {
+      "id": "de-kreuztal",
+      "name": "Kreuztal",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/kreuztal.js",
+      "coordinates": {
+        "lat": 50.96083,
+        "lon": 7.99889
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "api-error:API HTTP 429",
+      "details": null
+    },
+    {
+      "id": "de-leer",
+      "name": "Leer",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/leer.js",
+      "coordinates": {
+        "lat": 53.2312,
+        "lon": 7.4613
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "api-error:API HTTP 429",
+      "details": null
+    },
+    {
+      "id": "de-lippstadt",
+      "name": "Lippstadt",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/lippstadt.js",
+      "coordinates": {
+        "lat": 51.6739,
+        "lon": 8.3447
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "api-error:API HTTP 429",
+      "details": null
+    },
+    {
+      "id": "de-luebbenau-spreewald",
+      "name": "Lübbenau/Spreewald",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/luebbenau-spreewald.js",
+      "coordinates": {
+        "lat": 51.8667,
+        "lon": 13.9667
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "api-error:API HTTP 429",
+      "details": null
+    },
+    {
+      "id": "de-luedenscheid",
+      "name": "Lüdenscheid",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/luedenscheid.js",
+      "coordinates": {
+        "lat": 51.2197,
+        "lon": 7.6278
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "api-error:API HTTP 429",
+      "details": null
+    },
+    {
+      "id": "de-luenen",
+      "name": "Lünen",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/luenen.js",
+      "coordinates": {
+        "lat": 51.6167,
+        "lon": 7.5167
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "api-error:API HTTP 429",
+      "details": null
+    },
+    {
+      "id": "de-magdeburg",
+      "name": "Magdeburg",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/magdeburg.js",
+      "coordinates": {
+        "lat": 52.1205,
+        "lon": 11.6276
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "api-error:API HTTP 429",
+      "details": null
+    },
+    {
+      "id": "de-meiningen",
+      "name": "Meiningen",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/meiningen.js",
+      "coordinates": {
+        "lat": 50.5678,
+        "lon": 10.4155
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "api-error:API HTTP 429",
+      "details": null
+    },
+    {
+      "id": "de-meissen",
+      "name": "Meißen",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/meissen.js",
+      "coordinates": {
+        "lat": 51.1632,
+        "lon": 13.4737
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "api-error:API HTTP 429",
+      "details": null
+    },
+    {
+      "id": "de-meppen",
+      "name": "Meppen",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/meppen.js",
+      "coordinates": {
+        "lat": 52.6947,
+        "lon": 7.291
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "api-error:API HTTP 429",
+      "details": null
+    },
+    {
+      "id": "de-meschede",
+      "name": "Meschede",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/meschede.js",
+      "coordinates": {
+        "lat": 51.3502,
+        "lon": 8.283
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "api-error:API HTTP 429",
+      "details": null
+    },
+    {
+      "id": "de-moormerland",
+      "name": "Moormerland",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/moormerland.js",
+      "coordinates": {
+        "lat": 53.31972,
+        "lon": 7.42278
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "api-error:API HTTP 429",
+      "details": null
+    },
+    {
+      "id": "de-neckarsulm",
+      "name": "Neckarsulm",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/neckarsulm.js",
+      "coordinates": {
+        "lat": 49.1916,
+        "lon": 9.225
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "api-error:API HTTP 429",
+      "details": null
+    },
+    {
+      "id": "de-nienburg-weser",
+      "name": "Nienburg/Weser",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/nienburg-weser.js",
+      "coordinates": {
+        "lat": 52.6384,
+        "lon": 9.2058
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "api-error:API HTTP 429",
+      "details": null
+    },
+    {
+      "id": "de-norden",
+      "name": "Norden",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/norden.js",
+      "coordinates": {
+        "lat": 53.595,
+        "lon": 7.205
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "api-error:API HTTP 429",
+      "details": null
+    },
+    {
+      "id": "de-nordhausen",
+      "name": "Nordhausen",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/nordhausen.js",
+      "coordinates": {
+        "lat": 51.5018,
+        "lon": 10.7956
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "api-error:API HTTP 429",
+      "details": null
+    },
+    {
+      "id": "de-nordhorn",
+      "name": "Nordhorn",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/nordhorn.js",
+      "coordinates": {
+        "lat": 52.4319,
+        "lon": 7.0678
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "api-error:API HTTP 429",
+      "details": null
+    },
+    {
+      "id": "de-ochsenfurt",
+      "name": "Ochsenfurt",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/ochsenfurt.js",
+      "coordinates": {
+        "lat": 49.6647,
+        "lon": 10.0623
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "api-error:API HTTP 429",
+      "details": null
+    },
+    {
+      "id": "de-offenburg",
+      "name": "Offenburg",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/offenburg.js",
+      "coordinates": {
+        "lat": 48.4694,
+        "lon": 7.943
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "api-error:API HTTP 429",
+      "details": null
+    },
+    {
+      "id": "de-olpe",
+      "name": "Olpe",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/olpe.js",
+      "coordinates": {
+        "lat": 51.0292,
+        "lon": 7.8449
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "api-error:API HTTP 429",
+      "details": null
+    },
+    {
+      "id": "de-papenburg",
+      "name": "Papenburg",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/papenburg.js",
+      "coordinates": {
+        "lat": 53.0785,
+        "lon": 7.3943
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "api-error:API HTTP 429",
+      "details": null
+    },
+    {
+      "id": "de-pirna",
+      "name": "Pirna",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/pirna.js",
+      "coordinates": {
+        "lat": 50.9625,
+        "lon": 13.9408
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "api-error:API HTTP 429",
+      "details": null
+    },
+    {
+      "id": "de-poessneck",
+      "name": "Pößneck",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/poessneck.js",
+      "coordinates": {
+        "lat": 50.6936,
+        "lon": 11.5929
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "api-error:API HTTP 429",
+      "details": null
+    },
+    {
+      "id": "de-remscheid",
+      "name": "Remscheid",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/remscheid.js",
+      "coordinates": {
+        "lat": 51.179,
+        "lon": 7.189
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "api-error:API HTTP 429",
+      "details": null
+    },
+    {
+      "id": "de-ruhla",
+      "name": "Ruhla",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/ruhla.js",
+      "coordinates": {
+        "lat": 50.8941,
+        "lon": 10.3662
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "api-error:API HTTP 429",
+      "details": null
+    },
+    {
+      "id": "de-seevetal",
+      "name": "Seevetal",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/seevetal.js",
+      "coordinates": {
+        "lat": 53.3847,
+        "lon": 9.9803
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "api-error:API HTTP 429",
+      "details": null
+    },
+    {
+      "id": "de-soest",
+      "name": "Soest",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/soest.js",
+      "coordinates": {
+        "lat": 51.5717,
+        "lon": 8.107
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "api-error:API HTTP 429",
+      "details": null
+    },
+    {
+      "id": "de-stadtoldendorf",
+      "name": "Stadtoldendorf",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/stadtoldendorf.js",
+      "coordinates": {
+        "lat": 51.88535,
+        "lon": 9.62753
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "api-error:API HTTP 429",
+      "details": null
+    },
+    {
+      "id": "de-stadtroda",
+      "name": "Stadtroda",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/stadtroda.js",
+      "coordinates": {
+        "lat": 50.8572,
+        "lon": 11.7276
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "api-error:API HTTP 429",
+      "details": null
+    },
+    {
+      "id": "de-storkow-mark",
+      "name": "Storkow (Mark)",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/storkow-mark.js",
+      "coordinates": {
+        "lat": 52.2544,
+        "lon": 13.9315
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "api-error:API HTTP 429",
+      "details": null
+    },
+    {
+      "id": "de-syke",
+      "name": "Syke",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/syke.js",
+      "coordinates": {
+        "lat": 52.915,
+        "lon": 8.833
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "api-error:API HTTP 429",
+      "details": null
+    },
+    {
+      "id": "de-uelzen",
+      "name": "Uelzen",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/uelzen.js",
+      "coordinates": {
+        "lat": 52.96572,
+        "lon": 10.56111
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "api-error:API HTTP 429",
+      "details": null
+    },
+    {
+      "id": "de-unna",
+      "name": "Unna",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/unna.js",
+      "coordinates": {
+        "lat": 51.5347,
+        "lon": 7.6903
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "api-error:API HTTP 429",
+      "details": null
+    },
+    {
+      "id": "de-varel",
+      "name": "Varel",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/varel.js",
+      "coordinates": {
+        "lat": 53.3969,
+        "lon": 8.1362
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "api-error:API HTTP 429",
+      "details": null
+    },
+    {
+      "id": "de-warendorf",
+      "name": "Warendorf",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/warendorf.js",
+      "coordinates": {
+        "lat": 51.9526,
+        "lon": 7.9878
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "api-error:API HTTP 429",
+      "details": null
+    },
+    {
+      "id": "de-westerstede",
+      "name": "Westerstede",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/westerstede.js",
+      "coordinates": {
+        "lat": 53.2569,
+        "lon": 7.9278
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "api-error:API HTTP 429",
+      "details": null
+    },
+    {
+      "id": "de-wildeshausen",
+      "name": "Wildeshausen",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/wildeshausen.js",
+      "coordinates": {
+        "lat": 52.8949,
+        "lon": 8.4339
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "api-error:API HTTP 429",
+      "details": null
+    },
+    {
+      "id": "de-witten",
+      "name": "Witten",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/witten.js",
+      "coordinates": {
+        "lat": 51.4291,
+        "lon": 7.3143
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "api-error:API HTTP 429",
+      "details": null
+    },
+    {
+      "id": "de-wittingen",
+      "name": "Wittingen",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/wittingen.js",
+      "coordinates": {
+        "lat": 52.7286,
+        "lon": 10.7403
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "api-error:API HTTP 429",
+      "details": null
+    },
+    {
+      "id": "de-wittmund",
+      "name": "Wittmund",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/wittmund.js",
+      "coordinates": {
+        "lat": 53.5753,
+        "lon": 7.7786
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "api-error:API HTTP 429",
+      "details": null
+    },
+    {
+      "id": "de-witzenhausen",
+      "name": "Witzenhausen",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/witzenhausen.js",
+      "coordinates": {
+        "lat": 51.3419,
+        "lon": 9.8554
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "api-error:API HTTP 429",
+      "details": null
+    },
+    {
+      "id": "de-elmshorn",
+      "name": "Elmshorn",
+      "type": "photo-missing-registry",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/elmshorn.js",
+      "coordinates": {
+        "lat": 53.7537,
+        "lon": 9.6538
+      },
+      "photo": null,
+      "source": null,
+      "fileTitle": null,
+      "dimensions": null,
+      "uncertain": "api-error:API HTTP 429",
+      "details": null
+    }
+  ]
+}

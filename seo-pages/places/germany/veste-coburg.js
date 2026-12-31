@@ -3,7 +3,7 @@ const SLUG='/places/germany/veste-coburg'
 const CENTER={lat:'50.263889',lon:'10.981389',zoom:'17'}
 const SUPPORTED=['cs','de','en','es','fr','it','nl']
 const COUNTRY={cs:'Německo',de:'Deutschland',en:'Germany',es:'Alemania',fr:'Allemagne',it:'Germania',nl:'Duitsland'}
-const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Coburg-Veste-20-2018-gje.jpg?width=1800',filePage:'https://commons.wikimedia.org/wiki/File:Coburg-Veste-20-2018-gje.jpg',author:'Gerd Eichmann',license:'CC BY-SA 4.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/4.0/'}
+const PHOTO={"src":"https://upload.wikimedia.org/wikipedia/commons/1/1f/In_der_Veste_Coburg_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled","filePage":"https://commons.wikimedia.org/wiki/File:In_der_Veste_Coburg_-_panoramio.jpg","author":"holger mohaupt","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0"}
 const LANGS={
   "cs": {
     "locale": "cs_DE",
