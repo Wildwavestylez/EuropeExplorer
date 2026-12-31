@@ -15,8 +15,8 @@ jobs:
           node-version: 20
       - name: Install dependencies for shared SEO render
         run: npm ci
-      - name: Regenerate static SEO cache through current template and middleware
-        run: node scripts/geography/generate-static-seo.mjs
+      - name: Render static SEO pages and build the actual Vite CSS/JS bundle
+        run: npm run build:ci
       - name: Run active SEO page audit
         run: node scripts/seo-audit.mjs
       - name: Run all-active-page Plzen template conformance audit
