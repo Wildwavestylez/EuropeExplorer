@@ -1,14 +1,13 @@
 {
   "mode": "dry-run",
-  "batch": "Germany photo audit slice offset 70 size 15",
-  "expectedMissing": 87,
-  "expectedDuplicatePhotos": 3,
-  "previousDryRunWorkflowRun": null,
-  "completedApplyWorkflowRun": 52995670379,
-  "completedApplyCommit": null,
-  "applyAfterReview": true,
-  "scriptRevision": "3bd2a09265542ba552cd19416e851abc72b01b22",
-  "batchOffset": 70,
+  "batch": "Italy photo audit slice offset 0 size 15",
+  "countryCode": "IT",
   "batchSize": 15,
-  "runNote": "Dry-run candidate selection for Germany photo audit offset 70, size 15; no source changes applied."
+  "batchOffset": 0,
+  "expectedMissing": null,
+  "expectedDuplicatePhotos": null,
+  "previousDryRunWorkflowRun": null,
+  "applyAfterReview": true,
+  "scriptRevision": "country-generic",
+  "runNote": "Italy Commons candidate dry-run from current audit; apply only after reviewing safe candidate report."
 }

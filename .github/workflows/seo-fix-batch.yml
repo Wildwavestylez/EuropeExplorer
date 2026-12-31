@@ -1,4 +1,4 @@
-name: SEO photo repair batch (Germany)
+name: SEO photo repair batch (country)
 on:
   push:
     branches: [main]
@@ -34,12 +34,13 @@ jobs:
         if: steps.mode.outputs.mode == 'apply'
         uses: actions/download-artifact@v4
         with:
-          name: seo-fix-batch-germany-dry-run
+          name: seo-fix-batch-${{ steps.mode.outputs.country_code }}-dry-run
           path: artifacts
           run-id: ${{ steps.mode.outputs.report_run }}
           github-token: ${{ secrets.GITHUB_TOKEN }}
       - name: Discover and verify Germany photo candidates
         env:
+          SEO_FIX_COUNTRY: ${{ steps.mode.outputs.country_code }}
           SEO_FIX_BATCH_SIZE: ${{ steps.mode.outputs.batch_size }}
           SEO_FIX_BATCH_OFFSET: ${{ steps.mode.outputs.batch_offset }}
         run: node scripts/seo-fix-batch.mjs ${{ steps.mode.outputs.mode == 'apply' && '--apply-report' || '--dry-run' }}
@@ -47,7 +48,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: seo-fix-batch-germany-${{ steps.mode.outputs.mode }}
+          name: seo-fix-batch-${{ steps.mode.outputs.country_code }}-${{ steps.mode.outputs.mode }}
           path: artifacts/seo-fix-batch-de-report.json
           if-no-files-found: warn
           retention-days: 30
@@ -64,7 +65,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git restore docs/SEO_AUDIT.md
-          git add seo-pages/places/germany data/geography/destination-photos.json artifacts/seo-fix-batch-de-report.json
+          git add seo-pages/places/${{ steps.mode.outputs.country_slug }} data/geography/destination-photos.json artifacts/seo-fix-batch-de-report.json
           if git diff --cached --quiet; then echo "No verified photo changes to commit."; exit 0; fi
           git commit -m "seo: apply verified Germany photo batch"
           git status --short
