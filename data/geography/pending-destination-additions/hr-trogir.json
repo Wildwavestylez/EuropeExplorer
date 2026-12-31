@@ -1,0 +1,29 @@
+{
+  "id": "hr-trogir",
+  "name": "Trogir",
+  "country_code": "HR",
+  "type": "city",
+  "significance_tier": "tier_2",
+  "record_status": "active",
+  "publication_status": "source_implemented",
+  "deployment_verified": false,
+  "indexing_status": "unknown",
+  "route": "/places/croatia/trogir",
+  "source_file": "seo-pages/places/croatia/trogir.js",
+  "coordinates": { "lat": 43.5164, "lon": 16.2502 },
+  "parent_id": "hr-central-dalmatia",
+  "discovery_scope": "global",
+  "supported_languages": ["cs","de","en","es","fr","it","nl"],
+  "localized_names": {"cs":"Trogir","de":"Trogir","en":"Trogir","es":"Trogir","fr":"Trogir","it":"Trogir","nl":"Trogir"},
+  "aliases": ["Trogir Croatia","Trogir UNESCO town","Trogir near Split","Trogir Dalmatia"],
+  "sources": ["https://whc.unesco.org/en/list/810","https://www.visittrogir.hr/en/tourist/faq","https://www.dalmatia.hr/destination/trogir/","https://trogir.hr/turisti/"],
+  "official_sources": ["https://www.visittrogir.hr/en/tourist/faq","https://www.dalmatia.hr/destination/trogir/","https://trogir.hr/turisti/"],
+  "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Trogir%20old%20town%20and%20harbour.jpg?width=1600",
+    "filePage": "https://commons.wikimedia.org/wiki/Category:Trogir",
+    "author": "Wikimedia Commons contributors",
+    "license": "See individual file license",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Category:Trogir"
+  },
+  "editorial_notes": "Trogir is an ancient island town between mainland Croatia and Čiovo, Greek Tragurion trading settlement founded in the 3rd century BC; historic centre UNESCO-listed since 1997 as remarkably preserved Romanesque-Gothic urban fabric. Key landmark: Cathedral of St Lawrence and Master Radovan's portal completed 1240, central square with palaces/loggia/town hall; Kamerlengo fortress from Venetian defensive period; bridge to Čiovo beaches and walking routes; nearby boat excursions to Drvenik Veli and Mali. Coordinates 43.5164,16.2502, zoom 16. Sources UNESCO WHC, official Trogir tourism board and Split-Dalmatia tourist board. Photo requires verifying exact Commons file/license; no unverified hero image should block page if unavailable."
+}
