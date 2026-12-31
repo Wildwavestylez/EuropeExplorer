@@ -4,7 +4,7 @@
 
 Active regional hubs checked: 91 | Map points found: 0 | Own Nearest 8 shards found: 0 | Incoming Nearest 8 references found: 0
 
-Generated: 2026-12-31T18:17:30.310Z | Registry active published/source_implemented pages: 1498 | Expected locale pages: 10486
+Generated: 2026-12-31 | Registry active published/source_implemented pages: 1498 | Expected locale pages: 10486
 
 ## Findings by type
 
@@ -384,8 +384,3 @@ Generated: 2026-12-31T18:17:30.310Z | Registry active published/source_implement
 ## Audit limitations
 
 This static audit parses source locale objects and the checked-in static SEO cache. It flags photo URL presence and reuse, but does not perform live HTTP image checks or subjective image-content relevance classification. Visible breadcrumb markup is heuristically detected; page source/template confirmation remains a separate review. Sitemap route parity is compared by CI sitemap checker, not by this report.
-
-
-## Template conformance
-
-The separate all-active-page template audit for this run passed: 1,498 active pages × 7 locales (10,486 renders), 0 pages with findings, 0 locale findings. SEO content findings above are distinct from template/breadcrumb conformance.
