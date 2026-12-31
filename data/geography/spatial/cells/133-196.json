@@ -39,6 +39,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "hr-hvar",
+      "name": "Hvar",
+      "route": "/places/croatia/hvar",
+      "country_code": "HR",
+      "type": "city",
+      "coordinates": {
+        "lat": 43.1729,
+        "lon": 16.4411
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hvar",
+        "de": "Hvar",
+        "en": "Hvar",
+        "es": "Hvar",
+        "fr": "Hvar",
+        "it": "Hvar",
+        "nl": "Hvar"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "hr-omis",
       "name": "Omiš",
       "route": "/places/croatia/omis",
