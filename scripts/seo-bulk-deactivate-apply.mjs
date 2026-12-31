@@ -66,7 +66,7 @@ function cleanupStaleRelationImports(){
  let removedImports=0,removedEntries=0,edited=[];
  for(const file of files){let source=fs.readFileSync(file,"utf8"),original=source;const importPattern=/^import\s+(\w+)\s+from\s+["'](?:\.\.\/)+data\/geography\/relations\/([a-z0-9-]+)\.json["']\s+with\s+\{\s*type:\s*["']json["']\s*\};?\s*$/gm;const stale=[];
   source=source.replace(importPattern,(line,variable,id)=>{const shard=path.join(ROOT,"data/geography/relations",id+".json");if(!fs.existsSync(shard)||paused.has(id)){stale.push({variable,id});removedImports++;return "";}return line;});
-  for(const item of stale){const entryPattern=new RegExp("^\\s*['\\"]?"+item.id+"['\\"]?\\s*:\\s*"+item.variable+"\\.locales\\s*,?\\s*$","gm");source=source.replace(entryPattern,()=>{removedEntries++;return "";});}
+  for(const item of stale){source=source.split("\n").filter(line=>{const trimmed=line.trim();const matches=trimmed.includes(item.id)&&trimmed.includes(item.variable+".locales")&&trimmed.endsWith(",");if(matches)removedEntries++;return !matches;}).join("\n");}
   if(source!==original){fs.writeFileSync(file,source);edited.push(path.relative(ROOT,file));}
  }
  console.log("Stale relation import cleanup: removed "+removedImports+" imports and "+removedEntries+" matching map entries from "+edited.length+" files; retained all existing active shard imports. Files: "+edited.join(", "));
