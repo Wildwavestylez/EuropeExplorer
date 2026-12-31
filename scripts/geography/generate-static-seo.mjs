@@ -184,10 +184,10 @@ function normalizeSEOIdentity(html,destination,lang){
  const h1=html.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i);
  const title=html.match(/<title[^>]*>([\s\S]*?)<\/title>/i);
  const localized=destination.localized_names?.[lang]||destination.name;
- const identity=(h1?.[1]||title?.[1]||localized).replace(/<[^>]*>/g," ").trim()||localized;
+ const identity=localized;
  if(h1){const opening=h1[0].match(/^<h1\\b[^>]*>/i)?.[0]||'<h1>';html=html.replace(h1[0],opening+escapeSEOText(identity)+'</h1>');}
  else html=html.replace(/<main\b[^>]*>/i,match=>match+'<h1 class="ee-seo-title">'+escapeSEOText(identity)+'</h1>');
- if(title)html=html.replace(title[0],'<title>'+escapeSEOText(identity)+'</title>');
+ if(title)html=html.replace(title[0],'<title>'+escapeSEOText(identity)+' | Europe Explorer</title>');
  else html=html.replace(/<head\b[^>]*>/i,match=>match+'<title>'+escapeSEOText(identity)+'</title>');
  html=html.replace(/<img([^>]*class=["'][^"']*(?:hero-photo|hero-image)[^"']*["'][^>]*)>/i,(tag,attrs)=>'<img'+attrs.replace(/\s+alt=["'][^"']*["']/i,'')+' alt="'+escapeSEOText(localized)+'">');
  return html;

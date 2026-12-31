@@ -35,8 +35,7 @@ function escapeHtml(value){return String(value??"").replace(/[&<>"']/g,ch=>({"&"
 function applySEOIdentityAndBreadcrumbs(html,lang,destination){
  const h1=html.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i);
  const title=html.match(/<title[^>]*>([\s\S]*?)<\/title>/i);
- const canonicalTitle=(title?.[1]||h1?.[1]||destination.name).replace(/<[^>]*>/g," ").replace(/\s*\|\s*Europe Explorer\s*$/i,"").trim();
- const cleanH1=canonicalTitle||destination.localized_names?.[lang]||destination.name;
+ const cleanH1=destination.localized_names?.[lang]||destination.name;
  if(h1){const opening=h1[0].match(/^<h1\\b[^>]*>/i)?.[0]||"<h1>";html=html.replace(h1[0],opening+escapeHtml(cleanH1)+"</h1>");}else html=html.replace(/<main\\b[^>]*>/i,match=>match+'<h1 class="ee-seo-title">'+escapeHtml(cleanH1)+'</h1>');
  if(title)html=html.replace(title[0],'<title>'+escapeHtml(cleanH1)+' | Europe Explorer</title>');else html=html.replace(/<head\\b[^>]*>/i,match=>match+'<title>'+escapeHtml(cleanH1)+' | Europe Explorer</title>');
  const localized=destination.localized_names?.[lang]||destination.name;
