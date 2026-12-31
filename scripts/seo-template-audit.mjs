@@ -68,12 +68,12 @@ for(const d of active)for(const lang of LANGS){
   // Read the actual shared/page CSS rules, not a special injected style ID.
   const cssRules=[...css.matchAll(/([^{}]+)\{([^{}]*)\}/g)].map(m=>({selector:m[1].trim(),declarations:m[2]}));
   const declarations=selector=>cssRules.filter(r=>selector.test(r.selector)).map(r=>r.declarations).join(';');
-  const crumbCss=declarations(/(?:^|,)\s*\.crumb(?:\s|$|,)/i);
-  const eyebrowCss=declarations(/(?:^|,)\s*\.eyebrow(?:\s|$|,)/i);
+  const crumbCss=declarations(/(?:^|,)\s*(?:\.crumb|\.crumb\s*>\s*nav\.eyebrow)(?:\s|$|,|>)/i);
+  const eyebrowCss=declarations(/\.eyebrow(?:\b|[.:#\s])/i);
   const linkCss=declarations(/\.eyebrow\s+a/i);
   const currentCss=declarations(/\.eyebrow[^{}]*\[aria-current/i);
-  const lineCss=declarations(/\.eyebrow\s*:?before/i);
-  const allBreadcrumbCss=cssRules.filter(r=>/\.crumb|\.eyebrow/i.test(r.selector)).map(r=>r.declarations).join(';');
+  const lineCss=declarations(/\.eyebrow[^{}]*:before/i);
+  const wrapperBreadcrumbCss=cssRules.filter(r=>/(?:^|,)\s*(?:\.crumb|\.crumb\s*>\s*nav\.eyebrow|nav\.eyebrow|\.eyebrow)\s*(?:,|$)/i.test(r.selector)).map(r=>r.declarations).join(';');
   if(!/font[^;]*DM Mono/i.test(eyebrowCss)||!/DM Mono/i.test(css))add(d,lang,'breadcrumb-font-mismatch','breadcrumb must use DM Mono');
   if(!/text-transform\s*:\s*uppercase/i.test(eyebrowCss))add(d,lang,'breadcrumb-uppercase-missing','eyebrow must be uppercase');
   if(!/letter-spacing\s*:\s*(?:1(?:\.2|\.5)?px|1\.2px)/i.test(eyebrowCss))add(d,lang,'breadcrumb-letter-spacing','expected Plzeň eyebrow tracking around 1.2–1.5px');
@@ -81,7 +81,7 @@ for(const d of active)for(const lang of LANGS){
   if(!/color\s*:\s*#(?:aab7c0|81919d|9aabb7|b9c6cf)/i.test(currentCss))add(d,lang,'breadcrumb-current-muted','current destination must be subdued gray-blue');
   if(!/content\s*:\s*['"]['"]/.test(lineCss)&&!(/content\s*:\s*['"]['"]/.test(lineCss))&&!/width\s*:\s*25px/i.test(lineCss))add(d,lang,'breadcrumb-decorative-line','short amber ::before line is missing');
   if(!/background\s*:\s*#f2a65a/i.test(lineCss))add(d,lang,'breadcrumb-decorative-line-color','decorative line must be amber');
-  if(/(?:background(?:-color)?|border|box-shadow|padding)\s*:\s*(?!transparent|0(?:px)?(?:\s|;|$)|none)[^;]+/i.test(allBreadcrumbCss))add(d,lang,'breadcrumb-extra-box','breadcrumb must not have a box, added background, border, shadow or panel padding');
+  if(/background(?:-color)?\s*:\s*(?!transparent|none)[^;]+|border\s*:\s*(?!0(?:px)?\s+none|none|0)[^;]+|box-shadow\s*:\s*(?!none|0)[^;]+|padding\s*:\s*(?!0(?:px)?(?:\s|;|$)|0\s+0)[^;]+/i.test(wrapperBreadcrumbCss))add(d,lang,'breadcrumb-extra-box','breadcrumb wrapper/nav must not render a box, panel background, border, shadow or padding');
   if(/<(?:div|p|section)[^>]*class=["'][^"']*(?:breadcrumb|crumb)[^"']*["'][^>]*>[\s\S]*?(?:Europe|Europa|Evropa)\s*›[\s\S]*?<\/(?:div|p|section)>/i.test(html))add(d,lang,'middle-breadcrumb-europe-prefix','redundant Europe-prefix breadcrumb in story');
  }
  const headerHtml=html.match(/<header\b[\s\S]*?<\/header>/i)?.[0]||'';
