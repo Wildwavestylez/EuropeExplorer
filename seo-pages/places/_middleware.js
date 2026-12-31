@@ -39,6 +39,12 @@ function applySEOIdentityAndBreadcrumbs(html,lang,destination){
  if(h1){const opening=h1[0].match(/^<h1\b[^>]*>/i)?.[0]||"<h1>";html=html.replace(h1[0],opening+escapeHtml(cleanH1)+"</h1>");}else html=html.replace(/<main\b[^>]*>/i,match=>match+'<h1 class="ee-seo-title">'+escapeHtml(cleanH1)+'</h1>');
  if(title)html=html.replace(title[0],'<title>'+escapeHtml(cleanH1)+' | Europe Explorer</title>');else html=html.replace(/<head\b[^>]*>/i,match=>match+'<title>'+escapeHtml(cleanH1)+' | Europe Explorer</title>');
  const localized=destination.localized_names?.[lang]||destination.name;
+ // Preserve explicit localized area information in the page's original breadcrumb
+ // when registry membership is missing; this is actual source data, not a guess.
+ const sourceCrumb=(html.match(/<nav[^>]*aria-label=["']Breadcrumb["'][^>]*>[\s\S]*?<\/nav>/i)||[])[0]||"";
+ const sourceCrumbSegments=sourceCrumb.replace(/<[^>]*>/g," ").replace(/&amp;/g,"&").replace(/&nbsp;/g," ").trim().split(/[›]/).map(value=>value.trim()).filter(Boolean);
+ const sourceRegionLabel=sourceCrumbSegments.length===3?sourceCrumbSegments[1]:"";
+ const sourceRegionLink=(sourceCrumb.match(/<a[^>]*href=["']([^"']+)["'][^>]*>[\s\S]*?<\/a>/i)||[])[1]||"";
  const region=(regionRegistry.regions||[]).find(r=>r.record_status==="active"&&["source_implemented","published"].includes(r.publication_status)&&r.route&&r.supported_languages?.includes(lang)&&r.destination_ids?.includes(destination.id));
  const countryLabels={
   cs:{CZ:"Česko",IT:"Itálie",DE:"Německo",AT:"Rakousko",HR:"Chorvatsko",SI:"Slovinsko",SK:"Slovensko",CH:"Švýcarsko",LI:"Lichtenštejnsko",FR:"Francie",NL:"Nizozemsko",BE:"Belgie",ES:"Španělsko",PT:"Portugalsko",GB:"Spojené království",VA:"Vatikán",SM:"San Marino",MT:"Malta"},
@@ -54,9 +60,11 @@ function applySEOIdentityAndBreadcrumbs(html,lang,destination){
  const countryName=countryLabels[lang]?.[code]||destination.country_name||destination.country_code||"";
  const countryRoute=countryRoutes[code];
  const country=countryName?(countryRoute?'<a href="/'+lang+'/places/'+countryRoute+'">'+escapeHtml(countryName)+'</a>':'<span>'+escapeHtml(countryName)+'</span>'):"";
- const regionName=region?.localized_names?.[lang]||region?.name||"";
+ const regionName=region?.localized_names?.[lang]||region?.name||sourceRegionLabel||"";
+ const sourceRegionPath=(sourceRegionLink.match(/^\/[a-z]{2}(\/places\/[^?#]+)\/?$/i)||[])[1]||"";
+ const regionRoute=region?.route||sourceRegionPath;
  const parts=[country];
- if(regionName)parts.push('<a href="/'+lang+escapeHtml(region.route)+'">'+escapeHtml(regionName)+'</a>');
+ if(regionName)parts.push(regionRoute?'<a href="/'+lang+escapeHtml(regionRoute)+'">'+escapeHtml(regionName)+'</a>':'<span>'+escapeHtml(regionName)+'</span>');
  parts.push('<span aria-current="page">'+escapeHtml(localized)+'</span>');
  const crumb='<div class="crumb"><nav class="eyebrow" aria-label="Breadcrumb">'+parts.join('<span aria-hidden="true">›</span>')+'</nav></div>';
  // Shared Plzeň-standard breadcrumb CSS. Scoped override only; keep page design unchanged.
