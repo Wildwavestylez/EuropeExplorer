@@ -1,15 +1,15 @@
 {
-  "mode": "dry-run",
+  "mode": "apply",
   "batch": "Italy photo slice offset 0: manual review rejects non-destination images for Giugliano and Imperia",
   "countryCode": "IT",
   "batchSize": 15,
   "batchOffset": 0,
   "expectedMissing": 56,
   "expectedDuplicatePhotos": 0,
-  "previousDryRunWorkflowRun": null,
+  "previousDryRunWorkflowRun": 53021314745,
   "applyAfterReview": true,
   "scriptRevision": "country-generic",
-  "runNote": "Rerun dry-run with manual safety override: reject bakery/auto subject images as not sufficiently destination-representative; apply only remaining verified safe city/location photos.",
+  "runNote": "Apply exactly the 10 photo-bearing entries in reviewed successful dry-run #53021314745; leave all 5 uncertain entries unchanged.",
   "reviewedRejectIds": [
     "it-giugliano-in-campania",
     "it-imperia"
