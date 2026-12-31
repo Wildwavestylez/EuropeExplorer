@@ -30,3 +30,12 @@
 5. Ambiguous or unverifiable candidates are reported and left without a photo. No guesses.
 
 The full uncertain-ID list and candidate details are retained in the dry-run artifact. No checker rule was weakened.
+
+
+## Second pass — 2026-12-31
+
+- Remaining current Germany audit scope: 87 photo-missing + 3 duplicate-photo (the previous 4th duplicate was resolved in the first batch).
+- Batch script improved in `scripts/seo-fix-batch.mjs`: Wikimedia API response cache, paced requests, retry/backoff for HTTP 429/503, Wikipedia pageimage acceptance by exact place title/recognized variant or article coordinates within 15 km, Commons imageinfo license/author metadata with filename/source fallback, 2 km geosearch plus Commons place-category search, and explicit minimum dimensions / unsuitable filename rejection.
+- Germany duplicate introductions repaired in all seven locales for Donauwörth, Göppingen, Köthen (Anhalt), and Nagold. Current audit reports zero German duplicate-intro findings.
+- Production CI #16274 and Cloudflare deploy: PASS/SUCCESS. [Run #16274](https://github.com/Wildwavestylez/EuropeExplorer/actions/runs/52960490860)
+- Expanded dry-run workflow #23 is still running; no second-pass photos have been applied yet. It will report found vs uncertain counts and candidate decisions before the apply trigger is enabled.
