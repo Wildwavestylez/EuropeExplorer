@@ -44,7 +44,8 @@ function applySEOIdentityAndBreadcrumbs(html,lang,destination){
  const sourceCrumb=(html.match(/<nav[^>]*aria-label=["']Breadcrumb["'][^>]*>[\s\S]*?<\/nav>/i)||[])[0]||"";
  const sourceCrumbSegments=sourceCrumb.replace(/<[^>]*>/g," ").replace(/&amp;/g,"&").replace(/&nbsp;/g," ").trim().split(/[›]/).map(value=>value.trim()).filter(Boolean);
  const sourceRegionLabel=sourceCrumbSegments.length===3?sourceCrumbSegments[1]:"";
- const sourceRegionLink=(sourceCrumb.match(/<a[^>]*href=["']([^"']+)["'][^>]*>[\s\S]*?<\/a>/i)||[])[1]||"";
+ const sourceRegionAnchors=[...sourceCrumb.matchAll(/<a[^>]*href=["']([^"']+)["'][^>]*>[\s\S]*?<\/a>/gi)];
+ const sourceRegionLink=sourceRegionAnchors[1]?.[1]||"";
  const region=(regionRegistry.regions||[]).find(r=>r.record_status==="active"&&["source_implemented","published"].includes(r.publication_status)&&r.route&&r.supported_languages?.includes(lang)&&r.destination_ids?.includes(destination.id));
  const countryLabels={
   cs:{CZ:"Česko",IT:"Itálie",DE:"Německo",AT:"Rakousko",HR:"Chorvatsko",SI:"Slovinsko",SK:"Slovensko",CH:"Švýcarsko",LI:"Lichtenštejnsko",FR:"Francie",NL:"Nizozemsko",BE:"Belgie",ES:"Španělsko",PT:"Portugalsko",GB:"Spojené království",VA:"Vatikán",SM:"San Marino",MT:"Malta"},
