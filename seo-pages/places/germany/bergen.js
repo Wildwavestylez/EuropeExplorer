@@ -5,7 +5,7 @@ const SLUG='/places/germany/bergen'
 const DESTINATION_ID='de-bergen'
 const CENTER={lat:'52.81028',lon:'9.96111',zoom:'16'}
 const SUPPORTED=['cs','de','en','es','fr','it','nl']
-const PHOTO={src:'https://dam.destination.one/711897/34f92220537f1ce2c48c7d8829f3517473db651a039c193fc4a3afa505dbe02c/rathaus.jpg',filePage:'https://www.lueneburger-heide.de/service/sehenswuerdigkeiten/486/bergen-bergen.html',author:'Lüneburger Heide · Tourismus',license:'photo source',licenseUrl:'https://www.lueneburger-heide.de/service/sehenswuerdigkeiten/486/bergen-bergen.html'}
+const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/d/d8/Bergen_St_Lambert_4.jpg",filePage:"https://commons.wikimedia.org/wiki/File:Bergen_St_Lambert_4.jpg",author:"Bermicourt",license:"CC BY-SA 3.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/3.0"}
 const REGION_PATH='/places/germany/niedersachsen'
 const COUNTRY_PATH='/places/germany'
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))

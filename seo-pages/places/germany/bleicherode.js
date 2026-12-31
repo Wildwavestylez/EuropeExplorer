@@ -1,10 +1,4 @@
-/* PHOTO
-src: https://commons.wikimedia.org/wiki/Special:FilePath/Bleicherode_St._Marien_01.jpg?width=1280
-filePage: https://commons.wikimedia.org/wiki/File:Bleicherode_St._Marien_01.jpg
-author: ErwinMeier
-license: CC BY-SA 4.0
-licenseUrl: https://creativecommons.org/licenses/by-sa/4.0/
-*/
+const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/e/ec/Kirche_Bleicherode.JPG",filePage:"https://commons.wikimedia.org/wiki/File:Kirche_Bleicherode.JPG",author:"Michael Sander",license:"CC BY-SA 3.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/3.0"};
 const SITE='https://europe-explorer.org';const SLUG='/places/germany/bleicherode';const CENTER={lat:'51.4392',lon:'10.5688',zoom:'16'};
 const LANGS={
 cs:{locale:'cs_CZ',title:'Bleicherode – historické městečko pod jižním Harzem',desc:'Poznejte Bleicherode v Durynsku: kostel sv. Marie, historickou radnici, příběh těžby potaše a krajinu jižního Harzu.',eyebrow:'NĚMECKO · DURYNSKO',kicker:'Bleicherode – městečko s hornickou minulostí a harzským charakterem',lead:'Bleicherode spojuje poklidné historické centrum, středověké kořeny kostela sv. Marie a příběh kališného hornictví na okraji jižního Harzu.',support:'Prozkoumejte centrum Bleicherode, místní památky i okolní krajinu na mapě Europe Exploreru.',cta:'Objevit Bleicherode na mapě',hook:'Bleicherode leží na severu Durynska, mezi krajinou Eichsfeldu a jižním Harzem. Jeho centrum si uchovává měřítko menšího historického města: u náměstí stojí radnice, jejíž počátky sahají do roku 1540, a nad starými ulicemi se zvedá kostel sv. Marie. Jeho románská věž připomíná rané dějiny zdejší farnosti, zatímco gotické a barokní úpravy vyprávějí o proměnách města v dalších staletích. Bleicherode však formovala také práce a průmysl. Těžba potaše se stala důležitou součástí místní identity a její stopy jsou patrné v okolní krajině i v geologických zajímavostech regionu. Zvláštní místní příběh připomíná dřevěná socha Schneckenhengst u radnice: přezdívka odkazuje na někdejší chov a sběr jedlých hlemýžďů na svazích nad městem. Bleicherode tak nabízí nenápadný, ale osobitý pohled na dějiny malých durynských měst.',factLabel:'Věděli jste?',fact:'Kostel sv. Marie má románské jádro věže a jeho stavební vývoj zahrnuje také gotiku, renesanci a baroko.',imageAlt:'Evangelický kostel sv. Marie v Bleicherode'},

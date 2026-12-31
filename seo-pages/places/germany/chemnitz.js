@@ -1,3 +1,4 @@
+const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/5/54/Schlo%C3%9Fkirche_am_Schlo%C3%9Fteich.jpg",filePage:"https://commons.wikimedia.org/wiki/File:Schloßkirche_am_Schloßteich.jpg",author:"Kora27",license:"CC BY-SA 3.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/3.0"};
 const SITE='https://europe-explorer.org'
 const SLUG='/places/germany/chemnitz'
 const CENTER={lat:'50.8322',lon:'12.9252',zoom:'16'}

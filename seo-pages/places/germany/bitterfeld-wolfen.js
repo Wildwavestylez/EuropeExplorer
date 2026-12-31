@@ -9,15 +9,7 @@ const CENTER = { lat: '51.6236', lon: '12.3300', zoom: '15' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const COUNTRY_PATH = '/places/germany'
 const REGION_PATH = '/places/germany'
-const PHOTO = {
-  src: 'https://commons.wikimedia.org/wiki/Special:FilePath/Bitterfeld-Wolfen%20Goitzschesee%20asv2023-06%20img2.jpg',
-  filePage: 'https://commons.wikimedia.org/wiki/File:Bitterfeld-Wolfen_Goitzschesee_asv2023-06_img2.jpg',
-  author: 'A.Savin',
-  license: 'Free Art License',
-  licenseUrl: 'https://artlibre.org/licence/lal/en/',
-  width: 7863,
-  height: 4423
-}
+const PHOTO = {src:"https://upload.wikimedia.org/wikipedia/commons/c/cc/Rathaus_Bitterfeld-Wolfen.jpg",filePage:"https://commons.wikimedia.org/wiki/File:Rathaus_Bitterfeld-Wolfen.jpg",author:"Bitterfeld-Wolfen",license:"CC BY 3.0",licenseUrl:"https://creativecommons.org/licenses/by/3.0"}
 function escapeHtml(value = '') {
   return String(value).replace(/[&<>"']/g, char => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[char])
 }

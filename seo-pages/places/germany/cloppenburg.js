@@ -3,8 +3,8 @@ import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 const SITE='https://europe-explorer.org', SLUG='/places/germany/cloppenburg', DESTINATION_ID='de-cloppenburg'
 const CENTER={lat:'52.8470',lon:'8.0450',zoom:'16'}, SUPPORTED=['cs','de','en','es','fr','it','nl']
 const REGION_PATH='/places/germany/niedersachsen', COUNTRY_PATH='/places/germany'
-const IMAGE='https://commons.wikimedia.org/wiki/Special:FilePath/St-Andreas-1.jpg'
-const PHOTO={src:IMAGE,filePage:'https://commons.wikimedia.org/wiki/File:St-Andreas-1.jpg',author:'Rudolf H. Boettcher',license:'CC BY-SA 3.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/3.0/'}
+const IMAGE="https://upload.wikimedia.org/wikipedia/commons/4/4e/Remains_of_the_Cloppenburg_Castle_%281%29.jpg"
+const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/4/4e/Remains_of_the_Cloppenburg_Castle_%281%29.jpg",filePage:"https://commons.wikimedia.org/wiki/File:Remains_of_the_Cloppenburg_Castle_(1).jpg",author:"Krzysztof Golik",license:"CC BY-SA 4.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/4.0"}
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
 function mapUrl(lang){return '/?view=map&country=DE&lang='+lang+'&lat='+CENTER.lat+'&lon='+CENTER.lon+'&zoom='+CENTER.zoom}
 const T={
