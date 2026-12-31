@@ -2628,7 +2628,7 @@ První společně potvrzené destinace v pořadí výroby:
 2604. Grad Zagreb – samostatné město se statusem župy, hlavní a největší město Chorvatska, historické Horní město, katedrála, muzea a živé městské čtvrti — HOTOVO
 2605. Rovinj – ikonické istrijské letovisko s benátským starým městem, přístavem, ostrovy a plážemi — HOTOVO
 2606. Poreč – významné istrijské přímořské letovisko s bazilikou UNESCO, promenádami, plážemi a resorty — HOTOVO
-2607. Umag – oblíbené severoistrijské letovisko s plážemi, marinou, sportovními resorty a historickým centrem
+2607. Umag – oblíbené severoistrijské letovisko s plážemi, marinou, sportovními resorty a historickým centrem — HOTOVO
 2608. Novigrad (Istrie) – malebné pobřežní letovisko s přístavem, starým městem a rodinnými plážemi
 2609. Vrsar – istrijské letovisko nad přístavem, s plážemi, ostrovy a blízkým Limským zálivem
 2610. Funtana – turistická obec na istrijském pobřeží s kempy, plážemi a marinou
