@@ -36,8 +36,8 @@ function applySEOIdentityAndBreadcrumbs(html,lang,destination){
  const h1=html.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i);
  const title=html.match(/<title[^>]*>([\s\S]*?)<\/title>/i);
  const cleanH1=destination.localized_names?.[lang]||destination.name;
- if(h1){const opening=h1[0].match(/^<h1\\b[^>]*>/i)?.[0]||"<h1>";html=html.replace(h1[0],opening+escapeHtml(cleanH1)+"</h1>");}else html=html.replace(/<main\b[^>]*>/i,match=>match+'<h1 class="ee-seo-title">'+escapeHtml(cleanH1)+'</h1>');
- if(title)html=html.replace(title[0],'<title>'+escapeHtml(cleanH1)+' | Europe Explorer</title>');else html=html.replace(/<head\\b[^>]*>/i,match=>match+'<title>'+escapeHtml(cleanH1)+' | Europe Explorer</title>');
+ if(h1){const opening=h1[0].match(/^<h1\b[^>]*>/i)?.[0]||"<h1>";html=html.replace(h1[0],opening+escapeHtml(cleanH1)+"</h1>");}else html=html.replace(/<main\b[^>]*>/i,match=>match+'<h1 class="ee-seo-title">'+escapeHtml(cleanH1)+'</h1>');
+ if(title)html=html.replace(title[0],'<title>'+escapeHtml(cleanH1)+' | Europe Explorer</title>');else html=html.replace(/<head\b[^>]*>/i,match=>match+'<title>'+escapeHtml(cleanH1)+' | Europe Explorer</title>');
  const localized=destination.localized_names?.[lang]||destination.name;
  const region=(regionRegistry.regions||[]).find(r=>r.record_status==="active"&&["source_implemented","published"].includes(r.publication_status)&&r.route&&r.supported_languages?.includes(lang)&&r.destination_ids?.includes(destination.id));
  const countryLabels={cs:"Evropa",de:"Europa",en:"Europe",es:"Europa",fr:"Europe",it:"Europa",nl:"Europa"};
@@ -45,17 +45,17 @@ function applySEOIdentityAndBreadcrumbs(html,lang,destination){
  const css='<style>.ee-breadcrumbs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:12px clamp(22px,5.5vw,90px);font:11px system-ui,sans-serif;color:#9aabb7;background:#101c2b}.ee-breadcrumbs a{color:#e5a45f;text-decoration:none}.ee-breadcrumbs a:hover{text-decoration:underline}</style>';
  // Remove the redundant generated "Europe > region/place" row and any page-source middle trail.
  // Preserve the single Plzeň-standard upper crumb already rendered by the page, plus lower breadcrumbs.
- html=html.replace(/<nav\\b[^>]*class=["'][^"']*ee-breadcrumbs[^"']*["'][^>]*>[\\s\\S]*?<\\/nav>/gi,'');
- html=html.replace(/<nav\\b[^>]*(?:aria-label=["']Breadcrumb["']|class=["'][^"']*(?:breadcrumb|eyebrow|crumb)[^"']*["'])[^>]*>[\\s\\S]*?<\\/nav>/gi,(nav)=>{
-   const text=nav.replace(/<[^>]*>/g,' ').replace(/&gt;/g,'›').replace(/&amp;/g,'&').replace(/\\s+/g,' ').trim();
-   return /(?:Europe|Europa|Evropa)\\s*›/i.test(text)?'':nav;
+ html=html.replace(/<nav\b[^>]*class=["'][^"']*ee-breadcrumbs[^"']*["'][^>]*>[\s\S]*?<\/nav>/gi,'');
+ html=html.replace(/<nav\b[^>]*(?:aria-label=["']Breadcrumb["']|class=["'][^"']*(?:breadcrumb|eyebrow|crumb)[^"']*["'])[^>]*>[\s\S]*?<\/nav>/gi,(nav)=>{
+   const text=nav.replace(/<[^>]*>/g,' ').replace(/&gt;/g,'›').replace(/&amp;/g,'&').replace(/\s+/g,' ').trim();
+   return /(?:Europe|Europa|Evropa)\s*›/i.test(text)?'':nav;
  });
  // Some destination modules use a plain text breadcrumb wrapper between story and Nearest 8.
- html=html.replace(/<(?:div|p|section)[^>]*class=["'][^"']*(?:breadcrumb|crumb)[^"']*["'][^>]*>[\\s\\S]*?(?:Europe|Europa|Evropa)\\s*›[\\s\\S]*?<\\/(?:div|p|section)>/gi,'');
- html=html.replace(/<(?:div|p)[^>]*>\\s*(?:Europe|Europa|Evropa)\\s*›[^<]*<\\/(?:div|p)>/gi,'');
+ html=html.replace(/<(?:div|p|section)[^>]*class=["'][^"']*(?:breadcrumb|crumb)[^"']*["'][^>]*>[\s\S]*?(?:Europe|Europa|Evropa)\s*›[\s\S]*?<\/(?:div|p|section)>/gi,'');
+ html=html.replace(/<(?:div|p)[^>]*>\s*(?:Europe|Europa|Evropa)\s*›[^<]*<\/(?:div|p)>/gi,'');
  // Keep source's Plzeň-standard upper crumb; inject only if none remains.
- const hasPageBreadcrumb=/<nav\\b[^>]*(?:aria-label=["']Breadcrumb["']|class=["'][^"']*(?:breadcrumb|eyebrow|crumb)[^"']*["'])[^>]*>/i.test(html);
- if(!hasPageBreadcrumb)html=html.replace(/<main\\b[^>]*>/i,m=>m+css+crumb);
+ const hasPageBreadcrumb=/<nav\b[^>]*(?:aria-label=["']Breadcrumb["']|class=["'][^"']*(?:breadcrumb|eyebrow|crumb)[^"']*["'])[^>]*>/i.test(html);
+ if(!hasPageBreadcrumb)html=html.replace(/<main\b[^>]*>/i,m=>m+css+crumb);
  // Dormant Stay22 CTA remains the reserved slot between "Did you know?" and Nearest 8.
  html=html.replace(/<img([^>]*class=["'][^"']*(?:hero-photo|hero-image)[^"']*["'][^>]*)>/i,(tag,attrs)=>'<img'+attrs.replace(/\s+alt=["'][^"']*["']/i,'')+' alt="'+escapeHtml(localized)+'">');
  return html;
