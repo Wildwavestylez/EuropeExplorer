@@ -60,6 +60,8 @@ function applySEOIdentityAndBreadcrumbs(html,lang,destination){
  }).filter(Boolean).sort((a,b)=>b.score-a.score)[0]?.region;
  const parentDestination=destination.type!=="region"&&destination.parent_id?registry.destinations.find(p=>p.id===destination.parent_id&&p.record_status==="active"&&["source_implemented","published"].includes(p.publication_status)&&p.route&&p.supported_languages?.includes(lang)):null;
  const region=registeredRegion||parentDestination||inferredRegion;
+ // Explicit geographic area labels are maintained in data/geography/breadcrumb-areas.json.
+ // Regional pages stay country › region; city/landmark pages resolve country › area › current.
  const explicitArea=breadcrumbAreas.areas[breadcrumbAreas.destinations[destination.id]];
  const countryLabels={
   cs:{CZ:"Česko",IT:"Itálie",DE:"Německo",AT:"Rakousko",HR:"Chorvatsko",SI:"Slovinsko",SK:"Slovensko",CH:"Švýcarsko",LI:"Lichtenštejnsko",FR:"Francie",NL:"Nizozemsko",BE:"Belgie",ES:"Španělsko",PT:"Portugalsko",GB:"Spojené království",VA:"Vatikán",SM:"San Marino",MT:"Malta"},
