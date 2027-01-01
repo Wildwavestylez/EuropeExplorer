@@ -16,7 +16,7 @@ const LANGS = {
     "support": "Tento regionální rozcestník představuje Centre-Val de Loire jako celek. Městské průvodce budou doplňovány podle produkční sekvence.",
     "cta": "Prozkoumat region",
     "discoveryHeading": "Města a místa Centre-Val de Loire",
-    "discoveryIntro": "Poznejte Bourges, Vierzon, Chartres, Dreux, Châteauroux, Issoudun, Tours a Joué-lès-Tours – od gotických památek po zelené rekreační zázemí Bretonnières.",
+    "discoveryIntro": "Poznejte Bourges, Vierzon, Chartres, Dreux, Châteauroux, Issoudun, Tours, Joué-lès-Tours, Blois a Romorantin-Lanthenay – gotické katedrály, královské zámky, středověké věže i průmyslové dědictví Sologne.",
     "back": "Zpět na Francii",
     "tag": "REGIONÁLNÍ PRŮVODCE",
     "cards": [
@@ -51,6 +51,14 @@ const LANGS = {
       [
         "Joué-lès-Tours",
         "/places/france/joue-les-tours"
+      ],
+      [
+        "Blois",
+        "/places/france/blois"
+      ],
+      [
+        "Romorantin-Lanthenay",
+        "/places/france/romorantin-lanthenay"
       ]
     ]
   },
@@ -64,7 +72,7 @@ const LANGS = {
     "support": "Dieser regionale Wegweiser stellt Centre-Val de Loire als Ganzes vor. Stadtführer werden gemäß der Produktionsreihenfolge ergänzt.",
     "cta": "Region entdecken",
     "discoveryHeading": "Städte und Orte in Centre-Val de Loire",
-    "discoveryIntro": "Entdecken Sie Bourges, Vierzon, Chartres, Dreux, Châteauroux, Issoudun, Tours und Joué-lès-Tours – von gotischen Bauwerken bis zum grünen Erholungsgebiet Bretonnières.",
+    "discoveryIntro": "Entdecken Sie Bourges, Vierzon, Chartres, Dreux, Châteauroux, Issoudun, Tours, Joué-lès-Tours, Blois und Romorantin-Lanthenay – gotische Kathedralen, Königsschlösser, mittelalterliche Türme und das industrielle Erbe der Sologne.",
     "back": "Zurück nach Frankreich",
     "tag": "REGIONALER REISEFÜHRER",
     "cards": [
@@ -99,6 +107,14 @@ const LANGS = {
       [
         "Joué-lès-Tours",
         "/places/france/joue-les-tours"
+      ],
+      [
+        "Blois",
+        "/places/france/blois"
+      ],
+      [
+        "Romorantin-Lanthenay",
+        "/places/france/romorantin-lanthenay"
       ]
     ]
   },
@@ -112,7 +128,7 @@ const LANGS = {
     "support": "This regional hub presents Centre-Val de Loire as a whole. Individual city guides will be added in sequence as production progresses.",
     "cta": "Explore the region",
     "discoveryHeading": "Cities and places in Centre-Val de Loire",
-    "discoveryIntro": "Explore Bourges, Vierzon, Chartres, Dreux, Châteauroux, Issoudun, Tours and Joué-lès-Tours, from Gothic landmarks to the green leisure landscape of Bretonnières.",
+    "discoveryIntro": "Explore Bourges, Vierzon, Chartres, Dreux, Châteauroux, Issoudun, Tours, Joué-lès-Tours, Blois and Romorantin-Lanthenay, from Gothic cathedrals and royal châteaux to medieval towers and Sologne’s industrial heritage.",
     "back": "Back to France",
     "tag": "REGIONAL GUIDE",
     "cards": [
@@ -147,6 +163,14 @@ const LANGS = {
       [
         "Joué-lès-Tours",
         "/places/france/joue-les-tours"
+      ],
+      [
+        "Blois",
+        "/places/france/blois"
+      ],
+      [
+        "Romorantin-Lanthenay",
+        "/places/france/romorantin-lanthenay"
       ]
     ]
   },
@@ -160,7 +184,7 @@ const LANGS = {
     "support": "Este directorio regional presenta Centre-Val de Loire en su conjunto. Las guías de ciudades se incorporarán según la secuencia de producción.",
     "cta": "Explorar la región",
     "discoveryHeading": "Ciudades y lugares de Centre-Val de Loire",
-    "discoveryIntro": "Descubre Bourges, Vierzon, Chartres, Dreux, Châteauroux, Issoudun, Tours y Joué-lès-Tours: monumentos góticos y el espacio verde de ocio de Bretonnières.",
+    "discoveryIntro": "Descubre Bourges, Vierzon, Chartres, Dreux, Châteauroux, Issoudun, Tours, Joué-lès-Tours, Blois y Romorantin-Lanthenay: catedrales góticas, castillos reales, torres medievales y el patrimonio industrial de la Sologne.",
     "back": "Volver a Francia",
     "tag": "GUÍA REGIONAL",
     "cards": [
@@ -195,6 +219,14 @@ const LANGS = {
       [
         "Joué-lès-Tours",
         "/places/france/joue-les-tours"
+      ],
+      [
+        "Blois",
+        "/places/france/blois"
+      ],
+      [
+        "Romorantin-Lanthenay",
+        "/places/france/romorantin-lanthenay"
       ]
     ]
   },
@@ -208,7 +240,7 @@ const LANGS = {
     "support": "Ce guide régional présente le Centre-Val de Loire dans son ensemble. Les guides de villes seront ajoutés au fil de la séquence de production.",
     "cta": "Explorer la région",
     "discoveryHeading": "Villes et lieux du Centre-Val de Loire",
-    "discoveryIntro": "Découvrez Bourges, Vierzon, Chartres, Dreux, Châteauroux, Issoudun, Tours et Joué-lès-Tours : monuments gothiques et espace de loisirs verdoyant des Bretonnières.",
+    "discoveryIntro": "Découvrez Bourges, Vierzon, Chartres, Dreux, Châteauroux, Issoudun, Tours, Joué-lès-Tours, Blois et Romorantin-Lanthenay : cathédrales gothiques, châteaux royaux, tours médiévales et patrimoine industriel de la Sologne.",
     "back": "Retour en France",
     "tag": "GUIDE RÉGIONAL",
     "cards": [
@@ -243,6 +275,14 @@ const LANGS = {
       [
         "Joué-lès-Tours",
         "/places/france/joue-les-tours"
+      ],
+      [
+        "Blois",
+        "/places/france/blois"
+      ],
+      [
+        "Romorantin-Lanthenay",
+        "/places/france/romorantin-lanthenay"
       ]
     ]
   },
@@ -256,7 +296,7 @@ const LANGS = {
     "support": "Questa guida regionale presenta il Centre-Val de Loire nel suo insieme. Le guide delle città saranno aggiunte seguendo la sequenza di produzione.",
     "cta": "Esplora la regione",
     "discoveryHeading": "Città e luoghi del Centre-Val de Loire",
-    "discoveryIntro": "Scopri Bourges, Vierzon, Chartres, Dreux, Châteauroux, Issoudun, Tours e Joué-lès-Tours: monumenti gotici e l’area verde ricreativa delle Bretonnières.",
+    "discoveryIntro": "Scopri Bourges, Vierzon, Chartres, Dreux, Châteauroux, Issoudun, Tours, Joué-lès-Tours, Blois e Romorantin-Lanthenay: cattedrali gotiche, castelli reali, torri medievali e patrimonio industriale della Sologne.",
     "back": "Torna alla Francia",
     "tag": "GUIDA REGIONALE",
     "cards": [
@@ -291,6 +331,14 @@ const LANGS = {
       [
         "Joué-lès-Tours",
         "/places/france/joue-les-tours"
+      ],
+      [
+        "Blois",
+        "/places/france/blois"
+      ],
+      [
+        "Romorantin-Lanthenay",
+        "/places/france/romorantin-lanthenay"
       ]
     ]
   },
@@ -304,7 +352,7 @@ const LANGS = {
     "support": "Deze regionale hub presenteert Centre-Val de Loire als geheel. Afzonderlijke stadsgidsen worden volgens de productievolgorde toegevoegd.",
     "cta": "Ontdek de regio",
     "discoveryHeading": "Steden en plaatsen in Centre-Val de Loire",
-    "discoveryIntro": "Ontdek Bourges, Vierzon, Chartres, Dreux, Châteauroux, Issoudun, Tours en Joué-lès-Tours: gotische monumenten en het groene recreatiegebied Bretonnières.",
+    "discoveryIntro": "Ontdek Bourges, Vierzon, Chartres, Dreux, Châteauroux, Issoudun, Tours, Joué-lès-Tours, Blois en Romorantin-Lanthenay: gotische kathedralen, koninklijke kastelen, middeleeuwse torens en het industriële erfgoed van de Sologne.",
     "back": "Terug naar Frankrijk",
     "tag": "REGIONALE GIDS",
     "cards": [
@@ -339,6 +387,14 @@ const LANGS = {
       [
         "Joué-lès-Tours",
         "/places/france/joue-les-tours"
+      ],
+      [
+        "Blois",
+        "/places/france/blois"
+      ],
+      [
+        "Romorantin-Lanthenay",
+        "/places/france/romorantin-lanthenay"
       ]
     ]
   }

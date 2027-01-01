@@ -1,0 +1,64 @@
+{
+  "id": "fr-blois",
+  "name": "Blois",
+  "country_code": "FR",
+  "type": "city",
+  "record_status": "active",
+  "publication_status": "source_implemented",
+  "deployment_verified": false,
+  "indexing_status": "unknown",
+  "route": "/places/france/blois",
+  "source_file": "seo-pages/places/france/blois.js",
+  "coordinates": {
+    "lat": 47.5861,
+    "lon": 1.3359
+  },
+  "parent_id": "fr-centre-val-de-loire",
+  "discovery_scope": "global",
+  "supported_languages": [
+    "cs",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "nl"
+  ],
+  "localized_names": {
+    "cs": "Blois",
+    "de": "Blois",
+    "en": "Blois",
+    "es": "Blois",
+    "fr": "Blois",
+    "it": "Blois",
+    "nl": "Blois"
+  },
+  "aliases": [
+    "Blois",
+    "Blois, France",
+    "Blois, Loir-et-Cher",
+    "Blois, Centre-Val de Loire"
+  ],
+  "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Ch%C3%A2teau_royal_de_Blois.jpg?width=1600",
+    "filePage": "https://commons.wikimedia.org/wiki/File:Château_royal_de_Blois.jpg",
+    "author": "Mmo75",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "width": 2048,
+    "height": 1416
+  },
+  "sources": [
+    "https://www.bloischambord.com/en/discover-the-destination/the-loire-valley-castles/blois-castle/",
+    "https://www.bloischambord.com/decouvrir/les-incontournables/le-chateau-royal-de-blois/"
+  ],
+  "official_sources": [
+    "https://www.bloischambord.com/en/discover-the-destination/the-loire-valley-castles/blois-castle/",
+    "https://www.bloischambord.com/decouvrir/les-incontournables/le-chateau-royal-de-blois/"
+  ],
+  "editorial_notes": "Blois is a city in Centre-Val de Loire. Seven-language landing page follows the approved Plzeň layout.",
+  "editorial_summary": "Blois rises above the Loire on a rocky spur where a fortified site is recorded from the early Middle Ages. The Royal Château offers a remarkable panorama of French architectural history: its four wings belong to different periods and reveal how the royal court changed. The Louis XII wing combines brick and stone in the French Renaissance manner, while the François I wing is celebrated for its monumental spiral staircase and loggias inspired by Italian models. The later Gaston d’Orléans wing introduces classical symmetry. The château welcomed ten queens and seven kings of France. It was here that Henry III summoned the Estates General in 1576 and 1588 during the Wars of Religion. Beyond the castle, the old town preserves Saint-Louis Cathedral, the church of Saint-Nicolas and steep lanes descending towards the river. The Pont Jacques-Gabriel links the two banks and shapes the Loire panorama. Blois remains a living town whose streets reveal successive layers of the past.",
+  "source_notes": "Official municipal, tourism and museum sources; Wikimedia Commons author, file and license metadata checked.",
+  "created_from": "SEO_SEQUENCE item 2721",
+  "created_by": "Europe Explorer editorial workflow"
+}
