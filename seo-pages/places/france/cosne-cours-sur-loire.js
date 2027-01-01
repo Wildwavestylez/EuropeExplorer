@@ -22,10 +22,10 @@ const T={
     "lead": "Cosne-Cours-sur-Loire leží na pravém břehu Loiry, na pomezí Burgundska a Berry, kde se potkává říční dědictví s okolními vinicemi.",
     "support": "Mapa se otevře v historickém centru; další body odpovídají aktuálnímu geografickému pokrytí Europe Exploreru.",
     "cta": "Prozkoumat Cosne-Cours-sur-Loire na mapě",
-    "storyTitle": "Poloha u Loiry dala Cosne-Cours-sur-Loire po staletí roli přístavu, obchodního města a místa, kde se setkávali vinaři, lodníci i cestující. Nábřeží a most přes řeku dodnes připomínají dobu, kdy byla Loire důležitou dopravní tepnou. Historické centrum uchovává kostely Saint-Jacques a Saint-Agnan, staré domy a někdejší Palais épiscopal. Muzeum Loiry přibližuje přírodní i lidskou historii řeky, její plavbu, rybolov a každodenní život v údolí. Město je také výchozím bodem k vinařským oblastem Coteaux du Giennois, Pouilly-Fumé a Sancerre, které leží na obou stranách řeky. Procházka od Palais de Loire přes staré ulice k nábřeží ukazuje, jak se zde propojuje městský život s širokou říční krajinou.",
-    "story": "Cosne leží na rozhraní tří vinařských oblastí s označením AOC: Coteaux du Giennois, Pouilly-Fumé a Sancerre.",
+    "storyTitle": "Říční přístav a vinařské okolí",
+    "story": "Poloha u Loiry dala Cosne-Cours-sur-Loire po staletí roli přístavu, obchodního města a místa, kde se setkávali vinaři, lodníci i cestující. Nábřeží a most přes řeku dodnes připomínají dobu, kdy byla Loire důležitou dopravní tepnou. Historické centrum uchovává kostely Saint-Jacques a Saint-Agnan, staré domy a někdejší Palais épiscopal. Muzeum Loiry přibližuje přírodní i lidskou historii řeky, její plavbu, rybolov a každodenní život v údolí. Město je také výchozím bodem k vinařským oblastem Coteaux du Giennois, Pouilly-Fumé a Sancerre, které leží na obou stranách řeky. Procházka od Palais de Loire přes staré ulice k nábřeží ukazuje, jak se zde propojuje městský život s širokou říční krajinou.",
     "factLabel": "Věděli jste?",
-    "fact": "Most přes Loiru a nábřeží v Cosne-Cours-sur-Loire",
+    "fact": "Cosne leží na rozhraní tří vinařských oblastí s označením AOC: Coteaux du Giennois, Pouilly-Fumé a Sancerre.",
     "photoCredit": "Photo: Ville de Cosne-Cours-sur-Loire · CC BY-SA 4.0",
     "back": {
       "cs": "Zpět do Bourgogne-Franche-Comté",
@@ -35,7 +35,8 @@ const T={
       "fr": "Retour en Bourgogne-Franche-Comté",
       "it": "Torna in Borgogna-Franca Contea",
       "nl": "Terug naar Bourgogne-Franche-Comté"
-    }
+    },
+    "imageAlt": "Most přes Loiru a nábřeží v Cosne-Cours-sur-Loire"
   },
   "de": {
     "locale": "de_DE",
@@ -47,10 +48,10 @@ const T={
     "lead": "Cosne-Cours-sur-Loire liegt am Ufer der Loire zwischen Burgund und Berry, wo Flusserbe und Weinlandschaft aufeinandertreffen.",
     "support": "Die Karte öffnet sich in der historischen Innenstadt; weitere Punkte spiegeln die aktuelle geografische Abdeckung von Europe Explorer wider.",
     "cta": " Cosne-Cours-sur-Loire auf der Karte",
-    "storyTitle": "Die Lage an der Loire machte Cosne-Cours-sur-Loire über Jahrhunderte zu einem Hafen- und Handelsort, an dem Winzer, Schiffer und Reisende zusammenkamen. Die Uferpromenade und die Brücke erinnern noch heute an die Zeit, als der Fluss eine wichtige Verkehrsader war. Die Altstadt bewahrt die Kirchen Saint-Jacques und Saint-Agnan, alte Häuser und den ehemaligen Bischofspalast. Das Musée de la Loire erzählt die Natur- und Kulturgeschichte des Flusses, von Schifffahrt und Fischerei bis zum Alltag im Tal. Zugleich ist die Stadt ein Ausgangspunkt zu den Weinbaugebieten Coteaux du Giennois, Pouilly-Fumé und Sancerre, die sich beiderseits der Loire erstrecken. Ein Spaziergang vom Palais de Loire durch die alten Straßen bis ans Wasser zeigt, wie eng Stadtleben und Flusslandschaft verbunden sind.",
-    "story": "Cosne liegt am Schnittpunkt dreier AOC-Weinbaugebiete: Coteaux du Giennois, Pouilly-Fumé und Sancerre.",
+    "storyTitle": "Flusshafen und Weinlandschaft",
+    "story": "Die Lage an der Loire machte Cosne-Cours-sur-Loire über Jahrhunderte zu einem Hafen- und Handelsort, an dem Winzer, Schiffer und Reisende zusammenkamen. Die Uferpromenade und die Brücke erinnern noch heute an die Zeit, als der Fluss eine wichtige Verkehrsader war. Die Altstadt bewahrt die Kirchen Saint-Jacques und Saint-Agnan, alte Häuser und den ehemaligen Bischofspalast. Das Musée de la Loire erzählt die Natur- und Kulturgeschichte des Flusses, von Schifffahrt und Fischerei bis zum Alltag im Tal. Zugleich ist die Stadt ein Ausgangspunkt zu den Weinbaugebieten Coteaux du Giennois, Pouilly-Fumé und Sancerre, die sich beiderseits der Loire erstrecken. Ein Spaziergang vom Palais de Loire durch die alten Straßen bis ans Wasser zeigt, wie eng Stadtleben und Flusslandschaft verbunden sind.",
     "factLabel": "Schon gewusst?",
-    "fact": "Die Loire-Brücke und das Flussufer in Cosne-Cours-sur-Loire",
+    "fact": "Cosne liegt am Schnittpunkt dreier AOC-Weinbaugebiete: Coteaux du Giennois, Pouilly-Fumé und Sancerre.",
     "photoCredit": "Photo: Ville de Cosne-Cours-sur-Loire · CC BY-SA 4.0",
     "back": {
       "cs": "Zpět do Bourgogne-Franche-Comté",
@@ -60,7 +61,8 @@ const T={
       "fr": "Retour en Bourgogne-Franche-Comté",
       "it": "Torna in Borgogna-Franca Contea",
       "nl": "Terug naar Bourgogne-Franche-Comté"
-    }
+    },
+    "imageAlt": "Die Loire-Brücke und das Flussufer in Cosne-Cours-sur-Loire"
   },
   "en": {
     "locale": "en_GB",
@@ -72,10 +74,10 @@ const T={
     "lead": "Cosne-Cours-sur-Loire stands on the Loire between Burgundy and Berry, where river heritage meets a celebrated wine landscape.",
     "support": "The map opens in the historic centre; nearby points reflect Europe Explorer’s current geographic coverage.",
     "cta": "Explore Cosne-Cours-sur-Loire on the map",
-    "storyTitle": "Its position beside the Loire made Cosne-Cours-sur-Loire a river port and trading town for centuries, bringing together wine growers, boatmen and travellers. The quays and bridge still recall the days when the river was a major transport route. The historic centre preserves the churches of Saint-Jacques and Saint-Agnan, old town houses and the former episcopal palace. The Loire Museum explores the river’s natural and human history, from navigation and fishing to everyday life along the valley. The town is also a gateway to three nearby wine appellations: Coteaux du Giennois, Pouilly-Fumé and Sancerre, spread across both sides of the river. Walking from the Palais de Loire through the old streets to the waterfront reveals how closely the town is tied to its broad river setting.",
-    "story": "Cosne sits where three AOC wine areas meet: Coteaux du Giennois, Pouilly-Fumé and Sancerre.",
+    "storyTitle": "A river port among vineyards",
+    "story": "Its position beside the Loire made Cosne-Cours-sur-Loire a river port and trading town for centuries, bringing together wine growers, boatmen and travellers. The quays and bridge still recall the days when the river was a major transport route. The historic centre preserves the churches of Saint-Jacques and Saint-Agnan, old town houses and the former episcopal palace. The Loire Museum explores the river’s natural and human history, from navigation and fishing to everyday life along the valley. The town is also a gateway to three nearby wine appellations: Coteaux du Giennois, Pouilly-Fumé and Sancerre, spread across both sides of the river. Walking from the Palais de Loire through the old streets to the waterfront reveals how closely the town is tied to its broad river setting.",
     "factLabel": "Did you know?",
-    "fact": "The Loire bridge and riverfront at Cosne-Cours-sur-Loire",
+    "fact": "Cosne sits where three AOC wine areas meet: Coteaux du Giennois, Pouilly-Fumé and Sancerre.",
     "photoCredit": "Photo: Ville de Cosne-Cours-sur-Loire · CC BY-SA 4.0",
     "back": {
       "cs": "Zpět do Bourgogne-Franche-Comté",
@@ -85,7 +87,8 @@ const T={
       "fr": "Retour en Bourgogne-Franche-Comté",
       "it": "Torna in Borgogna-Franca Contea",
       "nl": "Terug naar Bourgogne-Franche-Comté"
-    }
+    },
+    "imageAlt": "The Loire bridge and riverfront at Cosne-Cours-sur-Loire"
   },
   "es": {
     "locale": "es_ES",
@@ -97,10 +100,10 @@ const T={
     "lead": "Cosne-Cours-sur-Loire se encuentra junto al Loira, entre Borgoña y Berry, donde el patrimonio fluvial se une a una región de vinos.",
     "support": "El mapa se abre en el centro histórico; los demás puntos reflejan la cobertura geográfica actual de Europe Explorer.",
     "cta": "Explorar Cosne-Cours-sur-Loire en el mapa",
-    "storyTitle": "Su posición junto al Loira convirtió a Cosne-Cours-sur-Loire durante siglos en un puerto y centro comercial que reunía a viticultores, navegantes y viajeros. Los muelles y el puente recuerdan la época en que el río era una importante vía de transporte. El casco histórico conserva las iglesias de Saint-Jacques y Saint-Agnan, casas antiguas y el antiguo palacio episcopal. El Museo del Loira presenta la historia natural y humana del río, desde la navegación y la pesca hasta la vida cotidiana del valle. La ciudad también sirve de puerta de entrada a tres denominaciones vinícolas cercanas: Coteaux du Giennois, Pouilly-Fumé y Sancerre, situadas a ambos lados del río. El paseo desde el Palais de Loire por las calles antiguas hasta el agua muestra la estrecha relación entre la ciudad y su paisaje fluvial.",
-    "story": "Cosne se encuentra en el encuentro de tres zonas vinícolas AOC: Coteaux du Giennois, Pouilly-Fumé y Sancerre.",
+    "storyTitle": "Puerto fluvial entre viñedos",
+    "story": "Su posición junto al Loira convirtió a Cosne-Cours-sur-Loire durante siglos en un puerto y centro comercial que reunía a viticultores, navegantes y viajeros. Los muelles y el puente recuerdan la época en que el río era una importante vía de transporte. El casco histórico conserva las iglesias de Saint-Jacques y Saint-Agnan, casas antiguas y el antiguo palacio episcopal. El Museo del Loira presenta la historia natural y humana del río, desde la navegación y la pesca hasta la vida cotidiana del valle. La ciudad también sirve de puerta de entrada a tres denominaciones vinícolas cercanas: Coteaux du Giennois, Pouilly-Fumé y Sancerre, situadas a ambos lados del río. El paseo desde el Palais de Loire por las calles antiguas hasta el agua muestra la estrecha relación entre la ciudad y su paisaje fluvial.",
     "factLabel": "¿Sabías que…?",
-    "fact": "El puente sobre el Loira y el paseo fluvial de Cosne-Cours-sur-Loire",
+    "fact": "Cosne se encuentra en el encuentro de tres zonas vinícolas AOC: Coteaux du Giennois, Pouilly-Fumé y Sancerre.",
     "photoCredit": "Photo: Ville de Cosne-Cours-sur-Loire · CC BY-SA 4.0",
     "back": {
       "cs": "Zpět do Bourgogne-Franche-Comté",
@@ -110,7 +113,8 @@ const T={
       "fr": "Retour en Bourgogne-Franche-Comté",
       "it": "Torna in Borgogna-Franca Contea",
       "nl": "Terug naar Bourgogne-Franche-Comté"
-    }
+    },
+    "imageAlt": "El puente sobre el Loira y el paseo fluvial de Cosne-Cours-sur-Loire"
   },
   "fr": {
     "locale": "fr_FR",
@@ -122,10 +126,10 @@ const T={
     "lead": "Cosne-Cours-sur-Loire se trouve au bord de la Loire, entre Bourgogne et Berry, là où le patrimoine fluvial rencontre les vignobles.",
     "support": "La carte s’ouvre dans le centre historique ; les autres points reflètent la couverture géographique actuelle d’Europe Explorer.",
     "cta": "Explorer Cosne-Cours-sur-Loire sur la carte",
-    "storyTitle": "Sa position sur la Loire a fait de Cosne-Cours-sur-Loire un port et une ville commerçante pendant des siècles, fréquentée par les vignerons, les mariniers et les voyageurs. Les quais et le pont rappellent l’époque où le fleuve constituait un axe majeur de transport. Le centre ancien conserve les églises Saint-Jacques et Saint-Agnan, des maisons anciennes et l’ancien palais épiscopal. Le Musée de la Loire raconte l’histoire naturelle et humaine du fleuve, de la navigation à la pêche et à la vie quotidienne dans la vallée. La ville ouvre aussi la route de trois vignobles réputés : les Coteaux du Giennois, Pouilly-Fumé et Sancerre, répartis sur les deux rives. En reliant le Palais de Loire aux quais par les rues anciennes, on découvre le lien étroit entre la ville et son grand paysage fluvial.",
-    "story": "Cosne se trouve au croisement de trois appellations viticoles AOC : Coteaux du Giennois, Pouilly-Fumé et Sancerre.",
+    "storyTitle": "Port fluvial et vignobles",
+    "story": "Sa position sur la Loire a fait de Cosne-Cours-sur-Loire un port et une ville commerçante pendant des siècles, fréquentée par les vignerons, les mariniers et les voyageurs. Les quais et le pont rappellent l’époque où le fleuve constituait un axe majeur de transport. Le centre ancien conserve les églises Saint-Jacques et Saint-Agnan, des maisons anciennes et l’ancien palais épiscopal. Le Musée de la Loire raconte l’histoire naturelle et humaine du fleuve, de la navigation à la pêche et à la vie quotidienne dans la vallée. La ville ouvre aussi la route de trois vignobles réputés : les Coteaux du Giennois, Pouilly-Fumé et Sancerre, répartis sur les deux rives. En reliant le Palais de Loire aux quais par les rues anciennes, on découvre le lien étroit entre la ville et son grand paysage fluvial.",
     "factLabel": "Le saviez-vous ?",
-    "fact": "Le pont sur la Loire et les quais de Cosne-Cours-sur-Loire",
+    "fact": "Cosne se trouve au croisement de trois appellations viticoles AOC : Coteaux du Giennois, Pouilly-Fumé et Sancerre.",
     "photoCredit": "Photo: Ville de Cosne-Cours-sur-Loire · CC BY-SA 4.0",
     "back": {
       "cs": "Zpět do Bourgogne-Franche-Comté",
@@ -135,7 +139,8 @@ const T={
       "fr": "Retour en Bourgogne-Franche-Comté",
       "it": "Torna in Borgogna-Franca Contea",
       "nl": "Terug naar Bourgogne-Franche-Comté"
-    }
+    },
+    "imageAlt": "Le pont sur la Loire et les quais de Cosne-Cours-sur-Loire"
   },
   "it": {
     "locale": "it_IT",
@@ -147,10 +152,10 @@ const T={
     "lead": "Cosne-Cours-sur-Loire sorge lungo la Loira, tra Borgogna e Berry, dove il patrimonio fluviale incontra una regione vitivinicola.",
     "support": "La mappa si apre nel centro storico; gli altri punti riflettono l’attuale copertura geografica di Europe Explorer.",
     "cta": "Esplora Cosne-Cours-sur-Loire sulla mappa",
-    "storyTitle": "La posizione sulla Loira fece di Cosne-Cours-sur-Loire per secoli un porto fluviale e una città commerciale, frequentata da viticoltori, barcaioli e viaggiatori. Le banchine e il ponte ricordano il periodo in cui il fiume era una grande via di trasporto. Il centro storico conserva le chiese di Saint-Jacques e Saint-Agnan, antiche case e l’ex palazzo episcopale. Il Museo della Loira racconta la storia naturale e umana del fiume, dalla navigazione alla pesca e alla vita quotidiana nella valle. La città è anche una porta d’accesso a tre zone vinicole vicine: Coteaux du Giennois, Pouilly-Fumé e Sancerre, distribuite su entrambe le rive. Passeggiando dal Palais de Loire attraverso le vie antiche fino all’acqua si comprende il legame tra la città e il suo ampio paesaggio fluviale.",
-    "story": "Cosne si trova all’incrocio di tre aree vinicole AOC: Coteaux du Giennois, Pouilly-Fumé e Sancerre.",
+    "storyTitle": "Porto fluviale tra i vigneti",
+    "story": "La posizione sulla Loira fece di Cosne-Cours-sur-Loire per secoli un porto fluviale e una città commerciale, frequentata da viticoltori, barcaioli e viaggiatori. Le banchine e il ponte ricordano il periodo in cui il fiume era una grande via di trasporto. Il centro storico conserva le chiese di Saint-Jacques e Saint-Agnan, antiche case e l’ex palazzo episcopale. Il Museo della Loira racconta la storia naturale e umana del fiume, dalla navigazione alla pesca e alla vita quotidiana nella valle. La città è anche una porta d’accesso a tre zone vinicole vicine: Coteaux du Giennois, Pouilly-Fumé e Sancerre, distribuite su entrambe le rive. Passeggiando dal Palais de Loire attraverso le vie antiche fino all’acqua si comprende il legame tra la città e il suo ampio paesaggio fluviale.",
     "factLabel": "Lo sapevi?",
-    "fact": "Il ponte sulla Loira e il lungofiume di Cosne-Cours-sur-Loire",
+    "fact": "Cosne si trova all’incrocio di tre aree vinicole AOC: Coteaux du Giennois, Pouilly-Fumé e Sancerre.",
     "photoCredit": "Photo: Ville de Cosne-Cours-sur-Loire · CC BY-SA 4.0",
     "back": {
       "cs": "Zpět do Bourgogne-Franche-Comté",
@@ -160,7 +165,8 @@ const T={
       "fr": "Retour en Bourgogne-Franche-Comté",
       "it": "Torna in Borgogna-Franca Contea",
       "nl": "Terug naar Bourgogne-Franche-Comté"
-    }
+    },
+    "imageAlt": "Il ponte sulla Loira e il lungofiume di Cosne-Cours-sur-Loire"
   },
   "nl": {
     "locale": "nl_NL",
@@ -172,10 +178,10 @@ const T={
     "lead": "Cosne-Cours-sur-Loire ligt aan de Loire tussen Bourgondië en Berry, waar riviergeschiedenis en wijnlandschap samenkomen.",
     "support": "De kaart opent in het historische centrum; andere punten weerspiegelen de huidige geografische dekking van Europe Explorer.",
     "cta": "Ontdek Cosne-Cours-sur-Loire op de kaart",
-    "storyTitle": "De ligging aan de Loire maakte Cosne-Cours-sur-Loire eeuwenlang tot een rivierhaven en handelsplaats waar wijnbouwers, schippers en reizigers elkaar ontmoetten. De kades en de brug herinneren aan de tijd waarin de rivier een belangrijke verkeersader was. De historische kern bewaart de kerken Saint-Jacques en Saint-Agnan, oude huizen en het voormalige bisschoppelijke paleis. Het Loiremuseum vertelt het natuurlijke en menselijke verhaal van de rivier, van scheepvaart en visserij tot het dagelijkse leven in het dal. De stad is bovendien een toegangspoort tot drie bekende wijngebieden: Coteaux du Giennois, Pouilly-Fumé en Sancerre, aan beide oevers van de rivier. Een wandeling van het Palais de Loire door de oude straten naar de kade laat zien hoe sterk de stad met het rivierlandschap verbonden is.",
-    "story": "Cosne ligt op het kruispunt van drie AOC-wijngebieden: Coteaux du Giennois, Pouilly-Fumé en Sancerre.",
+    "storyTitle": "Rivierhaven tussen wijngaarden",
+    "story": "De ligging aan de Loire maakte Cosne-Cours-sur-Loire eeuwenlang tot een rivierhaven en handelsplaats waar wijnbouwers, schippers en reizigers elkaar ontmoetten. De kades en de brug herinneren aan de tijd waarin de rivier een belangrijke verkeersader was. De historische kern bewaart de kerken Saint-Jacques en Saint-Agnan, oude huizen en het voormalige bisschoppelijke paleis. Het Loiremuseum vertelt het natuurlijke en menselijke verhaal van de rivier, van scheepvaart en visserij tot het dagelijkse leven in het dal. De stad is bovendien een toegangspoort tot drie bekende wijngebieden: Coteaux du Giennois, Pouilly-Fumé en Sancerre, aan beide oevers van de rivier. Een wandeling van het Palais de Loire door de oude straten naar de kade laat zien hoe sterk de stad met het rivierlandschap verbonden is.",
     "factLabel": "Wist je dat?",
-    "fact": "De Loirebrug en de rivierkade van Cosne-Cours-sur-Loire",
+    "fact": "Cosne ligt op het kruispunt van drie AOC-wijngebieden: Coteaux du Giennois, Pouilly-Fumé en Sancerre.",
     "photoCredit": "Photo: Ville de Cosne-Cours-sur-Loire · CC BY-SA 4.0",
     "back": {
       "cs": "Zpět do Bourgogne-Franche-Comté",
@@ -185,7 +191,8 @@ const T={
       "fr": "Retour en Bourgogne-Franche-Comté",
       "it": "Torna in Borgogna-Franca Contea",
       "nl": "Terug naar Bourgogne-Franche-Comté"
-    }
+    },
+    "imageAlt": "De Loirebrug en de rivierkade van Cosne-Cours-sur-Loire"
   }
 }
 
