@@ -1,0 +1,42 @@
+{
+  "cell_id": "138-178",
+  "bounds": {
+    "minLat": 48,
+    "maxLat": 49,
+    "minLon": -2,
+    "maxLon": -1
+  },
+  "destinations": [
+    {
+      "id": "fr-rennes",
+      "name": "Rennes",
+      "route": "/places/france/rennes",
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.11177,
+        "lon": -1.67783
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Rennes",
+        "de": "Rennes",
+        "en": "Rennes",
+        "es": "Rennes",
+        "fr": "Rennes",
+        "it": "Rennes",
+        "nl": "Rennes"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}
