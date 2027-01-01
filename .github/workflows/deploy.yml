@@ -322,8 +322,8 @@ jobs:
         if: steps.plan.outputs.run_build == 'true' || (github.event_name == 'push' && github.ref != 'refs/heads/main')
         run: npm run geography:photos:check && npm run geography:seo-map:check
 
-      - name: Commit generated geography shards
-        if: ((steps.plan.outputs.run_spatial == 'true' || steps.plan.outputs.run_local == 'true' || steps.plan.outputs.run_full_geography == 'true' || steps.registration.outputs.pending_destination_ids != '') && github.event_name != 'pull_request') || (github.event_name == 'push' && github.ref != 'refs/heads/main')
+      - name: Commit generated geography and static SEO cache outputs
+        if: (github.event_name != 'pull_request' && (steps.plan.outputs.run_build == 'true' || steps.plan.outputs.run_spatial == 'true' || steps.plan.outputs.run_local == 'true' || steps.plan.outputs.run_full_geography == 'true' || steps.registration.outputs.pending_destination_ids != '')) || (github.event_name == 'push' && github.ref != 'refs/heads/main')
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -334,13 +334,15 @@ jobs:
             git add -f data/geography/pending-destination-additions/
           fi
           git add -f public/data/seo-map/
+          # Persist the refreshed static HTML cache baseline to main so Cloudflare Pages Git builds reuse it instead of rerendering every destination.
+          if [ -d .cache/static-seo ]; then git add -f .cache/static-seo/; fi
           git add seo-pages/_lib/local-relations-loader.js
           git add public/sitemap.xml
           git add package-lock.json
           if git diff --cached --quiet; then
             echo "Generated geography shards already match the committed files."
           else
-            git commit -m "Regenerate generated geography discovery shards"
+            git commit -m "Commit generated geography and static SEO cache outputs"
             # Build/prebuild steps may leave tracked generated outputs dirty; clean the
             # runner workspace so the generated commit can be rebased and pushed safely.
             git reset --hard HEAD
