@@ -6020,6 +6020,51 @@
       ],
       "editorial_notes": "Administrative region of western France between the Loire Valley and Atlantic coast. Text-only regional hub: no hero photo, no map point, no map CTA and no Nearest 8 relations. City guides are added in sequence.",
       "created_from": "SEO_SEQUENCE item 2725"
+    },
+    {
+      "id": "fr-bretagne",
+      "name": "Bretagne",
+      "country_codes": [
+        "FR"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/bretagne",
+      "source_file": "seo-pages/places/france/bretagne.js",
+      "destination_ids": [
+        "fr-saint-brieuc"
+      ],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bretaň",
+        "de": "Bretagne",
+        "en": "Brittany",
+        "es": "Bretaña",
+        "fr": "Bretagne",
+        "it": "Bretagna",
+        "nl": "Bretagne"
+      },
+      "aliases": [
+        "Bretagne",
+        "Brittany",
+        "Bretaň",
+        "Bretaña",
+        "Bretagna"
+      ],
+      "editorial_notes": "Text-only regional hub: no photo, map point, map CTA or Nearest 8. Four-department administrative region in north-western France.",
+      "created_from": "SEO_SEQUENCE item 2736"
     }
   ]
 }
