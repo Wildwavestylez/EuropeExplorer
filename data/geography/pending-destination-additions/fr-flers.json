@@ -1,0 +1,67 @@
+{
+  "id": "fr-flers",
+  "name": "Flers",
+  "country_code": "FR",
+  "type": "city",
+  "significance_tier": "tier_2",
+  "record_status": "active",
+  "publication_status": "source_implemented",
+  "deployment_verified": false,
+  "indexing_status": "unknown",
+  "route": "/places/france/flers",
+  "source_file": "seo-pages/places/france/flers.js",
+  "coordinates": {
+    "lat": 48.7373,
+    "lon": -0.5748
+  },
+  "parent_id": null,
+  "discovery_scope": "global",
+  "supported_languages": [
+    "cs",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "nl"
+  ],
+  "localized_names": {
+    "cs": "Flers",
+    "de": "Flers",
+    "en": "Flers",
+    "es": "Flers",
+    "fr": "Flers",
+    "it": "Flers",
+    "nl": "Flers"
+  },
+  "aliases": [
+    "Flers",
+    "Flers, Orne",
+    "Flers, France"
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/2/20/Chateau-Flers-1.jpg",
+    "filePage": "https://commons.wikimedia.org/wiki/File:Chateau-Flers-1.jpg",
+    "author": "Jrdesmonts",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "width": 2592,
+    "height": 1944
+  },
+  "sources": [
+    "https://www.flers-agglo.fr/",
+    "https://www.flers.fr/",
+    "https://www.normandie-tourisme.fr/les-incontournables/flers/",
+    "https://commons.wikimedia.org/wiki/File:Chateau-Flers-1.jpg"
+  ],
+  "official_sources": [
+    "https://www.flers-agglo.fr/",
+    "https://www.flers.fr/",
+    "https://www.normandie-tourisme.fr/les-incontournables/flers/"
+  ],
+  "editorial_notes": "Map centre: Château de Flers, Place du Général de Gaulle, 48.7373, -0.5748, zoom 16. Hero photo: Wikimedia Commons, author Jrdesmonts, CC BY-SA 3.0. Regional guide: Normandy.",
+  "editorial_summary": "Flers propojuje středověký zámek s městským muzeem, kostel Saint-Germain, poválečnou obnovu a krajinu normandského bocage.",
+  "source_notes": "City history and heritage facts are based on the official city, tourism and heritage sources listed; Wikimedia Commons image metadata and licence are recorded.",
+  "created_from": "SEO_SEQUENCE item 2673",
+  "created_by": "Europe Explorer editorial workflow"
+}

@@ -1,0 +1,67 @@
+{
+  "id": "fr-sedan",
+  "name": "Sedan",
+  "country_code": "FR",
+  "type": "city",
+  "significance_tier": "tier_2",
+  "record_status": "active",
+  "publication_status": "source_implemented",
+  "deployment_verified": false,
+  "indexing_status": "unknown",
+  "route": "/places/france/sedan",
+  "source_file": "seo-pages/places/france/sedan.js",
+  "coordinates": {
+    "lat": 49.7019,
+    "lon": 4.9494
+  },
+  "parent_id": null,
+  "discovery_scope": "global",
+  "supported_languages": [
+    "cs",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "nl"
+  ],
+  "localized_names": {
+    "cs": "Sedan",
+    "de": "Sedan",
+    "en": "Sedan",
+    "es": "Sedan",
+    "fr": "Sedan",
+    "it": "Sedan",
+    "nl": "Sedan"
+  },
+  "aliases": [
+    "Sedan",
+    "Sedan, Ardennes",
+    "Sedan, France"
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/05/Sedan-_Chateau_Fort.jpg",
+    "filePage": "https://commons.wikimedia.org/wiki/File:Sedan-_Chateau_Fort.jpg",
+    "author": "Wikaly17",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "width": 2592,
+    "height": 1728
+  },
+  "sources": [
+    "https://www.chateau-fort-sedan.fr/",
+    "https://www.sedan.fr/",
+    "https://www.ardennes.com/",
+    "https://commons.wikimedia.org/wiki/File:Sedan-_Chateau_Fort.jpg"
+  ],
+  "official_sources": [
+    "https://www.chateau-fort-sedan.fr/",
+    "https://www.sedan.fr/",
+    "https://www.ardennes.com/"
+  ],
+  "editorial_notes": "Map centre: Château fort de Sedan, Cour du Château, 49.7019, 4.9494, zoom 16. Hero photo: Wikimedia Commons, author Wikaly17, CC BY-SA 3.0. Regional guide: Grand Est.",
+  "editorial_summary": "Sedan je známý mohutným středověkým hradem, dlouhou textilní tradicí a strategickou polohou v údolí Mázy.",
+  "source_notes": "City history and heritage facts are based on the official city, tourism and heritage sources listed; Wikimedia Commons image metadata and licence are recorded.",
+  "created_from": "SEO_SEQUENCE item 2676",
+  "created_by": "Europe Explorer editorial workflow"
+}
