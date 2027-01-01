@@ -2759,7 +2759,7 @@ První společně potvrzené destinace v pořadí výroby:
 2729. Cholet — HOTOVO
 2730. Laval — HOTOVO
 2731. Château-Gontier-sur-Mayenne — HOTOVO
-2732. Le Mans
+2732. Le Mans — HOTOVO
 2733. La Flèche
 2734. La Roche-sur-Yon
 2735. Les Sables-d'Olonne
