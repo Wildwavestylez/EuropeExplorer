@@ -8,6 +8,7 @@ const regionRegistry = JSON.parse(fs.readFileSync(path.join(process.cwd(), 'data
 const breadcrumbAreas = JSON.parse(fs.readFileSync(path.join(process.cwd(), 'data/geography/breadcrumb-areas.json'), 'utf8'))
 const activeRegionalHubIds = new Set(regionRegistry.regions.filter(region => region.record_status === 'active' && ['source_implemented', 'published'].includes(region.publication_status)).map(region => region.id))
 import { resolveStaticSeoTargets, normalizeRegionalGuideLinks, getRegionRenderSignatureData, getBreadcrumbRenderSignatureData, getChangedRegionMembershipIds, getChangedBreadcrumbDestinationIds, LOCALES } from './static-seo-targets.mjs'
+import { getStaticSeoCacheBaseline } from './static-seo-cache-baseline.mjs'
 
 // CACHE BASELINE REPAIR: this shared generator change intentionally disables incremental mode once,
 // because the restored cache still misses 14 unaffected locale HTML entries (including earlier region pages). CI must render and
@@ -24,6 +25,7 @@ let renderErrorStackLogged = false
 const sharedSignature = crypto.createHash('sha256').update([
   fs.readFileSync(path.join(ROOT, 'scripts/geography/generate-static-seo.mjs'), 'utf8'),
   fs.readFileSync(path.join(ROOT, 'scripts/geography/static-seo-targets.mjs'), 'utf8'),
+  fs.readFileSync(path.join(ROOT, 'scripts/geography/static-seo-cache-baseline.mjs'), 'utf8'),
   fs.readFileSync(path.join(ROOT, 'seo-pages/places/_middleware.js'), 'utf8'),
   fs.readFileSync(path.join(ROOT, 'functions/_middleware.js'), 'utf8'),
   fs.readFileSync(path.join(ROOT, 'seo-pages/_lib/destination-discovery.js'), 'utf8'),
@@ -131,12 +133,6 @@ if (incrementalMode && process.env.EE_BASE_SHA && process.env.EE_HEAD_SHA) {
 }
 
 let renderTargets = TARGETS
-// Recover safely from an incomplete restored cache by rebuilding the complete static SEO baseline once.
-// This keeps incremental validation strict: no missing unaffected HTML is ever silently accepted.
-if (incrementalMode && Object.keys(previousCache.entries || {}).length < TARGETS.length * LOCALES.length) {
-  console.log('Incremental static SEO disabled: cache baseline is incomplete; rendering the full static SEO target set once.')
-  incrementalMode = false
-}
 if (incrementalMode) {
   if (!incrementalIds.size && process.env.EE_STATIC_SEO_ALLOW_EMPTY_TARGETS !== 'true') {
     throw new Error('Incremental static SEO build refused: no destination targets were selected.')
@@ -144,8 +140,7 @@ if (incrementalMode) {
   renderTargets = TARGETS.filter(destination => incrementalIds.has(destination.id))
   const unknownIds = [...incrementalIds].filter(id => !TARGETS.some(destination => destination.id === id))
   if (unknownIds.length) throw new Error('Incremental static SEO target IDs are not registered static pages: ' + unknownIds.join(', '))
-  const baselineDestinations = TARGETS.filter(destination => !incrementalIds.has(destination.id))
-  const expectedBaselineEntries = baselineDestinations.length * LOCALES.length
+  const { baselineDestinations, expectedBaselineEntries } = getStaticSeoCacheBaseline(TARGETS, incrementalIds, LOCALES)
   if (Object.keys(previousCache.entries || {}).length < expectedBaselineEntries) {
     throw new Error('Incremental static SEO build refused: cache baseline is incomplete (' + Object.keys(previousCache.entries || {}).length + '/' + expectedBaselineEntries + ' unaffected entries required). Run an explicit full static SEO rebuild once.')
   }

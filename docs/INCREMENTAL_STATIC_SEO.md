@@ -41,6 +41,8 @@ Copying unaffected cached files into the complete deployment directory is necess
 
 Incremental output is valid only when a previous complete baseline is available.
 
+The required previous baseline is calculated from **unaffected targets only**. A newly added or changed destination selected for the current render is expected to have no prior HTML entry; it must not make an otherwise complete unaffected baseline appear incomplete. Every unaffected destination/locale entry and its cached file must still exist, or the incremental build fails safely.
+
 The generator must fail safely when:
 
 - no incremental target IDs were selected;
