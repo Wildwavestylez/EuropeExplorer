@@ -1,0 +1,42 @@
+{
+  "cell_id": "136-180",
+  "bounds": {
+    "minLat": 46,
+    "maxLat": 47,
+    "minLon": 0,
+    "maxLon": 1
+  },
+  "destinations": [
+    {
+      "id": "fr-poitiers",
+      "name": "Poitiers",
+      "route": "/places/france/poitiers",
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.583333,
+        "lon": 0.343889
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Poitiers",
+        "de": "Poitiers",
+        "en": "Poitiers",
+        "es": "Poitiers",
+        "fr": "Poitiers",
+        "it": "Poitiers",
+        "nl": "Poitiers"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}

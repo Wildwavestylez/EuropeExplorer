@@ -1,5 +1,5 @@
 {
-  "registry_version": 2076,
+  "registry_version": 2077,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2027-01-01",
   "supported_languages": [
@@ -111836,6 +111836,62 @@
       ],
       "editorial_notes": "Map centre: Château de Bressuire, 46.841700, -0.498900, zoom 16. Hero photo: Wikimedia Commons File:Chateau de Bressuire.jpg by Hal Eksandr, CC BY-SA 3.0; author and licence verified on Commons.",
       "editorial_summary": "Bressuire was first recorded in the early eleventh century around the church of Saint-Cyprien. A castle was built on a rocky spur in the twelfth and thirteenth centuries and became the main stronghold of the Viscounty of Thouars. Two defensive enclosures and more than thirty towers protected it; the outer circuit was about 700 metres long and had up to 38 towers. The town had a separate wall with five gates. In 1190 Thibault de Beaumont granted rights to townspeople. Bertrand du Guesclin's French forces recovered the castle in 1370. Clothmaking supported prosperity in the fifteenth century; the town was burned in March 1794 during the Vendée conflict."
+    },
+    {
+      "id": "fr-poitiers",
+      "name": "Poitiers",
+      "country_code": "FR",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/poitiers",
+      "source_file": "seo-pages/places/france/poitiers.js",
+      "coordinates": {
+        "lat": 46.583333,
+        "lon": 0.343889
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Poitiers",
+        "de": "Poitiers",
+        "en": "Poitiers",
+        "es": "Poitiers",
+        "fr": "Poitiers",
+        "it": "Poitiers",
+        "nl": "Poitiers"
+      },
+      "aliases": [
+        "Poitiers",
+        "Poitiers, France",
+        "Poitiers, Vienne",
+        "Poitiers, Nouvelle-Aquitaine"
+      ],
+      "sources": [
+        "https://www.visitpoitiers.fr/en/decouvrir/visiter-grand-poitiers/poitiers/",
+        "https://www.visitpoitiers.fr/en/decouvrir/les-incontournables/eglise-notre-dame-la-grande/",
+        "https://www.visitpoitiers.fr/en/decouvrir/les-incontournables/baptistere-saint-jean/",
+        "https://commons.wikimedia.org/wiki/File:Poitiers_-_Eglise_Notre-Dame-la-Grande_-_038.jpg"
+      ],
+      "official_sources": [
+        "https://www.visitpoitiers.fr/en/decouvrir/visiter-grand-poitiers/poitiers/",
+        "https://www.visitpoitiers.fr/en/decouvrir/les-incontournables/eglise-notre-dame-la-grande/",
+        "https://www.visitpoitiers.fr/en/decouvrir/les-incontournables/baptistere-saint-jean/"
+      ],
+      "editorial_notes": "Map centre: Notre-Dame-la-Grande / Place Charles-de-Gaulle, 46.583333, 0.343889, zoom 16. Hero photo: Wikimedia Commons File:Poitiers - Eglise Notre-Dame-la-Grande - 038.jpg by Antoine Garnier, CC BY-SA 4.0; author and licence verified on Commons.",
+      "editorial_summary": "Poitiers occupies a rocky spur above the Clain and Boivre valleys and has more than two thousand years of history. Known as Lemonum under Roman rule, it preserves traces of its amphitheatre and ancient urban layout. The fifth-century Saint-Jean Baptistery is among the oldest surviving Christian buildings in western Europe. Notre-Dame-la-Grande was rebuilt in the eleventh century and enlarged in the early twelfth; its sculpted façade is a Romanesque masterpiece. Saint-Pierre Cathedral was supported by Eleanor of Aquitaine and Henry II Plantagenet in the twelfth century. Saint-Hilaire-le-Grand is part of the UNESCO-listed French Routes of Santiago de Compostela."
     }
   ],
   "version": 1751
