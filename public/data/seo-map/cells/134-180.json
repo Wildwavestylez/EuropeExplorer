@@ -8,6 +8,35 @@
   },
   "destinations": [
     {
+      "id": "fr-agen",
+      "name": "Agen",
+      "localized_names": {
+        "cs": "Agen",
+        "de": "Agen",
+        "en": "Agen",
+        "es": "Agen",
+        "fr": "Agen",
+        "it": "Agen",
+        "nl": "Agen"
+      },
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 44.2081,
+        "lon": 0.6067
+      },
+      "route": "/places/france/agen",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
       "id": "fr-bergerac",
       "name": "Bergerac",
       "localized_names": {

@@ -1,5 +1,5 @@
 {
-  "registry_version": 2070,
+  "registry_version": 2071,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2027-01-01",
   "supported_languages": [
@@ -111503,6 +111503,62 @@
       ],
       "editorial_notes": "Map centre: Fontaine Chaude, 43.710800, -1.052800, zoom 16. Hero photo: Wikimedia Commons File:Dax, Fontaine Chaude.jpg by AubdaX, CC BY-SA 4.0; author and licence verified on Commons.",
       "editorial_summary": "Dax developed around thermal springs beside the Adour and was known in Roman times as Aquae Tarbellicae. Fourth-century walls enclosed the settlement; about 320 metres of the original 1,465-metre circuit remain. Notre-Dame Cathedral preserves a thirteenth-century Apostles' Portal. The Fontaine Chaude, rebuilt in the nineteenth century on the presumed site of Roman baths, releases water at about 64°C. Thermal mud made from Adour silt and hot spring water remains part of the town's spa identity."
+    },
+    {
+      "id": "fr-agen",
+      "name": "Agen",
+      "country_code": "FR",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/agen",
+      "source_file": "seo-pages/places/france/agen.js",
+      "coordinates": {
+        "lat": 44.2081,
+        "lon": 0.6067
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Agen",
+        "de": "Agen",
+        "en": "Agen",
+        "es": "Agen",
+        "fr": "Agen",
+        "it": "Agen",
+        "nl": "Agen"
+      },
+      "aliases": [
+        "Agen",
+        "Agen, France",
+        "Agen, Lot-et-Garonne",
+        "Agen, Nouvelle-Aquitaine",
+        "Agen, Garonne"
+      ],
+      "sources": [
+        "https://destination-agen.com/le-pont-canal/",
+        "https://www.destination-agen.com/cathedrale-saint-caprais/",
+        "https://destination-agen.com/visite-d-agen-coeur-historique/",
+        "https://commons.wikimedia.org/wiki/File:Pont_Canal.jpg"
+      ],
+      "official_sources": [
+        "https://destination-agen.com/le-pont-canal/",
+        "https://www.destination-agen.com/cathedrale-saint-caprais/"
+      ],
+      "editorial_notes": "Map centre: Pont-Canal d'Agen, 44.208100, 0.606700, zoom 16. Hero photo: Wikimedia Commons File:Pont Canal.jpg by Bertrand472009, CC BY-SA 4.0; author and licence verified on Commons.",
+      "editorial_summary": "Agen grew on the Garonne, where river trade and pilgrimage routes shaped its history. Saint-Caprais Cathedral developed through building phases in the twelfth, fifteenth and nineteenth centuries and belongs to the UNESCO listing for the Routes of Santiago de Compostela. The Pont-Canal carries the Canal de Garonne across the river. Built between 1839 and 1843, it measures 540 metres (about 580 metres including approaches) and has 23 arches. It entered service in March 1856."
     }
   ],
   "version": 1751
