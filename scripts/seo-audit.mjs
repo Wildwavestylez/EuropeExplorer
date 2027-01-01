@@ -49,7 +49,7 @@ for(const d of active){
  const jsonImport=/import\s+page\s+from\s+["']([^"']+\.json)["']\s+with\s+\{\s*type:\s*["']json["']\s*\}/m.exec(src);
  if(jsonImport){const pageDataPath=path.resolve(path.dirname(sourcePath),jsonImport[1]);if(pageDataPath.startsWith(ROOT+path.sep)&&fs.existsSync(pageDataPath)){try{if(JSON.parse(fs.readFileSync(pageDataPath,'utf8')).photo)sourceHasPhoto=true;}catch{}}}
  if(activeRegionalHubIds.has(d.id)){
-  if(photo||sourceHasPhoto)add(d,'*','regional-photo-present','Regional hub must not have a hero photo or reusable photo-index entry');
+  if(photo||sourceHasPhoto||d.photo)add(d,'*','regional-photo-present','Regional hub must not have a hero photo or reusable photo-index entry');
  }else if(!photo)add(d,'*','photo-missing-registry');
  else{if(!photo.src)add(d,'*','photo-url-missing');if(photo.src){if(photoOwners.has(photo.src))add(d,'*','duplicate-photo',photoOwners.get(photo.src));else photoOwners.set(photo.src,d.id)}}
 }
