@@ -1,5 +1,5 @@
 {
-  "mode": "dry-run",
+  "mode": "apply",
   "batch": "Germany batch 4 — final 17 audit findings, all previously reviewed/rejected",
   "countryCode": "DE",
   "batchSize": 3,
@@ -8,7 +8,7 @@
   "expectedDuplicatePhotos": 0,
   "applyAfterReview": false,
   "scriptRevision": "country-generic",
-  "runNote": "Corrected exact Commons title for Witzenhausen. Dry-run only for the three remaining German cities. Apply only candidates whose Commons metadata validates; apply will also strip photos from every active regional hub source and clear registry/index metadata.",
+  "runNote": "Apply all three Commons-verified remaining German city photos from dry-run run 53064519864. In the same apply, strip hero photos from every active regional hub source/JSON page and clear all hub photo fields from registry and photo index. Do not weaken audit or checker.",
   "reviewedRejectIds": [
     "it-sarre",
     "it-pordenone",
@@ -48,7 +48,7 @@
     "de-witzenhausen",
     "de-elmshorn"
   ],
-  "previousDryRunWorkflowRun": null,
+  "previousDryRunWorkflowRun": 53064519864,
   "manualCandidates": {
     "de-remscheid": {
       "fileTitle": "File:Remscheid Panorama.jpg",
