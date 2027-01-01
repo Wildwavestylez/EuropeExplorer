@@ -1,0 +1,467 @@
+{
+  "destination_id": "fr-saint-die-des-vosges",
+  "locales": {
+    "cs": [
+      {
+        "id": "fr-colmar",
+        "name": "Colmar",
+        "route": "/places/france/colmar",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "fr-epinal",
+        "name": "Épinal",
+        "route": "/places/france/epinal",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "fr-mulhouse",
+        "name": "Mulhouse",
+        "route": "/places/france/mulhouse",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 66
+      },
+      {
+        "id": "fr-strasbourg",
+        "name": "Strasbourg",
+        "route": "/places/france/strasbourg",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 68
+      },
+      {
+        "id": "de-bad-krozingen",
+        "name": "Bad Krozingen",
+        "route": "/places/germany/bad-krozingen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 68
+      },
+      {
+        "id": "de-lahr-schwarzwald",
+        "name": "Lahr/Schwarzwald",
+        "route": "/places/germany/lahr-schwarzwald",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 68
+      },
+      {
+        "id": "de-emmendingen",
+        "name": "Emmendingen",
+        "route": "/places/germany/emmendingen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 69
+      },
+      {
+        "id": "fr-vandoeuvre-les-nancy",
+        "name": "Vandœuvre-lès-Nancy",
+        "route": "/places/france/vandoeuvre-les-nancy",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 71
+      }
+    ],
+    "de": [
+      {
+        "id": "fr-colmar",
+        "name": "Colmar",
+        "route": "/places/france/colmar",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "fr-epinal",
+        "name": "Épinal",
+        "route": "/places/france/epinal",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "fr-mulhouse",
+        "name": "Mulhouse",
+        "route": "/places/france/mulhouse",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 66
+      },
+      {
+        "id": "fr-strasbourg",
+        "name": "Straßburg",
+        "route": "/places/france/strasbourg",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 68
+      },
+      {
+        "id": "de-bad-krozingen",
+        "name": "Bad Krozingen",
+        "route": "/places/germany/bad-krozingen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 68
+      },
+      {
+        "id": "de-lahr-schwarzwald",
+        "name": "Lahr/Schwarzwald",
+        "route": "/places/germany/lahr-schwarzwald",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 68
+      },
+      {
+        "id": "de-emmendingen",
+        "name": "Emmendingen",
+        "route": "/places/germany/emmendingen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 69
+      },
+      {
+        "id": "fr-vandoeuvre-les-nancy",
+        "name": "Vandœuvre-lès-Nancy",
+        "route": "/places/france/vandoeuvre-les-nancy",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 71
+      }
+    ],
+    "en": [
+      {
+        "id": "fr-colmar",
+        "name": "Colmar",
+        "route": "/places/france/colmar",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "fr-epinal",
+        "name": "Épinal",
+        "route": "/places/france/epinal",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "fr-mulhouse",
+        "name": "Mulhouse",
+        "route": "/places/france/mulhouse",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 66
+      },
+      {
+        "id": "fr-strasbourg",
+        "name": "Strasbourg",
+        "route": "/places/france/strasbourg",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 68
+      },
+      {
+        "id": "de-bad-krozingen",
+        "name": "Bad Krozingen",
+        "route": "/places/germany/bad-krozingen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 68
+      },
+      {
+        "id": "de-lahr-schwarzwald",
+        "name": "Lahr/Schwarzwald",
+        "route": "/places/germany/lahr-schwarzwald",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 68
+      },
+      {
+        "id": "de-emmendingen",
+        "name": "Emmendingen",
+        "route": "/places/germany/emmendingen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 69
+      },
+      {
+        "id": "fr-vandoeuvre-les-nancy",
+        "name": "Vandœuvre-lès-Nancy",
+        "route": "/places/france/vandoeuvre-les-nancy",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 71
+      }
+    ],
+    "es": [
+      {
+        "id": "fr-colmar",
+        "name": "Colmar",
+        "route": "/places/france/colmar",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "fr-epinal",
+        "name": "Épinal",
+        "route": "/places/france/epinal",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "fr-mulhouse",
+        "name": "Mulhouse",
+        "route": "/places/france/mulhouse",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 66
+      },
+      {
+        "id": "fr-strasbourg",
+        "name": "Estrasburgo",
+        "route": "/places/france/strasbourg",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 68
+      },
+      {
+        "id": "de-bad-krozingen",
+        "name": "Bad Krozingen",
+        "route": "/places/germany/bad-krozingen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 68
+      },
+      {
+        "id": "de-lahr-schwarzwald",
+        "name": "Lahr/Schwarzwald",
+        "route": "/places/germany/lahr-schwarzwald",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 68
+      },
+      {
+        "id": "de-emmendingen",
+        "name": "Emmendingen",
+        "route": "/places/germany/emmendingen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 69
+      },
+      {
+        "id": "fr-vandoeuvre-les-nancy",
+        "name": "Vandœuvre-lès-Nancy",
+        "route": "/places/france/vandoeuvre-les-nancy",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 71
+      }
+    ],
+    "fr": [
+      {
+        "id": "fr-colmar",
+        "name": "Colmar",
+        "route": "/places/france/colmar",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "fr-epinal",
+        "name": "Épinal",
+        "route": "/places/france/epinal",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "fr-mulhouse",
+        "name": "Mulhouse",
+        "route": "/places/france/mulhouse",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 66
+      },
+      {
+        "id": "fr-strasbourg",
+        "name": "Strasbourg",
+        "route": "/places/france/strasbourg",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 68
+      },
+      {
+        "id": "de-bad-krozingen",
+        "name": "Bad Krozingen",
+        "route": "/places/germany/bad-krozingen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 68
+      },
+      {
+        "id": "de-lahr-schwarzwald",
+        "name": "Lahr/Schwarzwald",
+        "route": "/places/germany/lahr-schwarzwald",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 68
+      },
+      {
+        "id": "de-emmendingen",
+        "name": "Emmendingen",
+        "route": "/places/germany/emmendingen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 69
+      },
+      {
+        "id": "fr-vandoeuvre-les-nancy",
+        "name": "Vandœuvre-lès-Nancy",
+        "route": "/places/france/vandoeuvre-les-nancy",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 71
+      }
+    ],
+    "it": [
+      {
+        "id": "fr-colmar",
+        "name": "Colmar",
+        "route": "/places/france/colmar",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "fr-epinal",
+        "name": "Épinal",
+        "route": "/places/france/epinal",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "fr-mulhouse",
+        "name": "Mulhouse",
+        "route": "/places/france/mulhouse",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 66
+      },
+      {
+        "id": "fr-strasbourg",
+        "name": "Strasburgo",
+        "route": "/places/france/strasbourg",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 68
+      },
+      {
+        "id": "de-bad-krozingen",
+        "name": "Bad Krozingen",
+        "route": "/places/germany/bad-krozingen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 68
+      },
+      {
+        "id": "de-lahr-schwarzwald",
+        "name": "Lahr/Schwarzwald",
+        "route": "/places/germany/lahr-schwarzwald",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 68
+      },
+      {
+        "id": "de-emmendingen",
+        "name": "Emmendingen",
+        "route": "/places/germany/emmendingen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 69
+      },
+      {
+        "id": "fr-vandoeuvre-les-nancy",
+        "name": "Vandœuvre-lès-Nancy",
+        "route": "/places/france/vandoeuvre-les-nancy",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 71
+      }
+    ],
+    "nl": [
+      {
+        "id": "fr-colmar",
+        "name": "Colmar",
+        "route": "/places/france/colmar",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "fr-epinal",
+        "name": "Épinal",
+        "route": "/places/france/epinal",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "fr-mulhouse",
+        "name": "Mulhouse",
+        "route": "/places/france/mulhouse",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 66
+      },
+      {
+        "id": "fr-strasbourg",
+        "name": "Straatsburg",
+        "route": "/places/france/strasbourg",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 68
+      },
+      {
+        "id": "de-bad-krozingen",
+        "name": "Bad Krozingen",
+        "route": "/places/germany/bad-krozingen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 68
+      },
+      {
+        "id": "de-lahr-schwarzwald",
+        "name": "Lahr/Schwarzwald",
+        "route": "/places/germany/lahr-schwarzwald",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 68
+      },
+      {
+        "id": "de-emmendingen",
+        "name": "Emmendingen",
+        "route": "/places/germany/emmendingen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 69
+      },
+      {
+        "id": "fr-vandoeuvre-les-nancy",
+        "name": "Vandœuvre-lès-Nancy",
+        "route": "/places/france/vandoeuvre-les-nancy",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 71
+      }
+    ]
+  }
+}

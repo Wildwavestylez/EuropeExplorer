@@ -1,0 +1,467 @@
+{
+  "destination_id": "fr-beaune",
+  "locales": {
+    "cs": [
+      {
+        "id": "fr-dijon",
+        "name": "Dijon",
+        "route": "/places/france/dijon",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "fr-chaumont",
+        "name": "Chaumont",
+        "route": "/places/france/chaumont",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 123
+      },
+      {
+        "id": "ch-geneve",
+        "name": "Genève",
+        "route": "/places/switzerland/geneve",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 135
+      },
+      {
+        "id": "ch-lausanne",
+        "name": "Lausanne",
+        "route": "/places/switzerland/lausanne",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 148
+      },
+      {
+        "id": "fr-troyes",
+        "name": "Troyes",
+        "route": "/places/france/troyes",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 153
+      },
+      {
+        "id": "ch-neuchatel",
+        "name": "Neuchâtel",
+        "route": "/places/switzerland/neuchatel",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 159
+      },
+      {
+        "id": "ch-vevey",
+        "name": "Vevey",
+        "route": "/places/switzerland/vevey",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 165
+      },
+      {
+        "id": "ch-chasseral",
+        "name": "Chasseral",
+        "route": "/places/switzerland/chasseral",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 169
+      }
+    ],
+    "de": [
+      {
+        "id": "fr-dijon",
+        "name": "Dijon",
+        "route": "/places/france/dijon",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "fr-chaumont",
+        "name": "Chaumont",
+        "route": "/places/france/chaumont",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 123
+      },
+      {
+        "id": "ch-geneve",
+        "name": "Genf",
+        "route": "/places/switzerland/geneve",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 135
+      },
+      {
+        "id": "ch-lausanne",
+        "name": "Lausanne",
+        "route": "/places/switzerland/lausanne",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 148
+      },
+      {
+        "id": "fr-troyes",
+        "name": "Troyes",
+        "route": "/places/france/troyes",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 153
+      },
+      {
+        "id": "ch-neuchatel",
+        "name": "Neuenburg",
+        "route": "/places/switzerland/neuchatel",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 159
+      },
+      {
+        "id": "ch-vevey",
+        "name": "Vevey",
+        "route": "/places/switzerland/vevey",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 165
+      },
+      {
+        "id": "ch-chasseral",
+        "name": "Chasseral",
+        "route": "/places/switzerland/chasseral",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 169
+      }
+    ],
+    "en": [
+      {
+        "id": "fr-dijon",
+        "name": "Dijon",
+        "route": "/places/france/dijon",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "fr-chaumont",
+        "name": "Chaumont",
+        "route": "/places/france/chaumont",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 123
+      },
+      {
+        "id": "ch-geneve",
+        "name": "Geneva",
+        "route": "/places/switzerland/geneve",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 135
+      },
+      {
+        "id": "ch-lausanne",
+        "name": "Lausanne",
+        "route": "/places/switzerland/lausanne",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 148
+      },
+      {
+        "id": "fr-troyes",
+        "name": "Troyes",
+        "route": "/places/france/troyes",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 153
+      },
+      {
+        "id": "ch-neuchatel",
+        "name": "Neuchâtel",
+        "route": "/places/switzerland/neuchatel",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 159
+      },
+      {
+        "id": "ch-vevey",
+        "name": "Vevey",
+        "route": "/places/switzerland/vevey",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 165
+      },
+      {
+        "id": "ch-chasseral",
+        "name": "Chasseral",
+        "route": "/places/switzerland/chasseral",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 169
+      }
+    ],
+    "es": [
+      {
+        "id": "fr-dijon",
+        "name": "Dijon",
+        "route": "/places/france/dijon",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "fr-chaumont",
+        "name": "Chaumont",
+        "route": "/places/france/chaumont",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 123
+      },
+      {
+        "id": "ch-geneve",
+        "name": "Ginebra",
+        "route": "/places/switzerland/geneve",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 135
+      },
+      {
+        "id": "ch-lausanne",
+        "name": "Lausana",
+        "route": "/places/switzerland/lausanne",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 148
+      },
+      {
+        "id": "fr-troyes",
+        "name": "Troyes",
+        "route": "/places/france/troyes",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 153
+      },
+      {
+        "id": "ch-neuchatel",
+        "name": "Neuchâtel",
+        "route": "/places/switzerland/neuchatel",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 159
+      },
+      {
+        "id": "ch-vevey",
+        "name": "Vevey",
+        "route": "/places/switzerland/vevey",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 165
+      },
+      {
+        "id": "ch-chasseral",
+        "name": "Chasseral",
+        "route": "/places/switzerland/chasseral",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 169
+      }
+    ],
+    "fr": [
+      {
+        "id": "fr-dijon",
+        "name": "Dijon",
+        "route": "/places/france/dijon",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "fr-chaumont",
+        "name": "Chaumont",
+        "route": "/places/france/chaumont",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 123
+      },
+      {
+        "id": "ch-geneve",
+        "name": "Genève",
+        "route": "/places/switzerland/geneve",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 135
+      },
+      {
+        "id": "ch-lausanne",
+        "name": "Lausanne",
+        "route": "/places/switzerland/lausanne",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 148
+      },
+      {
+        "id": "fr-troyes",
+        "name": "Troyes",
+        "route": "/places/france/troyes",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 153
+      },
+      {
+        "id": "ch-neuchatel",
+        "name": "Neuchâtel",
+        "route": "/places/switzerland/neuchatel",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 159
+      },
+      {
+        "id": "ch-vevey",
+        "name": "Vevey",
+        "route": "/places/switzerland/vevey",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 165
+      },
+      {
+        "id": "ch-chasseral",
+        "name": "Chasseral",
+        "route": "/places/switzerland/chasseral",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 169
+      }
+    ],
+    "it": [
+      {
+        "id": "fr-dijon",
+        "name": "Dijon",
+        "route": "/places/france/dijon",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "fr-chaumont",
+        "name": "Chaumont",
+        "route": "/places/france/chaumont",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 123
+      },
+      {
+        "id": "ch-geneve",
+        "name": "Ginevra",
+        "route": "/places/switzerland/geneve",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 135
+      },
+      {
+        "id": "ch-lausanne",
+        "name": "Losanna",
+        "route": "/places/switzerland/lausanne",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 148
+      },
+      {
+        "id": "fr-troyes",
+        "name": "Troyes",
+        "route": "/places/france/troyes",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 153
+      },
+      {
+        "id": "ch-neuchatel",
+        "name": "Neuchâtel",
+        "route": "/places/switzerland/neuchatel",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 159
+      },
+      {
+        "id": "ch-vevey",
+        "name": "Vevey",
+        "route": "/places/switzerland/vevey",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 165
+      },
+      {
+        "id": "ch-chasseral",
+        "name": "Chasseral",
+        "route": "/places/switzerland/chasseral",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 169
+      }
+    ],
+    "nl": [
+      {
+        "id": "fr-dijon",
+        "name": "Dijon",
+        "route": "/places/france/dijon",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "fr-chaumont",
+        "name": "Chaumont",
+        "route": "/places/france/chaumont",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 123
+      },
+      {
+        "id": "ch-geneve",
+        "name": "Genève",
+        "route": "/places/switzerland/geneve",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 135
+      },
+      {
+        "id": "ch-lausanne",
+        "name": "Lausanne",
+        "route": "/places/switzerland/lausanne",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 148
+      },
+      {
+        "id": "fr-troyes",
+        "name": "Troyes",
+        "route": "/places/france/troyes",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 153
+      },
+      {
+        "id": "ch-neuchatel",
+        "name": "Neuchâtel",
+        "route": "/places/switzerland/neuchatel",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 159
+      },
+      {
+        "id": "ch-vevey",
+        "name": "Vevey",
+        "route": "/places/switzerland/vevey",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 165
+      },
+      {
+        "id": "ch-chasseral",
+        "name": "Chasseral",
+        "route": "/places/switzerland/chasseral",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 169
+      }
+    ]
+  }
+}
