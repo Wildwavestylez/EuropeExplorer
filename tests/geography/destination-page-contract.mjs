@@ -888,6 +888,8 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
 
   { file: 'france/rennes.js', slug: '/places/france/rennes', name: 'Rennes', lat: '48.11177', lon: '-1.67783', mapLat: '48.11177', mapLon: '-1.67783', entityType: 'City', storyMinLength: 700, storyMaxLength: 800, photoPolicy: 'required' },
 
+  { file: 'france/saint-malo.js', slug: '/places/france/saint-malo', name: 'Saint-Malo', lat: '48.6493', lon: '-2.0257', mapLat: '48.6498', mapLon: '-2.0256', entityType: 'City', storyMinLength: 700, storyMaxLength: 800, photoPolicy: 'required' },
+
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City', photoPolicy = 'required', storyMinLength, storyMaxLength }) {

@@ -38,6 +38,10 @@ const LANGS = {
       [
         "Rennes",
         "/places/france/rennes"
+      ],
+      [
+        "Saint-Malo",
+        "/places/france/saint-malo"
       ]
     ]
   },
@@ -73,6 +77,10 @@ const LANGS = {
       [
         "Rennes",
         "/places/france/rennes"
+      ],
+      [
+        "Saint-Malo",
+        "/places/france/saint-malo"
       ]
     ]
   },
@@ -108,6 +116,10 @@ const LANGS = {
       [
         "Rennes",
         "/places/france/rennes"
+      ],
+      [
+        "Saint-Malo",
+        "/places/france/saint-malo"
       ]
     ]
   },
@@ -143,6 +155,10 @@ const LANGS = {
       [
         "Rennes",
         "/places/france/rennes"
+      ],
+      [
+        "Saint-Malo",
+        "/places/france/saint-malo"
       ]
     ]
   },
@@ -178,6 +194,10 @@ const LANGS = {
       [
         "Rennes",
         "/places/france/rennes"
+      ],
+      [
+        "Saint-Malo",
+        "/places/france/saint-malo"
       ]
     ]
   },
@@ -213,6 +233,10 @@ const LANGS = {
       [
         "Rennes",
         "/places/france/rennes"
+      ],
+      [
+        "Saint-Malo",
+        "/places/france/saint-malo"
       ]
     ]
   },
@@ -248,6 +272,10 @@ const LANGS = {
       [
         "Rennes",
         "/places/france/rennes"
+      ],
+      [
+        "Saint-Malo",
+        "/places/france/saint-malo"
       ]
     ]
   }
