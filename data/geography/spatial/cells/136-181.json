@@ -1,0 +1,42 @@
+{
+  "cell_id": "136-181",
+  "bounds": {
+    "minLat": 46,
+    "maxLat": 47,
+    "minLon": 1,
+    "maxLon": 2
+  },
+  "destinations": [
+    {
+      "id": "fr-chateauroux",
+      "name": "Châteauroux",
+      "route": "/places/france/chateauroux",
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.8125,
+        "lon": 1.686
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Châteauroux",
+        "de": "Châteauroux",
+        "en": "Châteauroux",
+        "es": "Châteauroux",
+        "fr": "Châteauroux",
+        "it": "Châteauroux",
+        "nl": "Châteauroux"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}
