@@ -37,6 +37,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "fr-merignac",
+      "name": "Mérignac",
+      "route": "/places/france/merignac",
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 44.8422,
+        "lon": -0.64665
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Mérignac",
+        "de": "Mérignac",
+        "en": "Mérignac",
+        "es": "Mérignac",
+        "fr": "Mérignac",
+        "it": "Mérignac",
+        "nl": "Mérignac"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
