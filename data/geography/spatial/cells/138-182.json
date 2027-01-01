@@ -39,6 +39,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "fr-massy",
+      "name": "Massy",
+      "route": "/places/france/massy",
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.730473,
+        "lon": 2.273259
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Massy",
+        "de": "Massy",
+        "en": "Massy",
+        "es": "Massy",
+        "fr": "Massy",
+        "it": "Massy",
+        "nl": "Massy"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "fr-meaux",
       "name": "Meaux",
       "route": "/places/france/meaux",

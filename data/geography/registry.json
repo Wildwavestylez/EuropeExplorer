@@ -1,5 +1,5 @@
 {
-  "registry_version": 1959,
+  "registry_version": 1960,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2027-01-01",
   "supported_languages": [
@@ -104109,6 +104109,74 @@
       "editorial_summary": "Évry-Courcouronnes vzniklo jako nové město kolem Paříže a v roce 2019 spojilo dvě obce. Jeho moderní urbanismus připomínají vyvýšené pěší trasy a občanské centrum s katedrálou od Maria Botty.",
       "source_notes": "City magazine: Évry selected as prefecture in 1965, construction began 1968 and prefecture inaugurated 1971. 1990s Place des Droits de l’Homme et du Citoyen civic centre includes town hall, chamber of commerce and Mario Botta cathedral (1995). Évry and Courcouronnes merged 1 January 2019.",
       "created_from": "seo_sequence_2640",
+      "created_by": "Europe Explorer editorial workflow"
+    },
+    {
+      "id": "fr-massy",
+      "name": "Massy",
+      "country_code": "FR",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/massy",
+      "source_file": "seo-pages/places/france/massy.js",
+      "coordinates": {
+        "lat": 48.730473,
+        "lon": 2.273259
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Massy",
+        "de": "Massy",
+        "en": "Massy",
+        "es": "Massy",
+        "fr": "Massy",
+        "it": "Massy",
+        "nl": "Massy"
+      },
+      "aliases": [
+        "Massy, Essonne",
+        "Massy, France"
+      ],
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Op%C3%A9ra_Massy.JPG",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Op%C3%A9ra_Massy.JPG",
+        "author": "Véronique PAGNIER",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "width": 3264,
+        "height": 2448
+      },
+      "sources": [
+        "https://www.ville-massy.fr/app/uploads/communication-externe-redacteurtrice-plurimedia-f-h.pdf#page=1",
+        "https://www.ville-massy.fr/app/uploads/guide-travaux-commerces.pdf#page=13",
+        "https://mediatheque.ville-massy.fr/Portal/recherche/openfind.svc/GetOpenfindSelectionPdf/SELECTION_80c58580-a5fd-4c70-9b31-93738c802d3f#page=1",
+        "https://www.ville-massy.fr/decouvrir/culture/centre-pompidou-francilien-fabrique-de-lart/",
+        "https://commons.wikimedia.org/wiki/File:Op%C3%A9ra_Massy.JPG"
+      ],
+      "official_sources": [
+        "https://www.ville-massy.fr/app/uploads/communication-externe-redacteurtrice-plurimedia-f-h.pdf#page=1",
+        "https://www.ville-massy.fr/app/uploads/guide-travaux-commerces.pdf#page=13",
+        "https://mediatheque.ville-massy.fr/Portal/recherche/openfind.svc/GetOpenfindSelectionPdf/SELECTION_80c58580-a5fd-4c70-9b31-93738c802d3f#page=1",
+        "https://www.ville-massy.fr/decouvrir/culture/centre-pompidou-francilien-fabrique-de-lart/"
+      ],
+      "editorial_notes": "Map centre: historic village core near Sainte-Marie-Madeleine church, 48.730473, 2.273259, zoom 16. Hero photo: Opéra de Massy, Véronique PAGNIER, dedicated to the public domain; original 3264×2448. Parent Île-de-France. France postal-code layer not yet available.",
+      "editorial_summary": "Massy spojuje historické jádro kolem kostela Sainte-Marie-Madeleine s velkým sídlištěm Massy-Antony, operou z roku 1993, TGV a novými čtvrtěmi.",
+      "source_notes": "City source: Massy population rose from 6,000 to 40,000 with Massy-Antony in the 1960s; Opéra de Massy opened in 1993 and a TGV station was built in the 1990s. City heritage guide identifies the old bourg, Villaine and Vilgénis as protected historic areas.",
+      "created_from": "seo_sequence_2641",
       "created_by": "Europe Explorer editorial workflow"
     }
   ],
