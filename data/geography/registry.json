@@ -1,5 +1,5 @@
 {
-  "registry_version": 2022,
+  "registry_version": 2026,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2027-01-01",
   "supported_languages": [
@@ -108291,6 +108291,272 @@
       "editorial_summary": "The Chapel of La Motte was consecrated in 1857, three years after the cholera epidemic.",
       "source_notes": "Official city/tourism sources support the editorial history; Wikimedia Commons verifies the hero image author, dimensions and license.",
       "created_from": "SEO_SEQUENCE item 2704",
+      "created_by": "Europe Explorer editorial workflow"
+    },
+    {
+      "id": "fr-auxerre",
+      "name": "Auxerre",
+      "country_code": "FR",
+      "type": "city",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/auxerre",
+      "source_file": "seo-pages/places/france/auxerre.js",
+      "coordinates": {
+        "lat": 47.7978,
+        "lon": 3.5729
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Auxerre",
+        "de": "Auxerre",
+        "en": "Auxerre",
+        "es": "Auxerre",
+        "fr": "Auxerre",
+        "it": "Auxerre",
+        "nl": "Auxerre"
+      },
+      "aliases": [
+        "Auxerre",
+        "Auxerre, France",
+        "Auxerre, Yonne",
+        "Auxerre, Bourgogne-Franche-Comté"
+      ],
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/AUXERRE_Cath%C3%A9drale_Saint-Etienne.jpg?width=1600",
+        "filePage": "https://commons.wikimedia.org/wiki/File:AUXERRE_Cath%C3%A9drale_Saint-Etienne.jpg",
+        "author": "Marie-Claude BASTIEN SAINT-VANNE",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 5092,
+        "height": 3395
+      },
+      "sources": [
+        "https://www.auxerre.fr/la-tour-de-lhorloge",
+        "https://www.ot-auxerre.com/destination-lauxerrois/destination-history/must-see-monuments/saint-germain-abbey/",
+        "https://www.ot-auxerre.com/plan-my-holiday/many-ways-to-visit-auxerre/the-essentials-in-one-day/"
+      ],
+      "official_sources": [
+        "https://www.auxerre.fr/la-tour-de-lhorloge",
+        "https://www.ot-auxerre.com/destination-lauxerrois/destination-history/must-see-monuments/saint-germain-abbey/",
+        "https://www.ot-auxerre.com/plan-my-holiday/many-ways-to-visit-auxerre/the-essentials-in-one-day/"
+      ],
+      "editorial_notes": "Auxerre is a city in Bourgogne-Franche-Comté. This seven-language city landing page follows the approved Plzeň layout.",
+      "editorial_summary": "Roman Autessiodurum stood on an important road, while the Yonne helped Auxerre grow into a trading and ecclesiastical centre. According to tradition, Saint-Germain Abbey was founded by Queen Clotilde in the fifth century; by the ninth century it housed a notable school of the Carolingian Renaissance. Its crypt preserves exceptionally early wall paintings. Saint-Étienne Cathedral is one of Burgundy’s leading Gothic churches, and its Romanesque crypt contains eleventh-century frescoes. The old town is also marked by the Clock Tower, which received a municipal clock in 1483. Its two hands indicate solar time and the phases of the moon. Half-timbered houses, the Yonne riverfront and the nearby vineyards of Chablis complete the character of Auxerre.",
+      "source_notes": "Official city/tourism sources support the editorial history; Wikimedia Commons verifies the hero image author, dimensions and license.",
+      "created_from": "SEO_SEQUENCE item 2708",
+      "created_by": "Europe Explorer editorial workflow"
+    },
+    {
+      "id": "fr-belfort",
+      "name": "Belfort",
+      "country_code": "FR",
+      "type": "city",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/belfort",
+      "source_file": "seo-pages/places/france/belfort.js",
+      "coordinates": {
+        "lat": 47.6386,
+        "lon": 6.8628
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Belfort",
+        "de": "Belfort",
+        "en": "Belfort",
+        "es": "Belfort",
+        "fr": "Belfort",
+        "it": "Belfort",
+        "nl": "Belfort"
+      },
+      "aliases": [
+        "Belfort",
+        "Belfort, France",
+        "Belfort, Territoire de Belfort",
+        "Belfort, Bourgogne-Franche-Comté"
+      ],
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Lion_of_Belfort.jpg?width=1600",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Lion_of_Belfort.jpg",
+        "author": "Mr.Ajedrez",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 3264,
+        "height": 1836
+      },
+      "sources": [
+        "https://www.belfort-tourisme.com/en/visit-belfort/",
+        "https://www.belfort-tourisme.com/en/visit-belfort/citadel-and-lion/",
+        "https://www.belfort.fr/culture/musees/fortification-et-citadelle"
+      ],
+      "official_sources": [
+        "https://www.belfort-tourisme.com/en/visit-belfort/",
+        "https://www.belfort-tourisme.com/en/visit-belfort/citadel-and-lion/",
+        "https://www.belfort.fr/culture/musees/fortification-et-citadelle"
+      ],
+      "editorial_notes": "Belfort is a city in Bourgogne-Franche-Comté. This seven-language city landing page follows the approved Plzeň layout.",
+      "editorial_summary": "Belfort commands the route between the Rhine basin and the Saône valley, so its defences developed from the Middle Ages onward. Vauban rebuilt the citadel at the end of the seventeenth century. The town’s best-known landmark is the monumental Lion carved from pink sandstone by Auguste Bartholdi. It commemorates the garrison’s resistance during the Franco-Prussian War and the siege of 1870–1871, after which Belfort remained French even as the borders of Alsace changed. Below the citadel, the old town preserves Place d’Armes, Saint-Christophe Cathedral and streets lined with colourful façades. The History Museum inside the citadel explores the region’s military past, while the Lion Terrace offers views towards the Vosges and Jura ridges.",
+      "source_notes": "Official city/tourism sources support the editorial history; Wikimedia Commons verifies the hero image author, dimensions and license.",
+      "created_from": "SEO_SEQUENCE item 2710",
+      "created_by": "Europe Explorer editorial workflow"
+    },
+    {
+      "id": "fr-delle",
+      "name": "Delle",
+      "country_code": "FR",
+      "type": "city",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/delle",
+      "source_file": "seo-pages/places/france/delle.js",
+      "coordinates": {
+        "lat": 47.5062,
+        "lon": 6.9984
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Delle",
+        "de": "Delle",
+        "en": "Delle",
+        "es": "Delle",
+        "fr": "Delle",
+        "it": "Delle",
+        "nl": "Delle"
+      },
+      "aliases": [
+        "Delle",
+        "Delle, France",
+        "Delle, Territoire de Belfort",
+        "Delle, Bourgogne-Franche-Comté"
+      ],
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Delle_-_Place_Raymond_Formi_%26_%C3%89glise_Saint-L%C3%A9ger.jpg?width=1600",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Delle_-_Place_Raymond_Formi_%26_%C3%89glise_Saint-L%C3%A9ger.jpg",
+        "author": "JoachimKohler-HB",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 4000,
+        "height": 3500
+      },
+      "sources": [
+        "https://delle.fr/",
+        "https://delle.fr/wp-content/uploads/2025/07/Dossier-Villes-et-villages-fleuris-2025.pdf",
+        "https://www.cc-sud-territoire.fr/decouvrir/5---delle.pdf",
+        "https://www.cc-sud-territoire.fr/presentation/commune/delle.htm"
+      ],
+      "official_sources": [
+        "https://delle.fr/",
+        "https://delle.fr/wp-content/uploads/2025/07/Dossier-Villes-et-villages-fleuris-2025.pdf",
+        "https://www.cc-sud-territoire.fr/decouvrir/5---delle.pdf",
+        "https://www.cc-sud-territoire.fr/presentation/commune/delle.htm"
+      ],
+      "editorial_notes": "Delle is a city in Bourgogne-Franche-Comté. This seven-language city landing page follows the approved Plzeň layout.",
+      "editorial_summary": "Delle grew in the Allaine valley near the meeting point with the Batte stream. Its position on routes between Alsace, Burgundy and Switzerland gave it importance as early as Roman times. In the Middle Ages it belonged to Murbach Abbey; after 1231 it developed as a fortified lordship with a castle, walls, towers and a moat. Parts of the medieval layout can still be read in the old-town streets and surviving fragments of the defences. Landmarks include Saint-Léger Church, the decorated House of Caryatids, the Maison des Remparts and the former town hall in the Maison Feltin. Delle became part of France in 1636 and is now the second-largest town in the Territoire de Belfort. Its location beside the Swiss canton of Jura supports everyday cross-border movement.",
+      "source_notes": "Official city/tourism sources support the editorial history; Wikimedia Commons verifies the hero image author, dimensions and license.",
+      "created_from": "SEO_SEQUENCE item 2711",
+      "created_by": "Europe Explorer editorial workflow"
+    },
+    {
+      "id": "fr-sens",
+      "name": "Sens",
+      "country_code": "FR",
+      "type": "city",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/sens",
+      "source_file": "seo-pages/places/france/sens.js",
+      "coordinates": {
+        "lat": 48.1978,
+        "lon": 3.2824
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Sens",
+        "de": "Sens",
+        "en": "Sens",
+        "es": "Sens",
+        "fr": "Sens",
+        "it": "Sens",
+        "nl": "Sens"
+      },
+      "aliases": [
+        "Sens",
+        "Sens, France",
+        "Sens, Yonne",
+        "Sens, Bourgogne-Franche-Comté"
+      ],
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Sens-FR-89-cath%C3%A9drale-a1.jpg?width=1600",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Sens-FR-89-cath%C3%A9drale-a1.jpg",
+        "author": "François GOGLINS",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 5232,
+        "height": 3163
+      },
+      "sources": [
+        "https://en.tourisme-sens.com/i-discover/my-essentials/the-cathedral-of-saint-stephen-of-sens/",
+        "https://en.tourisme-sens.com/visit-museum-park/cathedrale-saint-etienne/",
+        "https://www.ville-sens.fr/lieux-equipements/palais-synodal/"
+      ],
+      "official_sources": [
+        "https://en.tourisme-sens.com/i-discover/my-essentials/the-cathedral-of-saint-stephen-of-sens/",
+        "https://en.tourisme-sens.com/visit-museum-park/cathedrale-saint-etienne/",
+        "https://www.ville-sens.fr/lieux-equipements/palais-synodal/"
+      ],
+      "editorial_notes": "Sens is a city in Bourgogne-Franche-Comté. This seven-language city landing page follows the approved Plzeň layout.",
+      "editorial_summary": "Construction of Saint-Étienne Cathedral in Sens began around 1130, placing it among the first generation of great Gothic buildings. Its broad nave and ribbed vaults reveal a new architectural language still taking shape. Sens was the seat of a powerful archbishopric, whose province included the Diocese of Paris until 1622. In the twelfth century, Thomas Becket found refuge here during his dispute with King Henry II of England. Beside the cathedral stands the Synodal Palace, built in the thirteenth century as a court and assembly hall. The archbishop’s palace, cathedral treasury and Orangerie garden complete a historic centre where religious, political and cultural authority converged.",
+      "source_notes": "Official city/tourism sources support the editorial history; Wikimedia Commons verifies the hero image author, dimensions and license.",
+      "created_from": "SEO_SEQUENCE item 2709",
       "created_by": "Europe Explorer editorial workflow"
     }
   ],

@@ -1,0 +1,42 @@
+{
+  "cell_id": "137-183",
+  "bounds": {
+    "minLat": 47,
+    "maxLat": 48,
+    "minLon": 3,
+    "maxLon": 4
+  },
+  "destinations": [
+    {
+      "id": "fr-auxerre",
+      "name": "Auxerre",
+      "route": "/places/france/auxerre",
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.7978,
+        "lon": 3.5729
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Auxerre",
+        "de": "Auxerre",
+        "en": "Auxerre",
+        "es": "Auxerre",
+        "fr": "Auxerre",
+        "it": "Auxerre",
+        "nl": "Auxerre"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}

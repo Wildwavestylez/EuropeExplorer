@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "generation_mode": "full_spatial_index_bootstrap",
-  "source_registry_version": 2022,
+  "source_registry_version": 2026,
   "cell_size_degrees": 1,
-  "destination_count": 1472,
-  "cell_count": 191,
+  "destination_count": 1476,
+  "cell_count": 192,
   "cells": [
     {
       "id": "125-194",
@@ -2057,6 +2057,31 @@
       "radius_km": 67.196147
     },
     {
+      "id": "137-183",
+      "file": "data/geography/spatial/cells/137-183.json",
+      "destination_count": 1,
+      "locale_counts": {
+        "cs": 1,
+        "de": 1,
+        "en": 1,
+        "es": 1,
+        "fr": 1,
+        "it": 1,
+        "nl": 1
+      },
+      "bounds": {
+        "minLat": 47,
+        "maxLat": 48,
+        "minLon": 3,
+        "maxLon": 4
+      },
+      "center": {
+        "lat": 47.5,
+        "lon": 3.5
+      },
+      "radius_km": 67.196147
+    },
+    {
       "id": "137-184",
       "file": "data/geography/spatial/cells/137-184.json",
       "destination_count": 1,
@@ -2109,15 +2134,15 @@
     {
       "id": "137-186",
       "file": "data/geography/spatial/cells/137-186.json",
-      "destination_count": 4,
+      "destination_count": 6,
       "locale_counts": {
-        "cs": 4,
-        "de": 4,
-        "en": 4,
-        "es": 4,
-        "fr": 4,
-        "it": 4,
-        "nl": 4
+        "cs": 6,
+        "de": 6,
+        "en": 6,
+        "es": 6,
+        "fr": 6,
+        "it": 6,
+        "nl": 6
       },
       "bounds": {
         "minLat": 47,
@@ -2509,15 +2534,15 @@
     {
       "id": "138-183",
       "file": "data/geography/spatial/cells/138-183.json",
-      "destination_count": 1,
+      "destination_count": 2,
       "locale_counts": {
-        "cs": 1,
-        "de": 1,
-        "en": 1,
-        "es": 1,
-        "fr": 1,
-        "it": 1,
-        "nl": 1
+        "cs": 2,
+        "de": 2,
+        "en": 2,
+        "es": 2,
+        "fr": 2,
+        "it": 2,
+        "nl": 2
       },
       "bounds": {
         "minLat": 48,
