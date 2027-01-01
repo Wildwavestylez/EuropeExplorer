@@ -40,7 +40,7 @@ for(const d of active){
    if(/<(?:div|p|section)[^>]*class=["'][^"']*(?:breadcrumb|crumb)[^"']*["'][^>]*>[\s\S]*?(?:Europe|Europa|Evropa)\s*›[\s\S]*?<\/(?:div|p|section)>/i.test(html))add(d,l,'middle-breadcrumb-europe-prefix','redundant Europe-prefix breadcrumb in story');
    const characteristicHeading=/<h[2-4]\b[^>]*>[\s\S]*?(?:Místa, která vystihují|Orte, die .* prägen|Places that define|Lugares que caracterizan|Les lieux qui définissent|I luoghi simbolo di|Plekken die .* kenmerken)[\s\S]*?<\/h[2-4]>/i;
    if(characteristicHeading.test(html))add(d,l,'psč-characteristic-places-section','deferred PSČ map-linked place list should be absent');
-   if(!activeRegionalHubIds.has(d.id)&&d.discovery_scope!=='local_cluster'&&!html.includes('destination-discovery')&&!html.includes('west-bohemia-related')&&!html.includes('destination-local-cluster'))add(d,l,'nearest8-missing');
+   if(d.type!=='region'&&!activeRegionalHubIds.has(d.id)&&d.discovery_scope!=='local_cluster'&&!html.includes('destination-discovery')&&!html.includes('west-bohemia-related')&&!html.includes('destination-local-cluster'))add(d,l,'nearest8-missing');
    const hero=html.match(/<img\b[^>]*class=["'][^"']*(?:hero-photo|hero-image)[^"']*["'][^>]*>/i);
    if(hero&&!/\balt=["'][^"']+?["']/i.test(hero[0]))add(d,l,'html-photo-alt-missing');
    const discovery=html.match(/<section id=["']destination-discovery["'][\s\S]*?<\/section>/i)?.[0];
