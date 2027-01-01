@@ -1,14 +1,14 @@
 {
-  "mode": "apply",
+  "mode": "dry-run",
   "batch": "Germany batch 4 — final 17 audit findings, all previously reviewed/rejected",
   "countryCode": "DE",
-  "batchSize": 15,
+  "batchSize": 3,
   "batchOffset": 0,
-  "expectedMissing": 17,
+  "expectedMissing": 3,
   "expectedDuplicatePhotos": 0,
   "applyAfterReview": false,
   "scriptRevision": "country-generic",
-  "runNote": "Manual Commons file-page review for the 17 German city/locality targets. Use only these newly selected files (not the earlier rejected candidates); Commons API must independently validate author, allowed CC license, direct upload URL and minimum dimensions. Dry-run only; no application until the report is reviewed. Registry metadata for all active hubs will also be cleared during apply; audit now checks source, JSON-backed page data, photo index and legacy registry field. Apply only the 14 Commons API-verified candidates from dry-run run 53062826136; Remscheid remains uncertain and must not be applied.",
+  "runNote": "Manual German follow-up batch: Remscheid replacement panorama, Witzenhausen old town and Elmshorn gasworks tower. Dry-run only. During apply, remove all photos from all active regional hub sources (including JSON-backed pages), registry and photo index; checker audits all active hubs. Apply only Commons-verified candidates.",
   "reviewedRejectIds": [
     "it-sarre",
     "it-pordenone",
@@ -44,90 +44,19 @@
     "de-warendorf"
   ],
   "targetSnapshot": [
-    "de-kz-gedenkstaette-dachau",
-    "de-maintal",
-    "de-geestland",
-    "de-alfeld-leine",
-    "de-bad-belzig",
-    "de-celle",
-    "de-garbsen",
-    "de-moormerland",
-    "de-nienburg-weser",
-    "de-nordhausen",
     "de-remscheid",
-    "de-storkow-mark",
-    "de-warendorf",
-    "de-witten",
-    "de-wittmund",
     "de-witzenhausen",
     "de-elmshorn"
   ],
-  "previousDryRunWorkflowRun": 53062826136,
+  "previousDryRunWorkflowRun": null,
   "manualCandidates": {
-    "de-kz-gedenkstaette-dachau": {
-      "fileTitle": "File:KZ Gedenkstätte Dachau - Zaun+Lampen.JPG",
-      "matchNote": "Photograph of the fence and lamps at the Dachau Concentration Camp Memorial Site; exact memorial location."
-    },
-    "de-maintal": {
-      "fileTitle": "File:Frankfurter Straße 18, 1, Dörnigheim, Maintal, Main-Kinzig-Kreis.jpg",
-      "matchNote": "Historic building at Frankfurter Straße 18 in Dörnigheim, a district of Maintal; exact municipality and district."
-    },
-    "de-geestland": {
-      "fileTitle": "File:Geestland Bad Bederkesa Burg Bederkesa.jpg",
-      "matchNote": "Burg Bederkesa in Bad Bederkesa, a locality within the city of Geestland."
-    },
-    "de-alfeld-leine": {
-      "fileTitle": "File:Fagus-Werk Alfeld 01.jpg",
-      "matchNote": "Fagus Factory, the UNESCO-listed industrial landmark in Alfeld (Leine)."
-    },
-    "de-bad-belzig": {
-      "fileTitle": "File:Burg Eisenhardt-01.jpg",
-      "matchNote": "Burg Eisenhardt, the historic castle directly in Bad Belzig."
-    },
-    "de-celle": {
-      "fileTitle": "File:Celle, das Alte Rathaus.JPG",
-      "matchNote": "The Old Town Hall in Celle's historic city centre."
-    },
-    "de-garbsen": {
-      "fileTitle": "File:Rathaus Garbsen 1.jpg",
-      "matchNote": "Garbsen town hall (Rathaus), a civic landmark in the city."
-    },
-    "de-moormerland": {
-      "fileTitle": "File:Rathaus moormerland2.jpg",
-      "matchNote": "Moormerland municipal town hall in Warsingsfehn; named for the municipality."
-    },
-    "de-nienburg-weser": {
-      "fileTitle": "File:Das Rathaus (Nienburg an der Weser) 02.jpg",
-      "matchNote": "Town hall of Nienburg an der Weser in the historic centre."
-    },
-    "de-nordhausen": {
-      "fileTitle": "File:Nordhausen - inner city by Vincent Eisfeld.jpg",
-      "attribution": "Vincent Eisfeld / nordhausen-wiki.de",
-      "matchNote": "Panoramic view from Petri Tower over Nordhausen's inner city, including the cathedral and town hall; preserve the photographer's specified attribution string."
-    },
     "de-remscheid": {
-      "fileTitle": "File:Muengstener Bruecke.jpg",
-      "matchNote": "Müngsten Bridge, the landmark railway bridge associated with Remscheid and its city boundary."
-    },
-    "de-storkow-mark": {
-      "fileTitle": "File:Historische Innenstadt Storkow (Mark) 01.jpg",
-      "matchNote": "Historic town centre of Storkow (Mark), the exact municipality."
-    },
-    "de-warendorf": {
-      "fileTitle": "File:Warendorf Marktplatz Westseite.JPG",
-      "matchNote": "West side of Warendorf's historic market square; exact old-town location."
-    },
-    "de-witten": {
-      "fileTitle": "File:NRW, Witten - Hohenstein 01.jpg",
-      "matchNote": "Hohenstein viewpoint and park area in Witten; a named local landmark."
-    },
-    "de-wittmund": {
-      "fileTitle": "File:20260813.Marktplatz in Wittmund.-011.jpg",
-      "matchNote": "Marktplatz in Wittmund, the town's central square."
+      "fileTitle": "File:Remscheid Panorama.jpg",
+      "matchNote": "Panoramic city view of Remscheid; a clearly identified city panorama, replacing the rejected CC BY-SA 3.0 DE bridge photo."
     },
     "de-witzenhausen": {
       "fileTitle": "File:Altstadt vom Diebesturm.jpg",
-      "matchNote": "View of Witzenhausen's historic old town from the Diebesturm."
+      "matchNote": "View of Witzenhausen's historic old town from the Diebesturm, an identifiable landmark in the city."
     },
     "de-elmshorn": {
       "fileTitle": "File:Elmshorn Gaswerk Wasserturm-01.jpg",
