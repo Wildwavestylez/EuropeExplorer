@@ -1,14 +1,14 @@
 {
-  "mode": "dry-run",
-  "batch": "Europe-wide live photo URL 404 repair — remaining 19 active destinations",
+  "mode": "apply",
+  "batch": "Europe-wide live photo URL 404 repair — 19/19 verified candidates",
   "countryCode": "ALL",
   "batchSize": 19,
   "batchOffset": 0,
   "expectedMissing": 19,
   "expectedDuplicatePhotos": 0,
-  "applyAfterReview": false,
+  "applyAfterReview": true,
   "scriptRevision": "country-generic-live-url-repair-global",
-  "runNote": "Repair the 19 active non-German destination photo URLs still returning HTTP 404 after the Germany batch. Includes Austria, Switzerland, Italy, Slovenia, Croatia and Slovakia. Exact Commons candidates are manually selected; all must pass the existing strict license, author, dimensions and duplicate guards.",
+  "runNote": "Apply only the reviewed 19/19 Commons candidates from dry-run workflow 53077699786: 19 found, 0 uncertain, 0 duplicate-photo conflicts, 0 missing, no snapshot mismatch. Every candidate has an allowed license, author metadata and dimensions >= 1200x700. Apply from the exact reviewed artifact.",
   "reviewedRejectIds": [],
   "targetSnapshot": [
     {
@@ -165,5 +165,6 @@
       "fileTitle": "File:Medulin Pomer Panorama.jpg",
       "matchNote": "The Pomer bay area near Medulin on the Istrian coast."
     }
-  }
+  },
+  "previousDryRunWorkflowRun": 53077699786
 }
