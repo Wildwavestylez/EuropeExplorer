@@ -1,4 +1,4 @@
-// Final static SEO cache refresh for verified photo batch 588f0ca8.
+// Final static SEO cache refresh retry 2 for verified photo batch 588f0ca8.
 import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 
 const SITE = 'https://europe-explorer.org'
@@ -28,7 +28,7 @@ export async function onRequestGet({params}){
  const t=LANGS[lang],canonical=SITE+'/'+lang+SLUG
  const alternates=SUPPORTED.map(code=>'<link rel="alternate" hreflang="'+code+'" href="'+SITE+'/'+code+SLUG+'">').join('\n')
  const languageLinks=SUPPORTED.map(code=>'<a href="/'+code+SLUG+'" hreflang="'+code+'" lang="'+code+'"'+(code===lang?' aria-current="page" class="active"':'')+'>'+code.toUpperCase()+'</a>').join('')
- const cityName=lang==='fr'?'Coire (Chur)':'Chur';const breadcrumb='<nav aria-label="Breadcrumb" class="eyebrow"><a href="/'+lang+COUNTRY_PATH+'">'+escapeHtml(t.country)+'</a><span aria-hidden="true">›</span><a href="/'+lang+REGION_PATH+'">'+escapeHtml(t.region)+'</a><span aria-hidden="true">›</span><span aria-current="page">'+escapeHtml(cityName)+'</span></nav>'
+ const cityName=lang==='fr'?'Coire (Chur)':lang==='it'?'Coira (Chur)':'Chur';const breadcrumb='<nav aria-label="Breadcrumb" class="eyebrow"><a href="/'+lang+COUNTRY_PATH+'">'+escapeHtml(t.country)+'</a><span aria-hidden="true">›</span><a href="/'+lang+REGION_PATH+'">'+escapeHtml(t.region)+'</a><span aria-hidden="true">›</span><span aria-current="page">'+escapeHtml(cityName)+'</span></nav>'
  const jsonLd=[{'@context':'https://schema.org','@type':'City',name:cityName,containedInPlace:{'@type':'AdministrativeArea',name:'Aargau, Switzerland'},description:t.description,url:canonical,geo:{'@type':'GeoCoordinates',latitude:46.8499,longitude:9.5329}},{'@context':'https://schema.org','@type':'BreadcrumbList',itemListElement:[{'@type':'ListItem',position:1,name:t.country,item:SITE+'/'+lang+COUNTRY_PATH},{'@type':'ListItem',position:2,name:t.region,item:SITE+'/'+lang+REGION_PATH},{'@type':'ListItem',position:3,name:cityName,item:canonical}]}]
  const discovery=await destinationDiscoveryHtml(lang,DESTINATION_ID)
  const html=`<!doctype html><html lang="${lang}"><head>

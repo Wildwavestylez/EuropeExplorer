@@ -1,4 +1,4 @@
-// Final static SEO cache refresh for verified photo batch 588f0ca8.
+// Final static SEO cache refresh retry 2 for verified photo batch 588f0ca8.
 import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 const SITE='https://europe-explorer.org',SLUG='/places/italy/padova',ID='it-padova',CENTER={lat:'45.4064',lon:'11.8768',zoom:'14'},LOCALES=['cs','de','en','es','fr','it','nl']
 const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/c/c4/Prato_della_valle_padua.jpg",filePage:"https://commons.wikimedia.org/wiki/File:Prato_della_valle_padua.jpg",author:"Ts. Yesui",license:"CC0",licenseUrl:"https://creativecommons.org/publicdomain/zero/1.0/"}

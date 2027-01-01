@@ -1,4 +1,4 @@
-// Final static SEO cache refresh for verified photo batch 588f0ca8.
+// Final static SEO cache refresh retry 2 for verified photo batch 588f0ca8.
 import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 const SITE='https://europe-explorer.org',SLUG='/places/italy/cossato',ID='it-cossato',CENTER={lat:'45.56700',lon:'8.16700',zoom:'16'},LOCALES=['cs','de','en','es','fr','it','nl']
 const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/b/ba/Chiesa_cossato.jpg",filePage:"https://commons.wikimedia.org/wiki/File:Chiesa_cossato.jpg",author:"F Ceragioli",license:"CC BY-SA 3.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/3.0"}

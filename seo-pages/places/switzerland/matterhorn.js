@@ -1,4 +1,4 @@
-// Final static SEO cache refresh for verified photo batch 588f0ca8.
+// Final static SEO cache refresh retry 2 for verified photo batch 588f0ca8.
 import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 const SITE='https://europe-explorer.org', SLUG='/places/switzerland/matterhorn', DESTINATION_ID='ch-matterhorn', CENTER={lat:'45.9763',lon:'7.6586',zoom:'13'}, SUPPORTED=['cs','de','en','es','fr','it','nl']
 const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/6/60/Matterhorn_from_Domh%C3%BCtte_-_2.jpg",filePage:"https://commons.wikimedia.org/wiki/File:Matterhorn_from_Domhütte_-_2.jpg",author:"Photo: chil, on Camptocamp.org \n Derivative work: Zacharie Grossen",license:"CC BY-SA 3.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/3.0"}
