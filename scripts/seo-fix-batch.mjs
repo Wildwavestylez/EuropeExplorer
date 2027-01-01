@@ -123,6 +123,61 @@ function patchSource(src,photo){
  src=src.replace(/Foto: [^·]+ · Wikimedia Commons · <a href="[^"]+">[^<]+<\/a>/g,'Foto: '+author+' · Wikimedia Commons · <a href="'+file+'">'+license+'</a>');
  return src;
 }
+function stripHubPhotoSource(source){
+ let s=source;
+ s=s.replace(/<meta\s+property=["']og:image["'][^>]*>/gi,"")
+    .replace(/<meta\s+name=["']twitter:image["'][^>]*>/gi,"")
+    .replace(/(<meta\s+name=["']twitter:card["']\s+content=["'])summary_large_image(["'][^>]*>)/gi,"$1summary$2")
+    .replace(/,\s*image\s*:\s*PHOTO\.src/g,"")
+    .replace(/image\s*:\s*PHOTO\.src\s*,/g,"")
+    .replace(/\bconst\s+(IMAGE|photo)\s*=\s*PHOTO\.src\s*;?/g,"");
+ for(let guard=0;guard<10;guard++){
+  const m=/\bconst\s+PHOTO\s*=\s*\{/.exec(s);
+  if(!m)break;
+  const start=s.indexOf("{",m.index);let depth=0,q=null,e=false,end=-1;
+  for(let i=start;i<s.length;i++){const c=s[i];if(q){if(e)e=false;else if(c==="\\")e=true;else if(c===q)q=null;continue;}if(c==="'"||c==='"'||c===String.fromCharCode(96))q=c;else if(c==="{")depth++;else if(c==="}"&&--depth===0){end=i+1;break;}}
+  if(end<0)throw new Error("Unclosed PHOTO declaration in regional hub source");
+  if(s[end]===";")end++;
+  if(s[end]==="\r"&&s[end+1]==="\n")end+=2;else if(s[end]==="\n")end++;
+  s=s.slice(0,m.index)+s.slice(end);
+ }
+ const voidTags=new Set(["img","br","hr","meta","link","input","source","area","base","col","embed","param","track","wbr"]);
+ while(s.includes("PHOTO.src")){
+  const p=s.indexOf("PHOTO.src"),tagRe=/<\/?([A-Za-z][\w:-]*)\b[^>]*>/g,stack=[];
+  for(const x of s.slice(0,p).matchAll(tagRe)){
+   const raw=x[0],tag=x[1].toLowerCase();
+   if(raw.startsWith("</")){for(let j=stack.length-1;j>=0;j--)if(stack[j].tag===tag){stack.splice(j);break;}}
+   else if(!voidTags.has(tag)&&!raw.endsWith("/>"))stack.push({tag,start:x.index});
+  }
+  const wrapper=[...stack].reverse().find(x=>["figure","picture","div","a"].includes(x.tag));
+  if(wrapper){
+   const rr=new RegExp("</?"+wrapper.tag+"\\b[^>]*>","gi");rr.lastIndex=wrapper.start;let depth=0,end=-1,x;
+   while((x=rr.exec(s))){if(x[0].startsWith("</"))depth--;else if(!x[0].endsWith("/>"))depth++;if(depth===0){end=rr.lastIndex;break;}}
+   if(end<0)throw new Error("Unclosed "+wrapper.tag+" photo wrapper in regional hub source");
+   s=s.slice(0,wrapper.start)+s.slice(end);
+  }else{
+   const tagStart=s.lastIndexOf("<img",p),tagEnd=s.indexOf(">",p);
+   if(tagStart>=0&&tagEnd>=0)s=s.slice(0,tagStart)+s.slice(tagEnd+1);
+   else throw new Error("PHOTO.src has no removable HTML wrapper in regional hub source");
+  }
+ }
+ s=s.replace(/(\.hero-grid\s*\{[^}]*?)grid-template-columns\s*:[^;}]+;/gi,"$1grid-template-columns:1fr;");
+ if(/\bPHOTO\b/.test(s))throw new Error("PHOTO references remain in regional hub source");
+ return s;
+}
+function stripHubJsonPhoto(sourcePath){
+ const source=fs.readFileSync(sourcePath,"utf8");
+ const m=/import\s+page\s+from\s+["']([^"']+\.json)["']\s+with\s+\{\s*type:\s*["']json["']\s*\}/m.exec(source);
+ if(!m)return false;
+ const pagePath=path.resolve(path.dirname(sourcePath),m[1]);
+ if(!pagePath.startsWith(ROOT+path.sep)||!fs.existsSync(pagePath))return false;
+ const page=JSON.parse(fs.readFileSync(pagePath,"utf8"));
+ if(!page||typeof page!=="object"||!Object.prototype.hasOwnProperty.call(page,"photo"))return false;
+ delete page.photo;
+ fs.writeFileSync(pagePath,JSON.stringify(page,null,2)+"\n");
+ return true;
+}
+
 async function main(){
  const audit=fs.readFileSync(AUDIT,'utf8'),registry=JSON.parse(fs.readFileSync(REG,'utf8')),index=JSON.parse(fs.readFileSync(INDEX,'utf8')),allTargets=targetsFromAudit(audit,countryCode),targetUniverse=Array.isArray(trigger.targetSnapshot)&&trigger.targetSnapshot.length?trigger.targetSnapshot.map(t=>{const id=typeof t==='string'?t:t.id;const current=allTargets.find(x=>x.id===id&&(!t.type||x.type===t.type));if(!current)throw Error('Target snapshot item is no longer active in current audit: '+id);return {id:current.id,type:current.type};}):allTargets.map(({id,type})=>({id,type})),targets=targetUniverse.slice(batchOffset,batchOffset+batchSize).map(t=>{const current=allTargets.find(x=>x.id===t.id&&x.type===t.type);if(!current)throw Error('Target snapshot item is no longer active in current audit: '+t.id);return current;}),missing=targets.filter(x=>x.type==='photo-missing-registry'),duplicates=targets.filter(x=>x.type==='duplicate-photo'),ids=new Set(targets.map(x=>x.id)),records=registry.destinations.filter(x=>ids.has(x.id));
  if(records.length!==targets.length)throw Error('Audit/registry target mismatch: '+targets.length+' vs '+records.length);
