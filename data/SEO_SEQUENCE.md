@@ -2714,9 +2714,9 @@ První společně potvrzené destinace v pořadí výroby:
 2687. Metz — HOTOVO
 2688. Thionville — HOTOVO
 2689. Strasbourg — HOTOVO
-2690. Haguenau
-2691. Colmar
-2692. Mulhouse
+2690. Haguenau — HOTOVO
+2691. Colmar — HOTOVO
+2692. Mulhouse — HOTOVO
 2693. Épinal
 2694. Saint-Dié-des-Vosges
 
