@@ -440,6 +440,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "fr-thionville",
+      "name": "Thionville",
+      "route": "/places/france/thionville",
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.35795,
+        "lon": 6.16909
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Thionville",
+        "de": "Thionville",
+        "en": "Thionville",
+        "es": "Thionville",
+        "fr": "Thionville",
+        "it": "Thionville",
+        "nl": "Thionville"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
