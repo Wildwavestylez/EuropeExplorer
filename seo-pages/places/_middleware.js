@@ -33,6 +33,27 @@ function repairBreadcrumbJsonLd(html){
 }
 
 function escapeHtml(value){return String(value??"").replace(/[&<>"']/g,ch=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch]));}
+
+function removeBalancedBreadcrumbWrapper(html){
+ const opening=/<(div|section|p|nav)\b([^>]*)>/gi;
+ let match;
+ while((match=opening.exec(html))){
+  const classes=(match[2].match(/\bclass=["']([^"']+)["']/i)||[])[1]||"";
+  if(!classes.split(/\s+/).some(name=>name==="crumb"||name==="breadcrumb"))continue;
+  const tag=match[1].toLowerCase();
+  const tokens=new RegExp("<"+tag+"\\b[^>]*>|</"+tag+">","gi");
+  tokens.lastIndex=opening.lastIndex;
+  let depth=1,token;
+  while((token=tokens.exec(html))){
+   if(token[0].startsWith("</"))depth--;
+   else if(!/\/>$/.test(token[0]))depth++;
+   if(depth===0)return html.slice(0,match.index)+html.slice(tokens.lastIndex);
+  }
+  return html.slice(0,match.index);
+ }
+ return html;
+}
+
 function applySEOIdentityAndBreadcrumbs(html,lang,destination){
  const h1=html.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i);
  const title=html.match(/<title[^>]*>([\s\S]*?)<\/title>/i);
@@ -94,8 +115,7 @@ function applySEOIdentityAndBreadcrumbs(html,lang,destination){
  const h1Index=html.search(/<h1\b/i);
  if(h1Index>=0){
   const before=html.slice(0,h1Index),after=html.slice(h1Index);
-  const cleaned=before.replace(/<nav\b[^>]*(?:aria-label=["']breadcrumb["']|class=["'][^"']*(?:breadcrumb|crumb|eyebrow)[^"']*["'])[^>]*>[\s\S]*?<\/nav>/gi,'')
-   .replace(/<(?:div|p|section)\b[^>]*class=["'][^"']*(?:breadcrumb|crumb)[^"']*["'][^>]*>[\s\S]*?<\/(?:div|p|section)>/gi,'')
+  const cleaned=removeBalancedBreadcrumbWrapper(before.replace(/<nav\b[^>]*(?:aria-label=["']breadcrumb["']|class=["'][^"']*(?:breadcrumb|crumb|eyebrow)[^"']*["'])[^>]*>[\s\S]*?<\/nav>/gi,''))
    .replace(/<(?:div|p)\b[^>]*>\s*(?:Europe|Europa|Evropa)\s*›[^<]*<\/(?:div|p)>/gi,'');
   html=cleaned+after;
   // Match Plzeň's original hero order: breadcrumb wrapper directly before hero-grid,
