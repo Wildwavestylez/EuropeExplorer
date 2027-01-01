@@ -16,7 +16,7 @@ const LANGS = {
     "support": "Tento regionální rozcestník představuje Centre-Val de Loire jako celek. Městské průvodce budou doplňovány podle produkční sekvence.",
     "cta": "Prozkoumat region",
     "discoveryHeading": "Města a místa Centre-Val de Loire",
-    "discoveryIntro": "Poznejte Bourges, Vierzon, Chartres, Dreux, Châteauroux, Issoudun a Tours – od gotických katedrál a královské kaple po hrázděné uličky Vieux Tours.",
+    "discoveryIntro": "Poznejte Bourges, Vierzon, Chartres, Dreux, Châteauroux, Issoudun, Tours a Joué-lès-Tours – od gotických památek po zelené rekreační zázemí Bretonnières.",
     "back": "Zpět na Francii",
     "tag": "REGIONÁLNÍ PRŮVODCE",
     "cards": [
@@ -47,6 +47,10 @@ const LANGS = {
       [
         "Tours",
         "/places/france/tours"
+      ],
+      [
+        "Joué-lès-Tours",
+        "/places/france/joue-les-tours"
       ]
     ]
   },
@@ -60,7 +64,7 @@ const LANGS = {
     "support": "Dieser regionale Wegweiser stellt Centre-Val de Loire als Ganzes vor. Stadtführer werden gemäß der Produktionsreihenfolge ergänzt.",
     "cta": "Region entdecken",
     "discoveryHeading": "Städte und Orte in Centre-Val de Loire",
-    "discoveryIntro": "Entdecken Sie Bourges, Vierzon, Chartres, Dreux, Châteauroux, Issoudun und Tours – von gotischen Kathedralen und der königlichen Kapelle bis zu den Fachwerkgassen des Vieux Tours.",
+    "discoveryIntro": "Entdecken Sie Bourges, Vierzon, Chartres, Dreux, Châteauroux, Issoudun, Tours und Joué-lès-Tours – von gotischen Bauwerken bis zum grünen Erholungsgebiet Bretonnières.",
     "back": "Zurück nach Frankreich",
     "tag": "REGIONALER REISEFÜHRER",
     "cards": [
@@ -91,6 +95,10 @@ const LANGS = {
       [
         "Tours",
         "/places/france/tours"
+      ],
+      [
+        "Joué-lès-Tours",
+        "/places/france/joue-les-tours"
       ]
     ]
   },
@@ -104,7 +112,7 @@ const LANGS = {
     "support": "This regional hub presents Centre-Val de Loire as a whole. Individual city guides will be added in sequence as production progresses.",
     "cta": "Explore the region",
     "discoveryHeading": "Cities and places in Centre-Val de Loire",
-    "discoveryIntro": "Explore Bourges, Vierzon, Chartres, Dreux, Châteauroux, Issoudun and Tours, from Gothic cathedrals and a royal chapel to the timber-framed lanes of Vieux Tours.",
+    "discoveryIntro": "Explore Bourges, Vierzon, Chartres, Dreux, Châteauroux, Issoudun, Tours and Joué-lès-Tours, from Gothic landmarks to the green leisure landscape of Bretonnières.",
     "back": "Back to France",
     "tag": "REGIONAL GUIDE",
     "cards": [
@@ -135,6 +143,10 @@ const LANGS = {
       [
         "Tours",
         "/places/france/tours"
+      ],
+      [
+        "Joué-lès-Tours",
+        "/places/france/joue-les-tours"
       ]
     ]
   },
@@ -148,7 +160,7 @@ const LANGS = {
     "support": "Este directorio regional presenta Centre-Val de Loire en su conjunto. Las guías de ciudades se incorporarán según la secuencia de producción.",
     "cta": "Explorar la región",
     "discoveryHeading": "Ciudades y lugares de Centre-Val de Loire",
-    "discoveryIntro": "Descubre Bourges, Vierzon, Chartres, Dreux, Châteauroux, Issoudun y Tours: catedrales góticas, una capilla real y las calles con entramado de madera del Vieux Tours.",
+    "discoveryIntro": "Descubre Bourges, Vierzon, Chartres, Dreux, Châteauroux, Issoudun, Tours y Joué-lès-Tours: monumentos góticos y el espacio verde de ocio de Bretonnières.",
     "back": "Volver a Francia",
     "tag": "GUÍA REGIONAL",
     "cards": [
@@ -179,6 +191,10 @@ const LANGS = {
       [
         "Tours",
         "/places/france/tours"
+      ],
+      [
+        "Joué-lès-Tours",
+        "/places/france/joue-les-tours"
       ]
     ]
   },
@@ -192,7 +208,7 @@ const LANGS = {
     "support": "Ce guide régional présente le Centre-Val de Loire dans son ensemble. Les guides de villes seront ajoutés au fil de la séquence de production.",
     "cta": "Explorer la région",
     "discoveryHeading": "Villes et lieux du Centre-Val de Loire",
-    "discoveryIntro": "Découvrez Bourges, Vierzon, Chartres, Dreux, Châteauroux, Issoudun et Tours : cathédrales gothiques, chapelle royale et ruelles à colombages du Vieux Tours.",
+    "discoveryIntro": "Découvrez Bourges, Vierzon, Chartres, Dreux, Châteauroux, Issoudun, Tours et Joué-lès-Tours : monuments gothiques et espace de loisirs verdoyant des Bretonnières.",
     "back": "Retour en France",
     "tag": "GUIDE RÉGIONAL",
     "cards": [
@@ -223,6 +239,10 @@ const LANGS = {
       [
         "Tours",
         "/places/france/tours"
+      ],
+      [
+        "Joué-lès-Tours",
+        "/places/france/joue-les-tours"
       ]
     ]
   },
@@ -236,7 +256,7 @@ const LANGS = {
     "support": "Questa guida regionale presenta il Centre-Val de Loire nel suo insieme. Le guide delle città saranno aggiunte seguendo la sequenza di produzione.",
     "cta": "Esplora la regione",
     "discoveryHeading": "Città e luoghi del Centre-Val de Loire",
-    "discoveryIntro": "Scopri Bourges, Vierzon, Chartres, Dreux, Châteauroux, Issoudun e Tours: cattedrali gotiche, cappella reale e vicoli a graticcio del Vieux Tours.",
+    "discoveryIntro": "Scopri Bourges, Vierzon, Chartres, Dreux, Châteauroux, Issoudun, Tours e Joué-lès-Tours: monumenti gotici e l’area verde ricreativa delle Bretonnières.",
     "back": "Torna alla Francia",
     "tag": "GUIDA REGIONALE",
     "cards": [
@@ -267,6 +287,10 @@ const LANGS = {
       [
         "Tours",
         "/places/france/tours"
+      ],
+      [
+        "Joué-lès-Tours",
+        "/places/france/joue-les-tours"
       ]
     ]
   },
@@ -280,7 +304,7 @@ const LANGS = {
     "support": "Deze regionale hub presenteert Centre-Val de Loire als geheel. Afzonderlijke stadsgidsen worden volgens de productievolgorde toegevoegd.",
     "cta": "Ontdek de regio",
     "discoveryHeading": "Steden en plaatsen in Centre-Val de Loire",
-    "discoveryIntro": "Ontdek Bourges, Vierzon, Chartres, Dreux, Châteauroux, Issoudun en Tours: gotische kathedralen, een koninklijke kapel en vakwerkstraatjes in Vieux Tours.",
+    "discoveryIntro": "Ontdek Bourges, Vierzon, Chartres, Dreux, Châteauroux, Issoudun, Tours en Joué-lès-Tours: gotische monumenten en het groene recreatiegebied Bretonnières.",
     "back": "Terug naar Frankrijk",
     "tag": "REGIONALE GIDS",
     "cards": [
@@ -311,6 +335,10 @@ const LANGS = {
       [
         "Tours",
         "/places/france/tours"
+      ],
+      [
+        "Joué-lès-Tours",
+        "/places/france/joue-les-tours"
       ]
     ]
   }
