@@ -1,5 +1,5 @@
 {
-  "registry_version": 2072,
+  "registry_version": 2073,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2027-01-01",
   "supported_languages": [
@@ -111615,6 +111615,61 @@
       ],
       "editorial_notes": "Map centre: Place Lafayette, 44.406556, 0.705778, zoom 16. Hero photo: Wikimedia Commons File:Place Lafayette Villeneuve-sur-Lot.jpg by RKuBr, CC0 1.0 Public Domain Dedication; author and licence verified on Commons.",
       "editorial_summary": "Villeneuve-sur-Lot was founded in 1264 by Alphonse de Poitiers and the Benedictine abbey of Eysses as a planned bastide on both banks of the Lot. Its orthogonal street grid centres on Place Lafayette and its arcades. Fortifications with gates and towers were added after 1313; the Porte de Paris and Porte de Pujols remain historic landmarks. The Cieutat Bridge connects both sides of the river. Sainte-Catherine Church, founded in the nineteenth century, has a tower rising more than 55 metres."
+    },
+    {
+      "id": "fr-pau",
+      "name": "Pau",
+      "country_code": "FR",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/pau",
+      "source_file": "seo-pages/places/france/pau.js",
+      "coordinates": {
+        "lat": 43.2947,
+        "lon": -0.375
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Pau",
+        "de": "Pau",
+        "en": "Pau",
+        "es": "Pau",
+        "fr": "Pau",
+        "it": "Pau",
+        "nl": "Pau"
+      },
+      "aliases": [
+        "Pau",
+        "Pau, France",
+        "Pau, Pyrénées-Atlantiques",
+        "Pau, Nouvelle-Aquitaine",
+        "Pau, Béarn"
+      ],
+      "sources": [
+        "https://www.pau.fr/culturesports-loisirs/culture/patrimoine-et-archives/lhistoire-de-pau",
+        "https://www.pau.fr/culturesports-loisirs/culture/patrimoine-et-archives/les-monuments-incontournables-de-pau",
+        "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Pau.jpg"
+      ],
+      "official_sources": [
+        "https://www.pau.fr/culturesports-loisirs/culture/patrimoine-et-archives/lhistoire-de-pau",
+        "https://www.pau.fr/culturesports-loisirs/culture/patrimoine-et-archives/les-monuments-incontournables-de-pau"
+      ],
+      "editorial_notes": "Map centre: Château de Pau, 43.294700, -0.375000, zoom 16. Hero photo: Wikimedia Commons File:Château de Pau.jpg by Wiskyfriend, CC BY-SA 3.0 Spain; author and licence verified on Commons.",
+      "editorial_summary": "Pau developed around a medieval fortified settlement above the Gave. In the fourteenth century Gaston Fébus strengthened the castle and built the brick keep that bears his name, along with the Tour de la Monnaie. Pau became the capital of Béarn in 1464 and later a residence of the Albret dynasty and Kings of Navarre. Henry IV was born in the castle on 13 December 1553. Renaissance alterations opened the residence towards the Pyrenees; major restorations followed in the nineteenth century. The castle is now a national museum."
     }
   ],
   "version": 1751

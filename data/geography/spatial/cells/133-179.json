@@ -37,6 +37,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "fr-pau",
+      "name": "Pau",
+      "route": "/places/france/pau",
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 43.2947,
+        "lon": -0.375
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Pau",
+        "de": "Pau",
+        "en": "Pau",
+        "es": "Pau",
+        "fr": "Pau",
+        "it": "Pau",
+        "nl": "Pau"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
