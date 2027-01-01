@@ -187,3 +187,10 @@ test("Pomurska regional guide is registered, linked from Slovenia and renders se
  const page=await import("../../seo-pages/places/slovenia/pomurska.js"),countryPage=await import("../../seo-pages/places/slovenia.js");for(const lang of ["cs","de","en","es","fr","it","nl"]){const response=await page.onRequestGet({params:{lang}});assert.equal(response.status,200,lang);const html=await response.text();assert.ok(html.includes('<html lang="'+lang+'">'));assert.ok(html.includes('rel="canonical"'));assert.ok(html.includes('hreflang="'+lang+'"'));assert.ok(html.includes('country=SI&amp;lat=46.65&amp;lon=16.15&amp;zoom=9'));const chtml=await (await countryPage.onRequestGet({params:{lang}})).text();assert.ok(chtml.includes('href="/'+lang+'/places/slovenia/pomurska"'),lang+": country guide link");}
  const sitemap=readFileSync(new URL("../../public/sitemap.xml",import.meta.url),"utf8");for(const lang of ["cs","de","en","es","fr","it","nl"])assert.ok(sitemap.includes("https://europe-explorer.org/"+lang+"/places/slovenia/pomurska"));
 });
+
+test("Normandie and Grand Est explicitly register their implemented city guides", () => {
+  const normandie = regions.regions.find(region => region.id === "fr-normandie");
+  const grandEst = regions.regions.find(region => region.id === "fr-grand-est");
+  for (const id of ["fr-rouen","fr-le-havre","fr-caen","fr-lisieux","fr-saint-lo","fr-cherbourg-en-cotentin","fr-evreux","fr-vernon","fr-alencon","fr-flers"]) assert.ok(normandie.destination_ids.includes(id), `Normandie is missing ${id}`);
+  for (const id of ["fr-charleville-mezieres","fr-sedan","fr-troyes"]) assert.ok(grandEst.destination_ids.includes(id), `Grand Est is missing ${id}`);
+});

@@ -5759,7 +5759,18 @@
       "indexing_status": "unknown",
       "route": "/places/france/normandie",
       "source_file": "seo-pages/places/france/normandie.js",
-      "destination_ids": [],
+      "destination_ids": [
+        "fr-alencon",
+        "fr-caen",
+        "fr-cherbourg-en-cotentin",
+        "fr-evreux",
+        "fr-flers",
+        "fr-le-havre",
+        "fr-lisieux",
+        "fr-rouen",
+        "fr-saint-lo",
+        "fr-vernon"
+      ],
       "child_region_ids": [],
       "supported_languages": [
         "cs",
@@ -5801,7 +5812,11 @@
       "indexing_status": "unknown",
       "route": "/places/france/grand-est",
       "source_file": "seo-pages/places/france/grand-est.js",
-      "destination_ids": [],
+      "destination_ids": [
+        "fr-charleville-mezieres",
+        "fr-sedan",
+        "fr-troyes"
+      ],
       "child_region_ids": [],
       "supported_languages": [
         "cs",
