@@ -2668,7 +2668,7 @@ První společně potvrzené destinace v pořadí výroby:
 2643. Boulogne-Billancourt — HOTOVO
 2644. Bobigny — HOTOVO
 2645. Saint-Denis — HOTOVO
-2646. Créteil
+2646. Créteil — HOTOVO
 2647. Vitry-sur-Seine
 2648. Cergy
 2649. Argenteuil
