@@ -1,5 +1,5 @@
 {
-  "registry_version": 2001,
+  "registry_version": 2002,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2027-01-01",
   "supported_languages": [
@@ -106903,6 +106903,75 @@
       "editorial_summary": "Bar-le-Duc nabízí výjimečné renesanční Horní město, Transi Ligiera Richiera v kostele Saint-Étienne a proslulý ručně odpeckovaný rybízový kaviár z Baru.",
       "source_notes": "Oficiální turistický web Sud Meuse popisuje Caturiges v 1. století, hrad a opevněné sídlo od 10. století, renesanční Horní město a Transi v kostele Saint-Étienne. Explore Grand Est potvrzuje status jednoho z nejvýraznějších renesančních městských souborů ve Francii a ručně odpeckovanou rybízovou zavařeninu. Fotografie Place Saint-Pierre od Ketounette na Wikimedia Commons, CC BY-SA 4.0.",
       "created_from": "SEO_SEQUENCE item 2685",
+      "created_by": "Europe Explorer editorial workflow"
+    },
+    {
+      "id": "fr-verdun",
+      "name": "Verdun",
+      "country_code": "FR",
+      "type": "city",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/verdun",
+      "source_file": "seo-pages/places/france/verdun.js",
+      "coordinates": {
+        "lat": 49.159425,
+        "lon": 5.382011
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Verdun",
+        "de": "Verdun",
+        "en": "Verdun",
+        "es": "Verdun",
+        "fr": "Verdun",
+        "it": "Verdun",
+        "nl": "Verdun"
+      },
+      "aliases": [
+        "Verdun",
+        "Verdun, France",
+        "Verdun, Meuse",
+        "Verdun, Grand Est"
+      ],
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/2026_Cath%C3%A9drale_Notre-Dame_de_Verdun_Clo%C3%AEtre.jpg?width=1600",
+        "filePage": "https://commons.wikimedia.org/wiki/File:2026_Cath%C3%A9drale_Notre-Dame_de_Verdun_Clo%C3%AEtre.jpg",
+        "author": "Moncle",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 5328,
+        "height": 4000
+      },
+      "sources": [
+        "https://www.verdun.fr/tourisme-loisirs/patrimoine/citadelle-et-abbaye-saint%E2%80%90vanne/?lang=en",
+        "https://www.verdun.fr/tourisme-loisirs/patrimoine/ancien-palais-episcopal/?lang=en",
+        "https://en.tourisme-verdun.com/decouverte/post/world-centre-for-peace",
+        "https://en.tourisme-verdun.com/decouverte/post/underground-citadel",
+        "https://commons.wikimedia.org/wiki/File:2026_Cath%C3%A9drale_Notre-Dame_de_Verdun_Clo%C3%AEtre.jpg"
+      ],
+      "official_sources": [
+        "https://www.verdun.fr/tourisme-loisirs/patrimoine/citadelle-et-abbaye-saint%E2%80%90vanne/?lang=en",
+        "https://www.verdun.fr/tourisme-loisirs/patrimoine/ancien-palais-episcopal/?lang=en",
+        "https://en.tourisme-verdun.com/decouverte/post/world-centre-for-peace",
+        "https://en.tourisme-verdun.com/decouverte/post/underground-citadel"
+      ],
+      "editorial_notes": "Samostatná městská destinace Verdun v departementu Meuse, region Grand Est, Francie; globální discovery scope. Historické město na Meuse bylo významným církevním a správním centrem Lotrinska. Areál opatství Saint-Vanne má počátky v 10. století; na jeho místě později vznikla citadela, rozšiřovaná a posilovaná v době Vaubana. Podzemní citadela hostila v roce 1920 výběr Neznámého vojína. Bývalý biskupský palác z 18. století, navržený Robertem de Cotte, dnes hostí Centre mondial de la paix, des libertés et des droits de l’Homme. Stránka může připomenout bitvu roku 1916 pouze v obecném historickém kontextu; nepoužívat počty obětí ani taktické/technické detaily. Mapový bod u katedrály Notre-Dame: 49.159425,5.382011, zoom 16. Hero photo: 2026 Cathédrale Notre-Dame de Verdun Cloître.jpg, Moncle, Wikimedia Commons, CC BY-SA 4.0.",
+      "editorial_summary": "Verdun spojuje středověké církevní dědictví, podzemní citadelu, katedrálu Notre-Dame a Světové centrum míru v bývalém biskupském paláci.",
+      "source_notes": "Oficiální městský web popisuje opatství Saint-Vanne, citadelu a výběr Neznámého vojína v roce 1920. Turistický web Verdun potvrzuje podzemní citadelu a World Centre for Peace; bývalý biskupský palác z 18. století navrhl Robert de Cotte a od roku 1993 v něm sídlí centrum míru. Fotografie křížové chodby katedrály Notre-Dame od Moncle na Wikimedia Commons, CC BY-SA 4.0.",
+      "created_from": "SEO_SEQUENCE item 2686",
       "created_by": "Europe Explorer editorial workflow"
     }
   ],

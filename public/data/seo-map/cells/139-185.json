@@ -1,0 +1,40 @@
+{
+  "cell_id": "139-185",
+  "bounds": {
+    "minLat": 49,
+    "maxLat": 50,
+    "minLon": 5,
+    "maxLon": 6
+  },
+  "destinations": [
+    {
+      "id": "fr-verdun",
+      "name": "Verdun",
+      "localized_names": {
+        "cs": "Verdun",
+        "de": "Verdun",
+        "en": "Verdun",
+        "es": "Verdun",
+        "fr": "Verdun",
+        "it": "Verdun",
+        "nl": "Verdun"
+      },
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.159425,
+        "lon": 5.382011
+      },
+      "route": "/places/france/verdun",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    }
+  ]
+}
