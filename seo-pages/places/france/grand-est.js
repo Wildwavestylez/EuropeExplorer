@@ -5,7 +5,7 @@ const SLUG = '/places/france/grand-est'
 const NAME = 'Grand Est'
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 
-const LANGS = {
+const LANGS = const LANGS = {
   "cs": {
     "locale": "cs_CZ",
     "title": "Grand Est – Alsasko, Champagne a Lotrinsko | Europe Explorer",
@@ -16,7 +16,7 @@ const LANGS = {
     "support": "Tento rozcestník představuje administrativní region Grand Est a odkazuje na samostatné průvodce měst. Region sám není samostatnou mapovou destinací.",
     "cta": "Prozkoumat region",
     "discoveryHeading": "Města a místa Grand Est",
-    "discoveryIntro": "Začněte v Charleville-Mézières, pokračujte do Sedanu a objevte historické centrum Troyes.",
+    "discoveryIntro": "Začněte v Charleville-Mézières, pokračujte do Sedanu a objevte historické centrum Troyes. Haguenau, Colmar, Mulhouse, Épinal a Saint-Dié-des-Vosges doplňují průvodce po Alsasku a Lotrinsku.",
     "back": "Zpět na Francii",
     "tag": "REGIONÁLNÍ PRŮVODCE",
     "cards": [
@@ -63,6 +63,26 @@ const LANGS = {
       [
         "Saint-Dizier",
         "/places/france/saint-dizier"
+      ],
+      [
+        "Haguenau",
+        "/places/france/haguenau"
+      ],
+      [
+        "Colmar",
+        "/places/france/colmar"
+      ],
+      [
+        "Mulhouse",
+        "/places/france/mulhouse"
+      ],
+      [
+        "Épinal",
+        "/places/france/epinal"
+      ],
+      [
+        "Saint-Dié-des-Vosges",
+        "/places/france/saint-die-des-vosges"
       ]
     ]
   },
@@ -76,7 +96,7 @@ const LANGS = {
     "support": "Dieser Wegweiser stellt die Verwaltungsregion Grand Est vor und verweist auf eigene Stadtführer. Die Region selbst ist kein eigenständiges Kartenziel.",
     "cta": "Region entdecken",
     "discoveryHeading": "Städte und Orte in Grand Est",
-    "discoveryIntro": "Beginnen Sie in Charleville-Mézières, besuchen Sie Sedan und entdecken Sie die Altstadt von Troyes.",
+    "discoveryIntro": "Beginnen Sie in Charleville-Mézières, besuchen Sie Sedan und entdecken Sie die Altstadt von Troyes. Haguenau, Colmar, Mulhouse, Épinal und Saint-Dié-des-Vosges ergänzen die Stadtführer für Elsass und Lothringen.",
     "back": "Zurück nach Frankreich",
     "tag": "REGIONALER REISEFÜHRER",
     "cards": [
@@ -123,6 +143,26 @@ const LANGS = {
       [
         "Saint-Dizier",
         "/places/france/saint-dizier"
+      ],
+      [
+        "Haguenau",
+        "/places/france/haguenau"
+      ],
+      [
+        "Colmar",
+        "/places/france/colmar"
+      ],
+      [
+        "Mulhouse",
+        "/places/france/mulhouse"
+      ],
+      [
+        "Épinal",
+        "/places/france/epinal"
+      ],
+      [
+        "Saint-Dié-des-Vosges",
+        "/places/france/saint-die-des-vosges"
       ]
     ]
   },
@@ -136,7 +176,7 @@ const LANGS = {
     "support": "This directory introduces the administrative region of Grand Est and links to individual city guides. The region itself is not a standalone map destination.",
     "cta": "Explore the region",
     "discoveryHeading": "Cities and places in Grand Est",
-    "discoveryIntro": "Start in Charleville-Mézières, continue to Sedan and explore the historic centre of Troyes.",
+    "discoveryIntro": "Start in Charleville-Mézières, continue to Sedan and explore the historic centre of Troyes. Haguenau, Colmar, Mulhouse, Épinal and Saint-Dié-des-Vosges add more city guides across Alsace and Lorraine.",
     "back": "Back to France",
     "tag": "REGIONAL GUIDE",
     "cards": [
@@ -183,6 +223,26 @@ const LANGS = {
       [
         "Saint-Dizier",
         "/places/france/saint-dizier"
+      ],
+      [
+        "Haguenau",
+        "/places/france/haguenau"
+      ],
+      [
+        "Colmar",
+        "/places/france/colmar"
+      ],
+      [
+        "Mulhouse",
+        "/places/france/mulhouse"
+      ],
+      [
+        "Épinal",
+        "/places/france/epinal"
+      ],
+      [
+        "Saint-Dié-des-Vosges",
+        "/places/france/saint-die-des-vosges"
       ]
     ]
   },
@@ -196,7 +256,7 @@ const LANGS = {
     "support": "Este directorio presenta la región administrativa Grand Est y enlaza guías de ciudades. La región no es un destino cartográfico independiente.",
     "cta": "Explorar la región",
     "discoveryHeading": "Ciudades y lugares de Grand Est",
-    "discoveryIntro": "Empieza en Charleville-Mézières, continúa hacia Sedan y descubre el centro histórico de Troyes.",
+    "discoveryIntro": "Empieza en Charleville-Mézières, continúa hacia Sedan y descubre el centro histórico de Troyes. Haguenau, Colmar, Mulhouse, Épinal y Saint-Dié-des-Vosges amplían la selección de ciudades de Alsacia y Lorena.",
     "back": "Volver a Francia",
     "tag": "GUÍA REGIONAL",
     "cards": [
@@ -243,6 +303,26 @@ const LANGS = {
       [
         "Saint-Dizier",
         "/places/france/saint-dizier"
+      ],
+      [
+        "Haguenau",
+        "/places/france/haguenau"
+      ],
+      [
+        "Colmar",
+        "/places/france/colmar"
+      ],
+      [
+        "Mulhouse",
+        "/places/france/mulhouse"
+      ],
+      [
+        "Épinal",
+        "/places/france/epinal"
+      ],
+      [
+        "Saint-Dié-des-Vosges",
+        "/places/france/saint-die-des-vosges"
       ]
     ]
   },
@@ -256,7 +336,7 @@ const LANGS = {
     "support": "Ce répertoire présente la région administrative Grand Est et renvoie vers des guides de villes. La région n’est pas une destination cartographique autonome.",
     "cta": "Explorer la région",
     "discoveryHeading": "Villes et lieux du Grand Est",
-    "discoveryIntro": "Commencez à Charleville-Mézières, poursuivez à Sedan et découvrez le centre historique de Troyes.",
+    "discoveryIntro": "Commencez à Charleville-Mézières, poursuivez à Sedan et découvrez le centre historique de Troyes. Haguenau, Colmar, Mulhouse, Épinal et Saint-Dié-des-Vosges complètent les guides urbains d’Alsace et de Lorraine.",
     "back": "Retour en France",
     "tag": "GUIDE RÉGIONAL",
     "cards": [
@@ -303,6 +383,26 @@ const LANGS = {
       [
         "Saint-Dizier",
         "/places/france/saint-dizier"
+      ],
+      [
+        "Haguenau",
+        "/places/france/haguenau"
+      ],
+      [
+        "Colmar",
+        "/places/france/colmar"
+      ],
+      [
+        "Mulhouse",
+        "/places/france/mulhouse"
+      ],
+      [
+        "Épinal",
+        "/places/france/epinal"
+      ],
+      [
+        "Saint-Dié-des-Vosges",
+        "/places/france/saint-die-des-vosges"
       ]
     ]
   },
@@ -316,7 +416,7 @@ const LANGS = {
     "support": "Questa guida presenta la regione amministrativa Grand Est e rimanda a guide dedicate alle città. La regione non è una destinazione cartografica autonoma.",
     "cta": "Esplora la regione",
     "discoveryHeading": "Città e luoghi del Grand Est",
-    "discoveryIntro": "Inizia da Charleville-Mézières, prosegui verso Sedan e scopri il centro storico di Troyes.",
+    "discoveryIntro": "Inizia da Charleville-Mézières, prosegui verso Sedan e scopri il centro storico di Troyes. Haguenau, Colmar, Mulhouse, Épinal e Saint-Dié-des-Vosges arricchiscono le guide urbane di Alsazia e Lorena.",
     "back": "Torna in Francia",
     "tag": "GUIDA REGIONALE",
     "cards": [
@@ -363,6 +463,26 @@ const LANGS = {
       [
         "Saint-Dizier",
         "/places/france/saint-dizier"
+      ],
+      [
+        "Haguenau",
+        "/places/france/haguenau"
+      ],
+      [
+        "Colmar",
+        "/places/france/colmar"
+      ],
+      [
+        "Mulhouse",
+        "/places/france/mulhouse"
+      ],
+      [
+        "Épinal",
+        "/places/france/epinal"
+      ],
+      [
+        "Saint-Dié-des-Vosges",
+        "/places/france/saint-die-des-vosges"
       ]
     ]
   },
@@ -376,7 +496,7 @@ const LANGS = {
     "support": "Deze gids introduceert de administratieve regio Grand Est en verwijst naar afzonderlijke stadsgidsen. De regio zelf is geen zelfstandige kaartbestemming.",
     "cta": "Ontdek de regio",
     "discoveryHeading": "Steden en plaatsen in Grand Est",
-    "discoveryIntro": "Begin in Charleville-Mézières, reis verder naar Sedan en ontdek het historische centrum van Troyes.",
+    "discoveryIntro": "Begin in Charleville-Mézières, reis verder naar Sedan en ontdek het historische centrum van Troyes. Haguenau, Colmar, Mulhouse, Épinal en Saint-Dié-des-Vosges vullen de stadsgidsen voor de Elzas en Lotharingen aan.",
     "back": "Terug naar Frankrijk",
     "tag": "REGIONALE GIDS",
     "cards": [
@@ -423,6 +543,26 @@ const LANGS = {
       [
         "Saint-Dizier",
         "/places/france/saint-dizier"
+      ],
+      [
+        "Haguenau",
+        "/places/france/haguenau"
+      ],
+      [
+        "Colmar",
+        "/places/france/colmar"
+      ],
+      [
+        "Mulhouse",
+        "/places/france/mulhouse"
+      ],
+      [
+        "Épinal",
+        "/places/france/epinal"
+      ],
+      [
+        "Saint-Dié-des-Vosges",
+        "/places/france/saint-die-des-vosges"
       ]
     ]
   }

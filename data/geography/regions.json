@@ -5829,7 +5829,9 @@
         "fr-troyes",
         "fr-haguenau",
         "fr-colmar",
-        "fr-mulhouse"
+        "fr-mulhouse",
+        "fr-epinal",
+        "fr-saint-die-des-vosges"
       ],
       "child_region_ids": [],
       "supported_languages": [
@@ -5856,6 +5858,51 @@
       ],
       "editorial_notes": "Regionální rozcestník administrativního regionu vzniklého roku 2016 sloučením Alsaska, Champagne-Ardenne a Lotrinska. Bez fotografie, mapového bodu, mapového CTA a seznamu blízkých cílů; samostatné městské průvodce jsou propojeny redakčními odkazy.",
       "created_from": "SEO_SEQUENCE item 2674"
+    },
+    {
+      "id": "fr-bourgogne-franche-comte",
+      "name": "Bourgogne-Franche-Comté",
+      "country_codes": [
+        "FR"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/bourgogne-franche-comte",
+      "source_file": "seo-pages/places/france/bourgogne-franche-comte.js",
+      "destination_ids": [
+        "fr-dijon",
+        "fr-beaune"
+      ],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Burgundsko-Franche-Comté",
+        "de": "Bourgogne-Franche-Comté",
+        "en": "Bourgogne-Franche-Comté",
+        "es": "Borgoña-Franco Condado",
+        "fr": "Bourgogne-Franche-Comté",
+        "it": "Borgogna-Franca Contea",
+        "nl": "Bourgogne-Franche-Comté"
+      },
+      "aliases": [
+        "Bourgogne-Franche-Comté",
+        "Burgundy-Franche-Comté",
+        "Bourgogne",
+        "Franche-Comté"
+      ],
+      "editorial_notes": "Administrative region created by the 2016 merger of Burgundy and Franche-Comté. Text-only regional hub: no hero photo, no map point, no map CTA and no Nearest 8 relations. City guides are linked as editorial cards.",
+      "created_from": "SEO_SEQUENCE item 2695"
     }
   ]
 }
