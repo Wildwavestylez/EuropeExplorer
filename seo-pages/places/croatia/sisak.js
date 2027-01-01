@@ -1,3 +1,4 @@
+// Static SEO cache refresh for verified photo batch 588f0ca8.
 import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 
 const SITE='https://europe-explorer.org'

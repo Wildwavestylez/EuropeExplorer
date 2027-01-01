@@ -1,3 +1,4 @@
+// Static SEO cache refresh for verified photo batch 588f0ca8.
 import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 const SITE='https://europe-explorer.org',SLUG='/places/italy/fiorenzuola-d-arda',ID='it-fiorenzuola-d-arda',CENTER={lat:'44.9214',lon:'9.9112',zoom:'16'},LOCALES=['cs','de','en','es','fr','it','nl']
 const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/7/71/Chiesa_di_San_Fiorenzo_%28Fiorenzuola_d%27Arda%29_-_facciata_e_campanile_2022-07-18.jpg",filePage:"https://commons.wikimedia.org/wiki/File:Chiesa_di_San_Fiorenzo_(Fiorenzuola_d'Arda)_-_facciata_e_campanile_2022-07-18.jpg",author:"Parma1983",license:"CC BY-SA 4.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/4.0"}

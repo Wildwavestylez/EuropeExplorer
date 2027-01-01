@@ -1,3 +1,4 @@
+// Static SEO cache refresh for verified photo batch 588f0ca8.
 import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 const SITE='https://europe-explorer.org',SLUG='/places/croatia/medulin',DESTINATION_ID='hr-medulin',CENTER={lat:'44.8222',lon:'13.9350',zoom:'16'},SUPPORTED=['cs','de','en','es','fr','it','nl']
 const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/3/3b/Medulin_Pomer_Panorama.jpg",filePage:"https://commons.wikimedia.org/wiki/File:Medulin_Pomer_Panorama.jpg",author:"Clemens Stockner",license:"CC BY-SA 3.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/3.0"}
