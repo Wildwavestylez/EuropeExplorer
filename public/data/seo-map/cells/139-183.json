@@ -1,0 +1,40 @@
+{
+  "cell_id": "139-183",
+  "bounds": {
+    "minLat": 49,
+    "maxLat": 50,
+    "minLon": 3,
+    "maxLon": 4
+  },
+  "destinations": [
+    {
+      "id": "fr-laon",
+      "name": "Laon",
+      "localized_names": {
+        "cs": "Laon",
+        "de": "Laon",
+        "en": "Laon",
+        "es": "Laon",
+        "fr": "Laon",
+        "it": "Laon",
+        "nl": "Laon"
+      },
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.5643,
+        "lon": 3.625
+      },
+      "route": "/places/france/laon",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    }
+  ]
+}
