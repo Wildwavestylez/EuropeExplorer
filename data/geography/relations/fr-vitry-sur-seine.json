@@ -1,0 +1,467 @@
+{
+  "destination_id": "fr-vitry-sur-seine",
+  "locales": {
+    "cs": [
+      {
+        "id": "fr-creteil",
+        "name": "Créteil",
+        "route": "/places/france/creteil",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "fr-paris",
+        "name": "Paříž",
+        "route": "/places/france/paris",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "fr-massy",
+        "name": "Massy",
+        "route": "/places/france/massy",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "fr-boulogne-billancourt",
+        "name": "Boulogne-Billancourt",
+        "route": "/places/france/boulogne-billancourt",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "fr-bobigny",
+        "name": "Bobigny",
+        "route": "/places/france/bobigny",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "fr-saint-denis",
+        "name": "Saint-Denis",
+        "route": "/places/france/saint-denis",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "fr-nanterre",
+        "name": "Nanterre",
+        "route": "/places/france/nanterre",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "fr-evry-courcouronnes",
+        "name": "Évry-Courcouronnes",
+        "route": "/places/france/evry-courcouronnes",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 19
+      }
+    ],
+    "de": [
+      {
+        "id": "fr-creteil",
+        "name": "Créteil",
+        "route": "/places/france/creteil",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "fr-paris",
+        "name": "Paris",
+        "route": "/places/france/paris",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "fr-massy",
+        "name": "Massy",
+        "route": "/places/france/massy",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "fr-boulogne-billancourt",
+        "name": "Boulogne-Billancourt",
+        "route": "/places/france/boulogne-billancourt",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "fr-bobigny",
+        "name": "Bobigny",
+        "route": "/places/france/bobigny",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "fr-saint-denis",
+        "name": "Saint-Denis",
+        "route": "/places/france/saint-denis",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "fr-nanterre",
+        "name": "Nanterre",
+        "route": "/places/france/nanterre",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "fr-evry-courcouronnes",
+        "name": "Évry-Courcouronnes",
+        "route": "/places/france/evry-courcouronnes",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 19
+      }
+    ],
+    "en": [
+      {
+        "id": "fr-creteil",
+        "name": "Créteil",
+        "route": "/places/france/creteil",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "fr-paris",
+        "name": "Paris",
+        "route": "/places/france/paris",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "fr-massy",
+        "name": "Massy",
+        "route": "/places/france/massy",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "fr-boulogne-billancourt",
+        "name": "Boulogne-Billancourt",
+        "route": "/places/france/boulogne-billancourt",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "fr-bobigny",
+        "name": "Bobigny",
+        "route": "/places/france/bobigny",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "fr-saint-denis",
+        "name": "Saint-Denis",
+        "route": "/places/france/saint-denis",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "fr-nanterre",
+        "name": "Nanterre",
+        "route": "/places/france/nanterre",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "fr-evry-courcouronnes",
+        "name": "Évry-Courcouronnes",
+        "route": "/places/france/evry-courcouronnes",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 19
+      }
+    ],
+    "es": [
+      {
+        "id": "fr-creteil",
+        "name": "Créteil",
+        "route": "/places/france/creteil",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "fr-paris",
+        "name": "París",
+        "route": "/places/france/paris",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "fr-massy",
+        "name": "Massy",
+        "route": "/places/france/massy",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "fr-boulogne-billancourt",
+        "name": "Boulogne-Billancourt",
+        "route": "/places/france/boulogne-billancourt",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "fr-bobigny",
+        "name": "Bobigny",
+        "route": "/places/france/bobigny",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "fr-saint-denis",
+        "name": "Saint-Denis",
+        "route": "/places/france/saint-denis",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "fr-nanterre",
+        "name": "Nanterre",
+        "route": "/places/france/nanterre",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "fr-evry-courcouronnes",
+        "name": "Évry-Courcouronnes",
+        "route": "/places/france/evry-courcouronnes",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 19
+      }
+    ],
+    "fr": [
+      {
+        "id": "fr-creteil",
+        "name": "Créteil",
+        "route": "/places/france/creteil",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "fr-paris",
+        "name": "Paris",
+        "route": "/places/france/paris",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "fr-massy",
+        "name": "Massy",
+        "route": "/places/france/massy",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "fr-boulogne-billancourt",
+        "name": "Boulogne-Billancourt",
+        "route": "/places/france/boulogne-billancourt",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "fr-bobigny",
+        "name": "Bobigny",
+        "route": "/places/france/bobigny",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "fr-saint-denis",
+        "name": "Saint-Denis",
+        "route": "/places/france/saint-denis",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "fr-nanterre",
+        "name": "Nanterre",
+        "route": "/places/france/nanterre",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "fr-evry-courcouronnes",
+        "name": "Évry-Courcouronnes",
+        "route": "/places/france/evry-courcouronnes",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 19
+      }
+    ],
+    "it": [
+      {
+        "id": "fr-creteil",
+        "name": "Créteil",
+        "route": "/places/france/creteil",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "fr-paris",
+        "name": "Parigi",
+        "route": "/places/france/paris",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "fr-massy",
+        "name": "Massy",
+        "route": "/places/france/massy",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "fr-boulogne-billancourt",
+        "name": "Boulogne-Billancourt",
+        "route": "/places/france/boulogne-billancourt",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "fr-bobigny",
+        "name": "Bobigny",
+        "route": "/places/france/bobigny",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "fr-saint-denis",
+        "name": "Saint-Denis",
+        "route": "/places/france/saint-denis",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "fr-nanterre",
+        "name": "Nanterre",
+        "route": "/places/france/nanterre",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "fr-evry-courcouronnes",
+        "name": "Évry-Courcouronnes",
+        "route": "/places/france/evry-courcouronnes",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 19
+      }
+    ],
+    "nl": [
+      {
+        "id": "fr-creteil",
+        "name": "Créteil",
+        "route": "/places/france/creteil",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "fr-paris",
+        "name": "Parijs",
+        "route": "/places/france/paris",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "fr-massy",
+        "name": "Massy",
+        "route": "/places/france/massy",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "fr-boulogne-billancourt",
+        "name": "Boulogne-Billancourt",
+        "route": "/places/france/boulogne-billancourt",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "fr-bobigny",
+        "name": "Bobigny",
+        "route": "/places/france/bobigny",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "fr-saint-denis",
+        "name": "Saint-Denis",
+        "route": "/places/france/saint-denis",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "fr-nanterre",
+        "name": "Nanterre",
+        "route": "/places/france/nanterre",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "fr-evry-courcouronnes",
+        "name": "Évry-Courcouronnes",
+        "route": "/places/france/evry-courcouronnes",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 19
+      }
+    ]
+  }
+}

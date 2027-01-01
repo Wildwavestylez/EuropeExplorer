@@ -1,5 +1,5 @@
 {
-  "registry_version": 1965,
+  "registry_version": 1966,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2027-01-01",
   "supported_languages": [
@@ -104513,6 +104513,78 @@
       "editorial_summary": "Créteil spojuje starou vesnici u Marny s poválečným městským plánováním; jezero vzniklé z bývalé štěrkovny je dnes hlavním rekreačním prostorem města.",
       "source_notes": "Val-de-Marne tourism: Créteil became department capital in 1965; Nouveau Créteil and contemporary architecture. Prefecture official page and Ministry of Culture: prefecture building inaugurated 1971, architects Badani and Roux-Dorlut. Île de loisirs official history: artificial lake created from gravel quarries worked 1945–1976, leisure area. Department magazine: urban development from 1965 and Nouveau Créteil.",
       "created_from": "seo_sequence_2646",
+      "created_by": "Europe Explorer editorial workflow"
+    },
+    {
+      "id": "fr-vitry-sur-seine",
+      "name": "Vitry-sur-Seine",
+      "country_code": "FR",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/vitry-sur-seine",
+      "source_file": "seo-pages/places/france/vitry-sur-seine.js",
+      "coordinates": {
+        "lat": 48.7922755,
+        "lon": 2.3867964
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Vitry-sur-Seine",
+        "de": "Vitry-sur-Seine",
+        "en": "Vitry-sur-Seine",
+        "es": "Vitry-sur-Seine",
+        "fr": "Vitry-sur-Seine",
+        "it": "Vitry-sur-Seine",
+        "nl": "Vitry-sur-Seine"
+      },
+      "aliases": [
+        "Vitry sur Seine",
+        "Vitry-sur-Seine, France"
+      ],
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Vitry_-_Musee_d%27art_contemporain_00.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Vitry_-_Musee_d%27art_contemporain_00.jpg",
+        "author": "Sam67fr",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "width": 3264,
+        "height": 2448
+      },
+      "sources": [
+        "https://www.vitry94.fr/lindustrie-au-fil-du-fleuve/",
+        "https://www.vitry94.fr/lessor-de-lindustrialisation-a-vitry-sur-seine/",
+        "https://www.vitry94.fr/vitry-lhistoire-dune-terre-de-savoir-faire/",
+        "https://www.vitry94.fr/equipements/musee-dart-contemporain-du-val-de-marne-mac-val/",
+        "https://www.macval.fr/Le-MAC-VAL-obtient-le-label-Architecture-contemporaine-remarquable",
+        "https://pop.culture.gouv.fr/notice/museo/M0431",
+        "https://commons.wikimedia.org/wiki/File:Vitry_-_Musee_d%27art_contemporain_00.jpg"
+      ],
+      "official_sources": [
+        "https://www.vitry94.fr/lindustrie-au-fil-du-fleuve/",
+        "https://www.vitry94.fr/lessor-de-lindustrialisation-a-vitry-sur-seine/",
+        "https://www.vitry94.fr/vitry-lhistoire-dune-terre-de-savoir-faire/",
+        "https://www.vitry94.fr/equipements/musee-dart-contemporain-du-val-de-marne-mac-val/",
+        "https://www.macval.fr/Le-MAC-VAL-obtient-le-label-Architecture-contemporaine-remarquable",
+        "https://pop.culture.gouv.fr/notice/museo/M0431"
+      ],
+      "editorial_notes": "Map centre: MAC VAL, Place de la Libération, 48.7922755, 2.3867964, zoom 16. Hero photo: MAC VAL façade, Sam67fr, CC BY-SA 3.0 (file also offers GFDL and CC BY 2.5), Wikimedia Commons; original 3264×2448. Parent Île-de-France. France postal-code layer not yet available.",
+      "editorial_summary": "Vitry-sur-Seine prošlo od zahradnické obce přes významné průmyslové centrum k městu, které dnes spojuje průmyslové dědictví a současné umění v muzeu MAC VAL.",
+      "source_notes": "City official pages: Seine navigation and industrialisation, first electrical plants in 1901, Poulenc chemical works in 1908, SNCF workshops 1926, population rise. MAC VAL city and museum pages: opened 17 November 2005, collection covers French contemporary art from 1950s. Ministry of Culture Muséofile: museum recognised as Musée de France in 2003. Commons image license options: CC BY-SA 3.0, CC BY 2.5 and GFDL.",
+      "created_from": "seo_sequence_2647",
       "created_by": "Europe Explorer editorial workflow"
     }
   ],
