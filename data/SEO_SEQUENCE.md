@@ -2728,11 +2728,11 @@ První společně potvrzené destinace v pořadí výroby:
 2700. Lons-le-Saunier — HOTOVO
 2701. Dole — HOTOVO
 2702. Nevers — HOTOVO
-2703. Cosne-Cours-sur-Loire
-2704. Vesoul
-2705. Héricourt
-2706. Mâcon
-2707. Chalon-sur-Saône
+2703. Cosne-Cours-sur-Loire — HOTOVO
+2704. Vesoul — HOTOVO
+2705. Héricourt — HOTOVO
+2706. Mâcon — HOTOVO
+2707. Chalon-sur-Saône — HOTOVO
 2708. Auxerre
 2709. Sens
 2710. Belfort
