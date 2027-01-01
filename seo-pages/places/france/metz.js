@@ -3,7 +3,7 @@ import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 const SITE='https://europe-explorer.org'
 const SLUG='/places/france/metz'
 const DESTINATION_ID='fr-metz'
-const CENTER={"lat":"49.120300","lon":"6.175600","zoom":"16"}
+const CENTER={"lat":"49.1203","lon":"6.1756","zoom":"16"}
 const SUPPORTED=["cs","de","en","es","fr","it","nl"]
 const PHOTO = {"src":"https://commons.wikimedia.org/wiki/Special:FilePath/Metz_Kathedrale_abendlicht.jpg?width=1600","filePage":"https://commons.wikimedia.org/wiki/File:Metz_Kathedrale_abendlicht.jpg","author":"Alfred Löhr","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","width":4624,"height":3468}
 const REGION_PATH='/places/france/grand-est'
