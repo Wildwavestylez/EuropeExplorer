@@ -1,0 +1,42 @@
+{
+  "cell_id": "138-180",
+  "bounds": {
+    "minLat": 48,
+    "maxLat": 49,
+    "minLon": 0,
+    "maxLon": 1
+  },
+  "destinations": [
+    {
+      "id": "fr-alencon",
+      "name": "Alençon",
+      "route": "/places/france/alencon",
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.432,
+        "lon": 0.0913
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Alençon",
+        "de": "Alençon",
+        "en": "Alençon",
+        "es": "Alençon",
+        "fr": "Alençon",
+        "it": "Alençon",
+        "nl": "Alençon"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}

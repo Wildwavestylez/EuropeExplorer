@@ -1,5 +1,5 @@
 {
-  "registry_version": 1984,
+  "registry_version": 1989,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2027-01-01",
   "supported_languages": [
@@ -105814,6 +105814,343 @@
       "editorial_summary": "Rouen propojuje římské Rotomagus, vikingské dějiny Normandie, gotickou katedrálu, Gros-Horloge a příběh Johanky z Arku.",
       "source_notes": "City history and heritage facts are based on the official tourism and heritage sources listed; image metadata and licence are from the linked Wikimedia Commons file.",
       "created_from": "SEO_SEQUENCE item 2664",
+      "created_by": "Europe Explorer editorial workflow"
+    },
+    {
+      "id": "fr-alencon",
+      "name": "Alençon",
+      "country_code": "FR",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/alencon",
+      "source_file": "seo-pages/places/france/alencon.js",
+      "coordinates": {
+        "lat": 48.432,
+        "lon": 0.0913
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Alençon",
+        "de": "Alençon",
+        "en": "Alençon",
+        "es": "Alençon",
+        "fr": "Alençon",
+        "it": "Alençon",
+        "nl": "Alençon"
+      },
+      "aliases": [
+        "Alençon",
+        "Alencon",
+        "Alençon, Orne"
+      ],
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/9/93/Alen%C3%A7on_-_la_Basilique_Notre-Dame.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Alen%C3%A7on_-_la_Basilique_Notre-Dame.jpg",
+        "author": "Olivier HERON",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 1486,
+        "height": 987
+      },
+      "sources": [
+        "https://www.alencon.fr/",
+        "https://www.alencon-tourisme.com/",
+        "https://ich.unesco.org/en/RL/alencn-lace-making-00363",
+        "https://www.normandie-tourisme.fr/les-incontournables/alencon/",
+        "https://commons.wikimedia.org/wiki/File:Alen%C3%A7on_-_la_Basilique_Notre-Dame.jpg"
+      ],
+      "official_sources": [
+        "https://www.alencon.fr/",
+        "https://www.alencon-tourisme.com/",
+        "https://ich.unesco.org/en/RL/alencn-lace-making-00363",
+        "https://www.normandie-tourisme.fr/les-incontournables/alencon/"
+      ],
+      "editorial_notes": "Map centre: Basilique Notre-Dame, Place de la Halle au Blé, 48.432, 0.0913, zoom 16. Hero photo: Wikimedia Commons, author Olivier HERON, CC BY-SA 4.0. Regional guide: Normandie. France postal-code layer not yet available.",
+      "editorial_summary": "Alençon je známý technikou krajky Point d’Alençon zapsanou UNESCO, bazilikou Notre-Dame a rodným domem svaté Terezie.",
+      "source_notes": "City history and heritage facts are based on the official tourism and heritage sources listed; Wikimedia Commons image metadata and licence are recorded.",
+      "created_from": "SEO_SEQUENCE item 2672",
+      "created_by": "Europe Explorer editorial workflow"
+    },
+    {
+      "id": "fr-cherbourg-en-cotentin",
+      "name": "Cherbourg-en-Cotentin",
+      "country_code": "FR",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/cherbourg-en-cotentin",
+      "source_file": "seo-pages/places/france/cherbourg-en-cotentin.js",
+      "coordinates": {
+        "lat": 49.6337,
+        "lon": -1.6221
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Cherbourg-en-Cotentin",
+        "de": "Cherbourg-en-Cotentin",
+        "en": "Cherbourg-en-Cotentin",
+        "es": "Cherbourg-en-Cotentin",
+        "fr": "Cherbourg-en-Cotentin",
+        "it": "Cherbourg-en-Cotentin",
+        "nl": "Cherbourg-en-Cotentin"
+      },
+      "aliases": [
+        "Cherbourg-en-Cotentin",
+        "Cherbourg",
+        "Cherbourg, Manche"
+      ],
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/d/de/CherbourgCit%C3%A9Mer.JPG",
+        "filePage": "https://commons.wikimedia.org/wiki/File:CherbourgCit%C3%A9Mer.JPG",
+        "author": "Ji-Elle",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "width": 3072,
+        "height": 2304
+      },
+      "sources": [
+        "https://www.cherbourg.fr/",
+        "https://www.citedelamer.com/",
+        "https://www.normandie-tourisme.fr/les-incontournables/cherbourg-en-cotentin/",
+        "https://commons.wikimedia.org/wiki/File:CherbourgCit%C3%A9Mer.JPG"
+      ],
+      "official_sources": [
+        "https://www.cherbourg.fr/",
+        "https://www.citedelamer.com/",
+        "https://www.normandie-tourisme.fr/les-incontournables/cherbourg-en-cotentin/"
+      ],
+      "editorial_notes": "Map centre: Cité de la Mer, Allée du Président Menut, 49.6337, -1.6221, zoom 16. Hero photo: Wikimedia Commons, author Ji-Elle, Public domain. Regional guide: Normandie. France postal-code layer not yet available.",
+      "editorial_summary": "Cherbourg-en-Cotentin je přístavní město s rozsáhlým umělým přístavem, Cité de la Mer, námořní historií a transatlantickým dědictvím.",
+      "source_notes": "City history and heritage facts are based on the official tourism and heritage sources listed; Wikimedia Commons image metadata and licence are recorded.",
+      "created_from": "SEO_SEQUENCE item 2669",
+      "created_by": "Europe Explorer editorial workflow"
+    },
+    {
+      "id": "fr-evreux",
+      "name": "Évreux",
+      "country_code": "FR",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/evreux",
+      "source_file": "seo-pages/places/france/evreux.js",
+      "coordinates": {
+        "lat": 49.0241,
+        "lon": 1.1508
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Évreux",
+        "de": "Évreux",
+        "en": "Évreux",
+        "es": "Évreux",
+        "fr": "Évreux",
+        "it": "Évreux",
+        "nl": "Évreux"
+      },
+      "aliases": [
+        "Évreux",
+        "Evreux",
+        "Évreux, Eure"
+      ],
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/7/7c/01_Cathedrale_Evreux.JPG",
+        "filePage": "https://commons.wikimedia.org/wiki/File:01_Cathedrale_Evreux.JPG",
+        "author": "Sergey Prokopenko",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "width": 4896,
+        "height": 2752
+      },
+      "sources": [
+        "https://www.evreux.fr/",
+        "https://www.evreuxnormandietourisme.com/",
+        "https://www.normandie-tourisme.fr/les-incontournables/evreux/",
+        "https://commons.wikimedia.org/wiki/File:01_Cathedrale_Evreux.JPG"
+      ],
+      "official_sources": [
+        "https://www.evreux.fr/",
+        "https://www.evreuxnormandietourisme.com/",
+        "https://www.normandie-tourisme.fr/les-incontournables/evreux/"
+      ],
+      "editorial_notes": "Map centre: Cathédrale Notre-Dame, Rue Charles Corbeau, 49.0241, 1.1508, zoom 16. Hero photo: Wikimedia Commons, author Sergey Prokopenko, CC BY-SA 3.0. Regional guide: Normandie. France postal-code layer not yet available.",
+      "editorial_summary": "Évreux propojuje římské Mediolanum Aulercorum, katedrálu Notre-Dame, Tour de l’Horloge a muzeum v bývalém biskupském paláci.",
+      "source_notes": "City history and heritage facts are based on the official tourism and heritage sources listed; Wikimedia Commons image metadata and licence are recorded.",
+      "created_from": "SEO_SEQUENCE item 2670",
+      "created_by": "Europe Explorer editorial workflow"
+    },
+    {
+      "id": "fr-saint-lo",
+      "name": "Saint-Lô",
+      "country_code": "FR",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/saint-lo",
+      "source_file": "seo-pages/places/france/saint-lo.js",
+      "coordinates": {
+        "lat": 49.115,
+        "lon": -1.09
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Saint-Lô",
+        "de": "Saint-Lô",
+        "en": "Saint-Lô",
+        "es": "Saint-Lô",
+        "fr": "Saint-Lô",
+        "it": "Saint-Lô",
+        "nl": "Saint-Lô"
+      },
+      "aliases": [
+        "Saint-Lô",
+        "Saint Lo",
+        "Saint-Lô, Manche"
+      ],
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/b/b1/FranceNormandieSaintLoRempartsOuest.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:FranceNormandieSaintLoRempartsOuest.jpg",
+        "author": "Ikmo-ned",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "width": 2816,
+        "height": 1901
+      },
+      "sources": [
+        "https://www.saint-lo.fr/",
+        "https://www.ot-saintloagglo.fr/",
+        "https://www.normandie-tourisme.fr/les-incontournables/saint-lo/",
+        "https://commons.wikimedia.org/wiki/File:FranceNormandieSaintLoRempartsOuest.jpg"
+      ],
+      "official_sources": [
+        "https://www.saint-lo.fr/",
+        "https://www.ot-saintloagglo.fr/",
+        "https://www.normandie-tourisme.fr/les-incontournables/saint-lo/"
+      ],
+      "editorial_notes": "Map centre: Église Notre-Dame, Place Général de Gaulle, 49.115, -1.09, zoom 16. Hero photo: Wikimedia Commons, author Ikmo-ned, CC BY-SA 3.0. Regional guide: Normandie. France postal-code layer not yet available.",
+      "editorial_summary": "Saint-Lô spojuje středověké hradby, kostel Notre-Dame, národní hřebčín a příběh téměř úplného zničení a poválečné obnovy.",
+      "source_notes": "City history and heritage facts are based on the official tourism and heritage sources listed; Wikimedia Commons image metadata and licence are recorded.",
+      "created_from": "SEO_SEQUENCE item 2668",
+      "created_by": "Europe Explorer editorial workflow"
+    },
+    {
+      "id": "fr-vernon",
+      "name": "Vernon",
+      "country_code": "FR",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/vernon",
+      "source_file": "seo-pages/places/france/vernon.js",
+      "coordinates": {
+        "lat": 49.0928,
+        "lon": 1.4632
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Vernon",
+        "de": "Vernon",
+        "en": "Vernon",
+        "es": "Vernon",
+        "fr": "Vernon",
+        "it": "Vernon",
+        "nl": "Vernon"
+      },
+      "aliases": [
+        "Vernon",
+        "Vernon, Eure",
+        "Vernon, France"
+      ],
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Alte_M%C3%BChle_in_Vernon_01.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Alte_M%C3%BChle_in_Vernon_01.jpg",
+        "author": "Schorle",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 5184,
+        "height": 3456
+      },
+      "sources": [
+        "https://www.vernon27.fr/",
+        "https://www.seine-eure-tourisme.fr/",
+        "https://www.normandie-tourisme.fr/les-incontournables/vernon/",
+        "https://commons.wikimedia.org/wiki/File:Alte_M%C3%BChle_in_Vernon_01.jpg"
+      ],
+      "official_sources": [
+        "https://www.vernon27.fr/",
+        "https://www.seine-eure-tourisme.fr/",
+        "https://www.normandie-tourisme.fr/les-incontournables/vernon/"
+      ],
+      "editorial_notes": "Map centre: Vieux Moulin, Rue Pierre Bonnard, 49.0928, 1.4632, zoom 16. Hero photo: Wikimedia Commons, author Schorle, CC BY-SA 4.0. Regional guide: Normandie. France postal-code layer not yet available.",
+      "editorial_summary": "Vernon je historické město na Seině se symbolem Vieux Moulin, kolegiátním kostelem Notre-Dame a blízkostí Giverny.",
+      "source_notes": "City history and heritage facts are based on the official tourism and heritage sources listed; Wikimedia Commons image metadata and licence are recorded.",
+      "created_from": "SEO_SEQUENCE item 2671",
       "created_by": "Europe Explorer editorial workflow"
     }
   ],
