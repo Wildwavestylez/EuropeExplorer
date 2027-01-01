@@ -13,9 +13,9 @@ const LANGS = {
     "eyebrow": "FRANCIE · PAYS DE LA LOIRE",
     "kicker": "Mezi řekou a Atlantikem",
     "hook": "Pays de la Loire spojuje široké údolí Loiry s atlantickým pobřežím. Nantes vypráví příběh někdejší bretaňské metropole, Saint-Nazaire připomíná průmyslovou sílu přístavu a loděnic, zatímco mokřady Brière, ostrovy a písečné pláže ukazují odlišnou tvář západní Francie. Region tvoří pět departementů a jeho krajinu propojují řeky, historická města, zámky i dlouhé pobřežní stezky.",
-    "support": "Tento regionální rozcestník představuje Pays de la Loire jako celek. Městské průvodce Nantes, Saint-Nazaire, Angers a Cholet se doplňují podle produkční sekvence.",
+    "support": "Tento regionální rozcestník představuje Pays de la Loire jako celek. Městské průvodce Nantes, Saint-Nazaire, Angers, Cholet, Laval, Château-Gontier-sur-Mayenne a Le Mans doplňují různá historická i současná témata regionu.",
     "discoveryHeading": "Města a místa Pays de la Loire",
-    "discoveryIntro": "Poznejte Nantes, Saint-Nazaire, Angers a Cholet – vévodské dědictví, historické přístavy, středověké pevnosti a textilní tradici západní Francie.",
+    "discoveryIntro": "Poznejte Nantes, Saint-Nazaire, Angers, Cholet, Laval, Château-Gontier-sur-Mayenne a Le Mans – od přístavů a hradů přes říční města až po římské hradby a katedrálu.",
     "back": "Zpět na Francii",
     "tag": "REGIONÁLNÍ PRŮVODCE",
     "cards": [
@@ -34,6 +34,18 @@ const LANGS = {
       [
         "Cholet",
         "/places/france/cholet"
+      ],
+      [
+        "Laval",
+        "/places/france/laval"
+      ],
+      [
+        "Château-Gontier-sur-Mayenne",
+        "/places/france/chateau-gontier-sur-mayenne"
+      ],
+      [
+        "Le Mans",
+        "/places/france/le-mans"
       ]
     ]
   },
@@ -44,9 +56,9 @@ const LANGS = {
     "eyebrow": "FRANKREICH · PAYS DE LA LOIRE",
     "kicker": "Zwischen Fluss und Atlantik",
     "hook": "Pays de la Loire verbindet das weite Loiretal mit der Atlantikküste. Nantes erzählt von seiner Vergangenheit als bretonisches Machtzentrum, Saint-Nazaire steht für Hafenindustrie und Schiffbau, während die Sümpfe der Brière, Inseln und Sandstrände eine andere Seite Westfrankreichs zeigen. Die Region umfasst fünf Départements; Flüsse, historische Städte, Schlösser und lange Küstenwege prägen ihre vielfältige Landschaft.",
-    "support": "Dieser regionale Wegweiser stellt Pays de la Loire als Ganzes vor. Stadtführer zu Nantes, Saint-Nazaire, Angers und Cholet werden entsprechend der Produktionsreihenfolge ergänzt.",
+    "support": "Dieser regionale Wegweiser stellt Pays de la Loire als Ganzes vor. Stadtführer zu Nantes, Saint-Nazaire, Angers, Cholet, Laval, Château-Gontier-sur-Mayenne und Le Mans zeigen die Vielfalt der Region.",
     "discoveryHeading": "Städte und Orte in Pays de la Loire",
-    "discoveryIntro": "Entdecken Sie Nantes, Saint-Nazaire, Angers und Cholet – herzogliches Erbe, historische Häfen, mittelalterliche Festungen und die Textiltradition Westfrankreichs.",
+    "discoveryIntro": "Entdecken Sie Nantes, Saint-Nazaire, Angers, Cholet, Laval, Château-Gontier-sur-Mayenne und Le Mans – von Häfen und Burgen bis zu Flussstädten, Römermauern und Kathedrale.",
     "back": "Zurück nach Frankreich",
     "tag": "REGIONALER REISEFÜHRER",
     "cards": [
@@ -65,6 +77,18 @@ const LANGS = {
       [
         "Cholet",
         "/places/france/cholet"
+      ],
+      [
+        "Laval",
+        "/places/france/laval"
+      ],
+      [
+        "Château-Gontier-sur-Mayenne",
+        "/places/france/chateau-gontier-sur-mayenne"
+      ],
+      [
+        "Le Mans",
+        "/places/france/le-mans"
       ]
     ]
   },
@@ -75,9 +99,9 @@ const LANGS = {
     "eyebrow": "FRANCE · PAYS DE LA LOIRE",
     "kicker": "Between river and Atlantic",
     "hook": "Pays de la Loire brings together the broad Loire Valley and the Atlantic coast. Nantes reflects its past as a centre of Breton power, while Saint-Nazaire tells the story of port industry and shipbuilding. The marshes of Brière, offshore islands and long sandy beaches reveal another side of western France. Five departments make up the region, whose landscapes are linked by rivers, historic towns, châteaux and coastal paths.",
-    "support": "This regional guide introduces Pays de la Loire as a whole. City guides for Nantes, Saint-Nazaire, Angers and Cholet are added in production order.",
+    "support": "This regional guide introduces Pays de la Loire as a whole. City guides for Nantes, Saint-Nazaire, Angers, Cholet, Laval, Château-Gontier-sur-Mayenne and Le Mans reveal different layers of the region.",
     "discoveryHeading": "Cities and places in Pays de la Loire",
-    "discoveryIntro": "Discover Nantes, Saint-Nazaire, Angers and Cholet – ducal heritage, historic harbours, medieval fortresses and the textile traditions of western France.",
+    "discoveryIntro": "Discover Nantes, Saint-Nazaire, Angers, Cholet, Laval, Château-Gontier-sur-Mayenne and Le Mans – from harbours and castles to riverside towns, Roman walls and a great cathedral.",
     "back": "Back to France",
     "tag": "REGIONAL GUIDE",
     "cards": [
@@ -96,6 +120,18 @@ const LANGS = {
       [
         "Cholet",
         "/places/france/cholet"
+      ],
+      [
+        "Laval",
+        "/places/france/laval"
+      ],
+      [
+        "Château-Gontier-sur-Mayenne",
+        "/places/france/chateau-gontier-sur-mayenne"
+      ],
+      [
+        "Le Mans",
+        "/places/france/le-mans"
       ]
     ]
   },
@@ -106,9 +142,9 @@ const LANGS = {
     "eyebrow": "FRANCIA · PAÍSES DEL LOIRA",
     "kicker": "Entre el río y el Atlántico",
     "hook": "Los Países del Loira reúnen el amplio valle del Loira y la costa atlántica. Nantes conserva la memoria de su pasado como centro del poder bretón, mientras Saint-Nazaire cuenta la historia del puerto industrial y la construcción naval. Los humedales de Brière, las islas y las largas playas de arena muestran otra cara del oeste francés. La región comprende cinco departamentos y combina ríos, ciudades históricas, castillos y senderos litorales.",
-    "support": "Esta guía regional presenta los Países del Loira en su conjunto. Las guías urbanas de Nantes, Saint-Nazaire, Angers y Cholet se incorporan según la secuencia de producción.",
+    "support": "Esta guía regional presenta los Países del Loira en su conjunto. Las guías de Nantes, Saint-Nazaire, Angers, Cholet, Laval, Château-Gontier-sur-Mayenne y Le Mans muestran la diversidad del territorio.",
     "discoveryHeading": "Ciudades y lugares de los Países del Loira",
-    "discoveryIntro": "Descubre Nantes, Saint-Nazaire, Angers y Cholet: herencia ducal, puertos históricos, fortalezas medievales y la tradición textil del oeste de Francia.",
+    "discoveryIntro": "Descubre Nantes, Saint-Nazaire, Angers, Cholet, Laval, Château-Gontier-sur-Mayenne y Le Mans: puertos, castillos, ciudades fluviales, murallas romanas y una gran catedral.",
     "back": "Volver a Francia",
     "tag": "GUÍA REGIONAL",
     "cards": [
@@ -127,6 +163,18 @@ const LANGS = {
       [
         "Cholet",
         "/places/france/cholet"
+      ],
+      [
+        "Laval",
+        "/places/france/laval"
+      ],
+      [
+        "Château-Gontier-sur-Mayenne",
+        "/places/france/chateau-gontier-sur-mayenne"
+      ],
+      [
+        "Le Mans",
+        "/places/france/le-mans"
       ]
     ]
   },
@@ -137,9 +185,9 @@ const LANGS = {
     "eyebrow": "FRANCE · PAYS DE LA LOIRE",
     "kicker": "Entre fleuve et Atlantique",
     "hook": "Les Pays de la Loire réunissent la vaste vallée de la Loire et le littoral atlantique. Nantes garde la mémoire de son rôle historique au cœur du pouvoir breton, tandis que Saint-Nazaire raconte l’histoire du port industriel et de la construction navale. Les marais de Brière, les îles et les longues plages de sable révèlent une autre facette de l’ouest français. La région compte cinq départements et associe fleuves, villes anciennes, châteaux et chemins côtiers.",
-    "support": "Ce guide régional présente les Pays de la Loire dans leur ensemble. Les guides consacrés à Nantes, Saint-Nazaire, Angers et Cholet sont ajoutés selon la séquence de production.",
+    "support": "Ce guide régional présente les Pays de la Loire dans leur ensemble. Les guides de Nantes, Saint-Nazaire, Angers, Cholet, Laval, Château-Gontier-sur-Mayenne et Le Mans illustrent la diversité du territoire.",
     "discoveryHeading": "Villes et lieux des Pays de la Loire",
-    "discoveryIntro": "Découvrez Nantes, Saint-Nazaire, Angers et Cholet : héritage ducal, ports historiques, forteresses médiévales et tradition textile de l’ouest de la France.",
+    "discoveryIntro": "Découvrez Nantes, Saint-Nazaire, Angers, Cholet, Laval, Château-Gontier-sur-Mayenne et Le Mans : ports, châteaux, villes fluviales, enceinte romaine et grande cathédrale.",
     "back": "Retour en France",
     "tag": "GUIDE RÉGIONAL",
     "cards": [
@@ -158,6 +206,18 @@ const LANGS = {
       [
         "Cholet",
         "/places/france/cholet"
+      ],
+      [
+        "Laval",
+        "/places/france/laval"
+      ],
+      [
+        "Château-Gontier-sur-Mayenne",
+        "/places/france/chateau-gontier-sur-mayenne"
+      ],
+      [
+        "Le Mans",
+        "/places/france/le-mans"
       ]
     ]
   },
@@ -168,9 +228,9 @@ const LANGS = {
     "eyebrow": "FRANCIA · PAESI DELLA LOIRA",
     "kicker": "Tra fiume e Atlantico",
     "hook": "I Paesi della Loira riuniscono l’ampia valle della Loira e la costa atlantica. Nantes conserva la memoria del suo passato come centro del potere bretone, mentre Saint-Nazaire racconta la storia del porto industriale e della cantieristica. Le paludi della Brière, le isole e le lunghe spiagge sabbiose mostrano un altro volto della Francia occidentale. La regione comprende cinque dipartimenti e intreccia fiumi, città storiche, castelli e sentieri costieri.",
-    "support": "Questa guida regionale presenta i Paesi della Loira nel loro insieme. Le guide dedicate a Nantes, Saint-Nazaire, Angers e Cholet vengono aggiunte secondo la sequenza di produzione.",
+    "support": "Questa guida regionale presenta i Paesi della Loira nel loro insieme. Le guide di Nantes, Saint-Nazaire, Angers, Cholet, Laval, Château-Gontier-sur-Mayenne e Le Mans raccontano la varietà del territorio.",
     "discoveryHeading": "Città e luoghi dei Paesi della Loira",
-    "discoveryIntro": "Scopri Nantes, Saint-Nazaire, Angers e Cholet: eredità ducale, porti storici, fortezze medievali e tradizione tessile della Francia occidentale.",
+    "discoveryIntro": "Scopri Nantes, Saint-Nazaire, Angers, Cholet, Laval, Château-Gontier-sur-Mayenne e Le Mans: porti, castelli, città fluviali, mura romane e una grande cattedrale.",
     "back": "Torna in Francia",
     "tag": "GUIDA REGIONALE",
     "cards": [
@@ -189,6 +249,18 @@ const LANGS = {
       [
         "Cholet",
         "/places/france/cholet"
+      ],
+      [
+        "Laval",
+        "/places/france/laval"
+      ],
+      [
+        "Château-Gontier-sur-Mayenne",
+        "/places/france/chateau-gontier-sur-mayenne"
+      ],
+      [
+        "Le Mans",
+        "/places/france/le-mans"
       ]
     ]
   },
@@ -199,9 +271,9 @@ const LANGS = {
     "eyebrow": "FRANKRIJK · PAYS DE LA LOIRE",
     "kicker": "Tussen rivier en oceaan",
     "hook": "Pays de la Loire verbindt het brede Loiredal met de Atlantische kust. Nantes herinnert aan zijn vroegere rol als centrum van de Bretonse macht; Saint-Nazaire vertelt het verhaal van de havenindustrie en scheepsbouw. De moerassen van Brière, eilanden en lange zandstranden tonen een andere kant van West-Frankrijk. De regio bestaat uit vijf departementen en brengt rivieren, historische steden, kastelen en kustpaden samen.",
-    "support": "Deze regionale gids laat Pays de la Loire als geheel zien. Stadsgidsen voor Nantes, Saint-Nazaire, Angers en Cholet worden volgens de productievolgorde toegevoegd.",
+    "support": "Deze regionale gids laat Pays de la Loire als geheel zien. Stadsgidsen voor Nantes, Saint-Nazaire, Angers, Cholet, Laval, Château-Gontier-sur-Mayenne en Le Mans tonen de veelzijdigheid van de regio.",
     "discoveryHeading": "Steden en plaatsen in Pays de la Loire",
-    "discoveryIntro": "Ontdek Nantes, Saint-Nazaire, Angers en Cholet – hertogelijk erfgoed, historische havens, middeleeuwse vestingen en de textieltraditie van West-Frankrijk.",
+    "discoveryIntro": "Ontdek Nantes, Saint-Nazaire, Angers, Cholet, Laval, Château-Gontier-sur-Mayenne en Le Mans – van havens en kastelen tot rivierstadjes, Romeinse muren en een grote kathedraal.",
     "back": "Terug naar Frankrijk",
     "tag": "REGIONALE GIDS",
     "cards": [
@@ -220,6 +292,18 @@ const LANGS = {
       [
         "Cholet",
         "/places/france/cholet"
+      ],
+      [
+        "Laval",
+        "/places/france/laval"
+      ],
+      [
+        "Château-Gontier-sur-Mayenne",
+        "/places/france/chateau-gontier-sur-mayenne"
+      ],
+      [
+        "Le Mans",
+        "/places/france/le-mans"
       ]
     ]
   }
