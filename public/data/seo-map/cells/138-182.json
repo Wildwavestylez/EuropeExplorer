@@ -8,6 +8,35 @@
   },
   "destinations": [
     {
+      "id": "fr-argenteuil",
+      "name": "Argenteuil",
+      "localized_names": {
+        "cs": "Argenteuil",
+        "de": "Argenteuil",
+        "en": "Argenteuil",
+        "es": "Argenteuil",
+        "fr": "Argenteuil",
+        "it": "Argenteuil",
+        "nl": "Argenteuil"
+      },
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.942603,
+        "lon": 2.245919
+      },
+      "route": "/places/france/argenteuil",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
       "id": "fr-bobigny",
       "name": "Bobigny",
       "localized_names": {
