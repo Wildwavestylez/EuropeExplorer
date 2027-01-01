@@ -99,6 +99,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "fr-compiegne",
+      "name": "Compiègne",
+      "route": "/places/france/compiegne",
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.4177,
+        "lon": 2.8261
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Compiègne",
+        "de": "Compiègne",
+        "en": "Compiègne",
+        "es": "Compiègne",
+        "fr": "Compiègne",
+        "it": "Compiègne",
+        "nl": "Compiègne"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
