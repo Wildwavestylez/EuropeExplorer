@@ -132,6 +132,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "fr-nanterre",
+      "name": "Nanterre",
+      "route": "/places/france/nanterre",
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.890833,
+        "lon": 2.196111
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Nanterre",
+        "de": "Nanterre",
+        "en": "Nanterre",
+        "es": "Nanterre",
+        "fr": "Nanterre",
+        "it": "Nanterre",
+        "nl": "Nanterre"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "fr-paris",
       "name": "Paris",
       "route": "/places/france/paris",
