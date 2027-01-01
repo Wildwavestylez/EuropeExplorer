@@ -958,6 +958,7 @@ export const COUNTRY_GUIDES = {
           "it": "Parigi, Versailles, storia reale e regione della capitale.",
           "nl": "Parijs, Versailles, koninklijke geschiedenis en de hoofdstedelijke regio."
         },
+        "route": "/places/france/ile-de-france"
       },
       {
         "names": {
