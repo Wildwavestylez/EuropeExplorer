@@ -39,6 +39,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "fr-gueret",
+      "name": "Guéret",
+      "route": "/places/france/gueret",
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.16883,
+        "lon": 1.8685
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Guéret",
+        "de": "Guéret",
+        "en": "Guéret",
+        "es": "Guéret",
+        "fr": "Guéret",
+        "it": "Guéret",
+        "nl": "Guéret"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "fr-issoudun",
       "name": "Issoudun",
       "route": "/places/france/issoudun",
