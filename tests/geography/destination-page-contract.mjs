@@ -843,6 +843,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'france/creteil.js', slug: '/places/france/creteil', name: 'Créteil', lat: '48.7778', lon: '2.45306', mapLat: '48.7778', mapLon: '2.45306', entityType: 'City', storyMinLength: 700, storyMaxLength: 800, photoPolicy: 'required' },
   { file: 'france/vitry-sur-seine.js', slug: '/places/france/vitry-sur-seine', name: 'Vitry-sur-Seine', lat: '48.7922755', lon: '2.3867964', mapLat: '48.7922755', mapLon: '2.3867964', entityType: 'City', storyMinLength: 700, storyMaxLength: 800, photoPolicy: 'required' },
   { file: 'france/cergy.js', slug: '/places/france/cergy', name: 'Cergy', lat: '49.03572', lon: '2.06208', mapLat: '49.03572', mapLon: '2.06208', entityType: 'City', storyMinLength: 700, storyMaxLength: 800, photoPolicy: 'required' },
+  { file: 'france/argenteuil.js', slug: '/places/france/argenteuil', name: 'Argenteuil', lat: '48.942603', lon: '2.245919', mapLat: '48.942603', mapLon: '2.245919', entityType: 'City', storyMinLength: 700, storyMaxLength: 800, photoPolicy: 'required' },
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City', photoPolicy = 'required', storyMinLength, storyMaxLength }) {
