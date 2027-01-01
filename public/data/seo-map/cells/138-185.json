@@ -8,6 +8,35 @@
   },
   "destinations": [
     {
+      "id": "fr-bar-le-duc",
+      "name": "Bar-le-Duc",
+      "localized_names": {
+        "cs": "Bar-le-Duc",
+        "de": "Bar-le-Duc",
+        "en": "Bar-le-Duc",
+        "es": "Bar-le-Duc",
+        "fr": "Bar-le-Duc",
+        "it": "Bar-le-Duc",
+        "nl": "Bar-le-Duc"
+      },
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.7686748,
+        "lon": 5.1592559
+      },
+      "route": "/places/france/bar-le-duc",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
       "id": "fr-chaumont",
       "name": "Chaumont",
       "localized_names": {
