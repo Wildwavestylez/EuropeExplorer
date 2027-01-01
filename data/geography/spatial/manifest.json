@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "generation_mode": "full_spatial_index_bootstrap",
-  "source_registry_version": 2055,
+  "source_registry_version": 2056,
   "cell_size_degrees": 1,
-  "destination_count": 1505,
-  "cell_count": 205,
+  "destination_count": 1506,
+  "cell_count": 206,
   "cells": [
     {
       "id": "125-194",
@@ -2103,6 +2103,31 @@
       "center": {
         "lat": 47.5,
         "lon": -4.5
+      },
+      "radius_km": 67.196147
+    },
+    {
+      "id": "137-176",
+      "file": "data/geography/spatial/cells/137-176.json",
+      "destination_count": 1,
+      "locale_counts": {
+        "cs": 1,
+        "de": 1,
+        "en": 1,
+        "es": 1,
+        "fr": 1,
+        "it": 1,
+        "nl": 1
+      },
+      "bounds": {
+        "minLat": 47,
+        "maxLat": 48,
+        "minLon": -4,
+        "maxLon": -3
+      },
+      "center": {
+        "lat": 47.5,
+        "lon": -3.5
       },
       "radius_km": 67.196147
     },
