@@ -1,0 +1,467 @@
+{
+  "destination_id": "fr-melun",
+  "locales": {
+    "cs": [
+      {
+        "id": "fr-paris",
+        "name": "Paříž",
+        "route": "/places/france/paris",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "de-merzig",
+        "name": "Merzig",
+        "route": "/places/germany/merzig",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 307
+      },
+      {
+        "id": "de-dillingen-saar",
+        "name": "Dillingen/Saar",
+        "route": "/places/germany/dillingen-saar",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 310
+      },
+      {
+        "id": "de-saarlouis",
+        "name": "Saarlouis",
+        "route": "/places/germany/saarlouis",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 311
+      },
+      {
+        "id": "de-konz",
+        "name": "Konz",
+        "route": "/places/germany/konz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 313
+      },
+      {
+        "id": "de-voelklingen",
+        "name": "Völklingen",
+        "route": "/places/germany/voelklingen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 316
+      },
+      {
+        "id": "de-losheim-am-see",
+        "name": "Losheim am See",
+        "route": "/places/germany/losheim-am-see",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 316
+      },
+      {
+        "id": "de-trier",
+        "name": "Trier",
+        "route": "/places/germany/trier",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 320
+      }
+    ],
+    "de": [
+      {
+        "id": "fr-paris",
+        "name": "Paris",
+        "route": "/places/france/paris",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "de-merzig",
+        "name": "Merzig",
+        "route": "/places/germany/merzig",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 307
+      },
+      {
+        "id": "de-dillingen-saar",
+        "name": "Dillingen/Saar",
+        "route": "/places/germany/dillingen-saar",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 310
+      },
+      {
+        "id": "de-saarlouis",
+        "name": "Saarlouis",
+        "route": "/places/germany/saarlouis",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 311
+      },
+      {
+        "id": "de-konz",
+        "name": "Konz",
+        "route": "/places/germany/konz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 313
+      },
+      {
+        "id": "de-voelklingen",
+        "name": "Völklingen",
+        "route": "/places/germany/voelklingen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 316
+      },
+      {
+        "id": "de-losheim-am-see",
+        "name": "Losheim am See",
+        "route": "/places/germany/losheim-am-see",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 316
+      },
+      {
+        "id": "de-trier",
+        "name": "Trier",
+        "route": "/places/germany/trier",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 320
+      }
+    ],
+    "en": [
+      {
+        "id": "fr-paris",
+        "name": "Paris",
+        "route": "/places/france/paris",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "de-merzig",
+        "name": "Merzig",
+        "route": "/places/germany/merzig",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 307
+      },
+      {
+        "id": "de-dillingen-saar",
+        "name": "Dillingen/Saar",
+        "route": "/places/germany/dillingen-saar",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 310
+      },
+      {
+        "id": "de-saarlouis",
+        "name": "Saarlouis",
+        "route": "/places/germany/saarlouis",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 311
+      },
+      {
+        "id": "de-konz",
+        "name": "Konz",
+        "route": "/places/germany/konz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 313
+      },
+      {
+        "id": "de-voelklingen",
+        "name": "Völklingen",
+        "route": "/places/germany/voelklingen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 316
+      },
+      {
+        "id": "de-losheim-am-see",
+        "name": "Losheim am See",
+        "route": "/places/germany/losheim-am-see",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 316
+      },
+      {
+        "id": "de-trier",
+        "name": "Trier",
+        "route": "/places/germany/trier",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 320
+      }
+    ],
+    "es": [
+      {
+        "id": "fr-paris",
+        "name": "París",
+        "route": "/places/france/paris",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "de-merzig",
+        "name": "Merzig",
+        "route": "/places/germany/merzig",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 307
+      },
+      {
+        "id": "de-dillingen-saar",
+        "name": "Dillingen/Saar",
+        "route": "/places/germany/dillingen-saar",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 310
+      },
+      {
+        "id": "de-saarlouis",
+        "name": "Saarlouis",
+        "route": "/places/germany/saarlouis",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 311
+      },
+      {
+        "id": "de-konz",
+        "name": "Konz",
+        "route": "/places/germany/konz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 313
+      },
+      {
+        "id": "de-voelklingen",
+        "name": "Völklingen",
+        "route": "/places/germany/voelklingen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 316
+      },
+      {
+        "id": "de-losheim-am-see",
+        "name": "Losheim am See",
+        "route": "/places/germany/losheim-am-see",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 316
+      },
+      {
+        "id": "de-trier",
+        "name": "Tréveris",
+        "route": "/places/germany/trier",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 320
+      }
+    ],
+    "fr": [
+      {
+        "id": "fr-paris",
+        "name": "Paris",
+        "route": "/places/france/paris",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "de-merzig",
+        "name": "Merzig",
+        "route": "/places/germany/merzig",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 307
+      },
+      {
+        "id": "de-dillingen-saar",
+        "name": "Dillingen/Saar",
+        "route": "/places/germany/dillingen-saar",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 310
+      },
+      {
+        "id": "de-saarlouis",
+        "name": "Saarlouis",
+        "route": "/places/germany/saarlouis",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 311
+      },
+      {
+        "id": "de-konz",
+        "name": "Konz",
+        "route": "/places/germany/konz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 313
+      },
+      {
+        "id": "de-voelklingen",
+        "name": "Völklingen",
+        "route": "/places/germany/voelklingen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 316
+      },
+      {
+        "id": "de-losheim-am-see",
+        "name": "Losheim am See",
+        "route": "/places/germany/losheim-am-see",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 316
+      },
+      {
+        "id": "de-trier",
+        "name": "Trèves",
+        "route": "/places/germany/trier",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 320
+      }
+    ],
+    "it": [
+      {
+        "id": "fr-paris",
+        "name": "Parigi",
+        "route": "/places/france/paris",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "de-merzig",
+        "name": "Merzig",
+        "route": "/places/germany/merzig",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 307
+      },
+      {
+        "id": "de-dillingen-saar",
+        "name": "Dillingen/Saar",
+        "route": "/places/germany/dillingen-saar",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 310
+      },
+      {
+        "id": "de-saarlouis",
+        "name": "Saarlouis",
+        "route": "/places/germany/saarlouis",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 311
+      },
+      {
+        "id": "de-konz",
+        "name": "Konz",
+        "route": "/places/germany/konz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 313
+      },
+      {
+        "id": "de-voelklingen",
+        "name": "Völklingen",
+        "route": "/places/germany/voelklingen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 316
+      },
+      {
+        "id": "de-losheim-am-see",
+        "name": "Losheim am See",
+        "route": "/places/germany/losheim-am-see",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 316
+      },
+      {
+        "id": "de-trier",
+        "name": "Treviri",
+        "route": "/places/germany/trier",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 320
+      }
+    ],
+    "nl": [
+      {
+        "id": "fr-paris",
+        "name": "Parijs",
+        "route": "/places/france/paris",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "de-merzig",
+        "name": "Merzig",
+        "route": "/places/germany/merzig",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 307
+      },
+      {
+        "id": "de-dillingen-saar",
+        "name": "Dillingen/Saar",
+        "route": "/places/germany/dillingen-saar",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 310
+      },
+      {
+        "id": "de-saarlouis",
+        "name": "Saarlouis",
+        "route": "/places/germany/saarlouis",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 311
+      },
+      {
+        "id": "de-konz",
+        "name": "Konz",
+        "route": "/places/germany/konz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 313
+      },
+      {
+        "id": "de-voelklingen",
+        "name": "Völklingen",
+        "route": "/places/germany/voelklingen",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 316
+      },
+      {
+        "id": "de-losheim-am-see",
+        "name": "Losheim am See",
+        "route": "/places/germany/losheim-am-see",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 316
+      },
+      {
+        "id": "de-trier",
+        "name": "Trier",
+        "route": "/places/germany/trier",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 320
+      }
+    ]
+  }
+}

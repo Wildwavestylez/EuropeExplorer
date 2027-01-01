@@ -8,6 +8,35 @@
   },
   "destinations": [
     {
+      "id": "fr-melun",
+      "name": "Melun",
+      "localized_names": {
+        "cs": "Melun",
+        "de": "Melun",
+        "en": "Melun",
+        "es": "Melun",
+        "fr": "Melun",
+        "it": "Melun",
+        "nl": "Melun"
+      },
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.539582,
+        "lon": 2.660777
+      },
+      "route": "/places/france/melun",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
       "id": "fr-paris",
       "name": "Paris",
       "localized_names": {
