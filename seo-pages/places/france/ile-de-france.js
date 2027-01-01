@@ -1,4 +1,5 @@
 import regionRegistry from '../../../data/geography/regions.json' with { type: 'json' }
+import destinationRegistry from '../../../data/geography/registry.json' with { type: 'json' }
 const SITE = 'https://europe-explorer.org'
 const SLUG = '/places/france/ile-de-france'
 const NAME = 'Île-de-France'
@@ -581,7 +582,13 @@ export async function onRequestGet({ params }) {
       ]
     }
   ]
-  const cards = t.cards.map(([name, route]) => '<a class="place-card" href="/' + lang + route + '"><span class="place-name">' + escapeHtml(name) + '</span><span class="place-arrow" aria-hidden="true">↗</span></a>').join('')
+  const activeDestinationRoutes = new Set(destinationRegistry.destinations.filter(destination => destination.record_status === 'active' && ['source_implemented', 'published'].includes(destination.publication_status)).map(destination => destination.route))
+  const cards = t.cards.map(([name, route]) => {
+    const card = '<span class="place-name">' + escapeHtml(name) + '</span>'
+    return activeDestinationRoutes.has(route)
+      ? '<a class="place-card" href="/' + lang + route + '">' + card + '<span class="place-arrow" aria-hidden="true">↗</span></a>'
+      : '<article class="place-card">' + card + '</article>'
+  }).join('')
 
   const html = `<!doctype html>
 <html lang="${lang}">
