@@ -503,3 +503,17 @@ test('destination photo generator changes select focused photo-index tests witho
   assert.equal(plan.runFullGeography, false)
   assert.equal(plan.runBuild, true)
 })
+
+
+test('regional registry changes regenerate the sitemap without forcing a full geography rebuild', () => {
+  const plan = selectTestPlan(['data/geography/regions.json'])
+  assert.equal(plan.registryChanged, true)
+  assert.ok(plan.tests.includes('regions.test.mjs'))
+  assert.equal(plan.runBuild, true)
+  assert.equal(plan.runFullGeography, false)
+})
+
+test('destination registry changes continue to regenerate the sitemap', () => {
+  const plan = selectTestPlan(['data/geography/registry.json'])
+  assert.equal(plan.registryChanged, true)
+})
