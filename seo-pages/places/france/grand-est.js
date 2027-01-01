@@ -31,6 +31,10 @@ const LANGS = {
       [
         "Troyes",
         "/places/france/troyes"
+      ],
+      [
+        "Chaumont",
+        "/places/france/chaumont"
       ]
     ]
   },
@@ -59,6 +63,10 @@ const LANGS = {
       [
         "Troyes",
         "/places/france/troyes"
+      ],
+      [
+        "Chaumont",
+        "/places/france/chaumont"
       ]
     ]
   },
@@ -87,6 +95,10 @@ const LANGS = {
       [
         "Troyes",
         "/places/france/troyes"
+      ],
+      [
+        "Chaumont",
+        "/places/france/chaumont"
       ]
     ]
   },
@@ -115,6 +127,10 @@ const LANGS = {
       [
         "Troyes",
         "/places/france/troyes"
+      ],
+      [
+        "Chaumont",
+        "/places/france/chaumont"
       ]
     ]
   },
@@ -143,6 +159,10 @@ const LANGS = {
       [
         "Troyes",
         "/places/france/troyes"
+      ],
+      [
+        "Chaumont",
+        "/places/france/chaumont"
       ]
     ]
   },
@@ -171,6 +191,10 @@ const LANGS = {
       [
         "Troyes",
         "/places/france/troyes"
+      ],
+      [
+        "Chaumont",
+        "/places/france/chaumont"
       ]
     ]
   },
@@ -199,6 +223,10 @@ const LANGS = {
       [
         "Troyes",
         "/places/france/troyes"
+      ],
+      [
+        "Chaumont",
+        "/places/france/chaumont"
       ]
     ]
   }

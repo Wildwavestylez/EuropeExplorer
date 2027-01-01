@@ -871,6 +871,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'france/argenteuil.js', slug: '/places/france/argenteuil', name: 'Argenteuil', lat: '48.942603', lon: '2.245919', mapLat: '48.942603', mapLon: '2.245919', entityType: 'City', storyMinLength: 700, storyMaxLength: 800, photoPolicy: 'required' },
   { file: 'france/romilly-sur-seine.js', slug: '/places/france/romilly-sur-seine', name: 'Romilly-sur-Seine', lat: '48.51967621', lon: '3.72448325', mapLat: '48.51967621', mapLon: '3.72448325', entityType: 'City', storyMinLength: 700, storyMaxLength: 800, photoPolicy: 'required' },
   { file: 'france/chalons-en-champagne.js', slug: '/places/france/chalons-en-champagne', name: 'Châlons-en-Champagne', lat: '48.957626', lon: '4.363601', mapLat: '48.957626', mapLon: '4.363601', entityType: 'City', storyMinLength: 700, storyMaxLength: 800, photoPolicy: 'required' },
+  { file: 'france/chaumont.js', slug: '/places/france/chaumont', name: 'Chaumont', lat: '48.1110', lon: '5.1330', mapLat: '48.1110', mapLon: '5.1330', entityType: 'City', storyMinLength: 700, storyMaxLength: 800, photoPolicy: 'required' },
   { file: 'france/reims.js', slug: '/places/france/reims', name: 'Reims', lat: '49.2536', lon: '4.0339', mapLat: '49.2536', mapLon: '4.0339', entityType: 'City', storyMinLength: 700, storyMaxLength: 800, photoPolicy: 'required' },
 ])
 
