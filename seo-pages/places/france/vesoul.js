@@ -22,10 +22,10 @@ const T={
     "lead": "Vesoul se rozkládá pod vápencovým kopcem La Motte, který po staletí určoval jeho panorama i příběh.",
     "support": "Mapa se otevře v historickém centru; další body odpovídají aktuálnímu geografickému pokrytí Europe Exploreru.",
     "cta": "Prozkoumat Vesoul na mapě",
-    "storyTitle": "Ve středověku stál na vrcholu La Motte strategický hrad a pod svahem se rozvíjela osada obklopená vinicemi a městskými hradbami. Vesoul prosluly trhy, obchodem a soudnictvím; víno z La Motte si oblíbili i burgundští vévodové. Po zničení části údolí na konci 15. století se město znovu rozrostlo kolem kostela Saint-Georges, jehož dnešní podoba představuje pozoruhodnou halovou stavbu z počátku 18. století. Na vrcholu kopce stojí kaple La Motte, postavená po epidemii cholery roku 1854 jako poděkování za ochranu města; dnešní stavba byla obnovena po požáru v roce 1967. Staré město uchovává měšťanské domy s renesančními a gotickými prvky a bývalý klášter uršulinek, dnes sídlo muzea Jean-Léon Gérôme. Malíř a sochař Gérôme se narodil ve Vesoulu roku 1824 a muzeum uchovává významnou sbírku jeho děl.",
-    "story": "Kaple na La Motte byla vysvěcena roku 1857, tři roky po epidemii cholery, kterou město přečkalo.",
+    "storyTitle": "La Motte, staré město a umění",
+    "story": "Ve středověku stál na vrcholu La Motte strategický hrad a pod svahem se rozvíjela osada obklopená vinicemi a městskými hradbami. Vesoul prosluly trhy, obchodem a soudnictvím; víno z La Motte si oblíbili i burgundští vévodové. Po zničení části údolí na konci 15. století se město znovu rozrostlo kolem kostela Saint-Georges, jehož dnešní podoba představuje pozoruhodnou halovou stavbu z počátku 18. století. Na vrcholu kopce stojí kaple La Motte, postavená po epidemii cholery roku 1854 jako poděkování za ochranu města; dnešní stavba byla obnovena po požáru v roce 1967. Staré město uchovává měšťanské domy s renesančními a gotickými prvky a bývalý klášter uršulinek, dnes sídlo muzea Jean-Léon Gérôme. Malíř a sochař Gérôme se narodil ve Vesoulu roku 1824 a muzeum uchovává významnou sbírku jeho děl.",
     "factLabel": "Věděli jste?",
-    "fact": "Kostel Saint-Georges v historickém centru Vesoulu",
+    "fact": "Kaple na La Motte byla vysvěcena roku 1857, tři roky po epidemii cholery, kterou město přečkalo.",
     "photoCredit": "Photo: Remi Mathis · CC BY-SA 3.0",
     "back": {
       "cs": "Zpět do Bourgogne-Franche-Comté",
@@ -35,7 +35,8 @@ const T={
       "fr": "Retour en Bourgogne-Franche-Comté",
       "it": "Torna in Borgogna-Franca Contea",
       "nl": "Terug naar Bourgogne-Franche-Comté"
-    }
+    },
+    "imageAlt": "Kostel Saint-Georges v historickém centru Vesoulu"
   },
   "de": {
     "locale": "de_DE",
@@ -47,10 +48,10 @@ const T={
     "lead": "Vesoul liegt unter dem Kalkhügel La Motte, der seit Jahrhunderten das Stadtbild und die Geschichte prägt.",
     "support": "Die Karte öffnet sich in der historischen Innenstadt; weitere Punkte spiegeln die aktuelle geografische Abdeckung von Europe Explorer wider.",
     "cta": " Vesoul auf der Karte",
-    "storyTitle": "Im Mittelalter stand auf dem Gipfel der La Motte eine strategisch wichtige Burg; an den Hängen entwickelte sich eine Siedlung zwischen Weinbergen und Stadtmauern. Vesoul war für seine Märkte, den Handel und die Gerichtsbarkeit bekannt; der Wein von La Motte wurde sogar von den Herzögen von Burgund geschätzt. Nach der Zerstörung des Tals gegen Ende des 15. Jahrhunderts wuchs die Stadt rund um die Kirche Saint-Georges neu. Ihr heutiger Bau ist eine bemerkenswerte Hallenkirche aus dem frühen 18. Jahrhundert. Auf dem Hügel steht die Kapelle La Motte, die nach der Choleraepidemie von 1854 als Dank für den Schutz der Stadt errichtet wurde; nach einem Brand wurde sie 1967 wiederaufgebaut. Die Altstadt bewahrt Bürgerhäuser mit gotischen und Renaissanceelementen sowie das ehemalige Ursulinenkloster, heute Sitz des Museums Jean-Léon Gérôme. Der Maler und Bildhauer wurde 1824 in Vesoul geboren; das Museum besitzt eine bedeutende Sammlung seiner Werke.",
-    "story": "Die Kapelle auf La Motte wurde 1857 geweiht, drei Jahre nach der Choleraepidemie.",
+    "storyTitle": "La Motte, Altstadt und Kunst",
+    "story": "Im Mittelalter stand auf dem Gipfel der La Motte eine strategisch wichtige Burg; an den Hängen entwickelte sich eine Siedlung zwischen Weinbergen und Stadtmauern. Vesoul war für seine Märkte, den Handel und die Gerichtsbarkeit bekannt; der Wein von La Motte wurde sogar von den Herzögen von Burgund geschätzt. Nach der Zerstörung des Tals gegen Ende des 15. Jahrhunderts wuchs die Stadt rund um die Kirche Saint-Georges neu. Ihr heutiger Bau ist eine bemerkenswerte Hallenkirche aus dem frühen 18. Jahrhundert. Auf dem Hügel steht die Kapelle La Motte, die nach der Choleraepidemie von 1854 als Dank für den Schutz der Stadt errichtet wurde; nach einem Brand wurde sie 1967 wiederaufgebaut. Die Altstadt bewahrt Bürgerhäuser mit gotischen und Renaissanceelementen sowie das ehemalige Ursulinenkloster, heute Sitz des Museums Jean-Léon Gérôme. Der Maler und Bildhauer wurde 1824 in Vesoul geboren; das Museum besitzt eine bedeutende Sammlung seiner Werke.",
     "factLabel": "Schon gewusst?",
-    "fact": "Die Kirche Saint-Georges in der historischen Altstadt von Vesoul",
+    "fact": "Die Kapelle auf La Motte wurde 1857 geweiht, drei Jahre nach der Choleraepidemie.",
     "photoCredit": "Photo: Remi Mathis · CC BY-SA 3.0",
     "back": {
       "cs": "Zpět do Bourgogne-Franche-Comté",
@@ -60,7 +61,8 @@ const T={
       "fr": "Retour en Bourgogne-Franche-Comté",
       "it": "Torna in Borgogna-Franca Contea",
       "nl": "Terug naar Bourgogne-Franche-Comté"
-    }
+    },
+    "imageAlt": "Die Kirche Saint-Georges in der historischen Altstadt von Vesoul"
   },
   "en": {
     "locale": "en_GB",
@@ -72,10 +74,10 @@ const T={
     "lead": "Vesoul lies beneath the limestone hill of La Motte, a landmark that has shaped its skyline and story for centuries.",
     "support": "The map opens in the historic centre; nearby points reflect Europe Explorer’s current geographic coverage.",
     "cta": "Explore Vesoul on the map",
-    "storyTitle": "In the Middle Ages a strategically important castle stood on the summit of La Motte, while a settlement grew on the lower slopes among vineyards and town walls. Vesoul became known for its fairs, trade and courts; the wine grown on La Motte was even prized by the Dukes of Burgundy. After the valley was devastated at the end of the fifteenth century, the town prospered again around Saint-Georges Church, whose present building is a notable early-eighteenth-century hall church. The hilltop Chapel of La Motte was built after the cholera epidemic of 1854 in thanksgiving for the town’s protection; following a fire, it was rebuilt in 1967. The old centre preserves townhouses with Gothic and Renaissance details and the former Ursuline convent, now home to the Jean-Léon Gérôme Museum. The painter and sculptor was born in Vesoul in 1824, and the museum holds an important collection of his work.",
-    "story": "The Chapel of La Motte was consecrated in 1857, three years after the cholera epidemic.",
+    "storyTitle": "La Motte, the old town and art",
+    "story": "In the Middle Ages a strategically important castle stood on the summit of La Motte, while a settlement grew on the lower slopes among vineyards and town walls. Vesoul became known for its fairs, trade and courts; the wine grown on La Motte was even prized by the Dukes of Burgundy. After the valley was devastated at the end of the fifteenth century, the town prospered again around Saint-Georges Church, whose present building is a notable early-eighteenth-century hall church. The hilltop Chapel of La Motte was built after the cholera epidemic of 1854 in thanksgiving for the town’s protection; following a fire, it was rebuilt in 1967. The old centre preserves townhouses with Gothic and Renaissance details and the former Ursuline convent, now home to the Jean-Léon Gérôme Museum. The painter and sculptor was born in Vesoul in 1824, and the museum holds an important collection of his work.",
     "factLabel": "Did you know?",
-    "fact": "Saint-Georges Church in the historic centre of Vesoul",
+    "fact": "The Chapel of La Motte was consecrated in 1857, three years after the cholera epidemic.",
     "photoCredit": "Photo: Remi Mathis · CC BY-SA 3.0",
     "back": {
       "cs": "Zpět do Bourgogne-Franche-Comté",
@@ -85,7 +87,8 @@ const T={
       "fr": "Retour en Bourgogne-Franche-Comté",
       "it": "Torna in Borgogna-Franca Contea",
       "nl": "Terug naar Bourgogne-Franche-Comté"
-    }
+    },
+    "imageAlt": "Saint-Georges Church in the historic centre of Vesoul"
   },
   "es": {
     "locale": "es_ES",
@@ -97,10 +100,10 @@ const T={
     "lead": "Vesoul se extiende bajo la colina calcárea de La Motte, un relieve que ha marcado su paisaje y su historia durante siglos.",
     "support": "El mapa se abre en el centro histórico; los demás puntos reflejan la cobertura geográfica actual de Europe Explorer.",
     "cta": "Explorar Vesoul en el mapa",
-    "storyTitle": "En la Edad Media, la cima de La Motte estaba coronada por un castillo estratégico y, en sus laderas, creció una población rodeada de viñedos y murallas. Vesoul fue conocida por sus ferias, su comercio y sus tribunales; el vino de La Motte era apreciado incluso por los duques de Borgoña. Tras la destrucción del valle a finales del siglo XV, la ciudad prosperó de nuevo alrededor de la iglesia de Saint-Georges, cuya construcción actual es un notable templo de planta de salón de comienzos del siglo XVIII. En la colina se levanta la capilla de La Motte, construida después de la epidemia de cólera de 1854 como agradecimiento por la protección de la ciudad; tras un incendio fue reconstruida en 1967. El casco antiguo conserva casas burguesas con detalles góticos y renacentistas y el antiguo convento de las Ursulinas, hoy sede del Museo Jean-Léon Gérôme. El pintor y escultor nació en Vesoul en 1824 y el museo conserva una importante colección de sus obras.",
-    "story": "La capilla de La Motte fue bendecida en 1857, tres años después de la epidemia de cólera.",
+    "storyTitle": "La Motte, casco antiguo y arte",
+    "story": "En la Edad Media, la cima de La Motte estaba coronada por un castillo estratégico y, en sus laderas, creció una población rodeada de viñedos y murallas. Vesoul fue conocida por sus ferias, su comercio y sus tribunales; el vino de La Motte era apreciado incluso por los duques de Borgoña. Tras la destrucción del valle a finales del siglo XV, la ciudad prosperó de nuevo alrededor de la iglesia de Saint-Georges, cuya construcción actual es un notable templo de planta de salón de comienzos del siglo XVIII. En la colina se levanta la capilla de La Motte, construida después de la epidemia de cólera de 1854 como agradecimiento por la protección de la ciudad; tras un incendio fue reconstruida en 1967. El casco antiguo conserva casas burguesas con detalles góticos y renacentistas y el antiguo convento de las Ursulinas, hoy sede del Museo Jean-Léon Gérôme. El pintor y escultor nació en Vesoul en 1824 y el museo conserva una importante colección de sus obras.",
     "factLabel": "¿Sabías que…?",
-    "fact": "La iglesia de Saint-Georges en el centro histórico de Vesoul",
+    "fact": "La capilla de La Motte fue bendecida en 1857, tres años después de la epidemia de cólera.",
     "photoCredit": "Photo: Remi Mathis · CC BY-SA 3.0",
     "back": {
       "cs": "Zpět do Bourgogne-Franche-Comté",
@@ -110,7 +113,8 @@ const T={
       "fr": "Retour en Bourgogne-Franche-Comté",
       "it": "Torna in Borgogna-Franca Contea",
       "nl": "Terug naar Bourgogne-Franche-Comté"
-    }
+    },
+    "imageAlt": "La iglesia de Saint-Georges en el centro histórico de Vesoul"
   },
   "fr": {
     "locale": "fr_FR",
@@ -122,10 +126,10 @@ const T={
     "lead": "Vesoul s’étend au pied de la colline calcaire de la Motte, qui façonne son paysage et son histoire depuis des siècles.",
     "support": "La carte s’ouvre dans le centre historique ; les autres points reflètent la couverture géographique actuelle d’Europe Explorer.",
     "cta": "Explorer Vesoul sur la carte",
-    "storyTitle": "Au Moyen Âge, un château stratégique dominait le sommet de la Motte tandis qu’un bourg se développait sur les coteaux, entre vignes et remparts. Vesoul était réputée pour ses foires, son commerce et son activité judiciaire ; le vin de la Motte était apprécié jusqu’aux ducs de Bourgogne. Après les destructions de la fin du XVe siècle, la ville connaît un nouvel essor autour de l’église Saint-Georges, dont l’édifice actuel est une remarquable église-halle du début du XVIIIe siècle. Au sommet de la colline se trouve la chapelle de la Motte, construite après l’épidémie de choléra de 1854 en remerciement de la protection de la ville ; reconstruite après un incendie, elle date aujourd’hui de 1967. Le centre ancien conserve des hôtels particuliers aux détails gothiques et Renaissance ainsi que l’ancien couvent des Ursulines, devenu le musée Jean-Léon Gérôme. Le peintre et sculpteur naît à Vesoul en 1824 et le musée conserve une importante collection de ses œuvres.",
-    "story": "La chapelle de la Motte est bénie en 1857, trois ans après l’épidémie de choléra.",
+    "storyTitle": "La Motte, vieille ville et art",
+    "story": "Au Moyen Âge, un château stratégique dominait le sommet de la Motte tandis qu’un bourg se développait sur les coteaux, entre vignes et remparts. Vesoul était réputée pour ses foires, son commerce et son activité judiciaire ; le vin de la Motte était apprécié jusqu’aux ducs de Bourgogne. Après les destructions de la fin du XVe siècle, la ville connaît un nouvel essor autour de l’église Saint-Georges, dont l’édifice actuel est une remarquable église-halle du début du XVIIIe siècle. Au sommet de la colline se trouve la chapelle de la Motte, construite après l’épidémie de choléra de 1854 en remerciement de la protection de la ville ; reconstruite après un incendie, elle date aujourd’hui de 1967. Le centre ancien conserve des hôtels particuliers aux détails gothiques et Renaissance ainsi que l’ancien couvent des Ursulines, devenu le musée Jean-Léon Gérôme. Le peintre et sculpteur naît à Vesoul en 1824 et le musée conserve une importante collection de ses œuvres.",
     "factLabel": "Le saviez-vous ?",
-    "fact": "L’église Saint-Georges dans le centre ancien de Vesoul",
+    "fact": "La chapelle de la Motte est bénie en 1857, trois ans après l’épidémie de choléra.",
     "photoCredit": "Photo: Remi Mathis · CC BY-SA 3.0",
     "back": {
       "cs": "Zpět do Bourgogne-Franche-Comté",
@@ -135,7 +139,8 @@ const T={
       "fr": "Retour en Bourgogne-Franche-Comté",
       "it": "Torna in Borgogna-Franca Contea",
       "nl": "Terug naar Bourgogne-Franche-Comté"
-    }
+    },
+    "imageAlt": "L’église Saint-Georges dans le centre ancien de Vesoul"
   },
   "it": {
     "locale": "it_IT",
@@ -147,10 +152,10 @@ const T={
     "lead": "Vesoul si sviluppa ai piedi della collina calcarea di La Motte, che da secoli ne definisce il profilo e la storia.",
     "support": "La mappa si apre nel centro storico; gli altri punti riflettono l’attuale copertura geografica di Europe Explorer.",
     "cta": "Esplora Vesoul sulla mappa",
-    "storyTitle": "Nel Medioevo sulla cima della Motte sorgeva un castello strategico, mentre sulle pendici cresceva un borgo circondato da vigneti e mura. Vesoul era nota per le fiere, il commercio e l’attività giudiziaria; il vino della Motte era apprezzato persino dai duchi di Borgogna. Dopo le distruzioni della fine del XV secolo, la città conobbe una nuova prosperità attorno alla chiesa di Saint-Georges, il cui edificio attuale è una notevole chiesa a sala dei primi anni del XVIII secolo. Sulla collina sorge la cappella della Motte, costruita dopo l’epidemia di colera del 1854 per ringraziare della protezione della città; dopo un incendio fu ricostruita nel 1967. Il centro storico conserva dimore con dettagli gotici e rinascimentali e l’antico convento delle Orsoline, oggi sede del museo Jean-Léon Gérôme. Il pittore e scultore nacque a Vesoul nel 1824 e il museo custodisce un’importante raccolta delle sue opere.",
-    "story": "La cappella della Motte fu consacrata nel 1857, tre anni dopo l’epidemia di colera.",
+    "storyTitle": "La Motte, centro storico e arte",
+    "story": "Nel Medioevo sulla cima della Motte sorgeva un castello strategico, mentre sulle pendici cresceva un borgo circondato da vigneti e mura. Vesoul era nota per le fiere, il commercio e l’attività giudiziaria; il vino della Motte era apprezzato persino dai duchi di Borgogna. Dopo le distruzioni della fine del XV secolo, la città conobbe una nuova prosperità attorno alla chiesa di Saint-Georges, il cui edificio attuale è una notevole chiesa a sala dei primi anni del XVIII secolo. Sulla collina sorge la cappella della Motte, costruita dopo l’epidemia di colera del 1854 per ringraziare della protezione della città; dopo un incendio fu ricostruita nel 1967. Il centro storico conserva dimore con dettagli gotici e rinascimentali e l’antico convento delle Orsoline, oggi sede del museo Jean-Léon Gérôme. Il pittore e scultore nacque a Vesoul nel 1824 e il museo custodisce un’importante raccolta delle sue opere.",
     "factLabel": "Lo sapevi?",
-    "fact": "La chiesa di Saint-Georges nel centro storico di Vesoul",
+    "fact": "La cappella della Motte fu consacrata nel 1857, tre anni dopo l’epidemia di colera.",
     "photoCredit": "Photo: Remi Mathis · CC BY-SA 3.0",
     "back": {
       "cs": "Zpět do Bourgogne-Franche-Comté",
@@ -160,7 +165,8 @@ const T={
       "fr": "Retour en Bourgogne-Franche-Comté",
       "it": "Torna in Borgogna-Franca Contea",
       "nl": "Terug naar Bourgogne-Franche-Comté"
-    }
+    },
+    "imageAlt": "La chiesa di Saint-Georges nel centro storico di Vesoul"
   },
   "nl": {
     "locale": "nl_NL",
@@ -172,10 +178,10 @@ const T={
     "lead": "Vesoul ligt aan de voet van de kalkheuvel La Motte, die al eeuwenlang het stadsbeeld en de geschiedenis bepaalt.",
     "support": "De kaart opent in het historische centrum; andere punten weerspiegelen de huidige geografische dekking van Europe Explorer.",
     "cta": "Ontdek Vesoul op de kaart",
-    "storyTitle": "In de middeleeuwen stond op de top van La Motte een strategisch kasteel; op de lagere hellingen groeide een nederzetting tussen wijngaarden en stadsmuren. Vesoul werd bekend om zijn jaarmarkten, handel en rechtspraak; de wijn van La Motte werd zelfs door de hertogen van Bourgondië gewaardeerd. Na de verwoestingen aan het einde van de vijftiende eeuw bloeide de stad opnieuw op rond de kerk Saint-Georges, waarvan het huidige gebouw een bijzondere hallenkerk uit het begin van de achttiende eeuw is. Op de heuvel staat de kapel van La Motte, gebouwd na de cholera-epidemie van 1854 uit dank voor de bescherming van de stad; na een brand werd zij in 1967 herbouwd. De oude stad bewaart herenhuizen met gotische en renaissancedetails en het voormalige Ursulinenklooster, nu het Jean-Léon Gérôme Museum. De schilder en beeldhouwer werd in 1824 in Vesoul geboren; het museum bezit een belangrijke collectie van zijn werk.",
-    "story": "De kapel van La Motte werd in 1857 ingewijd, drie jaar na de cholera-epidemie.",
+    "storyTitle": "La Motte, de oude stad en kunst",
+    "story": "In de middeleeuwen stond op de top van La Motte een strategisch kasteel; op de lagere hellingen groeide een nederzetting tussen wijngaarden en stadsmuren. Vesoul werd bekend om zijn jaarmarkten, handel en rechtspraak; de wijn van La Motte werd zelfs door de hertogen van Bourgondië gewaardeerd. Na de verwoestingen aan het einde van de vijftiende eeuw bloeide de stad opnieuw op rond de kerk Saint-Georges, waarvan het huidige gebouw een bijzondere hallenkerk uit het begin van de achttiende eeuw is. Op de heuvel staat de kapel van La Motte, gebouwd na de cholera-epidemie van 1854 uit dank voor de bescherming van de stad; na een brand werd zij in 1967 herbouwd. De oude stad bewaart herenhuizen met gotische en renaissancedetails en het voormalige Ursulinenklooster, nu het Jean-Léon Gérôme Museum. De schilder en beeldhouwer werd in 1824 in Vesoul geboren; het museum bezit een belangrijke collectie van zijn werk.",
     "factLabel": "Wist je dat?",
-    "fact": "De kerk Saint-Georges in het historische centrum van Vesoul",
+    "fact": "De kapel van La Motte werd in 1857 ingewijd, drie jaar na de cholera-epidemie.",
     "photoCredit": "Photo: Remi Mathis · CC BY-SA 3.0",
     "back": {
       "cs": "Zpět do Bourgogne-Franche-Comté",
@@ -185,7 +191,8 @@ const T={
       "fr": "Retour en Bourgogne-Franche-Comté",
       "it": "Torna in Borgogna-Franca Contea",
       "nl": "Terug naar Bourgogne-Franche-Comté"
-    }
+    },
+    "imageAlt": "De kerk Saint-Georges in het historische centrum van Vesoul"
   }
 }
 
