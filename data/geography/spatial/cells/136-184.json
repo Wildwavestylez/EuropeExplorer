@@ -1,0 +1,73 @@
+{
+  "cell_id": "136-184",
+  "bounds": {
+    "minLat": 46,
+    "maxLat": 47,
+    "minLon": 4,
+    "maxLon": 5
+  },
+  "destinations": [
+    {
+      "id": "fr-chalon-sur-saone",
+      "name": "Chalon-sur-Saône",
+      "route": "/places/france/chalon-sur-saone",
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.781931,
+        "lon": 4.858322
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Chalon-sur-Saône",
+        "de": "Chalon-sur-Saône",
+        "en": "Chalon-sur-Saône",
+        "es": "Chalon-sur-Saône",
+        "fr": "Chalon-sur-Saône",
+        "it": "Chalon-sur-Saône",
+        "nl": "Chalon-sur-Saône"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "fr-macon",
+      "name": "Mâcon",
+      "route": "/places/france/macon",
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.3053,
+        "lon": 4.8359
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Mâcon",
+        "de": "Mâcon",
+        "en": "Mâcon",
+        "es": "Mâcon",
+        "fr": "Mâcon",
+        "it": "Mâcon",
+        "nl": "Mâcon"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}

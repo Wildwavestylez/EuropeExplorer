@@ -1,0 +1,467 @@
+{
+  "destination_id": "fr-chalon-sur-saone",
+  "locales": {
+    "cs": [
+      {
+        "id": "fr-beaune",
+        "name": "Beaune",
+        "route": "/places/france/beaune",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "fr-macon",
+        "name": "Mâcon",
+        "route": "/places/france/macon",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 53
+      },
+      {
+        "id": "fr-lons-le-saunier",
+        "name": "Lons-le-Saunier",
+        "route": "/places/france/lons-le-saunier",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 54
+      },
+      {
+        "id": "fr-dole",
+        "name": "Dole",
+        "route": "/places/france/dole",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 59
+      },
+      {
+        "id": "fr-dijon",
+        "name": "Dijon",
+        "route": "/places/france/dijon",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 62
+      },
+      {
+        "id": "fr-besancon",
+        "name": "Besançon",
+        "route": "/places/france/besancon",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 102
+      },
+      {
+        "id": "ch-geneve",
+        "name": "Genève",
+        "route": "/places/switzerland/geneve",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 117
+      },
+      {
+        "id": "fr-nevers",
+        "name": "Nevers",
+        "route": "/places/france/nevers",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 131
+      }
+    ],
+    "de": [
+      {
+        "id": "fr-beaune",
+        "name": "Beaune",
+        "route": "/places/france/beaune",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "fr-macon",
+        "name": "Mâcon",
+        "route": "/places/france/macon",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 53
+      },
+      {
+        "id": "fr-lons-le-saunier",
+        "name": "Lons-le-Saunier",
+        "route": "/places/france/lons-le-saunier",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 54
+      },
+      {
+        "id": "fr-dole",
+        "name": "Dole",
+        "route": "/places/france/dole",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 59
+      },
+      {
+        "id": "fr-dijon",
+        "name": "Dijon",
+        "route": "/places/france/dijon",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 62
+      },
+      {
+        "id": "fr-besancon",
+        "name": "Besançon",
+        "route": "/places/france/besancon",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 102
+      },
+      {
+        "id": "ch-geneve",
+        "name": "Genf",
+        "route": "/places/switzerland/geneve",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 117
+      },
+      {
+        "id": "fr-nevers",
+        "name": "Nevers",
+        "route": "/places/france/nevers",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 131
+      }
+    ],
+    "en": [
+      {
+        "id": "fr-beaune",
+        "name": "Beaune",
+        "route": "/places/france/beaune",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "fr-macon",
+        "name": "Mâcon",
+        "route": "/places/france/macon",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 53
+      },
+      {
+        "id": "fr-lons-le-saunier",
+        "name": "Lons-le-Saunier",
+        "route": "/places/france/lons-le-saunier",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 54
+      },
+      {
+        "id": "fr-dole",
+        "name": "Dole",
+        "route": "/places/france/dole",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 59
+      },
+      {
+        "id": "fr-dijon",
+        "name": "Dijon",
+        "route": "/places/france/dijon",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 62
+      },
+      {
+        "id": "fr-besancon",
+        "name": "Besançon",
+        "route": "/places/france/besancon",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 102
+      },
+      {
+        "id": "ch-geneve",
+        "name": "Geneva",
+        "route": "/places/switzerland/geneve",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 117
+      },
+      {
+        "id": "fr-nevers",
+        "name": "Nevers",
+        "route": "/places/france/nevers",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 131
+      }
+    ],
+    "es": [
+      {
+        "id": "fr-beaune",
+        "name": "Beaune",
+        "route": "/places/france/beaune",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "fr-macon",
+        "name": "Mâcon",
+        "route": "/places/france/macon",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 53
+      },
+      {
+        "id": "fr-lons-le-saunier",
+        "name": "Lons-le-Saunier",
+        "route": "/places/france/lons-le-saunier",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 54
+      },
+      {
+        "id": "fr-dole",
+        "name": "Dole",
+        "route": "/places/france/dole",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 59
+      },
+      {
+        "id": "fr-dijon",
+        "name": "Dijon",
+        "route": "/places/france/dijon",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 62
+      },
+      {
+        "id": "fr-besancon",
+        "name": "Besançon",
+        "route": "/places/france/besancon",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 102
+      },
+      {
+        "id": "ch-geneve",
+        "name": "Ginebra",
+        "route": "/places/switzerland/geneve",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 117
+      },
+      {
+        "id": "fr-nevers",
+        "name": "Nevers",
+        "route": "/places/france/nevers",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 131
+      }
+    ],
+    "fr": [
+      {
+        "id": "fr-beaune",
+        "name": "Beaune",
+        "route": "/places/france/beaune",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "fr-macon",
+        "name": "Mâcon",
+        "route": "/places/france/macon",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 53
+      },
+      {
+        "id": "fr-lons-le-saunier",
+        "name": "Lons-le-Saunier",
+        "route": "/places/france/lons-le-saunier",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 54
+      },
+      {
+        "id": "fr-dole",
+        "name": "Dole",
+        "route": "/places/france/dole",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 59
+      },
+      {
+        "id": "fr-dijon",
+        "name": "Dijon",
+        "route": "/places/france/dijon",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 62
+      },
+      {
+        "id": "fr-besancon",
+        "name": "Besançon",
+        "route": "/places/france/besancon",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 102
+      },
+      {
+        "id": "ch-geneve",
+        "name": "Genève",
+        "route": "/places/switzerland/geneve",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 117
+      },
+      {
+        "id": "fr-nevers",
+        "name": "Nevers",
+        "route": "/places/france/nevers",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 131
+      }
+    ],
+    "it": [
+      {
+        "id": "fr-beaune",
+        "name": "Beaune",
+        "route": "/places/france/beaune",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "fr-macon",
+        "name": "Mâcon",
+        "route": "/places/france/macon",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 53
+      },
+      {
+        "id": "fr-lons-le-saunier",
+        "name": "Lons-le-Saunier",
+        "route": "/places/france/lons-le-saunier",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 54
+      },
+      {
+        "id": "fr-dole",
+        "name": "Dole",
+        "route": "/places/france/dole",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 59
+      },
+      {
+        "id": "fr-dijon",
+        "name": "Dijon",
+        "route": "/places/france/dijon",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 62
+      },
+      {
+        "id": "fr-besancon",
+        "name": "Besançon",
+        "route": "/places/france/besancon",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 102
+      },
+      {
+        "id": "ch-geneve",
+        "name": "Ginevra",
+        "route": "/places/switzerland/geneve",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 117
+      },
+      {
+        "id": "fr-nevers",
+        "name": "Nevers",
+        "route": "/places/france/nevers",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 131
+      }
+    ],
+    "nl": [
+      {
+        "id": "fr-beaune",
+        "name": "Beaune",
+        "route": "/places/france/beaune",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "fr-macon",
+        "name": "Mâcon",
+        "route": "/places/france/macon",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 53
+      },
+      {
+        "id": "fr-lons-le-saunier",
+        "name": "Lons-le-Saunier",
+        "route": "/places/france/lons-le-saunier",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 54
+      },
+      {
+        "id": "fr-dole",
+        "name": "Dole",
+        "route": "/places/france/dole",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 59
+      },
+      {
+        "id": "fr-dijon",
+        "name": "Dijon",
+        "route": "/places/france/dijon",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 62
+      },
+      {
+        "id": "fr-besancon",
+        "name": "Besançon",
+        "route": "/places/france/besancon",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 102
+      },
+      {
+        "id": "ch-geneve",
+        "name": "Genève",
+        "route": "/places/switzerland/geneve",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 117
+      },
+      {
+        "id": "fr-nevers",
+        "name": "Nevers",
+        "route": "/places/france/nevers",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 131
+      }
+    ]
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "registry_version": 2017,
+  "registry_version": 2022,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2027-01-01",
   "supported_languages": [
@@ -107959,6 +107959,338 @@
       "editorial_summary": "Nevers became a bishop’s seat in the sixth century, and its strategic position above the Loire led to fortification in 1194. The Ducal Palace took shape in the fifteenth century, when Jean de Clamecy began building a new residence in 1464; later generations gave it a striking Renaissance façade. The Cathedral of Saint-Cyr-et-Sainte-Julitte is unusual for its two apses: the Romanesque choir from the eleventh century faces west, while the Gothic nave followed fires in the thirteenth and fourteenth centuries. Nevers is also renowned for faience pottery, introduced by craftsmen from Mantua in Italy at the end of the sixteenth century. By the seventeenth century the town had become one of France’s leading centres for the craft, celebrated for its deep cobalt shade known as “Bleu de Nevers”. The Museum of Faience and Fine Arts keeps that tradition alive.",
       "source_notes": "Official city/tourism sources support the editorial history; Wikimedia Commons verifies the hero image author, dimensions and license.",
       "created_from": "SEO_SEQUENCE item 2702",
+      "created_by": "Europe Explorer editorial workflow"
+    },
+    {
+      "id": "fr-chalon-sur-saone",
+      "name": "Chalon-sur-Saône",
+      "country_code": "FR",
+      "type": "city",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/chalon-sur-saone",
+      "source_file": "seo-pages/places/france/chalon-sur-saone.js",
+      "coordinates": {
+        "lat": 46.781931,
+        "lon": 4.858322
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Chalon-sur-Saône",
+        "de": "Chalon-sur-Saône",
+        "en": "Chalon-sur-Saône",
+        "es": "Chalon-sur-Saône",
+        "fr": "Chalon-sur-Saône",
+        "it": "Chalon-sur-Saône",
+        "nl": "Chalon-sur-Saône"
+      },
+      "aliases": [
+        "Chalon-sur-Saône",
+        "Chalon-sur-Saône, France",
+        "Chalon-sur-Saône, Saône-et-Loire",
+        "Chalon-sur-Saône, Bourgogne-Franche-Comté"
+      ],
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Chalon-sur-Sa%C3%B4ne_-_Cath%C3%A9drale_Saint-Vincent_-_39.jpg?width=1600",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Chalon-sur-Sa%C3%B4ne_-_Cath%C3%A9drale_Saint-Vincent_-_39.jpg",
+        "author": "Cantepien",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 6000,
+        "height": 4000
+      },
+      "sources": [
+        "https://www.achalon.com/homepage-tourisme/decouverte-du-grand-chalon/ville-d-art-et-d-histoire/chalon-sur-saone-berceau-de-la-photographie/",
+        "https://www.achalon.com/offres/musee-nicephore-niepce-chalon-sur-saone-fr-4436962/",
+        "https://www.achalon.com/homepage-tourisme/s-organiser/a-la-carte/endroits-incontournables-a-visiter/"
+      ],
+      "official_sources": [
+        "https://www.achalon.com/homepage-tourisme/decouverte-du-grand-chalon/ville-d-art-et-d-histoire/chalon-sur-saone-berceau-de-la-photographie/",
+        "https://www.achalon.com/offres/musee-nicephore-niepce-chalon-sur-saone-fr-4436962/",
+        "https://www.achalon.com/homepage-tourisme/s-organiser/a-la-carte/endroits-incontournables-a-visiter/"
+      ],
+      "editorial_notes": "Chalon-sur-Saône is a city in Bourgogne-Franche-Comté. This seven-language city landing page follows the approved Plzeň layout.",
+      "editorial_summary": "In 1826 Nicéphore Niépce used the word heliography for his process of fixing an image permanently.",
+      "source_notes": "Official city/tourism sources support the editorial history; Wikimedia Commons verifies the hero image author, dimensions and license.",
+      "created_from": "SEO_SEQUENCE item 2707",
+      "created_by": "Europe Explorer editorial workflow"
+    },
+    {
+      "id": "fr-cosne-cours-sur-loire",
+      "name": "Cosne-Cours-sur-Loire",
+      "country_code": "FR",
+      "type": "city",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/cosne-cours-sur-loire",
+      "source_file": "seo-pages/places/france/cosne-cours-sur-loire.js",
+      "coordinates": {
+        "lat": 47.4117,
+        "lon": 2.9256
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Cosne-Cours-sur-Loire",
+        "de": "Cosne-Cours-sur-Loire",
+        "en": "Cosne-Cours-sur-Loire",
+        "es": "Cosne-Cours-sur-Loire",
+        "fr": "Cosne-Cours-sur-Loire",
+        "it": "Cosne-Cours-sur-Loire",
+        "nl": "Cosne-Cours-sur-Loire"
+      },
+      "aliases": [
+        "Cosne-Cours-sur-Loire",
+        "Cosne-Cours-sur-Loire, France",
+        "Cosne-Cours-sur-Loire, Nièvre",
+        "Cosne-Cours-sur-Loire, Bourgogne-Franche-Comté"
+      ],
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Pont_de_Cosne-Cours-sur-Loire.jpg?width=1600",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Pont_de_Cosne-Cours-sur-Loire.jpg",
+        "author": "Ville de Cosne-Cours-sur-Loire",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 1280,
+        "height": 960
+      },
+      "sources": [
+        "https://www.bourgogne-tourisme.com/sit/cosne-cours-sur-loire",
+        "https://www.bourgogne-tourisme.com/itineraires-et-circuits-de-randonnee/promenade-a-cosne-cours-sur-loire",
+        "https://www.bourgogne-tourisme.com/decouvrir/la-bourgogne-des-vignes-et-vignobles/les-destinations-oenotouristiques-de-bourgogne/sancerre-pouilly-giennois-un-territoire-triangulaire-vignobles-decouvertes/"
+      ],
+      "official_sources": [
+        "https://www.bourgogne-tourisme.com/sit/cosne-cours-sur-loire",
+        "https://www.bourgogne-tourisme.com/itineraires-et-circuits-de-randonnee/promenade-a-cosne-cours-sur-loire",
+        "https://www.bourgogne-tourisme.com/decouvrir/la-bourgogne-des-vignes-et-vignobles/les-destinations-oenotouristiques-de-bourgogne/sancerre-pouilly-giennois-un-territoire-triangulaire-vignobles-decouvertes/"
+      ],
+      "editorial_notes": "Cosne-Cours-sur-Loire is a city in Bourgogne-Franche-Comté. This seven-language city landing page follows the approved Plzeň layout.",
+      "editorial_summary": "Cosne sits where three AOC wine areas meet: Coteaux du Giennois, Pouilly-Fumé and Sancerre.",
+      "source_notes": "Official city/tourism sources support the editorial history; Wikimedia Commons verifies the hero image author, dimensions and license.",
+      "created_from": "SEO_SEQUENCE item 2703",
+      "created_by": "Europe Explorer editorial workflow"
+    },
+    {
+      "id": "fr-hericourt",
+      "name": "Héricourt",
+      "country_code": "FR",
+      "type": "city",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/hericourt",
+      "source_file": "seo-pages/places/france/hericourt.js",
+      "coordinates": {
+        "lat": 47.5745,
+        "lon": 6.7598
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Héricourt",
+        "de": "Héricourt",
+        "en": "Héricourt",
+        "es": "Héricourt",
+        "fr": "Héricourt",
+        "it": "Héricourt",
+        "nl": "Héricourt"
+      },
+      "aliases": [
+        "Héricourt",
+        "Hericourt, France",
+        "Héricourt, Haute-Saône",
+        "Héricourt, Bourgogne-Franche-Comté"
+      ],
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/2016-09_-_H%C3%A9ricourt_%28Haute-Sa%C3%B4ne%29_-_01.jpg?width=1600",
+        "filePage": "https://commons.wikimedia.org/wiki/File:2016-09_-_H%C3%A9ricourt_%28Haute-Sa%C3%B4ne%29_-_01.jpg",
+        "author": "A.BourgeoisP",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 4085,
+        "height": 4000
+      },
+      "sources": [
+        "https://hericourt.fr/ma-ville/la-vie-municipale/presentation-de-la-ville/",
+        "https://www.hericourt.com/rubrique.php?id=22",
+        "https://hautesaonetourisme.com/decouvrir/vosges-du-sud/les-cites-remarquables-dans-les-vosges-du-sud/hericourt/",
+        "https://hericourt.fr/mes-activites/patrimoine-et-histoire/le-musee-minal/"
+      ],
+      "official_sources": [
+        "https://hericourt.fr/ma-ville/la-vie-municipale/presentation-de-la-ville/",
+        "https://www.hericourt.com/rubrique.php?id=22",
+        "https://hautesaonetourisme.com/decouvrir/vosges-du-sud/les-cites-remarquables-dans-les-vosges-du-sud/hericourt/",
+        "https://hericourt.fr/mes-activites/patrimoine-et-histoire/le-musee-minal/"
+      ],
+      "editorial_notes": "Héricourt is a city in Bourgogne-Franche-Comté. This seven-language city landing page follows the approved Plzeň layout.",
+      "editorial_summary": "The Minal Museum was purpose-built and opened to the public on 26 August 1923.",
+      "source_notes": "Official city/tourism sources support the editorial history; Wikimedia Commons verifies the hero image author, dimensions and license.",
+      "created_from": "SEO_SEQUENCE item 2705",
+      "created_by": "Europe Explorer editorial workflow"
+    },
+    {
+      "id": "fr-macon",
+      "name": "Mâcon",
+      "country_code": "FR",
+      "type": "city",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/macon",
+      "source_file": "seo-pages/places/france/macon.js",
+      "coordinates": {
+        "lat": 46.3053,
+        "lon": 4.8359
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Mâcon",
+        "de": "Mâcon",
+        "en": "Mâcon",
+        "es": "Mâcon",
+        "fr": "Mâcon",
+        "it": "Mâcon",
+        "nl": "Mâcon"
+      },
+      "aliases": [
+        "Mâcon",
+        "Macon, France",
+        "Mâcon, Saône-et-Loire",
+        "Mâcon, Bourgogne-Franche-Comté"
+      ],
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/M%C3%A2con_-_Pont-Saint-Laurent_-_1.jpg?width=1600",
+        "filePage": "https://commons.wikimedia.org/wiki/File:M%C3%A2con_-_Pont-Saint-Laurent_-_1.jpg",
+        "author": "Benjamin Smith",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 6666,
+        "height": 3333
+      },
+      "sources": [
+        "https://www.macon-tourisme.com/en/nos-essentiels/macon-capitale-du-sud-bourgogne/",
+        "https://www.macon-tourisme.com/en/visites-incontournables/cathedrale-saint-vincent-nouvelle-eglise-saint-vincent/",
+        "https://www.macon-tourisme.com/en/visites-incontournables/"
+      ],
+      "official_sources": [
+        "https://www.macon-tourisme.com/en/nos-essentiels/macon-capitale-du-sud-bourgogne/",
+        "https://www.macon-tourisme.com/en/visites-incontournables/cathedrale-saint-vincent-nouvelle-eglise-saint-vincent/",
+        "https://www.macon-tourisme.com/en/visites-incontournables/"
+      ],
+      "editorial_notes": "Mâcon is a city in Bourgogne-Franche-Comté. This seven-language city landing page follows the approved Plzeň layout.",
+      "editorial_summary": "The old Saint-Laurent Bridge crosses the Saône and dates back at least to the eleventh century.",
+      "source_notes": "Official city/tourism sources support the editorial history; Wikimedia Commons verifies the hero image author, dimensions and license.",
+      "created_from": "SEO_SEQUENCE item 2706",
+      "created_by": "Europe Explorer editorial workflow"
+    },
+    {
+      "id": "fr-vesoul",
+      "name": "Vesoul",
+      "country_code": "FR",
+      "type": "city",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/vesoul",
+      "source_file": "seo-pages/places/france/vesoul.js",
+      "coordinates": {
+        "lat": 47.623644,
+        "lon": 6.156861
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Vesoul",
+        "de": "Vesoul",
+        "en": "Vesoul",
+        "es": "Vesoul",
+        "fr": "Vesoul",
+        "it": "Vesoul",
+        "nl": "Vesoul"
+      },
+      "aliases": [
+        "Vesoul",
+        "Vesoul, France",
+        "Vesoul, Haute-Saône",
+        "Vesoul, Bourgogne-Franche-Comté"
+      ],
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Vesoul_-_%C3%A9glise_Saint-Georges_-_vue_g%C3%A9n%C3%A9rale.jpg?width=1600",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Vesoul_-_%C3%A9glise_Saint-Georges_-_vue_g%C3%A9n%C3%A9rale.jpg",
+        "author": "Remi Mathis",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "width": 3264,
+        "height": 2316
+      },
+      "sources": [
+        "https://www.vesoul.fr/sortir-bouger-se-divertir/les-incontournables/le-centre-ancien-de-vesoul.html",
+        "https://www.vesoul.fr/sortir-bouger-se-divertir/les-incontournables/la-motte.html",
+        "https://tourisme-vesoul.fr/incontournable/musee-municipal-de-vesoul/"
+      ],
+      "official_sources": [
+        "https://www.vesoul.fr/sortir-bouger-se-divertir/les-incontournables/le-centre-ancien-de-vesoul.html",
+        "https://www.vesoul.fr/sortir-bouger-se-divertir/les-incontournables/la-motte.html",
+        "https://tourisme-vesoul.fr/incontournable/musee-municipal-de-vesoul/"
+      ],
+      "editorial_notes": "Vesoul is a city in Bourgogne-Franche-Comté. This seven-language city landing page follows the approved Plzeň layout.",
+      "editorial_summary": "The Chapel of La Motte was consecrated in 1857, three years after the cholera epidemic.",
+      "source_notes": "Official city/tourism sources support the editorial history; Wikimedia Commons verifies the hero image author, dimensions and license.",
+      "created_from": "SEO_SEQUENCE item 2704",
       "created_by": "Europe Explorer editorial workflow"
     }
   ],

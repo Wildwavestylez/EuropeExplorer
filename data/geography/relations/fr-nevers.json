@@ -3,6 +3,14 @@
   "locales": {
     "cs": [
       {
+        "id": "fr-cosne-cours-sur-loire",
+        "name": "Cosne-Cours-sur-Loire",
+        "route": "/places/france/cosne-cours-sur-loire",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
         "id": "fr-beaune",
         "name": "Beaune",
         "route": "/places/france/beaune",
@@ -11,12 +19,28 @@
         "distance_km": 127
       },
       {
+        "id": "fr-chalon-sur-saone",
+        "name": "Chalon-sur-Saône",
+        "route": "/places/france/chalon-sur-saone",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 131
+      },
+      {
         "id": "fr-dijon",
         "name": "Dijon",
         "route": "/places/france/dijon",
         "country_code": "FR",
         "type": "city",
         "distance_km": 147
+      },
+      {
+        "id": "fr-macon",
+        "name": "Mâcon",
+        "route": "/places/france/macon",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 149
       },
       {
         "id": "fr-troyes",
@@ -41,34 +65,18 @@
         "country_code": "FR",
         "type": "city",
         "distance_km": 176
-      },
-      {
-        "id": "fr-dole",
-        "name": "Dole",
-        "route": "/places/france/dole",
-        "country_code": "FR",
-        "type": "city",
-        "distance_km": 177
-      },
-      {
-        "id": "fr-lons-le-saunier",
-        "name": "Lons-le-Saunier",
-        "route": "/places/france/lons-le-saunier",
-        "country_code": "FR",
-        "type": "city",
-        "distance_km": 186
-      },
-      {
-        "id": "fr-evry-courcouronnes",
-        "name": "Évry-Courcouronnes",
-        "route": "/places/france/evry-courcouronnes",
-        "country_code": "FR",
-        "type": "city",
-        "distance_km": 190
       }
     ],
     "de": [
       {
+        "id": "fr-cosne-cours-sur-loire",
+        "name": "Cosne-Cours-sur-Loire",
+        "route": "/places/france/cosne-cours-sur-loire",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
         "id": "fr-beaune",
         "name": "Beaune",
         "route": "/places/france/beaune",
@@ -77,12 +85,28 @@
         "distance_km": 127
       },
       {
+        "id": "fr-chalon-sur-saone",
+        "name": "Chalon-sur-Saône",
+        "route": "/places/france/chalon-sur-saone",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 131
+      },
+      {
         "id": "fr-dijon",
         "name": "Dijon",
         "route": "/places/france/dijon",
         "country_code": "FR",
         "type": "city",
         "distance_km": 147
+      },
+      {
+        "id": "fr-macon",
+        "name": "Mâcon",
+        "route": "/places/france/macon",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 149
       },
       {
         "id": "fr-troyes",
@@ -107,34 +131,18 @@
         "country_code": "FR",
         "type": "city",
         "distance_km": 176
-      },
-      {
-        "id": "fr-dole",
-        "name": "Dole",
-        "route": "/places/france/dole",
-        "country_code": "FR",
-        "type": "city",
-        "distance_km": 177
-      },
-      {
-        "id": "fr-lons-le-saunier",
-        "name": "Lons-le-Saunier",
-        "route": "/places/france/lons-le-saunier",
-        "country_code": "FR",
-        "type": "city",
-        "distance_km": 186
-      },
-      {
-        "id": "fr-evry-courcouronnes",
-        "name": "Évry-Courcouronnes",
-        "route": "/places/france/evry-courcouronnes",
-        "country_code": "FR",
-        "type": "city",
-        "distance_km": 190
       }
     ],
     "en": [
       {
+        "id": "fr-cosne-cours-sur-loire",
+        "name": "Cosne-Cours-sur-Loire",
+        "route": "/places/france/cosne-cours-sur-loire",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
         "id": "fr-beaune",
         "name": "Beaune",
         "route": "/places/france/beaune",
@@ -143,12 +151,28 @@
         "distance_km": 127
       },
       {
+        "id": "fr-chalon-sur-saone",
+        "name": "Chalon-sur-Saône",
+        "route": "/places/france/chalon-sur-saone",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 131
+      },
+      {
         "id": "fr-dijon",
         "name": "Dijon",
         "route": "/places/france/dijon",
         "country_code": "FR",
         "type": "city",
         "distance_km": 147
+      },
+      {
+        "id": "fr-macon",
+        "name": "Mâcon",
+        "route": "/places/france/macon",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 149
       },
       {
         "id": "fr-troyes",
@@ -173,34 +197,18 @@
         "country_code": "FR",
         "type": "city",
         "distance_km": 176
-      },
-      {
-        "id": "fr-dole",
-        "name": "Dole",
-        "route": "/places/france/dole",
-        "country_code": "FR",
-        "type": "city",
-        "distance_km": 177
-      },
-      {
-        "id": "fr-lons-le-saunier",
-        "name": "Lons-le-Saunier",
-        "route": "/places/france/lons-le-saunier",
-        "country_code": "FR",
-        "type": "city",
-        "distance_km": 186
-      },
-      {
-        "id": "fr-evry-courcouronnes",
-        "name": "Évry-Courcouronnes",
-        "route": "/places/france/evry-courcouronnes",
-        "country_code": "FR",
-        "type": "city",
-        "distance_km": 190
       }
     ],
     "es": [
       {
+        "id": "fr-cosne-cours-sur-loire",
+        "name": "Cosne-Cours-sur-Loire",
+        "route": "/places/france/cosne-cours-sur-loire",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
         "id": "fr-beaune",
         "name": "Beaune",
         "route": "/places/france/beaune",
@@ -209,12 +217,28 @@
         "distance_km": 127
       },
       {
+        "id": "fr-chalon-sur-saone",
+        "name": "Chalon-sur-Saône",
+        "route": "/places/france/chalon-sur-saone",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 131
+      },
+      {
         "id": "fr-dijon",
         "name": "Dijon",
         "route": "/places/france/dijon",
         "country_code": "FR",
         "type": "city",
         "distance_km": 147
+      },
+      {
+        "id": "fr-macon",
+        "name": "Mâcon",
+        "route": "/places/france/macon",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 149
       },
       {
         "id": "fr-troyes",
@@ -239,34 +263,18 @@
         "country_code": "FR",
         "type": "city",
         "distance_km": 176
-      },
-      {
-        "id": "fr-dole",
-        "name": "Dole",
-        "route": "/places/france/dole",
-        "country_code": "FR",
-        "type": "city",
-        "distance_km": 177
-      },
-      {
-        "id": "fr-lons-le-saunier",
-        "name": "Lons-le-Saunier",
-        "route": "/places/france/lons-le-saunier",
-        "country_code": "FR",
-        "type": "city",
-        "distance_km": 186
-      },
-      {
-        "id": "fr-evry-courcouronnes",
-        "name": "Évry-Courcouronnes",
-        "route": "/places/france/evry-courcouronnes",
-        "country_code": "FR",
-        "type": "city",
-        "distance_km": 190
       }
     ],
     "fr": [
       {
+        "id": "fr-cosne-cours-sur-loire",
+        "name": "Cosne-Cours-sur-Loire",
+        "route": "/places/france/cosne-cours-sur-loire",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
         "id": "fr-beaune",
         "name": "Beaune",
         "route": "/places/france/beaune",
@@ -275,12 +283,28 @@
         "distance_km": 127
       },
       {
+        "id": "fr-chalon-sur-saone",
+        "name": "Chalon-sur-Saône",
+        "route": "/places/france/chalon-sur-saone",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 131
+      },
+      {
         "id": "fr-dijon",
         "name": "Dijon",
         "route": "/places/france/dijon",
         "country_code": "FR",
         "type": "city",
         "distance_km": 147
+      },
+      {
+        "id": "fr-macon",
+        "name": "Mâcon",
+        "route": "/places/france/macon",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 149
       },
       {
         "id": "fr-troyes",
@@ -305,34 +329,18 @@
         "country_code": "FR",
         "type": "city",
         "distance_km": 176
-      },
-      {
-        "id": "fr-dole",
-        "name": "Dole",
-        "route": "/places/france/dole",
-        "country_code": "FR",
-        "type": "city",
-        "distance_km": 177
-      },
-      {
-        "id": "fr-lons-le-saunier",
-        "name": "Lons-le-Saunier",
-        "route": "/places/france/lons-le-saunier",
-        "country_code": "FR",
-        "type": "city",
-        "distance_km": 186
-      },
-      {
-        "id": "fr-evry-courcouronnes",
-        "name": "Évry-Courcouronnes",
-        "route": "/places/france/evry-courcouronnes",
-        "country_code": "FR",
-        "type": "city",
-        "distance_km": 190
       }
     ],
     "it": [
       {
+        "id": "fr-cosne-cours-sur-loire",
+        "name": "Cosne-Cours-sur-Loire",
+        "route": "/places/france/cosne-cours-sur-loire",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
         "id": "fr-beaune",
         "name": "Beaune",
         "route": "/places/france/beaune",
@@ -341,12 +349,28 @@
         "distance_km": 127
       },
       {
+        "id": "fr-chalon-sur-saone",
+        "name": "Chalon-sur-Saône",
+        "route": "/places/france/chalon-sur-saone",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 131
+      },
+      {
         "id": "fr-dijon",
         "name": "Dijon",
         "route": "/places/france/dijon",
         "country_code": "FR",
         "type": "city",
         "distance_km": 147
+      },
+      {
+        "id": "fr-macon",
+        "name": "Mâcon",
+        "route": "/places/france/macon",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 149
       },
       {
         "id": "fr-troyes",
@@ -371,34 +395,18 @@
         "country_code": "FR",
         "type": "city",
         "distance_km": 176
-      },
-      {
-        "id": "fr-dole",
-        "name": "Dole",
-        "route": "/places/france/dole",
-        "country_code": "FR",
-        "type": "city",
-        "distance_km": 177
-      },
-      {
-        "id": "fr-lons-le-saunier",
-        "name": "Lons-le-Saunier",
-        "route": "/places/france/lons-le-saunier",
-        "country_code": "FR",
-        "type": "city",
-        "distance_km": 186
-      },
-      {
-        "id": "fr-evry-courcouronnes",
-        "name": "Évry-Courcouronnes",
-        "route": "/places/france/evry-courcouronnes",
-        "country_code": "FR",
-        "type": "city",
-        "distance_km": 190
       }
     ],
     "nl": [
       {
+        "id": "fr-cosne-cours-sur-loire",
+        "name": "Cosne-Cours-sur-Loire",
+        "route": "/places/france/cosne-cours-sur-loire",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
         "id": "fr-beaune",
         "name": "Beaune",
         "route": "/places/france/beaune",
@@ -407,12 +415,28 @@
         "distance_km": 127
       },
       {
+        "id": "fr-chalon-sur-saone",
+        "name": "Chalon-sur-Saône",
+        "route": "/places/france/chalon-sur-saone",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 131
+      },
+      {
         "id": "fr-dijon",
         "name": "Dijon",
         "route": "/places/france/dijon",
         "country_code": "FR",
         "type": "city",
         "distance_km": 147
+      },
+      {
+        "id": "fr-macon",
+        "name": "Mâcon",
+        "route": "/places/france/macon",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 149
       },
       {
         "id": "fr-troyes",
@@ -437,30 +461,6 @@
         "country_code": "FR",
         "type": "city",
         "distance_km": 176
-      },
-      {
-        "id": "fr-dole",
-        "name": "Dole",
-        "route": "/places/france/dole",
-        "country_code": "FR",
-        "type": "city",
-        "distance_km": 177
-      },
-      {
-        "id": "fr-lons-le-saunier",
-        "name": "Lons-le-Saunier",
-        "route": "/places/france/lons-le-saunier",
-        "country_code": "FR",
-        "type": "city",
-        "distance_km": 186
-      },
-      {
-        "id": "fr-evry-courcouronnes",
-        "name": "Évry-Courcouronnes",
-        "route": "/places/france/evry-courcouronnes",
-        "country_code": "FR",
-        "type": "city",
-        "distance_km": 190
       }
     ]
   }
