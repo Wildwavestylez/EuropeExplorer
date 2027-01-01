@@ -5,7 +5,7 @@ const SLUG = '/places/france/bourgogne-franche-comte'
 const NAME = 'Bourgogne-Franche-Comté'
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 
-const LANGS = {
+const LANGS = const LANGS = {
   "cs": {
     "locale": "cs_CZ",
     "title": "Burgundsko-Franche-Comté – vinice, Jura a historická města | Europe Explorer",
@@ -16,7 +16,7 @@ const LANGS = {
     "support": "Regionální rozcestník odkazuje na samostatné městské průvodce. Nemá vlastní fotografii, mapový bod ani blízké cíle.",
     "cta": "Prozkoumat region",
     "discoveryHeading": "Města a místa Burgundska-Franche-Comté",
-    "discoveryIntro": "Začněte v Dijonu, pokračujte do Beaune a objevte historické centrum i okolní vinice.",
+    "discoveryIntro": "Prohlédněte si Dijon a Beaune, poté pokračujte do Besançonu, Montbéliardu, Lons-le-Saunier, Dole a Nevers.",
     "back": "Zpět na Francii",
     "tag": "REGIONÁLNÍ PRŮVODCE",
     "cards": [
@@ -27,6 +27,26 @@ const LANGS = {
       [
         "Beaune",
         "/places/france/beaune"
+      ],
+      [
+        "Besançon",
+        "/places/france/besancon"
+      ],
+      [
+        "Montbéliard",
+        "/places/france/montbeliard"
+      ],
+      [
+        "Lons-le-Saunier",
+        "/places/france/lons-le-saunier"
+      ],
+      [
+        "Dole",
+        "/places/france/dole"
+      ],
+      [
+        "Nevers",
+        "/places/france/nevers"
       ]
     ]
   },
@@ -40,7 +60,7 @@ const LANGS = {
     "support": "Dieser regionale Wegweiser verlinkt auf eigene Stadtführer. Er besitzt kein eigenes Foto, keinen Kartenpunkt und keine Nahziele.",
     "cta": "Region entdecken",
     "discoveryHeading": "Städte und Orte in Bourgogne-Franche-Comté",
-    "discoveryIntro": "Beginnen Sie in Dijon, fahren Sie weiter nach Beaune und entdecken Sie historische Gassen und Weinberge.",
+    "discoveryIntro": "Entdecken Sie Dijon und Beaune sowie Besançon, Montbéliard, Lons-le-Saunier, Dole und Nevers.",
     "back": "Zurück nach Frankreich",
     "tag": "REGIONALER REISEFÜHRER",
     "cards": [
@@ -51,6 +71,26 @@ const LANGS = {
       [
         "Beaune",
         "/places/france/beaune"
+      ],
+      [
+        "Besançon",
+        "/places/france/besancon"
+      ],
+      [
+        "Montbéliard",
+        "/places/france/montbeliard"
+      ],
+      [
+        "Lons-le-Saunier",
+        "/places/france/lons-le-saunier"
+      ],
+      [
+        "Dole",
+        "/places/france/dole"
+      ],
+      [
+        "Nevers",
+        "/places/france/nevers"
       ]
     ]
   },
@@ -64,7 +104,7 @@ const LANGS = {
     "support": "This regional hub links to individual city guides. It has no regional hero photo, map point or nearby-place list.",
     "cta": "Explore the region",
     "discoveryHeading": "Cities and places in Bourgogne-Franche-Comté",
-    "discoveryIntro": "Start in Dijon, continue to Beaune and explore historic streets and nearby vineyards.",
+    "discoveryIntro": "Explore Dijon and Beaune, then continue to Besançon, Montbéliard, Lons-le-Saunier, Dole and Nevers.",
     "back": "Back to France",
     "tag": "REGIONAL GUIDE",
     "cards": [
@@ -75,6 +115,26 @@ const LANGS = {
       [
         "Beaune",
         "/places/france/beaune"
+      ],
+      [
+        "Besançon",
+        "/places/france/besancon"
+      ],
+      [
+        "Montbéliard",
+        "/places/france/montbeliard"
+      ],
+      [
+        "Lons-le-Saunier",
+        "/places/france/lons-le-saunier"
+      ],
+      [
+        "Dole",
+        "/places/france/dole"
+      ],
+      [
+        "Nevers",
+        "/places/france/nevers"
       ]
     ]
   },
@@ -88,7 +148,7 @@ const LANGS = {
     "support": "Este directorio regional enlaza guías de ciudades. No tiene fotografía propia, punto en el mapa ni lista de lugares cercanos.",
     "cta": "Explorar la región",
     "discoveryHeading": "Ciudades y lugares de Borgoña-Franco Condado",
-    "discoveryIntro": "Comienza en Dijon, continúa hacia Beaune y descubre sus calles históricas y viñedos.",
+    "discoveryIntro": "Descubre Dijon y Beaune, y continúa hacia Besançon, Montbéliard, Lons-le-Saunier, Dole y Nevers.",
     "back": "Volver a Francia",
     "tag": "GUÍA REGIONAL",
     "cards": [
@@ -99,6 +159,26 @@ const LANGS = {
       [
         "Beaune",
         "/places/france/beaune"
+      ],
+      [
+        "Besançon",
+        "/places/france/besancon"
+      ],
+      [
+        "Montbéliard",
+        "/places/france/montbeliard"
+      ],
+      [
+        "Lons-le-Saunier",
+        "/places/france/lons-le-saunier"
+      ],
+      [
+        "Dole",
+        "/places/france/dole"
+      ],
+      [
+        "Nevers",
+        "/places/france/nevers"
       ]
     ]
   },
@@ -112,7 +192,7 @@ const LANGS = {
     "support": "Ce guide régional renvoie vers des guides de villes. Il ne possède ni photographie propre, ni point cartographique, ni liste de lieux proches.",
     "cta": "Explorer la région",
     "discoveryHeading": "Villes et lieux de Bourgogne-Franche-Comté",
-    "discoveryIntro": "Commencez à Dijon, poursuivez vers Beaune et découvrez les rues historiques et les vignobles.",
+    "discoveryIntro": "Découvrez Dijon et Beaune, puis poursuivez vers Besançon, Montbéliard, Lons-le-Saunier, Dole et Nevers.",
     "back": "Retour en France",
     "tag": "GUIDE RÉGIONAL",
     "cards": [
@@ -123,6 +203,26 @@ const LANGS = {
       [
         "Beaune",
         "/places/france/beaune"
+      ],
+      [
+        "Besançon",
+        "/places/france/besancon"
+      ],
+      [
+        "Montbéliard",
+        "/places/france/montbeliard"
+      ],
+      [
+        "Lons-le-Saunier",
+        "/places/france/lons-le-saunier"
+      ],
+      [
+        "Dole",
+        "/places/france/dole"
+      ],
+      [
+        "Nevers",
+        "/places/france/nevers"
       ]
     ]
   },
@@ -136,7 +236,7 @@ const LANGS = {
     "support": "Questa pagina regionale rimanda alle guide delle singole città. Non ha una fotografia propria, un punto sulla mappa o un elenco di luoghi vicini.",
     "cta": "Esplora la regione",
     "discoveryHeading": "Città e luoghi della Borgogna-Franca Contea",
-    "discoveryIntro": "Inizia da Digione, prosegui verso Beaune e scopri le vie storiche e i vigneti.",
+    "discoveryIntro": "Scopri Digione e Beaune, poi prosegui verso Besançon, Montbéliard, Lons-le-Saunier, Dole e Nevers.",
     "back": "Torna in Francia",
     "tag": "GUIDA REGIONALE",
     "cards": [
@@ -147,6 +247,26 @@ const LANGS = {
       [
         "Beaune",
         "/places/france/beaune"
+      ],
+      [
+        "Besançon",
+        "/places/france/besancon"
+      ],
+      [
+        "Montbéliard",
+        "/places/france/montbeliard"
+      ],
+      [
+        "Lons-le-Saunier",
+        "/places/france/lons-le-saunier"
+      ],
+      [
+        "Dole",
+        "/places/france/dole"
+      ],
+      [
+        "Nevers",
+        "/places/france/nevers"
       ]
     ]
   },
@@ -160,7 +280,7 @@ const LANGS = {
     "support": "Deze regionale hub verwijst naar afzonderlijke stadsgidsen. De regio heeft geen eigen foto, kaartpunt of lijst met nabijgelegen plaatsen.",
     "cta": "Ontdek de regio",
     "discoveryHeading": "Steden en plaatsen in Bourgogne-Franche-Comté",
-    "discoveryIntro": "Begin in Dijon, reis verder naar Beaune en ontdek historische straten en wijngaarden.",
+    "discoveryIntro": "Ontdek Dijon en Beaune en reis daarna verder naar Besançon, Montbéliard, Lons-le-Saunier, Dole en Nevers.",
     "back": "Terug naar Frankrijk",
     "tag": "REGIONALE GIDS",
     "cards": [
@@ -171,6 +291,26 @@ const LANGS = {
       [
         "Beaune",
         "/places/france/beaune"
+      ],
+      [
+        "Besançon",
+        "/places/france/besancon"
+      ],
+      [
+        "Montbéliard",
+        "/places/france/montbeliard"
+      ],
+      [
+        "Lons-le-Saunier",
+        "/places/france/lons-le-saunier"
+      ],
+      [
+        "Dole",
+        "/places/france/dole"
+      ],
+      [
+        "Nevers",
+        "/places/france/nevers"
       ]
     ]
   }

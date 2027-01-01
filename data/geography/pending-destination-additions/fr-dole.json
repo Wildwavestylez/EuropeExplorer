@@ -1,0 +1,68 @@
+{
+  "id": "fr-dole",
+  "name": "Dole",
+  "country_code": "FR",
+  "type": "city",
+  "record_status": "active",
+  "publication_status": "source_implemented",
+  "deployment_verified": false,
+  "indexing_status": "unknown",
+  "route": "/places/france/dole",
+  "source_file": "seo-pages/places/france/dole.js",
+  "coordinates": {
+    "lat": 47.0923,
+    "lon": 5.492
+  },
+  "parent_id": null,
+  "discovery_scope": "global",
+  "supported_languages": [
+    "cs",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "nl"
+  ],
+  "localized_names": {
+    "cs": "Dole",
+    "de": "Dole",
+    "en": "Dole",
+    "es": "Dole",
+    "fr": "Dole",
+    "it": "Dole",
+    "nl": "Dole"
+  },
+  "aliases": [
+    "Dole",
+    "Dole, France",
+    "Dole, Jura",
+    "Dole, Bourgogne-Franche-Comté"
+  ],
+  "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Dole_-_Basilique_40.jpg?width=1600",
+    "filePage": "https://commons.wikimedia.org/wiki/File:Dole_-_Basilique_40.jpg",
+    "author": "Christophe.Finot",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "width": 3025,
+    "height": 2177
+  },
+  "sources": [
+    "https://www.doledujura.fr/fileadmin/DOLE_DU_JURA_DECOUVRIR_DOLE/S_INSTALLER_A_DOLE/Livret_d_accueil_2022-net.pdf",
+    "https://www.doletourisme.fr/patrimoine-culturel.htm",
+    "https://www.jura-tourism.com/vivre-le-jura/visiter/villes-et-villages/dole/",
+    "https://www.juramusees.fr/site/maison-natale-de-louis-pasteur/"
+  ],
+  "official_sources": [
+    "https://www.doledujura.fr/fileadmin/DOLE_DU_JURA_DECOUVRIR_DOLE/S_INSTALLER_A_DOLE/Livret_d_accueil_2022-net.pdf",
+    "https://www.doletourisme.fr/patrimoine-culturel.htm",
+    "https://www.jura-tourism.com/vivre-le-jura/visiter/villes-et-villages/dole/",
+    "https://www.juramusees.fr/site/maison-natale-de-louis-pasteur/"
+  ],
+  "editorial_notes": "Dole is a city in Bourgogne-Franche-Comté. This seven-language city landing page follows the approved Plzeň layout.",
+  "editorial_summary": "Dole remained the capital of Franche-Comté until 1674, when it was taken by the forces of Louis XIV.",
+  "source_notes": "Official city/tourism sources support the editorial history; Wikimedia Commons verifies the hero image author, dimensions and license.",
+  "created_from": "SEO_SEQUENCE item 2701",
+  "created_by": "Europe Explorer editorial workflow"
+}

@@ -1,0 +1,68 @@
+{
+  "id": "fr-nevers",
+  "name": "Nevers",
+  "country_code": "FR",
+  "type": "city",
+  "record_status": "active",
+  "publication_status": "source_implemented",
+  "deployment_verified": false,
+  "indexing_status": "unknown",
+  "route": "/places/france/nevers",
+  "source_file": "seo-pages/places/france/nevers.js",
+  "coordinates": {
+    "lat": 46.9896,
+    "lon": 3.1594
+  },
+  "parent_id": null,
+  "discovery_scope": "global",
+  "supported_languages": [
+    "cs",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "nl"
+  ],
+  "localized_names": {
+    "cs": "Nevers",
+    "de": "Nevers",
+    "en": "Nevers",
+    "es": "Nevers",
+    "fr": "Nevers",
+    "it": "Nevers",
+    "nl": "Nevers"
+  },
+  "aliases": [
+    "Nevers",
+    "Nevers, France",
+    "Nevers, Nièvre",
+    "Nevers, Bourgogne-Franche-Comté"
+  ],
+  "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Nevers-Palais_ducal.JPG?width=1600",
+    "filePage": "https://commons.wikimedia.org/wiki/File:Nevers-Palais_ducal.JPG",
+    "author": "Bh.souzani",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "width": 2592,
+    "height": 1728
+  },
+  "sources": [
+    "https://www.nevers.fr/decouvrir-nevers/histoire/nevers",
+    "https://www.nevers.fr/decouvrir-nevers/patrimoine/edifices-publics/le-palais-ducal",
+    "https://www.nevers.fr/decouvrir-nevers/patrimoine/eglises-et-chapelles/cathedrale-saint-cyr-et-sainte-julitte",
+    "https://www.nevers.fr/decouvrir-nevers/la-faience/histoire-de-la-faience"
+  ],
+  "official_sources": [
+    "https://www.nevers.fr/decouvrir-nevers/histoire/nevers",
+    "https://www.nevers.fr/decouvrir-nevers/patrimoine/edifices-publics/le-palais-ducal",
+    "https://www.nevers.fr/decouvrir-nevers/patrimoine/eglises-et-chapelles/cathedrale-saint-cyr-et-sainte-julitte",
+    "https://www.nevers.fr/decouvrir-nevers/la-faience/histoire-de-la-faience"
+  ],
+  "editorial_notes": "Nevers is a city in Bourgogne-Franche-Comté. This seven-language city landing page follows the approved Plzeň layout.",
+  "editorial_summary": "Construction of the Ducal Palace began in 1464 under Jean de Clamecy and was completed after his death in 1491.",
+  "source_notes": "Official city/tourism sources support the editorial history; Wikimedia Commons verifies the hero image author, dimensions and license.",
+  "created_from": "SEO_SEQUENCE item 2702",
+  "created_by": "Europe Explorer editorial workflow"
+}
