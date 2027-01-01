@@ -1,3 +1,4 @@
+// Regional hub contract: no hero photo, map point, or Nearest 8.
 import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 const SITE='https://europe-explorer.org',SLUG='/places/italy/sardegna',ID='it-sardegna',CENTER={lat:'40.0',lon:'9.0',zoom:'7'},LOCALES=['cs','de','en','es','fr','it','nl']
 const COUNTRY={cs:'Itálie',de:'Italien',en:'Italy',es:'Italia',fr:'Italie',it:'Italia',nl:'Italië'}
