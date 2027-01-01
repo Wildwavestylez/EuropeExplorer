@@ -870,6 +870,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'france/saint-quentin.js', slug: '/places/france/saint-quentin', name: 'Saint-Quentin', lat: '49.847', lon: '3.28704', mapLat: '49.847', mapLon: '3.28704', entityType: 'City', storyMinLength: 700, storyMaxLength: 800, photoPolicy: 'required' },
   { file: 'france/argenteuil.js', slug: '/places/france/argenteuil', name: 'Argenteuil', lat: '48.942603', lon: '2.245919', mapLat: '48.942603', mapLon: '2.245919', entityType: 'City', storyMinLength: 700, storyMaxLength: 800, photoPolicy: 'required' },
   { file: 'france/romilly-sur-seine.js', slug: '/places/france/romilly-sur-seine', name: 'Romilly-sur-Seine', lat: '48.51967621', lon: '3.72448325', mapLat: '48.51967621', mapLon: '3.72448325', entityType: 'City', storyMinLength: 700, storyMaxLength: 800, photoPolicy: 'required' },
+  { file: 'france/chalons-en-champagne.js', slug: '/places/france/chalons-en-champagne', name: 'Châlons-en-Champagne', lat: '48.957626', lon: '4.363601', mapLat: '48.957626', mapLon: '4.363601', entityType: 'City', storyMinLength: 700, storyMaxLength: 800, photoPolicy: 'required' },
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City', photoPolicy = 'required', storyMinLength, storyMaxLength }) {
