@@ -3,7 +3,7 @@ import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 const SITE='https://europe-explorer.org'
 const SLUG='/places/france/romilly-sur-seine'
 const DESTINATION_ID='fr-romilly-sur-seine'
-const CENTER={"lat":"48.5196762","lon":"3.7244833","zoom":"16"}
+const CENTER={"lat":"48.51967621","lon":"3.72448325","zoom":"16"}
 const SUPPORTED=["cs","de","en","es","fr","it","nl"]
 const PHOTO = {"src":"https://commons.wikimedia.org/wiki/Special:FilePath/Romilly-sur-Seine%20-%20Parc%20de%20la%20B%C3%A9ch%C3%A8re%20-%20Rock%20remaining%20from%20the%20castle%20garden.jpg?width=1600","filePage":"https://commons.wikimedia.org/wiki/File:Romilly-sur-Seine_-_Parc_de_la_B%C3%A9ch%C3%A8re_-_Rock_remaining_from_the_castle_garden.jpg","author":"Benjism89","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0/","width":2048,"height":1536}
 const REGION_PATH='/places/france/grand-est'
