@@ -1,7 +1,7 @@
 {
-  "registry_version": 1953,
+  "registry_version": 1954,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-31",
+  "updated_at": "2027-01-01",
   "supported_languages": [
     "cs",
     "de",
@@ -103672,6 +103672,84 @@
       "updated_at": "2026-12-31",
       "version": 1,
       "editorial_notes": "Ston historical centre map point 42.8397,17.6964 zoom 16. Dubrovnik Republic acquired Ston/Pelješac in 1333; walls and planned towns protected isthmus and profitable salt pans, UNESCO tentative list describes historic planning complex; surviving wall system about 5.5 km; salt production remains traditional; Mali Ston Bay renowned European flat oyster/mussel farming. Hero photo shows the Ston walls, town and salt pans; author Jules Verne Times Two, Wikimedia Commons, CC BY-SA 4.0."
+    },
+    {
+      "id": "fr-paris",
+      "name": "Paris",
+      "country_code": "FR",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/paris",
+      "source_file": "seo-pages/places/france/paris.js",
+      "coordinates": {
+        "lat": 48.8566,
+        "lon": 2.3522
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Paříž",
+        "de": "Paris",
+        "en": "Paris",
+        "es": "París",
+        "fr": "Paris",
+        "it": "Parigi",
+        "nl": "Parijs"
+      },
+      "aliases": [
+        "Paris, France",
+        "Paříž",
+        "París",
+        "Parigi",
+        "Parijs"
+      ],
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/8/84/Eiffel_Tower_at_night%2C_Paris.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Eiffel_Tower_at_night,_Paris.jpg",
+        "author": "Ivan Kuzmin",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 4288,
+        "height": 2848
+      },
+      "created_at": "2027-01-01",
+      "updated_at": "2027-01-01",
+      "version": 1,
+      "description": "Paříž je hlavní město Francie na řece Seině. Historické jádro na Île de la Cité, Notre-Dame, Louvre, haussmannovské bulváry a Eiffelova věž představují různé vrstvy vývoje evropské metropole.",
+      "sources": [
+        "https://parisjetaime.com/eng/article/the-city-of-antiquity-a217",
+        "https://parisjetaime.com/eng/discover-paris/paris-by-theme/history-of-paris-i127",
+        "https://www.toureiffel.paris/en/the-monument/history",
+        "https://presse.louvre.fr/le-musee-du-louvre-en-bref-1063000220316/?lang=en",
+        "https://whc.unesco.org/en/list/600/",
+        "https://commons.wikimedia.org/wiki/File:Eiffel_Tower_at_night,_Paris.jpg",
+        "https://www.openstreetmap.org/?mlat=48.8566&mlon=2.3522#map=16/48.8566/2.3522"
+      ],
+      "official_sources": [
+        "https://parisjetaime.com/eng/article/the-city-of-antiquity-a217",
+        "https://parisjetaime.com/eng/discover-paris/paris-by-theme/history-of-paris-i127",
+        "https://www.toureiffel.paris/en/the-monument/history",
+        "https://presse.louvre.fr/le-musee-du-louvre-en-bref-1063000220316/?lang=en",
+        "https://whc.unesco.org/en/list/600/"
+      ],
+      "editorial_notes": "Paris is the French capital in Île-de-France. City-centre map point: 48.8566, 2.3522; map CTA opens the global map at zoom 14 without country=FR because France is not in map-country-codes.json. Map coverage is partial: global destination marker is supported after SEO-map export, but the French postal-code layer is not available. Discovery scope is global Nearest 8. Hero photo: Eiffel Tower at night, Paris; Ivan Kuzmin; CC BY-SA 4.0; original 4288×2848; source file page and license URL are stored in photo metadata.",
+      "editorial_summary": "Paříž se rozvíjela na ostrově Île de la Cité a podél Seiny. Její historickou osu tvoří Notre-Dame, Louvre, Haussmannovy bulváry a Eiffelova věž; nábřeží Seiny jsou součástí světového dědictví UNESCO.",
+      "source_notes": "Parisii settlement on Île de la Cité in the 3rd century BC: Paris je t'aime. Louvre fortress built in 1190 and museum inaugurated in 1793: Louvre official press room. Eiffel Tower completed on 31 March 1889 in 2 years, 2 months and 5 days: official Eiffel Tower site. Banks of the Seine inscribed on UNESCO World Heritage List in 1991. Hero image author and CC BY-SA 4.0 verified on Wikimedia Commons.",
+      "created_from": "seo_sequence_2635",
+      "created_by": "Europe Explorer editorial workflow",
+      "discovery_scope": "global"
     }
   ],
   "version": 1751
