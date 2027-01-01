@@ -2,42 +2,89 @@ import fs from 'node:fs'
 import path from 'node:path'
 
 const ROOT = process.cwd()
+const registry = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/geography/registry.json'), 'utf8'))
 const photos = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/geography/destination-photos.json'), 'utf8')).photos || {}
-const entries = Object.entries(photos).filter(([, photo]) => photo && typeof photo.src === 'string' && photo.src.startsWith('https://'))
-const concurrency = 8
+const activeIds = new Set((registry.destinations || [])
+  .filter(d => d.record_status === 'active' && ['source_implemented', 'published'].includes(d.publication_status))
+  .map(d => d.id))
+const entries = Object.entries(photos).filter(([id, photo]) =>
+  activeIds.has(id) && photo && typeof photo.src === 'string' && photo.src.startsWith('https://')
+)
+const concurrency = 2
 const maxAttempts = 3
+const requestGapMs = 500
+const timeoutMs = 12000
 const pause = ms => new Promise(resolve => setTimeout(resolve, ms))
+let nextRequestAt = 0
 let cursor = 0
 const results = []
+
+async function pace() {
+  const now = Date.now()
+  const wait = Math.max(0, nextRequestAt - now)
+  nextRequestAt = Math.max(now, nextRequestAt) + requestGapMs
+  if (wait) await pause(wait)
+}
+
+async function requestImage(url, method) {
+  await pace()
+  const response = await fetch(url, {
+    method,
+    redirect: 'follow',
+    headers: {
+      ...(method === 'GET' ? { Range: 'bytes=0-0' } : {}),
+      'User-Agent': 'EuropeExplorer-PhotoHealthAudit/1.1 (https://europe-explorer.org/)'
+    },
+    signal: AbortSignal.timeout(timeoutMs)
+  })
+  const contentType = response.headers.get('content-type') || ''
+  const result = {
+    status: response.status,
+    contentType,
+    finalUrl: response.url || url,
+    retryAfter: response.headers.get('retry-after') || null,
+    ok: response.ok && /^image\//i.test(contentType)
+  }
+  try { await response.body?.cancel() } catch {}
+  return result
+}
+
+function retryDelay(result, attempt) {
+  const raw = result.retryAfter || ''
+  const seconds = Number(raw)
+  if (Number.isFinite(seconds) && seconds > 0) return Math.min(60000, seconds * 1000)
+  const date = Date.parse(raw)
+  if (Number.isFinite(date)) return Math.max(1000, Math.min(60000, date - Date.now()))
+  return Math.min(30000, 3000 * attempt * attempt)
+}
 
 async function check([id, photo]) {
   let last = null
   for (let attempt = 1; attempt <= maxAttempts; attempt++) {
     try {
-      const response = await fetch(photo.src, {
-        method: 'GET',
-        redirect: 'follow',
-        headers: {
-          'Range': 'bytes=0-0',
-          'User-Agent': 'EuropeExplorer-PhotoHealthAudit/1.0 (https://europe-explorer.org/)'
-        },
-        signal: AbortSignal.timeout(20000)
-      })
-      const contentType = response.headers.get('content-type') || ''
-      const finalUrl = response.url || photo.src
-      const ok = response.ok && /^image\//i.test(contentType)
-      last = { id, src: photo.src, finalUrl, status: response.status, contentType, ok }
-      try { await response.body?.cancel() } catch {}
-      if (ok) return last
-      if (![429, 500, 502, 503, 504].includes(response.status)) return last
-      const retryAfter = Number(response.headers.get('retry-after') || 0)
-      await pause(Math.max(retryAfter * 1000, 1000 * attempt * attempt))
+      last = await requestImage(photo.src, 'HEAD')
+      if (last.ok || last.status === 404) return { id, src: photo.src, ...last, classification: last.ok ? 'passed' : 'broken' }
+
+      // Some image hosts reject HEAD or return an HTML response for it; verify with a one-byte GET.
+      if ([403, 405, 501].includes(last.status) || !last.contentType || !/^image\//i.test(last.contentType)) {
+        const getResult = await requestImage(photo.src, 'GET')
+        last = getResult
+        if (last.ok || last.status === 404) return { id, src: photo.src, ...last, classification: last.ok ? 'passed' : 'broken' }
+      }
+
+      if (last.status === 429 || [500, 502, 503, 504].includes(last.status)) {
+        if (attempt < maxAttempts) await pause(retryDelay(last, attempt))
+        continue
+      }
+      if (last.status === 403) return { id, src: photo.src, ...last, classification: 'unverified' }
+      return { id, src: photo.src, ...last, classification: 'broken' }
     } catch (error) {
-      last = { id, src: photo.src, ok: false, error: String(error?.message || error) }
-      if (attempt < maxAttempts) await pause(1000 * attempt * attempt)
+      last = { ok: false, error: String(error?.message || error), classification: 'unverified' }
+      if (attempt < maxAttempts) await pause(3000 * attempt * attempt)
     }
   }
-  return last || { id, src: photo.src, ok: false, error: 'unknown failure' }
+  const classification = last?.status === 429 ? 'rate-limited' : 'unverified'
+  return { id, src: photo.src, ...last, ok: false, classification }
 }
 
 async function worker() {
@@ -46,13 +93,23 @@ async function worker() {
     if (index >= entries.length) return
     results[index] = await check(entries[index])
     if ((index + 1) % 100 === 0 || index + 1 === entries.length) {
-      console.log('Checked ' + (index + 1) + '/' + entries.length + ' photo URLs')
+      console.log('Checked ' + (index + 1) + '/' + entries.length + ' active photo URLs')
     }
   }
 }
 
 await Promise.all(Array.from({ length: Math.min(concurrency, entries.length) }, worker))
-const failed = results.filter(result => !result?.ok)
-const summary = { checked: results.length, passed: results.length - failed.length, failed: failed.length, failures: failed }
+const broken = results.filter(result => result?.classification === 'broken')
+const rateLimited = results.filter(result => result?.classification === 'rate-limited')
+const unverified = results.filter(result => result?.classification === 'unverified')
+const passed = results.filter(result => result?.classification === 'passed')
+const summary = {
+  checked: results.length,
+  passed: passed.length,
+  confirmedBroken: broken.length,
+  rateLimited: rateLimited.length,
+  unverified: unverified.length,
+  failures: [...broken, ...rateLimited, ...unverified]
+}
 console.log(JSON.stringify(summary, null, 2))
-if (failed.length) process.exitCode = 1
+if (broken.length || rateLimited.length || unverified.length) process.exitCode = 1
