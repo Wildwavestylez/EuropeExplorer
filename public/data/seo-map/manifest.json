@@ -10,10 +10,10 @@
     "nl"
   ],
   "source": "data/geography/registry.json",
-  "source_registry_version": 1989,
+  "source_registry_version": 1993,
   "cell_size_degrees": 1,
-  "destination_count": 1497,
-  "cell_count": 177,
+  "destination_count": 1501,
+  "cell_count": 180,
   "cells": [
     {
       "id": "125-194",
@@ -1816,6 +1816,26 @@
       }
     },
     {
+      "id": "138-179",
+      "file": "/data/seo-map/cells/138-179.json",
+      "destination_count": 1,
+      "locale_counts": {
+        "cs": 1,
+        "de": 1,
+        "en": 1,
+        "es": 1,
+        "fr": 1,
+        "it": 1,
+        "nl": 1
+      },
+      "bounds": {
+        "minLat": 48,
+        "maxLat": 49,
+        "minLon": -1,
+        "maxLon": 0
+      }
+    },
+    {
       "id": "138-180",
       "file": "/data/seo-map/cells/138-180.json",
       "destination_count": 1,
@@ -1853,6 +1873,26 @@
         "maxLat": 49,
         "minLon": 2,
         "maxLon": 3
+      }
+    },
+    {
+      "id": "138-184",
+      "file": "/data/seo-map/cells/138-184.json",
+      "destination_count": 1,
+      "locale_counts": {
+        "cs": 1,
+        "de": 1,
+        "en": 1,
+        "es": 1,
+        "fr": 1,
+        "it": 1,
+        "nl": 1
+      },
+      "bounds": {
+        "minLat": 48,
+        "maxLat": 49,
+        "minLon": 4,
+        "maxLon": 5
       }
     },
     {
@@ -2293,6 +2333,26 @@
         "maxLat": 50,
         "minLon": 3,
         "maxLon": 4
+      }
+    },
+    {
+      "id": "139-184",
+      "file": "/data/seo-map/cells/139-184.json",
+      "destination_count": 2,
+      "locale_counts": {
+        "cs": 2,
+        "de": 2,
+        "en": 2,
+        "es": 2,
+        "fr": 2,
+        "it": 2,
+        "nl": 2
+      },
+      "bounds": {
+        "minLat": 49,
+        "maxLat": 50,
+        "minLon": 4,
+        "maxLon": 5
       }
     },
     {

@@ -1,0 +1,40 @@
+{
+  "cell_id": "138-184",
+  "bounds": {
+    "minLat": 48,
+    "maxLat": 49,
+    "minLon": 4,
+    "maxLon": 5
+  },
+  "destinations": [
+    {
+      "id": "fr-troyes",
+      "name": "Troyes",
+      "localized_names": {
+        "cs": "Troyes",
+        "de": "Troyes",
+        "en": "Troyes",
+        "es": "Troyes",
+        "fr": "Troyes",
+        "it": "Troyes",
+        "nl": "Troyes"
+      },
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.2973,
+        "lon": 4.0744
+      },
+      "route": "/places/france/troyes",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    }
+  ]
+}
