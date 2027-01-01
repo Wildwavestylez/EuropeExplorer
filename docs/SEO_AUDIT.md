@@ -2,9 +2,9 @@
 
 ## Regional hub isolation
 
-Active regional hubs checked: 100 | Map points found: 0 | Own Nearest 8 shards found: 0 | Incoming Nearest 8 references found: 0
+Active regional hubs checked: 101 | Map points found: 0 | Own Nearest 8 shards found: 0 | Incoming Nearest 8 references found: 0
 
-Generated: 2027-01-01 | Registry active published/source_implemented pages: 1590 | Expected locale pages: 11130
+Generated: 2027-01-01 | Registry active published/source_implemented pages: 1594 | Expected locale pages: 11158
 
 ## Findings by type
 
