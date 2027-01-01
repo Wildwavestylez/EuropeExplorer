@@ -13,9 +13,9 @@ const LANGS = {
     "eyebrow": "FRANCIE · PAYS DE LA LOIRE",
     "kicker": "Mezi řekou a Atlantikem",
     "hook": "Pays de la Loire spojuje široké údolí Loiry s atlantickým pobřežím. Nantes vypráví příběh někdejší bretaňské metropole, Saint-Nazaire připomíná průmyslovou sílu přístavu a loděnic, zatímco mokřady Brière, ostrovy a písečné pláže ukazují odlišnou tvář západní Francie. Region tvoří pět departementů a jeho krajinu propojují řeky, historická města, zámky i dlouhé pobřežní stezky.",
-    "support": "Tento regionální rozcestník představuje Pays de la Loire jako celek. Městské průvodce Nantes a Saint-Nazaire budou doplňovány podle produkční sekvence.",
+    "support": "Tento regionální rozcestník představuje Pays de la Loire jako celek. Městské průvodce Nantes, Saint-Nazaire a Angers se doplňují podle produkční sekvence.",
     "discoveryHeading": "Města a místa Pays de la Loire",
-    "discoveryIntro": "Poznejte Nantes a Saint-Nazaire – vévodský hrad, historické přístavy, loděnice a kulturní proměnu atlantického pobřeží.",
+    "discoveryIntro": "Poznejte Nantes, Saint-Nazaire a Angers – vévodské dědictví, historické přístavy, středověkou pevnost a kulturní krajinu západní Francie.",
     "back": "Zpět na Francii",
     "tag": "REGIONÁLNÍ PRŮVODCE",
     "cards": [
@@ -26,6 +26,10 @@ const LANGS = {
       [
         "Saint-Nazaire",
         "/places/france/saint-nazaire"
+      ],
+      [
+        "Angers",
+        "/places/france/angers"
       ]
     ]
   },
@@ -36,9 +40,9 @@ const LANGS = {
     "eyebrow": "FRANKREICH · PAYS DE LA LOIRE",
     "kicker": "Zwischen Fluss und Atlantik",
     "hook": "Pays de la Loire verbindet das weite Loiretal mit der Atlantikküste. Nantes erzählt von seiner Vergangenheit als bretonisches Machtzentrum, Saint-Nazaire steht für Hafenindustrie und Schiffbau, während die Sümpfe der Brière, Inseln und Sandstrände eine andere Seite Westfrankreichs zeigen. Die Region umfasst fünf Départements; Flüsse, historische Städte, Schlösser und lange Küstenwege prägen ihre vielfältige Landschaft.",
-    "support": "Dieser regionale Wegweiser stellt Pays de la Loire als Ganzes vor. Stadtführer zu Nantes und Saint-Nazaire werden entsprechend der Produktionsreihenfolge ergänzt.",
+    "support": "Dieser regionale Wegweiser stellt Pays de la Loire als Ganzes vor. Stadtführer zu Nantes, Saint-Nazaire und Angers werden entsprechend der Produktionsreihenfolge ergänzt.",
     "discoveryHeading": "Städte und Orte in Pays de la Loire",
-    "discoveryIntro": "Entdecken Sie Nantes und Saint-Nazaire – Herzogsschloss, historische Häfen, Werften und den kulturellen Wandel der Atlantikküste.",
+    "discoveryIntro": "Entdecken Sie Nantes, Saint-Nazaire und Angers – herzogliches Erbe, historische Häfen, mittelalterliche Festungen und die Kulturlandschaft Westfrankreichs.",
     "back": "Zurück nach Frankreich",
     "tag": "REGIONALER REISEFÜHRER",
     "cards": [
@@ -49,6 +53,10 @@ const LANGS = {
       [
         "Saint-Nazaire",
         "/places/france/saint-nazaire"
+      ],
+      [
+        "Angers",
+        "/places/france/angers"
       ]
     ]
   },
@@ -59,9 +67,9 @@ const LANGS = {
     "eyebrow": "FRANCE · PAYS DE LA LOIRE",
     "kicker": "Between river and Atlantic",
     "hook": "Pays de la Loire brings together the broad Loire Valley and the Atlantic coast. Nantes reflects its past as a centre of Breton power, while Saint-Nazaire tells the story of port industry and shipbuilding. The marshes of Brière, offshore islands and long sandy beaches reveal another side of western France. Five departments make up the region, whose landscapes are linked by rivers, historic towns, châteaux and coastal paths.",
-    "support": "This regional guide introduces Pays de la Loire as a whole. City guides for Nantes and Saint-Nazaire will be added in sequence.",
+    "support": "This regional guide introduces Pays de la Loire as a whole. City guides for Nantes, Saint-Nazaire and Angers are added in production order.",
     "discoveryHeading": "Cities and places in Pays de la Loire",
-    "discoveryIntro": "Discover Nantes and Saint-Nazaire – a ducal château, historic harbours, shipyards and the cultural reinvention of the Atlantic coast.",
+    "discoveryIntro": "Discover Nantes, Saint-Nazaire and Angers – ducal heritage, historic harbours, a medieval fortress and the cultural landscapes of western France.",
     "back": "Back to France",
     "tag": "REGIONAL GUIDE",
     "cards": [
@@ -72,6 +80,10 @@ const LANGS = {
       [
         "Saint-Nazaire",
         "/places/france/saint-nazaire"
+      ],
+      [
+        "Angers",
+        "/places/france/angers"
       ]
     ]
   },
@@ -82,9 +94,9 @@ const LANGS = {
     "eyebrow": "FRANCIA · PAÍSES DEL LOIRA",
     "kicker": "Entre el río y el Atlántico",
     "hook": "Los Países del Loira reúnen el amplio valle del Loira y la costa atlántica. Nantes conserva la memoria de su pasado como centro del poder bretón, mientras Saint-Nazaire cuenta la historia del puerto industrial y la construcción naval. Los humedales de Brière, las islas y las largas playas de arena muestran otra cara del oeste francés. La región comprende cinco departamentos y combina ríos, ciudades históricas, castillos y senderos litorales.",
-    "support": "Esta guía regional presenta los Países del Loira en su conjunto. Las guías urbanas de Nantes y Saint-Nazaire se incorporarán según la secuencia de producción.",
+    "support": "Esta guía regional presenta los Países del Loira en su conjunto. Las guías urbanas de Nantes, Saint-Nazaire y Angers se incorporan según la secuencia de producción.",
     "discoveryHeading": "Ciudades y lugares de los Países del Loira",
-    "discoveryIntro": "Descubre Nantes y Saint-Nazaire: un castillo ducal, puertos históricos, astilleros y la transformación cultural de la costa atlántica.",
+    "discoveryIntro": "Descubre Nantes, Saint-Nazaire y Angers: herencia ducal, puertos históricos, una fortaleza medieval y los paisajes culturales del oeste de Francia.",
     "back": "Volver a Francia",
     "tag": "GUÍA REGIONAL",
     "cards": [
@@ -95,6 +107,10 @@ const LANGS = {
       [
         "Saint-Nazaire",
         "/places/france/saint-nazaire"
+      ],
+      [
+        "Angers",
+        "/places/france/angers"
       ]
     ]
   },
@@ -105,9 +121,9 @@ const LANGS = {
     "eyebrow": "FRANCE · PAYS DE LA LOIRE",
     "kicker": "Entre fleuve et Atlantique",
     "hook": "Les Pays de la Loire réunissent la vaste vallée de la Loire et le littoral atlantique. Nantes garde la mémoire de son rôle historique au cœur du pouvoir breton, tandis que Saint-Nazaire raconte l’histoire du port industriel et de la construction navale. Les marais de Brière, les îles et les longues plages de sable révèlent une autre facette de l’ouest français. La région compte cinq départements et associe fleuves, villes anciennes, châteaux et chemins côtiers.",
-    "support": "Ce guide régional présente les Pays de la Loire dans leur ensemble. Les guides consacrés à Nantes et Saint-Nazaire seront ajoutés selon la séquence de production.",
+    "support": "Ce guide régional présente les Pays de la Loire dans leur ensemble. Les guides consacrés à Nantes, Saint-Nazaire et Angers sont ajoutés selon la séquence de production.",
     "discoveryHeading": "Villes et lieux des Pays de la Loire",
-    "discoveryIntro": "Découvrez Nantes et Saint-Nazaire : château ducal, ports historiques, chantiers navals et renouveau culturel du littoral atlantique.",
+    "discoveryIntro": "Découvrez Nantes, Saint-Nazaire et Angers : héritage ducal, ports historiques, forteresse médiévale et paysages culturels de l’ouest de la France.",
     "back": "Retour en France",
     "tag": "GUIDE RÉGIONAL",
     "cards": [
@@ -118,6 +134,10 @@ const LANGS = {
       [
         "Saint-Nazaire",
         "/places/france/saint-nazaire"
+      ],
+      [
+        "Angers",
+        "/places/france/angers"
       ]
     ]
   },
@@ -128,9 +148,9 @@ const LANGS = {
     "eyebrow": "FRANCIA · PAESI DELLA LOIRA",
     "kicker": "Tra fiume e Atlantico",
     "hook": "I Paesi della Loira riuniscono l’ampia valle della Loira e la costa atlantica. Nantes conserva la memoria del suo passato come centro del potere bretone, mentre Saint-Nazaire racconta la storia del porto industriale e della cantieristica. Le paludi della Brière, le isole e le lunghe spiagge sabbiose mostrano un altro volto della Francia occidentale. La regione comprende cinque dipartimenti e intreccia fiumi, città storiche, castelli e sentieri costieri.",
-    "support": "Questa guida regionale presenta i Paesi della Loira nel loro insieme. Le guide dedicate a Nantes e Saint-Nazaire saranno aggiunte secondo la sequenza di produzione.",
+    "support": "Questa guida regionale presenta i Paesi della Loira nel loro insieme. Le guide dedicate a Nantes, Saint-Nazaire e Angers vengono aggiunte secondo la sequenza di produzione.",
     "discoveryHeading": "Città e luoghi dei Paesi della Loira",
-    "discoveryIntro": "Scopri Nantes e Saint-Nazaire: castello ducale, porti storici, cantieri navali e trasformazione culturale della costa atlantica.",
+    "discoveryIntro": "Scopri Nantes, Saint-Nazaire e Angers: eredità ducale, porti storici, fortezza medievale e paesaggi culturali della Francia occidentale.",
     "back": "Torna in Francia",
     "tag": "GUIDA REGIONALE",
     "cards": [
@@ -141,6 +161,10 @@ const LANGS = {
       [
         "Saint-Nazaire",
         "/places/france/saint-nazaire"
+      ],
+      [
+        "Angers",
+        "/places/france/angers"
       ]
     ]
   },
@@ -151,9 +175,9 @@ const LANGS = {
     "eyebrow": "FRANKRIJK · PAYS DE LA LOIRE",
     "kicker": "Tussen rivier en oceaan",
     "hook": "Pays de la Loire verbindt het brede Loiredal met de Atlantische kust. Nantes herinnert aan zijn vroegere rol als centrum van de Bretonse macht; Saint-Nazaire vertelt het verhaal van de havenindustrie en scheepsbouw. De moerassen van Brière, eilanden en lange zandstranden tonen een andere kant van West-Frankrijk. De regio bestaat uit vijf departementen en brengt rivieren, historische steden, kastelen en kustpaden samen.",
-    "support": "Deze regionale gids laat Pays de la Loire als geheel zien. Stadsgidsen voor Nantes en Saint-Nazaire worden volgens de productievolgorde toegevoegd.",
+    "support": "Deze regionale gids laat Pays de la Loire als geheel zien. Stadsgidsen voor Nantes, Saint-Nazaire en Angers worden volgens de productievolgorde toegevoegd.",
     "discoveryHeading": "Steden en plaatsen in Pays de la Loire",
-    "discoveryIntro": "Ontdek Nantes en Saint-Nazaire – een hertogelijk kasteel, historische havens, scheepswerven en de culturele vernieuwing van de Atlantische kust.",
+    "discoveryIntro": "Ontdek Nantes, Saint-Nazaire en Angers – hertogelijk erfgoed, historische havens, een middeleeuwse vesting en het cultuurlandschap van West-Frankrijk.",
     "back": "Terug naar Frankrijk",
     "tag": "REGIONALE GIDS",
     "cards": [
@@ -164,6 +188,10 @@ const LANGS = {
       [
         "Saint-Nazaire",
         "/places/france/saint-nazaire"
+      ],
+      [
+        "Angers",
+        "/places/france/angers"
       ]
     ]
   }
