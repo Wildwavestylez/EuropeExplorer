@@ -8,7 +8,7 @@
   "expectedDuplicatePhotos": 0,
   "applyAfterReview": false,
   "scriptRevision": "country-generic-live-url-repair-global-complete",
-  "runNote": "Dry-run only. Pre-apply live photo health run 53077064642 on 32d9 found 26 broken URLs after the earlier German batch. The 19 non-DE targets were repaired in 588f0ca8. This follow-up covers the 7 additional residual URLs: 5 Germany (Contwig, Einbeck, Speyer, Trier, Zeulenroda-Triebes), Italy (Anzio), Slovakia (Brezno). The post-apply full health run 53078302561 is still running; no apply is authorized until its results and this dry-run are reviewed.",
+  "runNote": "Dry-run only. Pre-apply live photo health run 53077064642 found 26 residual broken URLs after the earlier German batch. The 19 non-DE targets were repaired in 588f0ca8. This follow-up covers 7 additional residual URLs: 5 Germany (Contwig, Einbeck, Speyer, Trier, Zeulenroda-Triebes), Italy (Anzio), Slovakia (Brezno). First dry-run found 6/7; Brezno's old file page was not found, so this rerun uses the verified high-resolution Štefánikovo Square file. No apply is authorized until all 7 pass.",
   "reviewedRejectIds": [],
   "targetSnapshot": [
     {
@@ -66,8 +66,8 @@
       "matchNote": "The file description explicitly identifies the Anzio Casino known as Il Paradiso del mare, designed by Cesare Bazzani; exact landmark cited in the destination editorial notes."
     },
     "sk-brezno": {
-      "fileTitle": "File:Brezno, Štefánikovo námestí (duben 2026).jpg",
-      "matchNote": "Existing file page identifies the historic Štefánikovo námestie in Brezno; regenerate the current original URL and preserve CC0 attribution metadata."
+      "fileTitle": "File:Brezno - Štefánikovo nám. č. 13.JPG",
+      "matchNote": "Historic burgher house at Štefánikovo Square in Brezno; Commons file page identifies the town and main-square location, original 3583×2436, CC BY-SA 4.0."
     }
   }
 }
