@@ -2704,8 +2704,8 @@ První společně potvrzené destinace v pořadí výroby:
 2677. Troyes — HOTOVO
 2678. Romilly-sur-Seine — HOTOVO
 2679. Châlons-en-Champagne — HOTOVO
-2680. Reims
-2681. Chaumont
+2680. Reims — HOTOVO
+2681. Chaumont — HOTOVO
 2682. Saint-Dizier
 2683. Nancy
 2684. Vandœuvre-lès-Nancy
