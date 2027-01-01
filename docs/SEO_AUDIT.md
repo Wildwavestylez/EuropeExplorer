@@ -4,7 +4,7 @@
 
 Active regional hubs checked: 102 | Map points found: 0 | Own Nearest 8 shards found: 0 | Incoming Nearest 8 references found: 0
 
-Generated: 2027-01-01 | Registry active published/source_implemented pages: 1604 | Expected locale pages: 11228
+Generated: 2027-01-01 | Registry active published/source_implemented pages: 1605 | Expected locale pages: 11235
 
 ## Findings by type
 
