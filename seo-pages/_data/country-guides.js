@@ -925,6 +925,407 @@ export const COUNTRY_GUIDES = {
       }
      }
   },
+  france: {
+    "code": "FR",
+    "slug": "/places/france",
+    "schemaName": "France",
+    "alternateNames": [
+      "French Republic",
+      "République française"
+    ],
+    "center": {
+      "lat": 46.6,
+      "lon": 2.4,
+      "zoom": 6
+    },
+    "regions": [
+      {
+        "names": {
+          "cs": "Île-de-France",
+          "de": "Île-de-France",
+          "en": "Île-de-France",
+          "es": "Isla de Francia",
+          "fr": "Île-de-France",
+          "it": "Île-de-France",
+          "nl": "Île-de-France"
+        },
+        "descriptions": {
+          "cs": "Paříž, Versailles, královské dějiny a metropolitní okolí.",
+          "de": "Paris, Versailles, königliche Geschichte und das Hauptstadtgebiet.",
+          "en": "Paris, Versailles, royal history and the capital region.",
+          "es": "París, Versalles, historia real y la región de la capital.",
+          "fr": "Paris, Versailles, l’histoire royale et la région capitale.",
+          "it": "Parigi, Versailles, storia reale e regione della capitale.",
+          "nl": "Parijs, Versailles, koninklijke geschiedenis en de hoofdstedelijke regio."
+        },
+        "route": "/places/france/ile-de-france"
+      },
+      {
+        "names": {
+          "cs": "Hauts-de-France",
+          "de": "Hauts-de-France",
+          "en": "Hauts-de-France",
+          "es": "Alta Francia",
+          "fr": "Hauts-de-France",
+          "it": "Alta Francia",
+          "nl": "Hauts-de-France"
+        },
+        "descriptions": {
+          "cs": "Flandry, pobřeží Lamanšského průlivu, Lille a průmyslové dědictví.",
+          "de": "Flandern, Ärmelkanalküste, Lille und industrielles Erbe.",
+          "en": "Flanders, the Channel coast, Lille and industrial heritage.",
+          "es": "Flandes, la costa del canal, Lille y el patrimonio industrial.",
+          "fr": "Flandre, littoral de la Manche, Lille et patrimoine industriel.",
+          "it": "Fiandre, costa della Manica, Lille e patrimonio industriale.",
+          "nl": "Vlaanderen, de Kanaalkust, Lille en industrieel erfgoed."
+        }
+      },
+      {
+        "names": {
+          "cs": "Normandie",
+          "de": "Normandie",
+          "en": "Normandy",
+          "es": "Normandía",
+          "fr": "Normandie",
+          "it": "Normandia",
+          "nl": "Normandië"
+        },
+        "descriptions": {
+          "cs": "Vylodění spojenců, Rouen, opatství a ústí Seiny.",
+          "de": "D-Day-Küste, Rouen, Abteien und die Seine-Mündung.",
+          "en": "The D-Day coast, Rouen, abbeys and the Seine estuary.",
+          "es": "La costa del Desembarco, Ruan, abadías y la desembocadura del Sena.",
+          "fr": "Les plages du Débarquement, Rouen, les abbayes et l’estuaire de la Seine.",
+          "it": "Le spiagge dello sbarco, Rouen, abbazie ed estuario della Senna.",
+          "nl": "De D-daykust, Rouen, abdijen en de monding van de Seine."
+        }
+      },
+      {
+        "names": {
+          "cs": "Grand Est",
+          "de": "Grand Est",
+          "en": "Grand Est",
+          "es": "Gran Este",
+          "fr": "Grand Est",
+          "it": "Grande Est",
+          "nl": "Grand Est"
+        },
+        "descriptions": {
+          "cs": "Alsasko, Champagne, Lotrinsko a hranice na Rýně.",
+          "de": "Elsass, Champagne, Lothringen und die Rheingrenze.",
+          "en": "Alsace, Champagne, Lorraine and the Rhine frontier.",
+          "es": "Alsacia, Champaña, Lorena y la frontera del Rin.",
+          "fr": "Alsace, Champagne, Lorraine et frontière rhénane.",
+          "it": "Alsazia, Champagne, Lorena e frontiera del Reno.",
+          "nl": "Elzas, Champagne, Lotharingen en de Rijn-grensstreek."
+        }
+      },
+      {
+        "names": {
+          "cs": "Bretagne",
+          "de": "Bretagne",
+          "en": "Brittany",
+          "es": "Bretaña",
+          "fr": "Bretagne",
+          "it": "Bretagna",
+          "nl": "Bretagne"
+        },
+        "descriptions": {
+          "cs": "Atlantické útesy, keltské dědictví a opevněné přístavy.",
+          "de": "Atlantische Landspitzen, keltisches Erbe und befestigte Hafenstädte.",
+          "en": "Atlantic headlands, Celtic heritage and walled port towns.",
+          "es": "Cabos atlánticos, herencia celta y puertos amurallados.",
+          "fr": "Caps atlantiques, héritage celtique et ports fortifiés.",
+          "it": "Promontori atlantici, eredità celtica e porti fortificati.",
+          "nl": "Atlantische kapen, Keltisch erfgoed en ommuurde havensteden."
+        }
+      },
+      {
+        "names": {
+          "cs": "Pays de la Loire",
+          "de": "Pays de la Loire",
+          "en": "Pays de la Loire",
+          "es": "Países del Loira",
+          "fr": "Pays de la Loire",
+          "it": "Paesi della Loira",
+          "nl": "Pays de la Loire"
+        },
+        "descriptions": {
+          "cs": "Ústí Loiry, Nantes, historická města a pláže Atlantiku.",
+          "de": "Loire-Mündung, Nantes, historische Städte und Atlantikstrände.",
+          "en": "The Loire estuary, Nantes, historic towns and Atlantic beaches.",
+          "es": "El estuario del Loira, Nantes, ciudades históricas y playas atlánticas.",
+          "fr": "Estuaire de la Loire, Nantes, villes historiques et plages atlantiques.",
+          "it": "Estuario della Loira, Nantes, città storiche e spiagge atlantiche.",
+          "nl": "De monding van de Loire, Nantes, historische steden en Atlantische stranden."
+        }
+      },
+      {
+        "names": {
+          "cs": "Centre-Val de Loire",
+          "de": "Centre-Val de Loire",
+          "en": "Centre-Val de Loire",
+          "es": "Centro-Valle del Loira",
+          "fr": "Centre-Val de Loire",
+          "it": "Centro-Valle della Loira",
+          "nl": "Centre-Val de Loire"
+        },
+        "descriptions": {
+          "cs": "Zámky na Loiře a historická města podél řeky.",
+          "de": "Schlösser an der Loire und historische Flussstädte.",
+          "en": "The Loire Valley châteaux and historic river towns.",
+          "es": "Los castillos del Loira y las ciudades históricas del río.",
+          "fr": "Châteaux de la Loire et villes historiques au fil du fleuve.",
+          "it": "Castelli della Loira e città storiche lungo il fiume.",
+          "nl": "De kastelen van de Loire en historische rivierplaatsen."
+        }
+      },
+      {
+        "names": {
+          "cs": "Bourgogne-Franche-Comté",
+          "de": "Bourgogne-Franche-Comté",
+          "en": "Burgundy–Franche-Comté",
+          "es": "Borgoña-Franco Condado",
+          "fr": "Bourgogne-Franche-Comté",
+          "it": "Borgogna-Franca Contea",
+          "nl": "Bourgondië-Franche-Comté"
+        },
+        "descriptions": {
+          "cs": "Vinice, kláštery, Dijon a podhůří Jury.",
+          "de": "Weinberge, Klöster, Dijon und der Jura-Rand.",
+          "en": "Vineyards, abbeys, Dijon and the Jura foothills.",
+          "es": "Viñedos, abadías, Dijon y las estribaciones del Jura.",
+          "fr": "Vignobles, abbayes, Dijon et contreforts du Jura.",
+          "it": "Vigneti, abbazie, Digione e pendici del Giura.",
+          "nl": "Wijngaarden, abdijen, Dijon en de uitlopers van de Jura."
+        }
+      },
+      {
+        "names": {
+          "cs": "Nouvelle-Aquitaine",
+          "de": "Nouvelle-Aquitaine",
+          "en": "Nouvelle-Aquitaine",
+          "es": "Nueva Aquitania",
+          "fr": "Nouvelle-Aquitaine",
+          "it": "Nuova Aquitania",
+          "nl": "Nouvelle-Aquitaine"
+        },
+        "descriptions": {
+          "cs": "Bordeaux, Atlantik, Dordogne a Pyreneje.",
+          "de": "Bordeaux, Atlantikküste, Dordogne und Pyrenäen.",
+          "en": "Bordeaux, the Atlantic coast, Dordogne and the Pyrenees.",
+          "es": "Burdeos, la costa atlántica, Dordoña y los Pirineos.",
+          "fr": "Bordeaux, littoral atlantique, Dordogne et Pyrénées.",
+          "it": "Bordeaux, costa atlantica, Dordogna e Pirenei.",
+          "nl": "Bordeaux, de Atlantische kust, Dordogne en de Pyreneeën."
+        }
+      },
+      {
+        "names": {
+          "cs": "Occitanie",
+          "de": "Occitanie",
+          "en": "Occitania",
+          "es": "Occitania",
+          "fr": "Occitanie",
+          "it": "Occitania",
+          "nl": "Occitanië"
+        },
+        "descriptions": {
+          "cs": "Toulouse, Středomoří, Pyreneje a římské dědictví.",
+          "de": "Toulouse, Mittelmeer, Pyrenäen und römisches Erbe.",
+          "en": "Toulouse, the Mediterranean, the Pyrenees and Roman heritage.",
+          "es": "Toulouse, el Mediterráneo, los Pirineos y el legado romano.",
+          "fr": "Toulouse, Méditerranée, Pyrénées et héritage romain.",
+          "it": "Tolosa, Mediterraneo, Pirenei ed eredità romana.",
+          "nl": "Toulouse, de Middellandse Zee, de Pyreneeën en Romeins erfgoed."
+        }
+      },
+      {
+        "names": {
+          "cs": "Auvergne-Rhône-Alpes",
+          "de": "Auvergne-Rhône-Alpes",
+          "en": "Auvergne-Rhône-Alpes",
+          "es": "Auvernia-Ródano-Alpes",
+          "fr": "Auvergne-Rhône-Alpes",
+          "it": "Alvernia-Rodano-Alpi",
+          "nl": "Auvergne-Rhône-Alpes"
+        },
+        "descriptions": {
+          "cs": "Alpy, Lyon, sopečná Auvergne a horská jezera.",
+          "de": "Alpen, Lyon, das vulkanische Auvergne und Bergseen.",
+          "en": "The Alps, Lyon, volcanic Auvergne and mountain lakes.",
+          "es": "Los Alpes, Lyon, la volcánica Auvernia y lagos de montaña.",
+          "fr": "Alpes, Lyon, Auvergne volcanique et lacs de montagne.",
+          "it": "Alpi, Lione, Alvernia vulcanica e laghi di montagna.",
+          "nl": "De Alpen, Lyon, vulkanisch Auvergne en bergmeren."
+        }
+      },
+      {
+        "names": {
+          "cs": "Provence-Alpes-Côte d’Azur",
+          "de": "Provence-Alpes-Côte d’Azur",
+          "en": "Provence-Alpes-Côte d’Azur",
+          "es": "Provenza-Alpes-Costa Azul",
+          "fr": "Provence-Alpes-Côte d’Azur",
+          "it": "Provenza-Alpi-Costa Azzurra",
+          "nl": "Provence-Alpes-Côte d’Azur"
+        },
+        "descriptions": {
+          "cs": "Středomořské pobřeží, Provence, Alpy a Azurové pobřeží.",
+          "de": "Mittelmeerküste, Provence, Alpen und Côte d’Azur.",
+          "en": "The Mediterranean coast, Provence, the Alps and the Côte d’Azur.",
+          "es": "La costa mediterránea, Provenza, los Alpes y la Costa Azul.",
+          "fr": "Littoral méditerranéen, Provence, Alpes et Côte d’Azur.",
+          "it": "Costa mediterranea, Provenza, Alpi e Costa Azzurra.",
+          "nl": "De Middellandse Zeekust, Provence, de Alpen en de Côte d’Azur."
+        }
+      },
+      {
+        "names": {
+          "cs": "Corse",
+          "de": "Corse",
+          "en": "Corsica",
+          "es": "Córcega",
+          "fr": "Corse",
+          "it": "Corsica",
+          "nl": "Corsica"
+        },
+        "descriptions": {
+          "cs": "Středomořský ostrov hor, pobřežních měst a osobité kultury.",
+          "de": "Eine Mittelmeerinsel mit Bergen, Küstenorten und eigener Kultur.",
+          "en": "A Mediterranean island of mountains, coastal towns and distinct culture.",
+          "es": "Una isla mediterránea de montañas, pueblos costeros y cultura propia.",
+          "fr": "Île méditerranéenne de montagnes, de villes côtières et de culture singulière.",
+          "it": "Un’isola mediterranea di montagne, città costiere e cultura distinta.",
+          "nl": "Een mediterraan eiland met bergen, kustplaatsen en een eigen cultuur."
+        }
+      }
+    ],
+    "regionLayout": "paired",
+    "places": [],
+    "locales": {
+      "cs": {
+        "locale": "cs_FR",
+        "name": "Francie",
+        "breadcrumb": "Francie",
+        "title": "Francie – regiony, historická města a rozmanitá krajina | Europe Explorer",
+        "description": "Objevujte Francii od Paříže a Normandie přes Atlantik a údolí Loiry až po Alpy, Provence a Středomoří.",
+        "kicker": "Země výrazných regionů, historických měst a rozmanité krajiny",
+        "hook": "Francie se rozprostírá od pobřeží Lamanšského průlivu a Atlantiku přes rozsáhlé nížiny a říční údolí až k Alpám, Pyrenejím a Středozemnímu moři. Její regiony mají své vlastní dějiny, architekturu i kulturní tradice: Paříž a Île-de-France připomínají královské i republikánské centrum země, Normandie a Bretaň hledí k Atlantiku, Alsasko nese stopy středoevropského pohraničí a jih propojuje římské dědictví s horskou a středomořskou krajinou.",
+        "support": "Průvodce Europe Explorer propojuje francouzské regiony a města s dalšími místy, která lze objevovat na mapě podle dostupného pokrytí.",
+        "cta": "Prozkoumat Francii na mapě",
+        "regionHeading": "Francouzské regiony",
+        "regionIntro": "Francouzské území tvoří rozmanité správní a kulturní oblasti. Následující přehled představuje hlavní regiony evropské části země; jejich krajina sahá od pobřeží a nížin až po horské masivy.",
+        "placesHeading": "Města a místa k objevování",
+        "placesIntro": "Výběr měst a dalších destinací se postupně rozšiřuje o samostatné průvodce Europe Explorer.",
+        "back": "Zpět na Europe Explorer",
+        "tag": "PRŮVODCE FRANCÍ"
+      },
+      "de": {
+        "locale": "de_FR",
+        "name": "Frankreich",
+        "breadcrumb": "Frankreich",
+        "title": "Frankreich – Regionen, historische Städte und vielfältige Landschaften | Europe Explorer",
+        "description": "Entdecken Sie Frankreich von Paris und der Normandie über Atlantik und Loiretal bis zu Alpen, Provence und Mittelmeer.",
+        "kicker": "Ein Land markanter Regionen, historischer Städte und vielfältiger Landschaften",
+        "hook": "Frankreich reicht von den Küsten des Ärmelkanals und des Atlantiks über weite Ebenen und Flusstäler bis zu Alpen, Pyrenäen und Mittelmeer. Seine Regionen besitzen eigene Geschichten, Architektur und kulturelle Traditionen: Paris und die Île-de-France stehen für das königliche und republikanische Zentrum des Landes, die Normandie und die Bretagne wenden sich dem Atlantik zu, das Elsass trägt Spuren mitteleuropäischer Grenzgeschichte, und im Süden verbinden sich römisches Erbe, Gebirge und Mittelmeerlandschaften.",
+        "support": "Der Europe-Explorer-Guide verbindet französische Regionen und Städte mit weiteren Orten, die je nach Kartenabdeckung entdeckt werden können.",
+        "cta": "Frankreich auf der Karte entdecken",
+        "regionHeading": "Die französischen Regionen",
+        "regionIntro": "Das französische Staatsgebiet umfasst vielfältige Verwaltungs- und Kulturräume. Diese Übersicht stellt die wichtigsten Regionen des europäischen Landesteils vor – von Küsten und Ebenen bis zu Gebirgen.",
+        "placesHeading": "Städte und Orte entdecken",
+        "placesIntro": "Die Auswahl an Städten und weiteren Zielen wird nach und nach durch eigene Europe-Explorer-Guides ergänzt.",
+        "back": "Zurück zu Europe Explorer",
+        "tag": "FRANKREICH-GUIDE"
+      },
+      "en": {
+        "locale": "en_FR",
+        "name": "France",
+        "breadcrumb": "France",
+        "title": "France – regions, historic cities and diverse landscapes | Europe Explorer",
+        "description": "Explore France from Paris and Normandy through the Atlantic coast and Loire Valley to the Alps, Provence and the Mediterranean.",
+        "kicker": "A country of distinctive regions, historic cities and varied landscapes",
+        "hook": "France stretches from the shores of the English Channel and Atlantic to broad plains and river valleys, then rises towards the Alps, Pyrenees and Mediterranean. Its regions have distinct histories, architecture and cultural traditions: Paris and Île-de-France reflect the country’s royal and republican centre; Normandy and Brittany face the Atlantic; Alsace carries the legacy of a Central European borderland; and the south brings together Roman heritage, mountains and Mediterranean landscapes.",
+        "support": "The Europe Explorer guide connects French regions and cities with other places to discover on the map, according to available coverage.",
+        "cta": "Explore France on the map",
+        "regionHeading": "The regions of France",
+        "regionIntro": "France’s territory encompasses varied administrative and cultural areas. This overview introduces the main regions of European France, from coasts and plains to mountain ranges.",
+        "placesHeading": "Cities and places to explore",
+        "placesIntro": "The selection of cities and other destinations is gradually expanding with dedicated Europe Explorer guides.",
+        "back": "Back to Europe Explorer",
+        "tag": "FRANCE COUNTRY GUIDE"
+      },
+      "es": {
+        "locale": "es_FR",
+        "name": "Francia",
+        "breadcrumb": "Francia",
+        "title": "Francia – regiones, ciudades históricas y paisajes diversos | Europe Explorer",
+        "description": "Descubre Francia desde París y Normandía, pasando por el Atlántico y el valle del Loira, hasta los Alpes, Provenza y el Mediterráneo.",
+        "kicker": "Un país de regiones singulares, ciudades históricas y paisajes variados",
+        "hook": "Francia se extiende desde las costas del canal de la Mancha y el Atlántico por amplias llanuras y valles fluviales hasta los Alpes, los Pirineos y el Mediterráneo. Sus regiones conservan historias, arquitecturas y tradiciones culturales propias: París e Isla de Francia reflejan el centro monárquico y republicano del país; Normandía y Bretaña miran al Atlántico; Alsacia mantiene huellas de su pasado fronterizo centroeuropeo; y el sur reúne legado romano, montañas y paisajes mediterráneos.",
+        "support": "La guía de Europe Explorer conecta regiones y ciudades francesas con otros lugares que pueden descubrirse en el mapa según la cobertura disponible.",
+        "cta": "Explorar Francia en el mapa",
+        "regionHeading": "Las regiones de Francia",
+        "regionIntro": "El territorio francés reúne diversas áreas administrativas y culturales. Este resumen presenta las principales regiones de la Francia europea, desde las costas y llanuras hasta las montañas.",
+        "placesHeading": "Ciudades y lugares por descubrir",
+        "placesIntro": "La selección de ciudades y otros destinos se amplía progresivamente con guías propias de Europe Explorer.",
+        "back": "Volver a Europe Explorer",
+        "tag": "GUÍA DE FRANCIA"
+      },
+      "fr": {
+        "locale": "fr_FR",
+        "name": "France",
+        "breadcrumb": "France",
+        "title": "France – régions, villes historiques et paysages variés | Europe Explorer",
+        "description": "Découvrez la France, de Paris et la Normandie à la côte atlantique, au Val de Loire, aux Alpes, à la Provence et à la Méditerranée.",
+        "kicker": "Un pays de régions singulières, de villes historiques et de paysages variés",
+        "hook": "La France s’étend des côtes de la Manche et de l’Atlantique aux grandes plaines et vallées fluviales, puis aux Alpes, aux Pyrénées et à la Méditerranée. Ses régions possèdent des histoires, des architectures et des traditions culturelles distinctes : Paris et l’Île-de-France incarnent le centre royal puis républicain du pays ; la Normandie et la Bretagne regardent vers l’Atlantique ; l’Alsace porte l’héritage d’une frontière d’Europe centrale ; et le sud associe patrimoine romain, montagnes et paysages méditerranéens.",
+        "support": "Le guide Europe Explorer relie les régions et les villes françaises à d’autres lieux à découvrir sur la carte, selon les données disponibles.",
+        "cta": "Explorer la France sur la carte",
+        "regionHeading": "Les régions de France",
+        "regionIntro": "Le territoire français rassemble des espaces administratifs et culturels variés. Cet aperçu présente les principales régions de la France européenne, des littoraux et plaines aux massifs montagneux.",
+        "placesHeading": "Villes et lieux à découvrir",
+        "placesIntro": "La sélection de villes et d’autres destinations s’enrichit progressivement de guides Europe Explorer dédiés.",
+        "back": "Retour à Europe Explorer",
+        "tag": "GUIDE DE LA FRANCE"
+      },
+      "it": {
+        "locale": "it_FR",
+        "name": "Francia",
+        "breadcrumb": "Francia",
+        "title": "Francia – regioni, città storiche e paesaggi diversi | Europe Explorer",
+        "description": "Scopri la Francia da Parigi e dalla Normandia alla costa atlantica, alla Valle della Loira, alle Alpi, alla Provenza e al Mediterraneo.",
+        "kicker": "Un paese di regioni distintive, città storiche e paesaggi vari",
+        "hook": "La Francia si estende dalle coste della Manica e dell’Atlantico attraverso vaste pianure e valli fluviali fino alle Alpi, ai Pirenei e al Mediterraneo. Le sue regioni custodiscono storie, architetture e tradizioni culturali differenti: Parigi e l’Île-de-France rappresentano il centro monarchico e repubblicano del paese; Normandia e Bretagna si affacciano sull’Atlantico; l’Alsazia conserva l’eredità di una frontiera dell’Europa centrale; il sud unisce patrimonio romano, montagne e paesaggi mediterranei.",
+        "support": "La guida Europe Explorer collega regioni e città francesi ad altri luoghi da scoprire sulla mappa, secondo la copertura disponibile.",
+        "cta": "Esplora la Francia sulla mappa",
+        "regionHeading": "Le regioni della Francia",
+        "regionIntro": "Il territorio francese comprende aree amministrative e culturali diverse. Questa panoramica presenta le principali regioni della Francia europea, dalle coste e pianure ai massicci montuosi.",
+        "placesHeading": "Città e luoghi da scoprire",
+        "placesIntro": "La selezione di città e altre destinazioni si amplia progressivamente con guide Europe Explorer dedicate.",
+        "back": "Torna a Europe Explorer",
+        "tag": "GUIDA DELLA FRANCIA"
+      },
+      "nl": {
+        "locale": "nl_FR",
+        "name": "Frankrijk",
+        "breadcrumb": "Frankrijk",
+        "title": "Frankrijk – regio’s, historische steden en gevarieerde landschappen | Europe Explorer",
+        "description": "Ontdek Frankrijk van Parijs en Normandië via de Atlantische kust en de Loirevallei tot de Alpen, Provence en de Middellandse Zee.",
+        "kicker": "Een land van karaktervolle regio’s, historische steden en uiteenlopende landschappen",
+        "hook": "Frankrijk strekt zich uit van de kusten van het Kanaal en de Atlantische Oceaan over uitgestrekte vlakten en rivierdalen tot de Alpen, Pyreneeën en Middellandse Zee. De regio’s hebben elk een eigen geschiedenis, architectuur en culturele tradities: Parijs en Île-de-France weerspiegelen het koninklijke en republikeinse centrum van het land; Normandië en Bretagne kijken uit op de Atlantische Oceaan; de Elzas draagt de sporen van een Midden-Europese grensstreek; en het zuiden verbindt Romeins erfgoed met bergen en mediterrane landschappen.",
+        "support": "De Europe Explorer-gids verbindt Franse regio’s en steden met andere plekken die op de kaart te ontdekken zijn, afhankelijk van de beschikbare dekking.",
+        "cta": "Ontdek Frankrijk op de kaart",
+        "regionHeading": "De regio’s van Frankrijk",
+        "regionIntro": "Het Franse grondgebied omvat uiteenlopende bestuurlijke en culturele gebieden. Dit overzicht introduceert de belangrijkste regio’s van Europees Frankrijk, van kusten en vlakten tot bergmassieven.",
+        "placesHeading": "Steden en plekken om te ontdekken",
+        "placesIntro": "De selectie van steden en andere bestemmingen wordt geleidelijk uitgebreid met eigen Europe Explorer-gidsen.",
+        "back": "Terug naar Europe Explorer",
+        "tag": "FRANKRIJK-GIDS"
+      }
+    }
+  },
+
   slovenia: {
   "code": "SI",
   "slug": "/places/slovenia",
