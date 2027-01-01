@@ -57,6 +57,10 @@ const LANGS = {
         "/places/france/metz"
       ],
       [
+        "Thionville",
+        "/places/france/thionville"
+      ],
+      [
         "Saint-Dizier",
         "/places/france/saint-dizier"
       ]
@@ -111,6 +115,10 @@ const LANGS = {
       [
         "Metz",
         "/places/france/metz"
+      ],
+      [
+        "Thionville",
+        "/places/france/thionville"
       ],
       [
         "Saint-Dizier",
@@ -169,6 +177,10 @@ const LANGS = {
         "/places/france/metz"
       ],
       [
+        "Thionville",
+        "/places/france/thionville"
+      ],
+      [
         "Saint-Dizier",
         "/places/france/saint-dizier"
       ]
@@ -223,6 +235,10 @@ const LANGS = {
       [
         "Metz",
         "/places/france/metz"
+      ],
+      [
+        "Thionville",
+        "/places/france/thionville"
       ],
       [
         "Saint-Dizier",
@@ -281,6 +297,10 @@ const LANGS = {
         "/places/france/metz"
       ],
       [
+        "Thionville",
+        "/places/france/thionville"
+      ],
+      [
         "Saint-Dizier",
         "/places/france/saint-dizier"
       ]
@@ -337,6 +357,10 @@ const LANGS = {
         "/places/france/metz"
       ],
       [
+        "Thionville",
+        "/places/france/thionville"
+      ],
+      [
         "Saint-Dizier",
         "/places/france/saint-dizier"
       ]
@@ -391,6 +415,10 @@ const LANGS = {
       [
         "Metz",
         "/places/france/metz"
+      ],
+      [
+        "Thionville",
+        "/places/france/thionville"
       ],
       [
         "Saint-Dizier",
