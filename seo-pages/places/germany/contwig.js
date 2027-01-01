@@ -1,3 +1,4 @@
+// Force incremental static HTML refresh after the verified Wikimedia photo-index update d1a8a7e4.
 const SITE='https://europe-explorer.org'
 const SLUG='/places/germany/contwig'
 const CENTER={lat:'49.2558',lon:'7.3745',zoom:'16'}

@@ -1,3 +1,4 @@
+// Force incremental static HTML refresh after the verified Wikimedia photo-index update d1a8a7e4.
 import page from "../../_data/brezno-page.json" with { type: "json" };
 import { renderSlovakiaCityPage } from "../../_lib/slovakia-city-page.js";
 

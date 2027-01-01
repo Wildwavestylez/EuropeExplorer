@@ -1,3 +1,4 @@
+// Force incremental static HTML refresh after the verified Wikimedia photo-index update d1a8a7e4.
 import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 import { DESTINATION_FRAME_STYLES, renderDestinationFrame } from '../../_lib/destination-frame.js'
 

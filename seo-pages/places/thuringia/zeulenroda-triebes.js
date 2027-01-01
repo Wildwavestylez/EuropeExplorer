@@ -1,3 +1,4 @@
+// Force incremental static HTML refresh after the verified Wikimedia photo-index update d1a8a7e4.
 const SITE = 'https://europe-explorer.org'
 const SLUG = '/places/thuringia/zeulenroda-triebes'
 const CENTER = { lat: '50.6522', lon: '11.9837', zoom: '14' }
