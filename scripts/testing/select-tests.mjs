@@ -48,6 +48,12 @@ function addStaticSeoTargetsForDestinationSource(file, targets) {
   nearest.forEach(item => { if (item?.id) targets.add(item.id) })
 }
 
+function addStaticSeoTargetsForRegionSource(file, targets) {
+  const regions = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/geography/regions.json'), 'utf8'))
+  const region = regions.regions?.find(item => item.source_file === file)
+  if (region?.id) targets.add(region.id)
+}
+
 function existsTest(name) {
   return fs.existsSync(path.join(TESTS, name))
 }
@@ -504,6 +510,7 @@ export function selectTestPlan(changedFiles, { globalRegistryChanged = true, loc
     }
 
     if (file.startsWith('seo-pages/places/') && file.endsWith('.js')) {
+      addStaticSeoTargetsForRegionSource(file, staticSeoTargetIds)
       addStaticSeoTargetsForDestinationSource(file, staticSeoTargetIds)
       const route = file.match(/^seo-pages\/places\/([^/]+)\/(.+)\.js$/)
       if (route) {

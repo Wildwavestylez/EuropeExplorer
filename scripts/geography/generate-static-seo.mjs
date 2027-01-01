@@ -6,7 +6,7 @@ import { pathToFileURL } from 'node:url'
 const registry = JSON.parse(fs.readFileSync(path.join(process.cwd(), 'data/geography/registry.json'), 'utf8'))
 const regionRegistry = JSON.parse(fs.readFileSync(path.join(process.cwd(), 'data/geography/regions.json'), 'utf8'))
 const activeRegionalHubIds = new Set(regionRegistry.regions.filter(region => region.record_status === 'active' && ['source_implemented', 'published'].includes(region.publication_status)).map(region => region.id))
-import { resolveStaticSeoTargets, normalizeRegionalGuideLinks, LOCALES } from './static-seo-targets.mjs'
+import { resolveStaticSeoTargets, normalizeRegionalGuideLinks, getRegionRenderSignatureData, LOCALES } from './static-seo-targets.mjs'
 
 // CACHE BASELINE REPAIR: this shared generator change intentionally disables incremental mode once,
 // because the restored cache still misses 14 unaffected locale HTML entries (including earlier region pages). CI must render and
@@ -28,7 +28,8 @@ const sharedSignature = crypto.createHash('sha256').update([
   fs.readFileSync(path.join(ROOT, 'seo-pages/_lib/destination-discovery.js'), 'utf8'),
   fs.readFileSync(path.join(ROOT, 'seo-pages/_lib/local-cluster-discovery.js'), 'utf8'),
   fs.readFileSync(path.join(ROOT, 'seo-pages/_lib/country-guide-renderer.js'), 'utf8'),
-  fs.readFileSync(path.join(ROOT, 'data/geography/regions.json'), 'utf8'),
+  // Region destination_ids are page-specific membership; the changed region guide is rendered as an explicit target.
+  JSON.stringify(getRegionRenderSignatureData(regionRegistry)),
   fs.readFileSync(path.join(ROOT, 'data/geography/breadcrumb-areas.json'), 'utf8')
 ].join('\\n')).digest('hex')
 const sharedRenderChanged = previousCache.shared_signature !== sharedSignature

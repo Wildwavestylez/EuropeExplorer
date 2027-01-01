@@ -8,6 +8,13 @@ export const LOCALES = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 // with a warning until a source file exists.
 export const COUNTRY_ROUTES = ['czechia', 'austria', 'italy', 'slovakia', 'slovenia', 'vatican', 'france']
 
+export function getRegionRenderSignatureData(regionRegistry) {
+  return (regionRegistry?.regions || []).map(region => {
+    const { destination_ids, ...renderRelevantFields } = region
+    return renderRelevantFields
+  })
+}
+
 // Every active destination, region guide and country guide is rendered to
 // static HTML at build time. Page sources live in seo-pages/ (outside
 // functions/) so they no longer inflate the Pages Functions bundle.

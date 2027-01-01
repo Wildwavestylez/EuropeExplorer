@@ -12,7 +12,7 @@ This document describes the production contract implemented by `scripts/geograph
 2. Run the incremental geography update for the new destination using `npm run geography:generate -- --add <destination-id>`.
 3. Calculate the new destination's **exactly eight nearest eligible destinations by Haversine distance**, where at least eight candidates exist. This is the new destination's own Nearest 8 list.
 4. Update the new destination's relation shard and all existing relation shards whose Nearest 8 actually changes. Update only the required spatial/source-index shards, manifests, map/export data, and generated loader artifacts as the incremental planner determines.
-5. Pass the new destination ID and the IDs of actually affected existing destinations to the static SEO generator as render targets.
+5. Pass the new destination ID, the IDs of actually affected existing destinations, and any changed regional hub page IDs to the static SEO generator as render targets.
 6. Render the selected destinations in all seven supported locales: cs, de, en, es, fr, it, nl.
 7. Assemble the full production static output by copying unaffected HTML pages from the restored cache baseline, then replacing only selected target pages with newly rendered output.
 8. Run targeted checks for the updated geography and pages, build the production application, upload the complete artifact, deploy, and perform live smoke checks.
@@ -23,6 +23,7 @@ For a normal additive destination change, the render scope is:
 
 - the newly added/changed destination;
 - existing destinations whose own Nearest 8 relations were proven to change;
+- a regional hub whose own page source/listing changed as part of the destination registration;
 - all seven localized variants for each selected destination.
 
 The render scope is **not** all destinations, all HTML files, or all locale-page combinations in the registry.
@@ -62,7 +63,9 @@ Switch out of incremental rendering and establish a new complete baseline when a
 - `functions/_middleware.js`;
 - shared destination/local discovery renderers;
 - shared country/region guide renderer;
-- shared region data used to produce page output.
+- shared region render metadata used to produce page output, such as region IDs, active/publication status, routes, aliases, and source-file mappings.
+
+A change limited to a region's `destination_ids` membership does not alter the shared renderer output by itself. The corresponding regional page source must be updated and explicitly selected as a static render target; its HTML is then rebuilt alongside the new destination and genuinely affected Nearest 8 pages.
 
 A full rebuild may also be required when the cache baseline is missing/incomplete, or when a non-additive geography change cannot be safely covered by the incremental planner.
 

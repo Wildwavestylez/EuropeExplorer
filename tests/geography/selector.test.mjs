@@ -5,6 +5,7 @@ import { spawnSync } from 'node:child_process'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { selectTestPlan } from '../../scripts/testing/select-tests.mjs'
+import { getRegionRenderSignatureData } from '../../scripts/geography/static-seo-targets.mjs'
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..')
 
@@ -516,4 +517,33 @@ test('regional registry changes regenerate the sitemap without forcing a full ge
 test('destination registry changes continue to regenerate the sitemap', () => {
   const plan = selectTestPlan(['data/geography/registry.json'])
   assert.equal(plan.registryChanged, true)
+})
+
+
+test('region destination membership changes do not invalidate shared render dependencies', () => {
+  const region = {
+    id: 'fr-grand-est',
+    record_status: 'active',
+    publication_status: 'source_implemented',
+    route: '/places/france/grand-est',
+    source_file: 'seo-pages/places/france/grand-est.js',
+    route_aliases: ['/grand-est'],
+    destination_ids: ['fr-chaumont'],
+  }
+  const before = getRegionRenderSignatureData({ regions: [region] })
+  const after = getRegionRenderSignatureData({ regions: [{ ...region, destination_ids: ['fr-chaumont', 'fr-nancy'] }] })
+  assert.deepEqual(after, before)
+  const changedRoute = getRegionRenderSignatureData({ regions: [{ ...region, route: '/places/france/other-region' }] })
+  assert.notDeepEqual(changedRoute, before, 'render-relevant region route changes must invalidate the shared signature')
+})
+
+test('changed regional guide source selects that region hub as a static render target', () => {
+  const plan = selectTestPlan(['seo-pages/places/france/grand-est.js'])
+  assert.ok(plan.staticSeoTargetIds.includes('fr-grand-est'), JSON.stringify(plan))
+  assert.equal(plan.runFullGeography, false)
+  assert.equal(plan.runSpatial, false)
+  assert.equal(plan.runBuild, true)
+  const regionRegistryPlan = selectTestPlan(['data/geography/regions.json'])
+  assert.equal(regionRegistryPlan.runFullGeography, false)
+  assert.equal(regionRegistryPlan.runBuild, true)
 })
