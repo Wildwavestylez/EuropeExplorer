@@ -2677,7 +2677,7 @@ První společně potvrzené destinace v pořadí výroby:
 2652. Roubaix — HOTOVO
 2653. Valenciennes — HOTOVO
 2654. Arras — HOTOVO
-2655. Calais
+2655. Calais — HOTOVO
 2656. Boulogne-sur-Mer
 2657. Amiens
 2658. Abbeville
