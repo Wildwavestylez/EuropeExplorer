@@ -6,7 +6,6 @@ const NAME = 'Pays de la Loire'
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 
 const LANGS = {
-  "c{
   "cs": {
     "locale": "cs_CZ",
     "title": "Pays de la Loire – Atlantické pobřeží a krajina Loiry | Europe Explorer",
@@ -168,7 +167,9 @@ const LANGS = {
       ]
     ]
   }
-}tion escapeHtml(value = '') {
+}
+
+function escapeHtml(value = '') {
   return String(value).replace(/[&<>"']/g, char => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[char])
 }
 
