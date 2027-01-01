@@ -4,6 +4,7 @@ import { readFileSync } from 'node:fs'
 import { onRequestGet } from '../../seo-pages/places/france/chaumont.js'
 import { CURRENT_DESTINATION_PAGES, inspectDestinationHtml, SUPPORTED_DESTINATION_LOCALES } from './destination-page-contract.mjs'
 import { setRelationAssets } from '../../functions/_lib/relations-loader.js'
+import { onRequestGet as grandEstGet } from '../../seo-pages/places/france/grand-est.js'
 
 const relation = JSON.parse(readFileSync(new URL('../../data/geography/relations/fr-chaumont.json', import.meta.url), 'utf8'))
 setRelationAssets({ fetch: async () => new Response(JSON.stringify(relation), { status: 200, headers: { 'content-type': 'application/json' } }) })
@@ -45,4 +46,16 @@ test('Chaumont is active, included in Grand Est, and present in all seven sitema
 test('Chaumont rejects unsupported locales', async () => {
   const response = await onRequestGet({ params: { lang: 'pl' } })
   assert.equal(response.status, 404)
+})
+
+test('Grand Est remains a text-only regional hub while listing Chaumont in all seven locales', async () => {
+  for (const locale of SUPPORTED_DESTINATION_LOCALES) {
+    const response = await grandEstGet({ params: { lang: locale } })
+    assert.equal(response.status, 200, locale)
+    const html = await response.text()
+    assert.ok(html.includes('/places/france/chaumont'), locale + ' Chaumont regional listing')
+    assert.ok(!/<img\\b/i.test(html), locale + ' regional hub has no photo')
+    assert.ok(!html.includes('view=map'), locale + ' regional hub has no map deep link')
+    assert.ok(!html.includes('destination-discovery-card'), locale + ' regional hub has no Nearest 8 cards')
+  }
 })
