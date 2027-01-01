@@ -22,10 +22,10 @@ const T=const T={
     "lead": "Lons-le-Saunier leží na úpatí Jury a jeho dějiny po staletí utvářela slaná voda, obchod i lázeňská tradice.",
     "support": "Mapa se otevře v historickém centru; další body odpovídají aktuálnímu geografickému pokrytí Europe Exploreru.",
     "cta": "Prozkoumat Lons-le-Saunier na mapě",
-    "storyTitle": "Lons-le-Saunier je historickým centrem oblasti Lédonie, kde se už v antice těžila a zpracovávala sůl. Právě slané prameny daly městu jeho hospodářský význam a později podpořily rozvoj termálních lázní. V centru se otevírá Place de la Liberté, obklopené podloubími a obchody, a nedaleko stojí divadlo v italském stylu i románský kostel Saint-Désiré. Město je také rodištěm skladatele Clauda-Josepha Rouget de Lisle, autora francouzské Marseillaisy, jehož socha připomíná místní kulturní dědictví. Současnou identitu doplňuje Maison de La Vache qui Rit, muzeum věnované značce sýra, která se v Lons-le-Saunier zrodila. Park des Bains s historickou lázeňskou budovou propojuje městské centrum s krajinou prvních svahů Jury.",
-    "story": "Starověké jméno Ledo Salinarius odkazovalo na místní slané prameny a jejich význam.",
+    "storyTitle": "Sůl, lázně a městské tradice",
+    "story": "Lons-le-Saunier je historickým centrem oblasti Lédonie, kde se už v antice těžila a zpracovávala sůl. Právě slané prameny daly městu jeho hospodářský význam a později podpořily rozvoj termálních lázní. V centru se otevírá Place de la Liberté, obklopené podloubími a obchody, a nedaleko stojí divadlo v italském stylu i románský kostel Saint-Désiré. Město je také rodištěm skladatele Clauda-Josepha Rouget de Lisle, autora francouzské Marseillaisy, jehož socha připomíná místní kulturní dědictví. Současnou identitu doplňuje Maison de La Vache qui Rit, muzeum věnované značce sýra, která se v Lons-le-Saunier zrodila. Park des Bains s historickou lázeňskou budovou propojuje městské centrum s krajinou prvních svahů Jury.",
     "factLabel": "Věděli jste?",
-    "fact": "Place de la Liberté s historickými podloubími v Lons-le-Saunier",
+    "fact": "Starověké jméno Ledo Salinarius odkazovalo na místní slané prameny a jejich význam.",
     "photoCredit": "Photo: Toutaitanous · CC BY-SA 3.0",
     "back": {
       "cs": "Zpět do Bourgogne-Franche-Comté",
@@ -35,7 +35,8 @@ const T=const T={
       "fr": "Retour en Bourgogne-Franche-Comté",
       "it": "Torna in Borgogna-Franca Contea",
       "nl": "Terug naar Bourgogne-Franche-Comté"
-    }
+    },
+    "imageAlt": "Place de la Liberté s historickými podloubími v Lons-le-Saunier"
   },
   "de": {
     "locale": "de_DE",
@@ -47,10 +48,10 @@ const T=const T={
     "lead": "Lons-le-Saunier liegt am Fuß des Jura; Salzquellen, Handel und Thermaltradition haben die Stadt über Jahrhunderte geprägt.",
     "support": "Die Karte öffnet sich in der historischen Innenstadt; weitere Punkte spiegeln die aktuelle geografische Abdeckung von Europe Explorer wider.",
     "cta": " Lons-le-Saunier auf der Karte",
-    "storyTitle": "Lons-le-Saunier ist das historische Zentrum der Landschaft Lédonie, in der bereits in der Antike Salz gewonnen und verarbeitet wurde. Die salzhaltigen Quellen begründeten die wirtschaftliche Bedeutung des Ortes und förderten später die Entwicklung des Thermalbads. Im Zentrum öffnet sich die Place de la Liberté mit Arkaden und Geschäften; in der Nähe stehen ein Theater im italienischen Stil und die romanische Kirche Saint-Désiré. Die Stadt ist außerdem Geburtsort des Komponisten Claude-Joseph Rouget de Lisle, dessen Marseillaise Frankreichs Nationalhymne wurde. An eine jüngere lokale Erfolgsgeschichte erinnert die Maison de La Vache qui Rit, ein Museum zur Käsemarke, die hier entstand. Der Parc des Bains mit seinem historischen Badehaus verbindet das Zentrum mit den ersten Hängen des Jura.",
-    "story": "Der antike Name Ledo Salinarius verwies auf die salzhaltigen Quellen der Stadt.",
+    "storyTitle": "Salz, Thermalquellen und Stadtgeschichte",
+    "story": "Lons-le-Saunier ist das historische Zentrum der Landschaft Lédonie, in der bereits in der Antike Salz gewonnen und verarbeitet wurde. Die salzhaltigen Quellen begründeten die wirtschaftliche Bedeutung des Ortes und förderten später die Entwicklung des Thermalbads. Im Zentrum öffnet sich die Place de la Liberté mit Arkaden und Geschäften; in der Nähe stehen ein Theater im italienischen Stil und die romanische Kirche Saint-Désiré. Die Stadt ist außerdem Geburtsort des Komponisten Claude-Joseph Rouget de Lisle, dessen Marseillaise Frankreichs Nationalhymne wurde. An eine jüngere lokale Erfolgsgeschichte erinnert die Maison de La Vache qui Rit, ein Museum zur Käsemarke, die hier entstand. Der Parc des Bains mit seinem historischen Badehaus verbindet das Zentrum mit den ersten Hängen des Jura.",
     "factLabel": "Schon gewusst?",
-    "fact": "Die Place de la Liberté mit ihren historischen Arkaden in Lons-le-Saunier",
+    "fact": "Der antike Name Ledo Salinarius verwies auf die salzhaltigen Quellen der Stadt.",
     "photoCredit": "Photo: Toutaitanous · CC BY-SA 3.0",
     "back": {
       "cs": "Zpět do Bourgogne-Franche-Comté",
@@ -60,7 +61,8 @@ const T=const T={
       "fr": "Retour en Bourgogne-Franche-Comté",
       "it": "Torna in Borgogna-Franca Contea",
       "nl": "Terug naar Bourgogne-Franche-Comté"
-    }
+    },
+    "imageAlt": "Die Place de la Liberté mit ihren historischen Arkaden in Lons-le-Saunier"
   },
   "en": {
     "locale": "en_GB",
@@ -72,10 +74,10 @@ const T=const T={
     "lead": "Lons-le-Saunier sits at the foot of the Jura, where salt-rich water, trade and spa culture have shaped local life for centuries.",
     "support": "The map opens in the historic centre; nearby points reflect Europe Explorer’s current geographic coverage.",
     "cta": "Explore Lons-le-Saunier on the map",
-    "storyTitle": "Lons-le-Saunier is the historic centre of the Lédonie area, where salt was extracted and processed as far back as antiquity. Its saline springs gave the town economic importance and later supported the growth of its thermal spa. The heart of the centre is Place de la Liberté, framed by arcades and shops; nearby stand an Italian-style theatre and the Romanesque church of Saint-Désiré. The town is also the birthplace of composer Claude-Joseph Rouget de Lisle, author of La Marseillaise, whose statue recalls this cultural legacy. A more recent local story is told at the Maison de La Vache qui Rit, a museum devoted to the cheese brand that originated here. The Parc des Bains and its historic spa building connect the town centre with the first slopes of the Jura.",
-    "story": "The ancient name Ledo Salinarius referred to the saline springs that shaped the town.",
+    "storyTitle": "Salt, springs and local traditions",
+    "story": "Lons-le-Saunier is the historic centre of the Lédonie area, where salt was extracted and processed as far back as antiquity. Its saline springs gave the town economic importance and later supported the growth of its thermal spa. The heart of the centre is Place de la Liberté, framed by arcades and shops; nearby stand an Italian-style theatre and the Romanesque church of Saint-Désiré. The town is also the birthplace of composer Claude-Joseph Rouget de Lisle, author of La Marseillaise, whose statue recalls this cultural legacy. A more recent local story is told at the Maison de La Vache qui Rit, a museum devoted to the cheese brand that originated here. The Parc des Bains and its historic spa building connect the town centre with the first slopes of the Jura.",
     "factLabel": "Did you know?",
-    "fact": "Place de la Liberté and its historic arcades in Lons-le-Saunier",
+    "fact": "The ancient name Ledo Salinarius referred to the saline springs that shaped the town.",
     "photoCredit": "Photo: Toutaitanous · CC BY-SA 3.0",
     "back": {
       "cs": "Zpět do Bourgogne-Franche-Comté",
@@ -85,7 +87,8 @@ const T=const T={
       "fr": "Retour en Bourgogne-Franche-Comté",
       "it": "Torna in Borgogna-Franca Contea",
       "nl": "Terug naar Bourgogne-Franche-Comté"
-    }
+    },
+    "imageAlt": "Place de la Liberté and its historic arcades in Lons-le-Saunier"
   },
   "es": {
     "locale": "es_ES",
@@ -97,10 +100,10 @@ const T=const T={
     "lead": "Lons-le-Saunier se encuentra al pie del Jura, donde el agua salina, el comercio y la tradición termal han marcado la vida local durante siglos.",
     "support": "El mapa se abre en el centro histórico; los demás puntos reflejan la cobertura geográfica actual de Europe Explorer.",
     "cta": "Explorar Lons-le-Saunier en el mapa",
-    "storyTitle": "Lons-le-Saunier es el centro histórico de la región de Lédonie, donde ya en la Antigüedad se extraía y trabajaba la sal. Sus manantiales salinos dieron importancia económica a la localidad y más tarde favorecieron el desarrollo de los baños termales. En el corazón de la ciudad se abre la Place de la Liberté, rodeada de soportales y comercios; cerca se encuentran un teatro de estilo italiano y la iglesia románica de Saint-Désiré. La ciudad también es el lugar de nacimiento del compositor Claude-Joseph Rouget de Lisle, autor de La Marsellesa, cuya estatua recuerda este legado cultural. Una historia local más reciente se cuenta en la Maison de La Vache qui Rit, museo dedicado a la marca de queso nacida aquí. El Parc des Bains y su histórico edificio termal enlazan el centro con las primeras laderas del Jura.",
-    "story": "El nombre antiguo Ledo Salinarius hacía referencia a los manantiales salinos que dieron forma a la ciudad.",
+    "storyTitle": "Sal, termas y tradiciones locales",
+    "story": "Lons-le-Saunier es el centro histórico de la región de Lédonie, donde ya en la Antigüedad se extraía y trabajaba la sal. Sus manantiales salinos dieron importancia económica a la localidad y más tarde favorecieron el desarrollo de los baños termales. En el corazón de la ciudad se abre la Place de la Liberté, rodeada de soportales y comercios; cerca se encuentran un teatro de estilo italiano y la iglesia románica de Saint-Désiré. La ciudad también es el lugar de nacimiento del compositor Claude-Joseph Rouget de Lisle, autor de La Marsellesa, cuya estatua recuerda este legado cultural. Una historia local más reciente se cuenta en la Maison de La Vache qui Rit, museo dedicado a la marca de queso nacida aquí. El Parc des Bains y su histórico edificio termal enlazan el centro con las primeras laderas del Jura.",
     "factLabel": "¿Sabías que…?",
-    "fact": "La Place de la Liberté y sus soportales históricos en Lons-le-Saunier",
+    "fact": "El nombre antiguo Ledo Salinarius hacía referencia a los manantiales salinos que dieron forma a la ciudad.",
     "photoCredit": "Photo: Toutaitanous · CC BY-SA 3.0",
     "back": {
       "cs": "Zpět do Bourgogne-Franche-Comté",
@@ -110,7 +113,8 @@ const T=const T={
       "fr": "Retour en Bourgogne-Franche-Comté",
       "it": "Torna in Borgogna-Franca Contea",
       "nl": "Terug naar Bourgogne-Franche-Comté"
-    }
+    },
+    "imageAlt": "La Place de la Liberté y sus soportales históricos en Lons-le-Saunier"
   },
   "fr": {
     "locale": "fr_FR",
@@ -122,10 +126,10 @@ const T=const T={
     "lead": "Au pied du Jura, Lons-le-Saunier doit une part de son histoire à ses eaux salées, au commerce et à la tradition thermale.",
     "support": "La carte s’ouvre dans le centre historique ; les autres points reflètent la couverture géographique actuelle d’Europe Explorer.",
     "cta": "Explorer Lons-le-Saunier sur la carte",
-    "storyTitle": "Lons-le-Saunier est le centre historique du pays lédonien, où le sel était déjà extrait et exploité dans l’Antiquité. Ses sources salées ont assuré l’importance économique de la ville et favorisé plus tard l’essor du thermalisme. Au cœur du centre, la place de la Liberté est bordée d’arcades et de commerces ; tout près se trouvent un théâtre à l’italienne et l’église romane Saint-Désiré. La ville est aussi celle de naissance du compositeur Claude-Joseph Rouget de Lisle, auteur de La Marseillaise, dont la statue rappelle l’héritage culturel local. Une histoire plus récente se découvre à la Maison de La Vache qui Rit, musée consacré à la marque fromagère née ici. Le parc des Bains et son établissement thermal historique relient le centre aux premiers reliefs du Jura.",
-    "story": "L’ancien nom Ledo Salinarius faisait référence aux sources salées qui ont marqué la ville.",
+    "storyTitle": "Sel, thermes et traditions locales",
+    "story": "Lons-le-Saunier est le centre historique du pays lédonien, où le sel était déjà extrait et exploité dans l’Antiquité. Ses sources salées ont assuré l’importance économique de la ville et favorisé plus tard l’essor du thermalisme. Au cœur du centre, la place de la Liberté est bordée d’arcades et de commerces ; tout près se trouvent un théâtre à l’italienne et l’église romane Saint-Désiré. La ville est aussi celle de naissance du compositeur Claude-Joseph Rouget de Lisle, auteur de La Marseillaise, dont la statue rappelle l’héritage culturel local. Une histoire plus récente se découvre à la Maison de La Vache qui Rit, musée consacré à la marque fromagère née ici. Le parc des Bains et son établissement thermal historique relient le centre aux premiers reliefs du Jura.",
     "factLabel": "Le saviez-vous ?",
-    "fact": "La place de la Liberté et ses arcades historiques à Lons-le-Saunier",
+    "fact": "L’ancien nom Ledo Salinarius faisait référence aux sources salées qui ont marqué la ville.",
     "photoCredit": "Photo: Toutaitanous · CC BY-SA 3.0",
     "back": {
       "cs": "Zpět do Bourgogne-Franche-Comté",
@@ -135,7 +139,8 @@ const T=const T={
       "fr": "Retour en Bourgogne-Franche-Comté",
       "it": "Torna in Borgogna-Franca Contea",
       "nl": "Terug naar Bourgogne-Franche-Comté"
-    }
+    },
+    "imageAlt": "La place de la Liberté et ses arcades historiques à Lons-le-Saunier"
   },
   "it": {
     "locale": "it_IT",
@@ -147,10 +152,10 @@ const T=const T={
     "lead": "Lons-le-Saunier sorge ai piedi del Giura, dove l’acqua salata, il commercio e la tradizione termale hanno segnato la vita locale per secoli.",
     "support": "La mappa si apre nel centro storico; gli altri punti riflettono l’attuale copertura geografica di Europe Explorer.",
     "cta": "Esplora Lons-le-Saunier sulla mappa",
-    "storyTitle": "Lons-le-Saunier è il centro storico del territorio lédonien, dove il sale veniva estratto e lavorato già nell’antichità. Le sorgenti saline diedero alla città importanza economica e favorirono in seguito lo sviluppo delle terme. Nel cuore del centro si apre Place de la Liberté, circondata da portici e negozi; nelle vicinanze si trovano un teatro all’italiana e la chiesa romanica di Saint-Désiré. La città è anche il luogo natale del compositore Claude-Joseph Rouget de Lisle, autore della Marsigliese, ricordato da una statua. Una storia locale più recente è raccontata dalla Maison de La Vache qui Rit, museo dedicato al marchio di formaggio nato qui. Il Parc des Bains e il suo storico edificio termale collegano il centro ai primi rilievi del Giura.",
-    "story": "L’antico nome Ledo Salinarius richiamava le sorgenti saline che hanno segnato la città.",
+    "storyTitle": "Sale, terme e tradizioni locali",
+    "story": "Lons-le-Saunier è il centro storico del territorio lédonien, dove il sale veniva estratto e lavorato già nell’antichità. Le sorgenti saline diedero alla città importanza economica e favorirono in seguito lo sviluppo delle terme. Nel cuore del centro si apre Place de la Liberté, circondata da portici e negozi; nelle vicinanze si trovano un teatro all’italiana e la chiesa romanica di Saint-Désiré. La città è anche il luogo natale del compositore Claude-Joseph Rouget de Lisle, autore della Marsigliese, ricordato da una statua. Una storia locale più recente è raccontata dalla Maison de La Vache qui Rit, museo dedicato al marchio di formaggio nato qui. Il Parc des Bains e il suo storico edificio termale collegano il centro ai primi rilievi del Giura.",
     "factLabel": "Lo sapevi?",
-    "fact": "Place de la Liberté con i suoi portici storici a Lons-le-Saunier",
+    "fact": "L’antico nome Ledo Salinarius richiamava le sorgenti saline che hanno segnato la città.",
     "photoCredit": "Photo: Toutaitanous · CC BY-SA 3.0",
     "back": {
       "cs": "Zpět do Bourgogne-Franche-Comté",
@@ -160,7 +165,8 @@ const T=const T={
       "fr": "Retour en Bourgogne-Franche-Comté",
       "it": "Torna in Borgogna-Franca Contea",
       "nl": "Terug naar Bourgogne-Franche-Comté"
-    }
+    },
+    "imageAlt": "Place de la Liberté con i suoi portici storici a Lons-le-Saunier"
   },
   "nl": {
     "locale": "nl_NL",
@@ -172,10 +178,10 @@ const T=const T={
     "lead": "Lons-le-Saunier ligt aan de voet van de Jura, waar zout water, handel en kuurtraditie het stadsleven eeuwenlang hebben bepaald.",
     "support": "De kaart opent in het historische centrum; andere punten weerspiegelen de huidige geografische dekking van Europe Explorer.",
     "cta": "Ontdek Lons-le-Saunier op de kaart",
-    "storyTitle": "Lons-le-Saunier is het historische centrum van het gebied Lédonie, waar al in de oudheid zout werd gewonnen en verwerkt. De zoute bronnen gaven de stad economische betekenis en stimuleerden later de ontwikkeling van het kuuroord. In het centrum ligt Place de la Liberté, omringd door arcaden en winkels; vlakbij staan een theater in Italiaanse stijl en de romaanse kerk Saint-Désiré. De stad is ook de geboorteplaats van componist Claude-Joseph Rouget de Lisle, auteur van La Marseillaise, die met een standbeeld wordt herdacht. Een recenter lokaal verhaal komt tot leven in Maison de La Vache qui Rit, een museum over het kaasmerk dat hier ontstond. Parc des Bains en het historische kuurgebouw verbinden het centrum met de eerste hellingen van de Jura.",
-    "story": "De oude naam Ledo Salinarius verwees naar de zoute bronnen die de stad vormgaven.",
+    "storyTitle": "Zout, bronnen en lokale tradities",
+    "story": "Lons-le-Saunier is het historische centrum van het gebied Lédonie, waar al in de oudheid zout werd gewonnen en verwerkt. De zoute bronnen gaven de stad economische betekenis en stimuleerden later de ontwikkeling van het kuuroord. In het centrum ligt Place de la Liberté, omringd door arcaden en winkels; vlakbij staan een theater in Italiaanse stijl en de romaanse kerk Saint-Désiré. De stad is ook de geboorteplaats van componist Claude-Joseph Rouget de Lisle, auteur van La Marseillaise, die met een standbeeld wordt herdacht. Een recenter lokaal verhaal komt tot leven in Maison de La Vache qui Rit, een museum over het kaasmerk dat hier ontstond. Parc des Bains en het historische kuurgebouw verbinden het centrum met de eerste hellingen van de Jura.",
     "factLabel": "Wist je dat?",
-    "fact": "Place de la Liberté met de historische arcaden in Lons-le-Saunier",
+    "fact": "De oude naam Ledo Salinarius verwees naar de zoute bronnen die de stad vormgaven.",
     "photoCredit": "Photo: Toutaitanous · CC BY-SA 3.0",
     "back": {
       "cs": "Zpět do Bourgogne-Franche-Comté",
@@ -185,7 +191,8 @@ const T=const T={
       "fr": "Retour en Bourgogne-Franche-Comté",
       "it": "Torna in Borgogna-Franca Contea",
       "nl": "Terug naar Bourgogne-Franche-Comté"
-    }
+    },
+    "imageAlt": "Place de la Liberté met de historische arcaden in Lons-le-Saunier"
   }
 }
 

@@ -22,10 +22,10 @@ const T=const T={
     "lead": "Dole se rozvíjelo nad řekou Doubs jako obchodní a správní centrum Franche-Comté; jeho panorama dodnes ovládá věž kolegiátního kostela.",
     "support": "Mapa se otevře v historickém centru; další body odpovídají aktuálnímu geografickému pokrytí Europe Exploreru.",
     "cta": "Prozkoumat Dole na mapě",
-    "storyTitle": "Dole vyrostlo u pevnosti nad řekou Doubs a ve středověku se stalo významným centrem Burgundského hrabství. Od 15. století zde sídlil parlament i univerzita a město si udrželo postavení regionální metropole až do francouzského dobytí roku 1674. Jeho renesanční podobu připomíná kolegiátní kostel Notre-Dame, budovaný v 16. století po zničení města za Ludvíka XI. Vysoká věž dominuje střechám starého města a nedaleký Canal des Tanneurs protéká někdejší čtvrtí koželuhů, která dala Dole přezdívku „malé Benátky Jury“. V domě na jeho břehu se 27. prosince 1822 narodil Louis Pasteur; dnes je zde muzeum věnované jeho životu a vědecké práci. Historické uličky propojuje trasa Chat Perché, inspirovaná spisovatelem Marcelem Aymém, který v Dole prožil dětství.",
-    "story": "Dole zůstalo hlavním městem Franche-Comté až do roku 1674, kdy město dobyla vojska Ludvíka XIV.",
+    "storyTitle": "Od burgundského parlamentu k Pasteurovi",
+    "story": "Dole vyrostlo u pevnosti nad řekou Doubs a ve středověku se stalo významným centrem Burgundského hrabství. Od 15. století zde sídlil parlament i univerzita a město si udrželo postavení regionální metropole až do francouzského dobytí roku 1674. Jeho renesanční podobu připomíná kolegiátní kostel Notre-Dame, budovaný v 16. století po zničení města za Ludvíka XI. Vysoká věž dominuje střechám starého města a nedaleký Canal des Tanneurs protéká někdejší čtvrtí koželuhů, která dala Dole přezdívku „malé Benátky Jury“. V domě na jeho břehu se 27. prosince 1822 narodil Louis Pasteur; dnes je zde muzeum věnované jeho životu a vědecké práci. Historické uličky propojuje trasa Chat Perché, inspirovaná spisovatelem Marcelem Aymém, který v Dole prožil dětství.",
     "factLabel": "Věděli jste?",
-    "fact": "Kolegiátní kostel Notre-Dame nad historickým centrem Dole",
+    "fact": "Dole zůstalo hlavním městem Franche-Comté až do roku 1674, kdy město dobyla vojska Ludvíka XIV.",
     "photoCredit": "Photo: Christophe.Finot · CC BY-SA 3.0",
     "back": {
       "cs": "Zpět do Bourgogne-Franche-Comté",
@@ -35,7 +35,8 @@ const T=const T={
       "fr": "Retour en Bourgogne-Franche-Comté",
       "it": "Torna in Borgogna-Franca Contea",
       "nl": "Terug naar Bourgogne-Franche-Comté"
-    }
+    },
+    "imageAlt": "Kolegiátní kostel Notre-Dame nad historickým centrem Dole"
   },
   "de": {
     "locale": "de_DE",
@@ -47,10 +48,10 @@ const T=const T={
     "lead": "Dole entwickelte sich über dem Doubs zu einem Handels- und Verwaltungszentrum der Franche-Comté; bis heute prägt der Kirchturm die Silhouette.",
     "support": "Die Karte öffnet sich in der historischen Innenstadt; weitere Punkte spiegeln die aktuelle geografische Abdeckung von Europe Explorer wider.",
     "cta": " Dole auf der Karte",
-    "storyTitle": "Dole entstand bei einer Festung über dem Doubs und wurde im Mittelalter zu einem bedeutenden Zentrum der Freigrafschaft Burgund. Seit dem 15. Jahrhundert beherbergte die Stadt Parlament und Universität und blieb bis zur französischen Eroberung 1674 eine regionale Hauptstadt. Die Renaissancegeschichte zeigt sich an der Stiftskirche Notre-Dame, die im 16. Jahrhundert nach der Zerstörung der Stadt unter Ludwig XI. errichtet wurde. Ihr hoher Turm überragt die Dächer der Altstadt. Der nahe Canal des Tanneurs führt durch das ehemalige Gerberviertel, das Dole den Beinamen „Klein-Venedig des Jura“ eingebracht hat. In einem Haus am Kanal wurde am 27. Dezember 1822 Louis Pasteur geboren; heute erzählt dort ein Museum von seinem Leben und seiner wissenschaftlichen Arbeit. Der Rundweg Chat Perché, benannt nach einer Figur des in Dole aufgewachsenen Schriftstellers Marcel Aymé, verbindet die Gassen und Sehenswürdigkeiten.",
-    "story": "Dole blieb bis 1674 Hauptstadt der Franche-Comté, als die Truppen Ludwigs XIV. die Stadt einnahmen.",
+    "storyTitle": "Vom burgundischen Parlament zu Pasteur",
+    "story": "Dole entstand bei einer Festung über dem Doubs und wurde im Mittelalter zu einem bedeutenden Zentrum der Freigrafschaft Burgund. Seit dem 15. Jahrhundert beherbergte die Stadt Parlament und Universität und blieb bis zur französischen Eroberung 1674 eine regionale Hauptstadt. Die Renaissancegeschichte zeigt sich an der Stiftskirche Notre-Dame, die im 16. Jahrhundert nach der Zerstörung der Stadt unter Ludwig XI. errichtet wurde. Ihr hoher Turm überragt die Dächer der Altstadt. Der nahe Canal des Tanneurs führt durch das ehemalige Gerberviertel, das Dole den Beinamen „Klein-Venedig des Jura“ eingebracht hat. In einem Haus am Kanal wurde am 27. Dezember 1822 Louis Pasteur geboren; heute erzählt dort ein Museum von seinem Leben und seiner wissenschaftlichen Arbeit. Der Rundweg Chat Perché, benannt nach einer Figur des in Dole aufgewachsenen Schriftstellers Marcel Aymé, verbindet die Gassen und Sehenswürdigkeiten.",
     "factLabel": "Schon gewusst?",
-    "fact": "Die Stiftskirche Notre-Dame über der historischen Altstadt von Dole",
+    "fact": "Dole blieb bis 1674 Hauptstadt der Franche-Comté, als die Truppen Ludwigs XIV. die Stadt einnahmen.",
     "photoCredit": "Photo: Christophe.Finot · CC BY-SA 3.0",
     "back": {
       "cs": "Zpět do Bourgogne-Franche-Comté",
@@ -60,7 +61,8 @@ const T=const T={
       "fr": "Retour en Bourgogne-Franche-Comté",
       "it": "Torna in Borgogna-Franca Contea",
       "nl": "Terug naar Bourgogne-Franche-Comté"
-    }
+    },
+    "imageAlt": "Die Stiftskirche Notre-Dame über der historischen Altstadt von Dole"
   },
   "en": {
     "locale": "en_GB",
@@ -72,10 +74,10 @@ const T=const T={
     "lead": "Dole grew above the Doubs as a commercial and administrative centre of Franche-Comté, its skyline still defined by the church tower.",
     "support": "The map opens in the historic centre; nearby points reflect Europe Explorer’s current geographic coverage.",
     "cta": "Explore Dole on the map",
-    "storyTitle": "Dole developed beside a fortress above the Doubs and became an important centre of the County of Burgundy in the Middle Ages. From the fifteenth century it housed the regional parliament and a university, retaining its status as a capital until French forces captured it in 1674. Its Renaissance heritage is embodied by the collegiate church of Notre-Dame, built in the sixteenth century after the town was devastated under Louis XI. The tall tower still rises above the old roofs. Nearby, the Canal des Tanneurs winds through the former tanners’ quarter, giving Dole its nickname, the “little Venice of the Jura”. Louis Pasteur was born in a house beside the canal on 27 December 1822; it is now a museum exploring his life and scientific work. The Chat Perché walking route, inspired by writer Marcel Aymé’s childhood in Dole, links the historic lanes and landmarks.",
-    "story": "Dole remained the capital of Franche-Comté until 1674, when it was taken by the forces of Louis XIV.",
+    "storyTitle": "From Burgundian capital to Pasteur",
+    "story": "Dole developed beside a fortress above the Doubs and became an important centre of the County of Burgundy in the Middle Ages. From the fifteenth century it housed the regional parliament and a university, retaining its status as a capital until French forces captured it in 1674. Its Renaissance heritage is embodied by the collegiate church of Notre-Dame, built in the sixteenth century after the town was devastated under Louis XI. The tall tower still rises above the old roofs. Nearby, the Canal des Tanneurs winds through the former tanners’ quarter, giving Dole its nickname, the “little Venice of the Jura”. Louis Pasteur was born in a house beside the canal on 27 December 1822; it is now a museum exploring his life and scientific work. The Chat Perché walking route, inspired by writer Marcel Aymé’s childhood in Dole, links the historic lanes and landmarks.",
     "factLabel": "Did you know?",
-    "fact": "The collegiate church of Notre-Dame above the historic centre of Dole",
+    "fact": "Dole remained the capital of Franche-Comté until 1674, when it was taken by the forces of Louis XIV.",
     "photoCredit": "Photo: Christophe.Finot · CC BY-SA 3.0",
     "back": {
       "cs": "Zpět do Bourgogne-Franche-Comté",
@@ -85,7 +87,8 @@ const T=const T={
       "fr": "Retour en Bourgogne-Franche-Comté",
       "it": "Torna in Borgogna-Franca Contea",
       "nl": "Terug naar Bourgogne-Franche-Comté"
-    }
+    },
+    "imageAlt": "The collegiate church of Notre-Dame above the historic centre of Dole"
   },
   "es": {
     "locale": "es_ES",
@@ -97,10 +100,10 @@ const T=const T={
     "lead": "Dole creció sobre el río Doubs como centro comercial y administrativo del Franco Condado; la torre de la colegiata sigue dominando su perfil.",
     "support": "El mapa se abre en el centro histórico; los demás puntos reflejan la cobertura geográfica actual de Europe Explorer.",
     "cta": "Explorar Dole en el mapa",
-    "storyTitle": "Dole nació junto a una fortaleza sobre el río Doubs y se convirtió en un centro importante del Condado de Borgoña durante la Edad Media. Desde el siglo XV albergó el parlamento regional y una universidad, y mantuvo su condición de capital hasta que las tropas francesas la conquistaron en 1674. Su legado renacentista se aprecia en la colegiata de Notre-Dame, construida en el siglo XVI después de la destrucción de la ciudad bajo Luis XI. Su alta torre sobresale sobre los tejados del casco antiguo. Cerca, el Canal des Tanneurs atraviesa el antiguo barrio de curtidores, que dio a Dole el apodo de «pequeña Venecia del Jura». Louis Pasteur nació en una casa junto al canal el 27 de diciembre de 1822; hoy es un museo dedicado a su vida y su trabajo científico. La ruta a pie Chat Perché, inspirada en el escritor Marcel Aymé, que pasó su infancia en Dole, conecta las calles y monumentos históricos.",
-    "story": "Dole fue capital del Franco Condado hasta 1674, cuando la conquistaron las tropas de Luis XIV.",
+    "storyTitle": "De capital borgoñona a la ciudad de Pasteur",
+    "story": "Dole nació junto a una fortaleza sobre el río Doubs y se convirtió en un centro importante del Condado de Borgoña durante la Edad Media. Desde el siglo XV albergó el parlamento regional y una universidad, y mantuvo su condición de capital hasta que las tropas francesas la conquistaron en 1674. Su legado renacentista se aprecia en la colegiata de Notre-Dame, construida en el siglo XVI después de la destrucción de la ciudad bajo Luis XI. Su alta torre sobresale sobre los tejados del casco antiguo. Cerca, el Canal des Tanneurs atraviesa el antiguo barrio de curtidores, que dio a Dole el apodo de «pequeña Venecia del Jura». Louis Pasteur nació en una casa junto al canal el 27 de diciembre de 1822; hoy es un museo dedicado a su vida y su trabajo científico. La ruta a pie Chat Perché, inspirada en el escritor Marcel Aymé, que pasó su infancia en Dole, conecta las calles y monumentos históricos.",
     "factLabel": "¿Sabías que…?",
-    "fact": "La colegiata de Notre-Dame sobre el centro histórico de Dole",
+    "fact": "Dole fue capital del Franco Condado hasta 1674, cuando la conquistaron las tropas de Luis XIV.",
     "photoCredit": "Photo: Christophe.Finot · CC BY-SA 3.0",
     "back": {
       "cs": "Zpět do Bourgogne-Franche-Comté",
@@ -110,7 +113,8 @@ const T=const T={
       "fr": "Retour en Bourgogne-Franche-Comté",
       "it": "Torna in Borgogna-Franca Contea",
       "nl": "Terug naar Bourgogne-Franche-Comté"
-    }
+    },
+    "imageAlt": "La colegiata de Notre-Dame sobre el centro histórico de Dole"
   },
   "fr": {
     "locale": "fr_FR",
@@ -122,10 +126,10 @@ const T=const T={
     "lead": "Dole s’est développée au-dessus du Doubs comme centre commercial et administratif de la Franche-Comté ; le clocher domine toujours son paysage urbain.",
     "support": "La carte s’ouvre dans le centre historique ; les autres points reflètent la couverture géographique actuelle d’Europe Explorer.",
     "cta": "Explorer Dole sur la carte",
-    "storyTitle": "Dole s’est développée au pied d’une forteresse dominant le Doubs et devient au Moyen Âge un centre majeur du comté de Bourgogne. À partir du XVe siècle, elle accueille le Parlement et une université, et conserve son rang de capitale régionale jusqu’à sa prise par les troupes françaises en 1674. Son héritage de la Renaissance s’incarne dans la collégiale Notre-Dame, édifiée au XVIe siècle après les destructions subies sous Louis XI. Son haut clocher domine encore les toits de la vieille ville. À proximité, le canal des Tanneurs traverse l’ancien quartier des tanneurs, à l’origine du surnom de « petite Venise jurassienne ». Louis Pasteur naît dans une maison au bord du canal le 27 décembre 1822 ; celle-ci abrite aujourd’hui un musée consacré à sa vie et à ses travaux scientifiques. Le circuit du Chat Perché, clin d’œil à l’écrivain Marcel Aymé qui a grandi à Dole, relie les ruelles et les monuments du centre.",
-    "story": "Dole reste capitale de la Franche-Comté jusqu’en 1674, année de sa prise par les troupes de Louis XIV.",
+    "storyTitle": "De capitale comtale à la ville de Pasteur",
+    "story": "Dole s’est développée au pied d’une forteresse dominant le Doubs et devient au Moyen Âge un centre majeur du comté de Bourgogne. À partir du XVe siècle, elle accueille le Parlement et une université, et conserve son rang de capitale régionale jusqu’à sa prise par les troupes françaises en 1674. Son héritage de la Renaissance s’incarne dans la collégiale Notre-Dame, édifiée au XVIe siècle après les destructions subies sous Louis XI. Son haut clocher domine encore les toits de la vieille ville. À proximité, le canal des Tanneurs traverse l’ancien quartier des tanneurs, à l’origine du surnom de « petite Venise jurassienne ». Louis Pasteur naît dans une maison au bord du canal le 27 décembre 1822 ; celle-ci abrite aujourd’hui un musée consacré à sa vie et à ses travaux scientifiques. Le circuit du Chat Perché, clin d’œil à l’écrivain Marcel Aymé qui a grandi à Dole, relie les ruelles et les monuments du centre.",
     "factLabel": "Le saviez-vous ?",
-    "fact": "La collégiale Notre-Dame domine le centre historique de Dole",
+    "fact": "Dole reste capitale de la Franche-Comté jusqu’en 1674, année de sa prise par les troupes de Louis XIV.",
     "photoCredit": "Photo: Christophe.Finot · CC BY-SA 3.0",
     "back": {
       "cs": "Zpět do Bourgogne-Franche-Comté",
@@ -135,7 +139,8 @@ const T=const T={
       "fr": "Retour en Bourgogne-Franche-Comté",
       "it": "Torna in Borgogna-Franca Contea",
       "nl": "Terug naar Bourgogne-Franche-Comté"
-    }
+    },
+    "imageAlt": "La collégiale Notre-Dame domine le centre historique de Dole"
   },
   "it": {
     "locale": "it_IT",
@@ -147,10 +152,10 @@ const T=const T={
     "lead": "Dole si sviluppò sopra il Doubs come centro commerciale e amministrativo della Franca Contea; il campanile domina ancora il profilo urbano.",
     "support": "La mappa si apre nel centro storico; gli altri punti riflettono l’attuale copertura geografica di Europe Explorer.",
     "cta": "Esplora Dole sulla mappa",
-    "storyTitle": "Dole nacque accanto a una fortezza sopra il fiume Doubs e nel Medioevo divenne un centro importante della Contea di Borgogna. Dal XV secolo ospitò il Parlamento e un’università, mantenendo il ruolo di capitale regionale fino alla conquista francese del 1674. Il patrimonio rinascimentale è rappresentato dalla collegiata di Notre-Dame, costruita nel XVI secolo dopo le distruzioni subite sotto Luigi XI. La sua alta torre domina ancora i tetti del centro antico. Poco lontano, il Canal des Tanneurs attraversa l’antico quartiere dei conciatori, da cui deriva il soprannome di “piccola Venezia del Giura”. Louis Pasteur nacque in una casa lungo il canale il 27 dicembre 1822; oggi ospita un museo dedicato alla sua vita e al suo lavoro scientifico. Il percorso a piedi Chat Perché, ispirato allo scrittore Marcel Aymé che trascorse a Dole parte dell’infanzia, collega vicoli e monumenti storici.",
-    "story": "Dole rimase capitale della Franca Contea fino al 1674, quando fu conquistata dalle truppe di Luigi XIV.",
+    "storyTitle": "Da capitale della contea alla città di Pasteur",
+    "story": "Dole nacque accanto a una fortezza sopra il fiume Doubs e nel Medioevo divenne un centro importante della Contea di Borgogna. Dal XV secolo ospitò il Parlamento e un’università, mantenendo il ruolo di capitale regionale fino alla conquista francese del 1674. Il patrimonio rinascimentale è rappresentato dalla collegiata di Notre-Dame, costruita nel XVI secolo dopo le distruzioni subite sotto Luigi XI. La sua alta torre domina ancora i tetti del centro antico. Poco lontano, il Canal des Tanneurs attraversa l’antico quartiere dei conciatori, da cui deriva il soprannome di “piccola Venezia del Giura”. Louis Pasteur nacque in una casa lungo il canale il 27 dicembre 1822; oggi ospita un museo dedicato alla sua vita e al suo lavoro scientifico. Il percorso a piedi Chat Perché, ispirato allo scrittore Marcel Aymé che trascorse a Dole parte dell’infanzia, collega vicoli e monumenti storici.",
     "factLabel": "Lo sapevi?",
-    "fact": "La collegiata di Notre-Dame sopra il centro storico di Dole",
+    "fact": "Dole rimase capitale della Franca Contea fino al 1674, quando fu conquistata dalle truppe di Luigi XIV.",
     "photoCredit": "Photo: Christophe.Finot · CC BY-SA 3.0",
     "back": {
       "cs": "Zpět do Bourgogne-Franche-Comté",
@@ -160,7 +165,8 @@ const T=const T={
       "fr": "Retour en Bourgogne-Franche-Comté",
       "it": "Torna in Borgogna-Franca Contea",
       "nl": "Terug naar Bourgogne-Franche-Comté"
-    }
+    },
+    "imageAlt": "La collegiata di Notre-Dame sopra il centro storico di Dole"
   },
   "nl": {
     "locale": "nl_NL",
@@ -172,10 +178,10 @@ const T=const T={
     "lead": "Dole groeide boven de Doubs uit tot handels- en bestuurscentrum van Franche-Comté; de kerktoren bepaalt nog steeds de skyline.",
     "support": "De kaart opent in het historische centrum; andere punten weerspiegelen de huidige geografische dekking van Europe Explorer.",
     "cta": "Ontdek Dole op de kaart",
-    "storyTitle": "Dole ontstond bij een vesting boven de rivier de Doubs en werd in de middeleeuwen een belangrijk centrum van het graafschap Bourgondië. Vanaf de vijftiende eeuw waren er het regionale parlement en een universiteit gevestigd; de stad bleef hoofdstad tot de Franse verovering in 1674. Het renaissance-erfgoed komt tot uiting in de collegiale kerk Notre-Dame, gebouwd in de zestiende eeuw nadat de stad onder Lodewijk XI was verwoest. De hoge toren steekt nog altijd boven de daken van de oude stad uit. Vlakbij slingert het Canal des Tanneurs door de voormalige leerlooierswijk, die Dole de bijnaam ‘klein Venetië van de Jura’ gaf. Louis Pasteur werd op 27 december 1822 geboren in een huis aan het kanaal; tegenwoordig is daar een museum over zijn leven en wetenschappelijke werk gevestigd. De wandelroute Chat Perché, geïnspireerd op schrijver Marcel Aymé die in Dole opgroeide, verbindt de historische straatjes en monumenten.",
-    "story": "Dole bleef hoofdstad van Franche-Comté tot 1674, toen de troepen van Lodewijk XIV de stad innamen.",
+    "storyTitle": "Van Bourgondische hoofdstad tot Pasteur-stad",
+    "story": "Dole ontstond bij een vesting boven de rivier de Doubs en werd in de middeleeuwen een belangrijk centrum van het graafschap Bourgondië. Vanaf de vijftiende eeuw waren er het regionale parlement en een universiteit gevestigd; de stad bleef hoofdstad tot de Franse verovering in 1674. Het renaissance-erfgoed komt tot uiting in de collegiale kerk Notre-Dame, gebouwd in de zestiende eeuw nadat de stad onder Lodewijk XI was verwoest. De hoge toren steekt nog altijd boven de daken van de oude stad uit. Vlakbij slingert het Canal des Tanneurs door de voormalige leerlooierswijk, die Dole de bijnaam ‘klein Venetië van de Jura’ gaf. Louis Pasteur werd op 27 december 1822 geboren in een huis aan het kanaal; tegenwoordig is daar een museum over zijn leven en wetenschappelijke werk gevestigd. De wandelroute Chat Perché, geïnspireerd op schrijver Marcel Aymé die in Dole opgroeide, verbindt de historische straatjes en monumenten.",
     "factLabel": "Wist je dat?",
-    "fact": "De collegiale kerk Notre-Dame boven het historische centrum van Dole",
+    "fact": "Dole bleef hoofdstad van Franche-Comté tot 1674, toen de troepen van Lodewijk XIV de stad innamen.",
     "photoCredit": "Photo: Christophe.Finot · CC BY-SA 3.0",
     "back": {
       "cs": "Zpět do Bourgogne-Franche-Comté",
@@ -185,7 +191,8 @@ const T=const T={
       "fr": "Retour en Bourgogne-Franche-Comté",
       "it": "Torna in Borgogna-Franca Contea",
       "nl": "Terug naar Bourgogne-Franche-Comté"
-    }
+    },
+    "imageAlt": "De collegiale kerk Notre-Dame boven het historische centrum van Dole"
   }
 }
 

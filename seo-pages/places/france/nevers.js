@@ -22,10 +22,10 @@ const T=const T={
     "lead": "Nevers se zvedá nad Loirou jako historické vévodské město, jehož podobu utvářela církevní moc, renesanční dvůr a keramické řemeslo.",
     "support": "Mapa se otevře v historickém centru; další body odpovídají aktuálnímu geografickému pokrytí Europe Exploreru.",
     "cta": "Prozkoumat Nevers na mapě",
-    "storyTitle": "Nevers se stalo biskupským sídlem v 6. století a jeho strategická poloha nad Loirou vedla už roku 1194 k opevnění města. V 15. století zde vznikl vévodský palác, jehož stavbu zahájil Jean de Clamecy roku 1464; pozdější přestavby mu daly výraznou renesanční fasádu. Katedrála Saint-Cyr-et-Sainte-Julitte je neobvyklá dvojicí apsid: románský chór z 11. století se obrací na západ, zatímco gotická loď vznikla po požárech ve 13. a 14. století. Nevers proslavila také fajáns, kterou na konci 16. století rozvinuli řemeslníci z italské Mantovy. V 17. století se město stalo předním francouzským centrem tohoto umění a jeho typickým znakem se stal hluboký kobaltový odstín „bleu de Nevers“. Tradici dnes uchovává Muzeum fajánse a výtvarného umění.",
-    "story": "Vévodský palác začal vznikat roku 1464 a jeho stavba byla dokončena po smrti Jeana de Clamecy v roce 1491.",
+    "storyTitle": "Vévodský dvůr a modré řemeslo",
+    "story": "Nevers se stalo biskupským sídlem v 6. století a jeho strategická poloha nad Loirou vedla už roku 1194 k opevnění města. V 15. století zde vznikl vévodský palác, jehož stavbu zahájil Jean de Clamecy roku 1464; pozdější přestavby mu daly výraznou renesanční fasádu. Katedrála Saint-Cyr-et-Sainte-Julitte je neobvyklá dvojicí apsid: románský chór z 11. století se obrací na západ, zatímco gotická loď vznikla po požárech ve 13. a 14. století. Nevers proslavila také fajáns, kterou na konci 16. století rozvinuli řemeslníci z italské Mantovy. V 17. století se město stalo předním francouzským centrem tohoto umění a jeho typickým znakem se stal hluboký kobaltový odstín „bleu de Nevers“. Tradici dnes uchovává Muzeum fajánse a výtvarného umění.",
     "factLabel": "Věděli jste?",
-    "fact": "Renesanční Palais ducal, někdejší sídlo vévodů z Nevers",
+    "fact": "Vévodský palác začal vznikat roku 1464 a jeho stavba byla dokončena po smrti Jeana de Clamecy v roce 1491.",
     "photoCredit": "Photo: Bh.souzani · CC BY 3.0",
     "back": {
       "cs": "Zpět do Bourgogne-Franche-Comté",
@@ -35,7 +35,8 @@ const T=const T={
       "fr": "Retour en Bourgogne-Franche-Comté",
       "it": "Torna in Borgogna-Franca Contea",
       "nl": "Terug naar Bourgogne-Franche-Comté"
-    }
+    },
+    "imageAlt": "Renesanční Palais ducal, někdejší sídlo vévodů z Nevers"
   },
   "de": {
     "locale": "de_DE",
@@ -47,10 +48,10 @@ const T=const T={
     "lead": "Nevers erhebt sich über der Loire als historische Herzogsstadt, geprägt von kirchlicher Macht, Renaissancehof und Keramikkunst.",
     "support": "Die Karte öffnet sich in der historischen Innenstadt; weitere Punkte spiegeln die aktuelle geografische Abdeckung von Europe Explorer wider.",
     "cta": " Nevers auf der Karte",
-    "storyTitle": "Nevers wurde im 6. Jahrhundert Bischofssitz; seine strategische Lage über der Loire führte bereits 1194 zur Befestigung der Stadt. Im 15. Jahrhundert entstand der Herzogspalast, dessen Bau Jean de Clamecy 1464 begann; spätere Umbauten verliehen ihm eine markante Renaissancefassade. Die Kathedrale Saint-Cyr-et-Sainte-Julitte ist wegen ihrer zwei Apsiden ungewöhnlich: Der romanische Chor aus dem 11. Jahrhundert ist nach Westen ausgerichtet, während das gotische Langhaus nach Bränden im 13. und 14. Jahrhundert entstand. Berühmt wurde Nevers auch für Fayence, die Handwerker aus dem italienischen Mantua Ende des 16. Jahrhunderts einführten. Im 17. Jahrhundert entwickelte sich die Stadt zu einem führenden französischen Zentrum dieser Kunst; besonders bekannt wurde das tiefe Kobaltblau „Bleu de Nevers“. Das Museum für Fayence und Bildende Kunst bewahrt dieses Handwerk bis heute.",
-    "story": "Der Herzogspalast wurde ab 1464 errichtet und nach dem Tod Jean de Clamecys 1491 fertiggestellt.",
+    "storyTitle": "Herzoglicher Hof und blaues Kunsthandwerk",
+    "story": "Nevers wurde im 6. Jahrhundert Bischofssitz; seine strategische Lage über der Loire führte bereits 1194 zur Befestigung der Stadt. Im 15. Jahrhundert entstand der Herzogspalast, dessen Bau Jean de Clamecy 1464 begann; spätere Umbauten verliehen ihm eine markante Renaissancefassade. Die Kathedrale Saint-Cyr-et-Sainte-Julitte ist wegen ihrer zwei Apsiden ungewöhnlich: Der romanische Chor aus dem 11. Jahrhundert ist nach Westen ausgerichtet, während das gotische Langhaus nach Bränden im 13. und 14. Jahrhundert entstand. Berühmt wurde Nevers auch für Fayence, die Handwerker aus dem italienischen Mantua Ende des 16. Jahrhunderts einführten. Im 17. Jahrhundert entwickelte sich die Stadt zu einem führenden französischen Zentrum dieser Kunst; besonders bekannt wurde das tiefe Kobaltblau „Bleu de Nevers“. Das Museum für Fayence und Bildende Kunst bewahrt dieses Handwerk bis heute.",
     "factLabel": "Schon gewusst?",
-    "fact": "Der Renaissance-Herzogspalast, einstige Residenz der Herzöge von Nevers",
+    "fact": "Der Herzogspalast wurde ab 1464 errichtet und nach dem Tod Jean de Clamecys 1491 fertiggestellt.",
     "photoCredit": "Photo: Bh.souzani · CC BY 3.0",
     "back": {
       "cs": "Zpět do Bourgogne-Franche-Comté",
@@ -60,7 +61,8 @@ const T=const T={
       "fr": "Retour en Bourgogne-Franche-Comté",
       "it": "Torna in Borgogna-Franca Contea",
       "nl": "Terug naar Bourgogne-Franche-Comté"
-    }
+    },
+    "imageAlt": "Der Renaissance-Herzogspalast, einstige Residenz der Herzöge von Nevers"
   },
   "en": {
     "locale": "en_GB",
@@ -72,10 +74,10 @@ const T=const T={
     "lead": "Nevers rises above the Loire as a historic ducal town shaped by ecclesiastical power, Renaissance ambition and ceramic craft.",
     "support": "The map opens in the historic centre; nearby points reflect Europe Explorer’s current geographic coverage.",
     "cta": "Explore Nevers on the map",
-    "storyTitle": "Nevers became a bishop’s seat in the sixth century, and its strategic position above the Loire led to fortification in 1194. The Ducal Palace took shape in the fifteenth century, when Jean de Clamecy began building a new residence in 1464; later generations gave it a striking Renaissance façade. The Cathedral of Saint-Cyr-et-Sainte-Julitte is unusual for its two apses: the Romanesque choir from the eleventh century faces west, while the Gothic nave followed fires in the thirteenth and fourteenth centuries. Nevers is also renowned for faience pottery, introduced by craftsmen from Mantua in Italy at the end of the sixteenth century. By the seventeenth century the town had become one of France’s leading centres for the craft, celebrated for its deep cobalt shade known as “Bleu de Nevers”. The Museum of Faience and Fine Arts keeps that tradition alive.",
-    "story": "Construction of the Ducal Palace began in 1464 under Jean de Clamecy and was completed after his death in 1491.",
+    "storyTitle": "A ducal court and a blue craft",
+    "story": "Nevers became a bishop’s seat in the sixth century, and its strategic position above the Loire led to fortification in 1194. The Ducal Palace took shape in the fifteenth century, when Jean de Clamecy began building a new residence in 1464; later generations gave it a striking Renaissance façade. The Cathedral of Saint-Cyr-et-Sainte-Julitte is unusual for its two apses: the Romanesque choir from the eleventh century faces west, while the Gothic nave followed fires in the thirteenth and fourteenth centuries. Nevers is also renowned for faience pottery, introduced by craftsmen from Mantua in Italy at the end of the sixteenth century. By the seventeenth century the town had become one of France’s leading centres for the craft, celebrated for its deep cobalt shade known as “Bleu de Nevers”. The Museum of Faience and Fine Arts keeps that tradition alive.",
     "factLabel": "Did you know?",
-    "fact": "The Renaissance Ducal Palace, former residence of the Dukes of Nevers",
+    "fact": "Construction of the Ducal Palace began in 1464 under Jean de Clamecy and was completed after his death in 1491.",
     "photoCredit": "Photo: Bh.souzani · CC BY 3.0",
     "back": {
       "cs": "Zpět do Bourgogne-Franche-Comté",
@@ -85,7 +87,8 @@ const T=const T={
       "fr": "Retour en Bourgogne-Franche-Comté",
       "it": "Torna in Borgogna-Franca Contea",
       "nl": "Terug naar Bourgogne-Franche-Comté"
-    }
+    },
+    "imageAlt": "The Renaissance Ducal Palace, former residence of the Dukes of Nevers"
   },
   "es": {
     "locale": "es_ES",
@@ -97,10 +100,10 @@ const T=const T={
     "lead": "Nevers se alza sobre el Loira como ciudad ducal histórica, marcada por el poder religioso, la corte renacentista y la artesanía cerámica.",
     "support": "El mapa se abre en el centro histórico; los demás puntos reflejan la cobertura geográfica actual de Europe Explorer.",
     "cta": "Explorar Nevers en el mapa",
-    "storyTitle": "Nevers se convirtió en sede episcopal en el siglo VI y su posición estratégica sobre el Loira llevó a fortificar la ciudad en 1194. El Palacio Ducal tomó forma en el siglo XV, cuando Jean de Clamecy inició una nueva residencia en 1464; generaciones posteriores le dieron una destacada fachada renacentista. La catedral de Saint-Cyr-et-Sainte-Julitte es singular por sus dos ábsides: el coro románico del siglo XI mira hacia el oeste, mientras que la nave gótica se construyó tras los incendios de los siglos XIII y XIV. Nevers también es famosa por su loza, introducida por artesanos de Mantua a finales del siglo XVI. En el siglo XVII la ciudad se convirtió en uno de los principales centros franceses de esta artesanía, conocida por el intenso tono de cobalto llamado «bleu de Nevers». El Museo de la Loza y de Bellas Artes mantiene viva esta tradición.",
-    "story": "La construcción del Palacio Ducal comenzó en 1464 por iniciativa de Jean de Clamecy y terminó después de su muerte en 1491.",
+    "storyTitle": "Corte ducal y artesanía azul",
+    "story": "Nevers se convirtió en sede episcopal en el siglo VI y su posición estratégica sobre el Loira llevó a fortificar la ciudad en 1194. El Palacio Ducal tomó forma en el siglo XV, cuando Jean de Clamecy inició una nueva residencia en 1464; generaciones posteriores le dieron una destacada fachada renacentista. La catedral de Saint-Cyr-et-Sainte-Julitte es singular por sus dos ábsides: el coro románico del siglo XI mira hacia el oeste, mientras que la nave gótica se construyó tras los incendios de los siglos XIII y XIV. Nevers también es famosa por su loza, introducida por artesanos de Mantua a finales del siglo XVI. En el siglo XVII la ciudad se convirtió en uno de los principales centros franceses de esta artesanía, conocida por el intenso tono de cobalto llamado «bleu de Nevers». El Museo de la Loza y de Bellas Artes mantiene viva esta tradición.",
     "factLabel": "¿Sabías que…?",
-    "fact": "El Palacio Ducal renacentista, antigua residencia de los duques de Nevers",
+    "fact": "La construcción del Palacio Ducal comenzó en 1464 por iniciativa de Jean de Clamecy y terminó después de su muerte en 1491.",
     "photoCredit": "Photo: Bh.souzani · CC BY 3.0",
     "back": {
       "cs": "Zpět do Bourgogne-Franche-Comté",
@@ -110,7 +113,8 @@ const T=const T={
       "fr": "Retour en Bourgogne-Franche-Comté",
       "it": "Torna in Borgogna-Franca Contea",
       "nl": "Terug naar Bourgogne-Franche-Comté"
-    }
+    },
+    "imageAlt": "El Palacio Ducal renacentista, antigua residencia de los duques de Nevers"
   },
   "fr": {
     "locale": "fr_FR",
@@ -122,10 +126,10 @@ const T=const T={
     "lead": "Nevers domine la Loire en ancienne cité ducale, façonnée par le pouvoir religieux, la cour Renaissance et l’art de la céramique.",
     "support": "La carte s’ouvre dans le centre historique ; les autres points reflètent la couverture géographique actuelle d’Europe Explorer.",
     "cta": "Explorer Nevers sur la carte",
-    "storyTitle": "Nevers devient un siège épiscopal au VIe siècle et sa position stratégique au-dessus de la Loire conduit à fortifier la ville dès 1194. Le Palais ducal prend forme au XVe siècle : Jean de Clamecy lance la construction d’une nouvelle résidence en 1464, puis ses successeurs lui donnent une remarquable façade Renaissance. La cathédrale Saint-Cyr-et-Sainte-Julitte se distingue par ses deux absides : le chœur roman du XIe siècle est tourné vers l’ouest, tandis que la nef gothique est reconstruite après les incendies des XIIIe et XIVe siècles. Nevers est également réputée pour sa faïence, introduite à la fin du XVIe siècle par des artisans venus de Mantoue. Au XVIIe siècle, la ville devient l’un des principaux centres français de cet art, célèbre pour son bleu de cobalt profond, le « bleu de Nevers ». Le musée de la Faïence et des Beaux-Arts perpétue aujourd’hui cette tradition.",
-    "story": "La construction du Palais ducal commence en 1464 à l’initiative de Jean de Clamecy et s’achève après sa mort en 1491.",
+    "storyTitle": "Cour ducale et artisanat bleu",
+    "story": "Nevers devient un siège épiscopal au VIe siècle et sa position stratégique au-dessus de la Loire conduit à fortifier la ville dès 1194. Le Palais ducal prend forme au XVe siècle : Jean de Clamecy lance la construction d’une nouvelle résidence en 1464, puis ses successeurs lui donnent une remarquable façade Renaissance. La cathédrale Saint-Cyr-et-Sainte-Julitte se distingue par ses deux absides : le chœur roman du XIe siècle est tourné vers l’ouest, tandis que la nef gothique est reconstruite après les incendies des XIIIe et XIVe siècles. Nevers est également réputée pour sa faïence, introduite à la fin du XVIe siècle par des artisans venus de Mantoue. Au XVIIe siècle, la ville devient l’un des principaux centres français de cet art, célèbre pour son bleu de cobalt profond, le « bleu de Nevers ». Le musée de la Faïence et des Beaux-Arts perpétue aujourd’hui cette tradition.",
     "factLabel": "Le saviez-vous ?",
-    "fact": "Le Palais ducal de style Renaissance, ancienne résidence des ducs de Nevers",
+    "fact": "La construction du Palais ducal commence en 1464 à l’initiative de Jean de Clamecy et s’achève après sa mort en 1491.",
     "photoCredit": "Photo: Bh.souzani · CC BY 3.0",
     "back": {
       "cs": "Zpět do Bourgogne-Franche-Comté",
@@ -135,7 +139,8 @@ const T=const T={
       "fr": "Retour en Bourgogne-Franche-Comté",
       "it": "Torna in Borgogna-Franca Contea",
       "nl": "Terug naar Bourgogne-Franche-Comté"
-    }
+    },
+    "imageAlt": "Le Palais ducal de style Renaissance, ancienne résidence des ducs de Nevers"
   },
   "it": {
     "locale": "it_IT",
@@ -147,10 +152,10 @@ const T=const T={
     "lead": "Nevers domina la Loira come storica città ducale, plasmata dal potere religioso, dalla corte rinascimentale e dall’arte della ceramica.",
     "support": "La mappa si apre nel centro storico; gli altri punti riflettono l’attuale copertura geografica di Europe Explorer.",
     "cta": "Esplora Nevers sulla mappa",
-    "storyTitle": "Nevers divenne sede vescovile nel VI secolo e la sua posizione strategica sopra la Loira portò alla fortificazione della città nel 1194. Il Palazzo Ducale prese forma nel XV secolo, quando Jean de Clamecy avviò la costruzione di una nuova residenza nel 1464; i successori le conferirono una facciata rinascimentale. La cattedrale di Saint-Cyr-et-Sainte-Julitte è insolita per le sue due absidi: il coro romanico dell’XI secolo è rivolto a ovest, mentre la navata gotica fu ricostruita dopo gli incendi del XIII e XIV secolo. Nevers è famosa anche per la maiolica, introdotta alla fine del XVI secolo da artigiani provenienti da Mantova. Nel XVII secolo la città divenne uno dei principali centri francesi di quest’arte, celebre per il profondo blu cobalto detto “bleu de Nevers”. Il Museo della Maiolica e delle Belle Arti custodisce ancora questa tradizione.",
-    "story": "La costruzione del Palazzo Ducale iniziò nel 1464 per volontà di Jean de Clamecy e terminò dopo la sua morte nel 1491.",
+    "storyTitle": "Corte ducale e artigianato blu",
+    "story": "Nevers divenne sede vescovile nel VI secolo e la sua posizione strategica sopra la Loira portò alla fortificazione della città nel 1194. Il Palazzo Ducale prese forma nel XV secolo, quando Jean de Clamecy avviò la costruzione di una nuova residenza nel 1464; i successori le conferirono una facciata rinascimentale. La cattedrale di Saint-Cyr-et-Sainte-Julitte è insolita per le sue due absidi: il coro romanico dell’XI secolo è rivolto a ovest, mentre la navata gotica fu ricostruita dopo gli incendi del XIII e XIV secolo. Nevers è famosa anche per la maiolica, introdotta alla fine del XVI secolo da artigiani provenienti da Mantova. Nel XVII secolo la città divenne uno dei principali centri francesi di quest’arte, celebre per il profondo blu cobalto detto “bleu de Nevers”. Il Museo della Maiolica e delle Belle Arti custodisce ancora questa tradizione.",
     "factLabel": "Lo sapevi?",
-    "fact": "Il Palazzo Ducale rinascimentale, antica residenza dei duchi di Nevers",
+    "fact": "La costruzione del Palazzo Ducale iniziò nel 1464 per volontà di Jean de Clamecy e terminò dopo la sua morte nel 1491.",
     "photoCredit": "Photo: Bh.souzani · CC BY 3.0",
     "back": {
       "cs": "Zpět do Bourgogne-Franche-Comté",
@@ -160,7 +165,8 @@ const T=const T={
       "fr": "Retour en Bourgogne-Franche-Comté",
       "it": "Torna in Borgogna-Franca Contea",
       "nl": "Terug naar Bourgogne-Franche-Comté"
-    }
+    },
+    "imageAlt": "Il Palazzo Ducale rinascimentale, antica residenza dei duchi di Nevers"
   },
   "nl": {
     "locale": "nl_NL",
@@ -172,10 +178,10 @@ const T=const T={
     "lead": "Nevers torent boven de Loire uit als historische hertogstad, gevormd door kerkelijke macht, renaissanceambitie en keramiekkunst.",
     "support": "De kaart opent in het historische centrum; andere punten weerspiegelen de huidige geografische dekking van Europe Explorer.",
     "cta": "Ontdek Nevers op de kaart",
-    "storyTitle": "Nevers werd in de zesde eeuw een bisschopszetel; de strategische ligging boven de Loire leidde in 1194 tot de versterking van de stad. Het hertogelijk paleis kreeg in de vijftiende eeuw vorm toen Jean de Clamecy in 1464 een nieuwe residentie liet bouwen; latere generaties gaven het een opvallende renaissancegevel. De kathedraal Saint-Cyr-et-Sainte-Julitte is bijzonder door haar twee apsissen: het romaanse koor uit de elfde eeuw is naar het westen gericht, terwijl het gotische schip na branden in de dertiende en veertiende eeuw werd herbouwd. Nevers staat ook bekend om faience, dat aan het einde van de zestiende eeuw werd geïntroduceerd door ambachtslieden uit het Italiaanse Mantua. In de zeventiende eeuw groeide de stad uit tot een van Frankrijks belangrijkste centra voor dit ambacht, beroemd om het diepe kobaltblauw ‘bleu de Nevers’. Het Museum voor Faience en Schone Kunsten houdt deze traditie levend.",
-    "story": "De bouw van het hertogelijk paleis begon in 1464 op initiatief van Jean de Clamecy en werd na zijn dood in 1491 voltooid.",
+    "storyTitle": "Hertogelijk hof en blauw ambacht",
+    "story": "Nevers werd in de zesde eeuw een bisschopszetel; de strategische ligging boven de Loire leidde in 1194 tot de versterking van de stad. Het hertogelijk paleis kreeg in de vijftiende eeuw vorm toen Jean de Clamecy in 1464 een nieuwe residentie liet bouwen; latere generaties gaven het een opvallende renaissancegevel. De kathedraal Saint-Cyr-et-Sainte-Julitte is bijzonder door haar twee apsissen: het romaanse koor uit de elfde eeuw is naar het westen gericht, terwijl het gotische schip na branden in de dertiende en veertiende eeuw werd herbouwd. Nevers staat ook bekend om faience, dat aan het einde van de zestiende eeuw werd geïntroduceerd door ambachtslieden uit het Italiaanse Mantua. In de zeventiende eeuw groeide de stad uit tot een van Frankrijks belangrijkste centra voor dit ambacht, beroemd om het diepe kobaltblauw ‘bleu de Nevers’. Het Museum voor Faience en Schone Kunsten houdt deze traditie levend.",
     "factLabel": "Wist je dat?",
-    "fact": "Het renaissancepaleis, de voormalige residentie van de hertogen van Nevers",
+    "fact": "De bouw van het hertogelijk paleis begon in 1464 op initiatief van Jean de Clamecy en werd na zijn dood in 1491 voltooid.",
     "photoCredit": "Photo: Bh.souzani · CC BY 3.0",
     "back": {
       "cs": "Zpět do Bourgogne-Franche-Comté",
@@ -185,7 +191,8 @@ const T=const T={
       "fr": "Retour en Bourgogne-Franche-Comté",
       "it": "Torna in Borgogna-Franca Contea",
       "nl": "Terug naar Bourgogne-Franche-Comté"
-    }
+    },
+    "imageAlt": "Het renaissancepaleis, de voormalige residentie van de hertogen van Nevers"
   }
 }
 
