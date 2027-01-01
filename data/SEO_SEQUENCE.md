@@ -2787,7 +2787,7 @@ První společně potvrzené destinace v pořadí výroby:
 2755. Bergerac — HOTOVO
 2756. Bordeaux — HOTOVO
 2757. Mérignac — HOTOVO
-2758. Mont-de-Marsan
+2758. Mont-de-Marsan — HOTOVO
 2759. Dax
 2760. Agen
 2761. Villeneuve-sur-Lot
