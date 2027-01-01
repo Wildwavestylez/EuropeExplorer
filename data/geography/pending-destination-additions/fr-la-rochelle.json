@@ -1,0 +1,66 @@
+{
+  "id": "fr-la-rochelle",
+  "name": "La Rochelle",
+  "country_code": "FR",
+  "type": "city",
+  "significance_tier": "tier_2",
+  "record_status": "active",
+  "publication_status": "source_implemented",
+  "deployment_verified": false,
+  "indexing_status": "unknown",
+  "route": "/places/france/la-rochelle",
+  "source_file": "seo-pages/places/france/la-rochelle.js",
+  "coordinates": {
+    "lat": 46.1593,
+    "lon": -1.1521
+  },
+  "parent_id": null,
+  "discovery_scope": "global",
+  "supported_languages": [
+    "cs",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "nl"
+  ],
+  "localized_names": {
+    "cs": "La Rochelle",
+    "de": "La Rochelle",
+    "en": "La Rochelle",
+    "es": "La Rochelle",
+    "fr": "La Rochelle",
+    "it": "La Rochelle",
+    "nl": "La Rochelle"
+  },
+  "aliases": [
+    "La Rochelle",
+    "La Rochelle, France",
+    "La Rochelle, Charente-Maritime",
+    "La Rochelle, Nouvelle-Aquitaine"
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/4/4d/LaRochelleVieuxPort.JPG",
+    "filePage": "https://commons.wikimedia.org/wiki/File:LaRochelleVieuxPort.JPG",
+    "author": "Gilbert Bochenek",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:LaRochelleVieuxPort.JPG",
+    "width": 1899,
+    "height": 1512
+  },
+  "sources": [
+    "https://www.nous-larochelle.fr/en/turistic-information/cultural-heritage/le-vieux-port-de-la-rochelle-en",
+    "https://www.tours-la-rochelle.fr/en/discover/la-rochelle-a-fortified-town",
+    "https://commons.wikimedia.org/wiki/File:LaRochelleVieuxPort.JPG"
+  ],
+  "official_sources": [
+    "https://www.nous-larochelle.fr/en/turistic-information/cultural-heritage/le-vieux-port-de-la-rochelle-en",
+    "https://www.tours-la-rochelle.fr/en/discover/la-rochelle-a-fortified-town"
+  ],
+  "editorial_notes": "Map centre: Vieux-Port, 46.159300, -1.152100, zoom 16. Hero photo: LaRochelleVieuxPort.JPG, Gilbert Bochenek, public domain.",
+  "editorial_summary": "La Rochelle became an important Atlantic port during the Middle Ages, building its prosperity on the trade in salt and wine. Its municipal privileges and commercial links helped it preserve a remarkable degree of independence; by the twelfth century it was one of western France’s leading harbours. The entrance to the Old Port is guarded by the towers of Saint-Nicolas and de la Chaîne. A heavy chain once stretched between them to block ships from entering. Further along the waterfront stands the Tour de la Lanterne, whose present form took shape between the twelfth and fifteenth centuries. It served as a lighthouse and later as a prison. In the sixteenth century La Rochelle became one of France’s strongest Protestant centres.",
+  "source_notes": "Nous La Rochelle documents the Old Port and the fortified towers; Wikimedia Commons confirms author Gilbert Bochenek and public-domain dedication.",
+  "created_from": "SEO_SEQUENCE item 2748",
+  "created_by": "Europe Explorer editorial workflow"
+}
