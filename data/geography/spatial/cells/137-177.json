@@ -1,0 +1,42 @@
+{
+  "cell_id": "137-177",
+  "bounds": {
+    "minLat": 47,
+    "maxLat": 48,
+    "minLon": -3,
+    "maxLon": -2
+  },
+  "destinations": [
+    {
+      "id": "fr-saint-nazaire",
+      "name": "Saint-Nazaire",
+      "route": "/places/france/saint-nazaire",
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.275419,
+        "lon": -2.204659
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Saint-Nazaire",
+        "de": "Saint-Nazaire",
+        "en": "Saint-Nazaire",
+        "es": "Saint-Nazaire",
+        "fr": "Saint-Nazaire",
+        "it": "Saint-Nazaire",
+        "nl": "Saint-Nazaire"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}

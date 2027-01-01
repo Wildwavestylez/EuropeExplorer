@@ -1,0 +1,42 @@
+{
+  "cell_id": "137-178",
+  "bounds": {
+    "minLat": 47,
+    "maxLat": 48,
+    "minLon": -2,
+    "maxLon": -1
+  },
+  "destinations": [
+    {
+      "id": "fr-nantes",
+      "name": "Nantes",
+      "route": "/places/france/nantes",
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.2156,
+        "lon": -1.5497
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Nantes",
+        "de": "Nantes",
+        "en": "Nantes",
+        "es": "Nantes",
+        "fr": "Nantes",
+        "it": "Nantes",
+        "nl": "Nantes"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}
