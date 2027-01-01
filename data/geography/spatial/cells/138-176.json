@@ -1,0 +1,42 @@
+{
+  "cell_id": "138-176",
+  "bounds": {
+    "minLat": 48,
+    "maxLat": 49,
+    "minLon": -4,
+    "maxLon": -3
+  },
+  "destinations": [
+    {
+      "id": "fr-lannion",
+      "name": "Lannion",
+      "route": "/places/france/lannion",
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.7329,
+        "lon": -3.4559
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lannion",
+        "de": "Lannion",
+        "en": "Lannion",
+        "es": "Lannion",
+        "fr": "Lannion",
+        "it": "Lannion",
+        "nl": "Lannion"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}
