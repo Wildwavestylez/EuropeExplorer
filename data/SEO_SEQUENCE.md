@@ -2656,7 +2656,7 @@ První společně potvrzené destinace v pořadí výroby:
 2632. Makarska – samostatný turistický přehled Makarské riviéry, pláží, promenády, přístavu a horského zázemí Biokovo — HOTOVO
 
 2633. Francie — HOTOVO
-2634. Île-de-France
+2634. Île-de-France — HOTOVO
 2635. Paris
 2636. Melun
 2637. Meaux
