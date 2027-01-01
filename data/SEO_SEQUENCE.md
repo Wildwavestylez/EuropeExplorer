@@ -2742,7 +2742,7 @@ První společně potvrzené destinace v pořadí výroby:
 2713. Bourges — HOTOVO
 2714. Vierzon — HOTOVO
 2715. Chartres — HOTOVO
-2716. Dreux
+2716. Dreux — HOTOVO
 2717. Châteauroux
 2718. Issoudun
 2719. Tours
