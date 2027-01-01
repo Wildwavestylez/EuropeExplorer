@@ -2658,7 +2658,7 @@ První společně potvrzené destinace v pořadí výroby:
 2633. Francie — HOTOVO
 2634. Île-de-France — HOTOVO
 2635. Paris — HOTOVO
-2636. Melun
+2636. Melun — HOTOVO
 2637. Meaux
 2638. Versailles
 2639. Saint-Germain-en-Laye
