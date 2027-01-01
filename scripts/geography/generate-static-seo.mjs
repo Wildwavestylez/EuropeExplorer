@@ -5,8 +5,9 @@ import { execFileSync } from 'node:child_process'
 import { pathToFileURL } from 'node:url'
 const registry = JSON.parse(fs.readFileSync(path.join(process.cwd(), 'data/geography/registry.json'), 'utf8'))
 const regionRegistry = JSON.parse(fs.readFileSync(path.join(process.cwd(), 'data/geography/regions.json'), 'utf8'))
+const breadcrumbAreas = JSON.parse(fs.readFileSync(path.join(process.cwd(), 'data/geography/breadcrumb-areas.json'), 'utf8'))
 const activeRegionalHubIds = new Set(regionRegistry.regions.filter(region => region.record_status === 'active' && ['source_implemented', 'published'].includes(region.publication_status)).map(region => region.id))
-import { resolveStaticSeoTargets, normalizeRegionalGuideLinks, getRegionRenderSignatureData, LOCALES } from './static-seo-targets.mjs'
+import { resolveStaticSeoTargets, normalizeRegionalGuideLinks, getRegionRenderSignatureData, getBreadcrumbRenderSignatureData, getChangedRegionMembershipIds, getChangedBreadcrumbDestinationIds, LOCALES } from './static-seo-targets.mjs'
 
 // CACHE BASELINE REPAIR: this shared generator change intentionally disables incremental mode once,
 // because the restored cache still misses 14 unaffected locale HTML entries (including earlier region pages). CI must render and
@@ -30,7 +31,7 @@ const sharedSignature = crypto.createHash('sha256').update([
   fs.readFileSync(path.join(ROOT, 'seo-pages/_lib/country-guide-renderer.js'), 'utf8'),
   // Region destination_ids are page-specific membership; the changed region guide is rendered as an explicit target.
   JSON.stringify(getRegionRenderSignatureData(regionRegistry)),
-  fs.readFileSync(path.join(ROOT, 'data/geography/breadcrumb-areas.json'), 'utf8')
+  JSON.stringify(getBreadcrumbRenderSignatureData(breadcrumbAreas))
 ].join('\\n')).digest('hex')
 const sharedRenderChanged = previousCache.shared_signature !== sharedSignature
 if (sharedRenderChanged) console.log('Incremental static SEO disabled: shared render signature changed or missing; refreshing the complete HTML baseline.')
@@ -40,6 +41,13 @@ const ORIGIN = 'https://europe-explorer.org'
 const RELATIONS = path.join(ROOT, 'data/geography/relations')
 const TARGETS = resolveStaticSeoTargets(registry, regionRegistry)
 let incrementalMode = process.env.EE_STATIC_SEO_INCREMENTAL === 'true'
+const currentTargetIds = new Set(TARGETS.map(destination => destination.id))
+const cachedTargetIds = new Set(Object.keys(previousCache.entries || {}).map(key => key.split('|')[0]))
+const removedCachedTargets = [...cachedTargetIds].filter(id => !currentTargetIds.has(id))
+if (removedCachedTargets.length) {
+  console.log('Incremental static SEO disabled: cached pages no longer exist in the active target registry (' + removedCachedTargets.join(', ') + ').')
+  incrementalMode = false
+}
 if (sharedRenderChanged) incrementalMode = false
 const incrementalIds = new Set((process.env.EE_STATIC_SEO_TARGET_IDS || '').split(',').filter(Boolean))
 if (incrementalMode && process.env.EE_BASE_SHA && process.env.EE_HEAD_SHA) {
@@ -58,9 +66,7 @@ if (incrementalMode && process.env.EE_BASE_SHA && process.env.EE_HEAD_SHA) {
     'functions/_middleware.js',
     'seo-pages/_lib/destination-discovery.js',
     'seo-pages/_lib/local-cluster-discovery.js',
-    'seo-pages/_lib/country-guide-renderer.js',
-    'data/geography/regions.json',
-    'data/geography/breadcrumb-areas.json'
+    'seo-pages/_lib/country-guide-renderer.js'
   ])
   if (changedFiles.some(file => sharedRenderDependencies.has(file))) {
     console.log('Incremental render disabled: shared HTML dependency changed; refreshing full static SEO baseline.')
@@ -88,6 +94,38 @@ if (incrementalMode && process.env.EE_BASE_SHA && process.env.EE_HEAD_SHA) {
       }
     } catch (error) {
       throw new Error('Incremental static SEO build cannot compare destination registry: ' + error.message)
+    }
+  }
+  if (changedFiles.includes('data/geography/regions.json')) {
+    try {
+      const previousRegions = JSON.parse(execFileSync('git', ['show', process.env.EE_BASE_SHA + ':data/geography/regions.json'], {
+        cwd: ROOT, encoding: 'utf8', maxBuffer: 16 * 1024 * 1024
+      }))
+      for (const id of getChangedRegionMembershipIds(previousRegions, regionRegistry)) {
+        if (TARGETS.some(destination => destination.id === id)) incrementalIds.add(id)
+      }
+    } catch (error) {
+      throw new Error('Incremental static SEO build cannot compare regional membership: ' + error.message)
+    }
+  }
+  if (changedFiles.includes('data/geography/breadcrumb-areas.json')) {
+    try {
+      const previousBreadcrumbs = JSON.parse(execFileSync('git', ['show', process.env.EE_BASE_SHA + ':data/geography/breadcrumb-areas.json'], {
+        cwd: ROOT, encoding: 'utf8', maxBuffer: 16 * 1024 * 1024
+      }))
+      const changedBreadcrumbIds = getChangedBreadcrumbDestinationIds(previousBreadcrumbs, breadcrumbAreas)
+      const removedTargets = changedBreadcrumbIds.filter(id => !TARGETS.some(destination => destination.id === id)
+        && previousCache.entries[id + '|cs'])
+      if (removedTargets.length) {
+        console.log('Incremental render disabled: breadcrumb assignments were removed for cached pages no longer in the active target set.')
+        incrementalMode = false
+      } else {
+        for (const id of changedBreadcrumbIds) {
+          if (TARGETS.some(destination => destination.id === id)) incrementalIds.add(id)
+        }
+      }
+    } catch (error) {
+      throw new Error('Incremental static SEO build cannot compare breadcrumb assignments: ' + error.message)
     }
   }
 }

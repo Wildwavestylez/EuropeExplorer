@@ -16,6 +16,28 @@ export function getRegionRenderSignatureData(regionRegistry) {
   })
 }
 
+export function getBreadcrumbRenderSignatureData(breadcrumbAreas) {
+  return breadcrumbAreas?.areas || {}
+}
+
+export function getChangedRegionMembershipIds(previousRegistry, currentRegistry) {
+  const previous = new Map((previousRegistry?.regions || []).map(region => [
+    region.id, [...(region.destination_ids || [])].sort()
+  ]))
+  return (currentRegistry?.regions || [])
+    .filter(region => JSON.stringify(previous.get(region.id) || []) !== JSON.stringify([...(region.destination_ids || [])].sort()))
+    .map(region => region.id)
+    .sort()
+}
+
+export function getChangedBreadcrumbDestinationIds(previousBreadcrumbs, currentBreadcrumbs) {
+  const previous = previousBreadcrumbs?.destinations || {}
+  const current = currentBreadcrumbs?.destinations || {}
+  const ids = new Set([...Object.keys(previous), ...Object.keys(current)])
+  return [...ids].filter(id => JSON.stringify(previous[id]) !== JSON.stringify(current[id])).sort()
+}
+
+
 // Every active destination, region guide and country guide is rendered to
 // static HTML at build time. Page sources live in seo-pages/ (outside
 // functions/) so they no longer inflate the Pages Functions bundle.

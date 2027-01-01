@@ -65,7 +65,7 @@ Switch out of incremental rendering and establish a new complete baseline when a
 - shared country/region guide renderer;
 - shared region render metadata used to produce page output, such as region IDs, active/publication status, routes, aliases, and source-file mappings.
 
-A change limited to a region's `destination_ids` membership does not alter the shared renderer output by itself. The corresponding regional page source must be updated and explicitly selected as a static render target; its HTML is then rebuilt alongside the new destination and genuinely affected Nearest 8 pages.
+Changes limited to a region's `destination_ids` membership or a destination's breadcrumb-area assignment do not alter the shared renderer output by themselves. The affected regional hub or destination page is added as an explicit static render target; its HTML is rebuilt alongside the new destination and genuinely affected Nearest 8 pages. Shared region metadata and breadcrumb area labels remain global dependencies and still require a full baseline refresh when changed. Removing a destination from the active target registry also requires a full refresh so stale cached HTML cannot survive.
 
 A full rebuild may also be required when the cache baseline is missing/incomplete, or when a non-additive geography change cannot be safely covered by the incremental planner.
 

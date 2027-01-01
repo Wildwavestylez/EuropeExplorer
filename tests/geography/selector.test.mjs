@@ -5,7 +5,7 @@ import { spawnSync } from 'node:child_process'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { selectTestPlan } from '../../scripts/testing/select-tests.mjs'
-import { getRegionRenderSignatureData } from '../../scripts/geography/static-seo-targets.mjs'
+import { getRegionRenderSignatureData, getBreadcrumbRenderSignatureData, getChangedRegionMembershipIds, getChangedBreadcrumbDestinationIds } from '../../scripts/geography/static-seo-targets.mjs'
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..')
 
@@ -546,4 +546,21 @@ test('changed regional guide source selects that region hub as a static render t
   const regionRegistryPlan = selectTestPlan(['data/geography/regions.json'])
   assert.equal(regionRegistryPlan.runFullGeography, false)
   assert.equal(regionRegistryPlan.runBuild, true)
+})
+
+
+test('breadcrumb destination assignments are page-specific while shared area labels remain global', () => {
+  const before = { areas: { 'meuse': { cs: 'Meuse', en: 'Meuse' } }, destinations: { 'fr-nancy': 'meuse' } }
+  const after = { areas: { 'meuse': { cs: 'Meuse', en: 'Meuse' } }, destinations: { 'fr-nancy': 'meuse', 'fr-bar-le-duc': 'meuse' } }
+  assert.deepEqual(getBreadcrumbRenderSignatureData(after), getBreadcrumbRenderSignatureData(before))
+  assert.deepEqual(getChangedBreadcrumbDestinationIds(before, after), ['fr-bar-le-duc'])
+  const changedLabel = { areas: { 'meuse': { cs: 'Mosa', en: 'Meuse' } }, destinations: after.destinations }
+  assert.notDeepEqual(getBreadcrumbRenderSignatureData(changedLabel), getBreadcrumbRenderSignatureData(after))
+})
+
+test('region membership changes are explicit hub targets, not shared render changes', () => {
+  const before = { regions: [{ id: 'fr-grand-est', route: '/places/france/grand-est', destination_ids: ['fr-nancy'] }] }
+  const after = { regions: [{ id: 'fr-grand-est', route: '/places/france/grand-est', destination_ids: ['fr-nancy', 'fr-bar-le-duc'] }] }
+  assert.deepEqual(getRegionRenderSignatureData(after), getRegionRenderSignatureData(before))
+  assert.deepEqual(getChangedRegionMembershipIds(before, after), ['fr-grand-est'])
 })
