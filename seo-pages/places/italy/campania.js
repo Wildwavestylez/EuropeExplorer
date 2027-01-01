@@ -1,3 +1,4 @@
+// Regional hub contract: no hero photo, no map point, no Nearest 8.
 import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 
 const SITE='https://europe-explorer.org',SLUG='/places/italy/campania',ID='it-campania',CENTER={lat:'40.7',lon:'14.8',zoom:'7'},LOCALES=['cs','de','en','es','fr','it','nl']
