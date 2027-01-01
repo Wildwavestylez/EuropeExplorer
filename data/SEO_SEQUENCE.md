@@ -2663,7 +2663,7 @@ První společně potvrzené destinace v pořadí výroby:
 2638. Versailles — HOTOVO
 2639. Saint-Germain-en-Laye — HOTOVO
 2640. Évry-Courcouronnes — HOTOVO
-2641. Massy
+2641. Massy — HOTOVO
 2642. Nanterre
 2643. Boulogne-Billancourt
 2644. Bobigny
