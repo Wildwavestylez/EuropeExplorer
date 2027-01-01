@@ -1,5 +1,5 @@
 {
-  "registry_version": 1007,
+  "registry_version": 1008,
   "purpose": "Curated registry of regional hub pages for Europe Explorer. Separate from destination pages and the interactive map dataset. Membership is explicit and may overlap.",
   "updated_at": "2027-01-01",
   "supported_languages": [
@@ -5971,6 +5971,47 @@
       ],
       "editorial_notes": "Administrative region of central France. Text-only regional hub: no hero photo, no map point, no map CTA and no Nearest 8 relations. City guides will be added in sequence.",
       "created_from": "SEO_SEQUENCE item 2712"
+    },
+    {
+      "id": "fr-pays-de-la-loire",
+      "name": "Pays de la Loire",
+      "country_codes": [
+        "FR"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/pays-de-la-loire",
+      "source_file": "seo-pages/places/france/pays-de-la-loire.js",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Pays de la Loire",
+        "de": "Pays de la Loire",
+        "en": "Pays de la Loire",
+        "es": "Países del Loira",
+        "fr": "Pays de la Loire",
+        "it": "Paesi della Loira",
+        "nl": "Pays de la Loire"
+      },
+      "aliases": [
+        "Pays de la Loire",
+        "Países del Loira",
+        "Paesi della Loira"
+      ],
+      "editorial_notes": "Administrative region of western France between the Loire Valley and Atlantic coast. Text-only regional hub: no hero photo, no map point, no map CTA and no Nearest 8 relations. City guides are added in sequence.",
+      "created_from": "SEO_SEQUENCE item 2725"
     }
   ]
 }
