@@ -20,6 +20,7 @@ test('Saint-Dizier satisfies the shared destination-page contract in all seven l
     assert.equal(response.status, 200, locale)
     const html = await response.text()
     assert.deepEqual(inspectDestinationHtml(html, { ...page, locale }), [], locale)
+    assert.ok(html.includes('Haute-Marne') || html.includes('Alta Marna'), locale + ' localized department context')
     assert.equal((html.match(/<h1(?:\s|>)/g) || []).length, 1, locale + ' single H1')
     assert.ok(html.includes('Saint-Dizier_Sous-pr%C3%A9fecture_200908.jpg') && html.includes('Vassil') && html.includes('Public domain'), locale + ' public-domain castle photo attribution')
     assert.ok(html.includes('id="destination-discovery"'), locale + ' Nearest 8 discovery section')
