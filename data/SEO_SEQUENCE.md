@@ -2723,11 +2723,11 @@ První společně potvrzené destinace v pořadí výroby:
 2695. Bourgogne-Franche-Comté — HOTOVO
 2696. Dijon — HOTOVO
 2697. Beaune — HOTOVO
-2698. Besançon
-2699. Montbéliard
-2700. Lons-le-Saunier
-2701. Dole
-2702. Nevers
+2698. Besançon — HOTOVO
+2699. Montbéliard — HOTOVO
+2700. Lons-le-Saunier — HOTOVO
+2701. Dole — HOTOVO
+2702. Nevers — HOTOVO
 2703. Cosne-Cours-sur-Loire
 2704. Vesoul
 2705. Héricourt
