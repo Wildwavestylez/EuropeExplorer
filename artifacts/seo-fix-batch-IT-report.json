@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-31T22:51:22.584Z",
+  "generatedAt": "2027-01-01T01:00:33.706Z",
   "mode": "apply",
-  "scope": "Italy photo audit in bounded 15-target slices; current audit-derived target scope",
+  "scope": "Italy photo audit in bounded 11-target slices; current audit-derived target scope",
   "criteria": {
     "wikiPageimagePriority": [
       "de",
@@ -31,14 +31,14 @@
     ]
   },
   "auditCounts": {
-    "missing": 15,
+    "missing": 11,
     "duplicatePhoto": 0,
     "mismatch": false
   },
   "batch": {
     "offset": 0,
-    "size": 15,
-    "total": 15,
+    "size": 11,
+    "total": 11,
     "hasNext": false
   },
   "targetSnapshot": [
@@ -67,15 +67,7 @@
       "type": "photo-missing-registry"
     },
     {
-      "id": "it-montevarchi",
-      "type": "photo-missing-registry"
-    },
-    {
       "id": "it-sarre",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "it-friuli-venezia-giulia",
       "type": "photo-missing-registry"
     },
     {
@@ -91,23 +83,15 @@
       "type": "photo-missing-registry"
     },
     {
-      "id": "it-toscana",
-      "type": "photo-missing-registry"
-    },
-    {
       "id": "it-fara-in-sabina",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "it-campania",
       "type": "photo-missing-registry"
     }
   ],
   "summary": {
-    "targets": 15,
-    "found": 2,
-    "uncertain": 13,
-    "applied": 2
+    "targets": 11,
+    "found": 11,
+    "uncertain": 0,
+    "applied": 11
   },
   "items": [
     {
@@ -121,33 +105,23 @@
         "lat": 42.75,
         "lon": 13.9667
       },
-      "photo": null,
-      "source": null,
-      "fileTitle": null,
-      "dimensions": null,
-      "uncertain": "best-candidate-margin-too-small",
-      "details": [
-        "File:Giulianova - alaggio.jpg",
-        "File:Giulianova porto 02.jpg",
-        "File:Giulianova porto 02bis.jpg",
-        "File:64021 Giulianova, Province of Teramo, Italy - panoramio (3).jpg",
-        "File:64021 Giulianova, Province of Teramo, Italy - panoramio (4).jpg",
-        "File:64021 Giulianova, Province of Teramo, Italy - panoramio (5).jpg",
-        "File:64021 Giulianova, Province of Teramo, Italy - panoramio (6).jpg",
-        "File:64021 Giulianova, Province of Teramo, Italy - panoramio (9).jpg",
-        "File:64021 Giulianova, Province of Teramo, Italy - panoramio (11).jpg",
-        "File:64021 Giulianova, Province of Teramo, Italy - panoramio (12).jpg",
-        "File:64021 Giulianova, Province of Teramo, Italy - panoramio (17).jpg",
-        "File:64021 Giulianova, Province of Teramo, Italy - panoramio (18).jpg",
-        "File:Via Napoli, 50, 64021 Giulianova TE, Italy - panoramio.jpg",
-        "File:Giulianova - Antico lavatoio pubblico 01.jpg",
-        "File:Giulianova - Antico lavatoio pubblico 04.jpg",
-        "File:Giulianova - Antico lavatoio pubblico 05.jpg",
-        "File:Giulianova - Antico lavatoio pubblico 07.jpg",
-        "File:Giulianova - Antico lavatoio pubblico 08.jpg",
-        "File:Giulianova - Antico lavatoio pubblico 06.jpg",
-        "File:Giulianova - Antico lavatoio pubblico 09.jpg"
-      ]
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/3/34/Duomo_di_San_Flaviano-Giulianova.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Duomo_di_San_Flaviano-Giulianova.jpg",
+        "author": "Fire90",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "source": "manual-commons",
+      "fileTitle": "File:Duomo di San Flaviano-Giulianova.jpg",
+      "dimensions": {
+        "width": 2509,
+        "height": 2442
+      },
+      "manualReviewApproved": true,
+      "manualMatchNote": "Duomo di San Flaviano in Giulianova, the town's principal historic church.",
+      "uncertain": null,
+      "details": null
     },
     {
       "id": "it-giugliano-in-campania",
@@ -160,11 +134,22 @@
         "lat": 40.9285,
         "lon": 14.202
       },
-      "photo": null,
-      "source": null,
-      "fileTitle": null,
-      "dimensions": null,
-      "uncertain": "manual-review-rejected-non-destination-subject",
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/9/90/Giugliano_in_Campania_-_Chiesa_di_San_Giovanni_Evangelista_-_2023.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Giugliano_in_Campania_-_Chiesa_di_San_Giovanni_Evangelista_-_2023.jpg",
+        "author": "Campanos",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "source": "manual-commons",
+      "fileTitle": "File:Giugliano in Campania - Chiesa di San Giovanni Evangelista - 2023.jpg",
+      "dimensions": {
+        "width": 1944,
+        "height": 2592
+      },
+      "manualReviewApproved": true,
+      "manualMatchNote": "Chiesa di San Giovanni Evangelista, explicitly identified in Giugliano in Campania.",
+      "uncertain": null,
       "details": null
     },
     {
@@ -178,33 +163,23 @@
         "lat": 43.887,
         "lon": 8.03
       },
-      "photo": null,
-      "source": null,
-      "fileTitle": null,
-      "dimensions": null,
-      "uncertain": "best-candidate-margin-too-small",
-      "details": [
-        "File:Tramonto Imperia-Oneglia.jpg",
-        "File:Antirrhinum Oneglia.JPG",
-        "File:Imperia (Ligurien) mit Porto Maurizio und Oneglia rechts.jpg",
-        "File:Porto Maurizio Imperia, Ligurien.jpg",
-        "File:Imperia (Ligurien) mit Porto Maurizio und Oneglia rechts Panorama.jpg",
-        "File:Ficus microcarpa Oneglia.jpg",
-        "File:Paolo Monti - Serie fotografica - BEIC 6364187.jpg",
-        "File:Via della Repubblica - panoramio.jpg",
-        "File:Via Silvio Bonfante - panoramio.jpg",
-        "File:IMPERIA PORTO MAURIZIO 25.09.2009. - panoramio.jpg",
-        "File:18100 Imperia, Province of Imperia, Italy - panoramio.jpg",
-        "File:18100 Imperia, Province of Imperia, Italy - panoramio (1).jpg",
-        "File:Oneglia - panoramio.jpg",
-        "File:18100 Imperia, Province of Imperia, Italy - panoramio (6).jpg",
-        "File:Stazione di Imperia Porto Maurizio.jpg",
-        "File:Wv Imperia banner.jpg",
-        "File:Vele d'Epoca di Imperia - 2004 (1).jpg",
-        "File:Ex staz. FS Imperia Oneglia.jpg",
-        "File:Imperia 2.jpg",
-        "File:Imperia linea ex FS.jpg"
-      ]
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Imperia_Porto_Maurizio%2C_cath%C3%A9drale.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Imperia_Porto_Maurizio,_cathédrale.jpg",
+        "author": "Paul Bissegger",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "source": "manual-commons",
+      "fileTitle": "File:Imperia Porto Maurizio, cathédrale.jpg",
+      "dimensions": {
+        "width": 3808,
+        "height": 3000
+      },
+      "manualReviewApproved": true,
+      "manualMatchNote": "Cathedral in Porto Maurizio, one of the two historic urban centres of Imperia.",
+      "uncertain": null,
+      "details": null
     },
     {
       "id": "it-porto-sant-elpidio",
@@ -217,17 +192,23 @@
         "lat": 43.258987,
         "lon": 13.758662
       },
-      "photo": null,
-      "source": null,
-      "fileTitle": null,
-      "dimensions": null,
-      "uncertain": "best-candidate-margin-too-small",
-      "details": [
-        "File:Simona Rolandi.jpg",
-        "File:Santuario di Santa Maria Addolorata.jpg",
-        "File:Atlante delle spiagge italiane - Foglio 125 - Fermo.jpg",
-        "File:Ex Cineteatro Beniamino Gigli.jpg"
-      ]
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Ex_Cineteatro_Beniamino_Gigli.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Ex_Cineteatro_Beniamino_Gigli.jpg",
+        "author": "Simo.Albo80",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "source": "manual-commons",
+      "fileTitle": "File:Ex Cineteatro Beniamino Gigli.jpg",
+      "dimensions": {
+        "width": 3072,
+        "height": 4096
+      },
+      "manualReviewApproved": true,
+      "manualMatchNote": "Former Cineteatro Beniamino Gigli, a named cultural landmark in Porto Sant'Elpidio.",
+      "uncertain": null,
+      "details": null
     },
     {
       "id": "it-venafro",
@@ -240,33 +221,23 @@
         "lat": 41.483,
         "lon": 14.045
       },
-      "photo": null,
-      "source": null,
-      "fileTitle": null,
-      "dimensions": null,
-      "uncertain": "license-not-allowed:CC BY 2.0",
-      "details": [
-        "File:Venafro -Santi Nicandro, Marciano e Daria- 2012 by-RaBoe 01.jpg",
-        "File:Venafro -Santi Nicandro, Marciano e Daria- 2012 by-RaBoe 02.jpg",
-        "File:Venafro Cimitero Militaire Francese 2012 by-RaBoe 01.jpg",
-        "File:Venafro Cimitero Militaire Francese 2012 by-RaBoe 02.jpg",
-        "File:Venafro Cimitero Militaire Francese 2012 by-RaBoe 03.jpg",
-        "File:Venafro Cimitero Militaire Francese 2012 by-RaBoe 04.jpg",
-        "File:Venafro Cimitero Militaire Francese 2012 by-RaBoe 05.jpg",
-        "File:Venafro Cimitero Militaire Francese 2012 by-RaBoe 06.jpg",
-        "File:Venafro Cimitero Militaire Francese 2012 by-RaBoe 07.jpg",
-        "File:Venafro Cimitero Militaire Francese 2012 by-RaBoe 08.jpg",
-        "File:Venafro Cimitero Militaire Francese 2012 by-RaBoe 09.jpg",
-        "File:Venafro Cimitero Militaire Francese 2012 by-RaBoe 10.jpg",
-        "File:Venafro Cimitero Militaire Francese 2012 by-RaBoe 11.jpg",
-        "File:Venafro Cimitero Militaire Francese 2012 by-RaBoe 12.jpg",
-        "File:Venafro Cimitero Militaire Francese 2012 by-RaBoe 13.jpg",
-        "File:Venafro Cimitero Militaire Francese 2012 by-RaBoe 14.jpg",
-        "File:Venafro Cimitero Militaire Francese 2012 by-RaBoe 15.jpg",
-        "File:Venafro Cimitero Militaire Francese 2012 by-RaBoe 16.jpg",
-        "File:Venafro Cimitero Militaire Francese 2012 by-RaBoe 17.jpg",
-        "File:Venafro Cimitero Militaire Francese 2012 by-RaBoe 18.jpg"
-      ]
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/9/94/Venafro%2C_chiesa_della_Santissima_Annunziata_-_Facciata.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Venafro,_chiesa_della_Santissima_Annunziata_-_Facciata.jpg",
+        "author": "Pufui PcPifpef",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "source": "manual-commons",
+      "fileTitle": "File:Venafro, chiesa della Santissima Annunziata - Facciata.jpg",
+      "dimensions": {
+        "width": 1936,
+        "height": 2592
+      },
+      "manualReviewApproved": true,
+      "manualMatchNote": "Facade of the historic Santissima Annunziata church in Venafro; exact city and landmark, CC BY-SA 4.0.",
+      "uncertain": null,
+      "details": null
     },
     {
       "id": "it-firenze",
@@ -279,39 +250,23 @@
         "lat": 43.7696,
         "lon": 11.2558
       },
-      "photo": null,
-      "source": null,
-      "fileTitle": null,
-      "dimensions": null,
-      "uncertain": "manual-review-rejected-non-destination-subject",
-      "details": null
-    },
-    {
-      "id": "it-montevarchi",
-      "name": "Montevarchi",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "it-toscana",
-      "sourceFile": "seo-pages/places/italy/montevarchi.js",
-      "coordinates": {
-        "lat": 43.5256,
-        "lon": 11.5728
-      },
       "photo": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Panoramamontevarchi.jpg",
-        "filePage": "https://commons.wikimedia.org/wiki/File:Panoramamontevarchi.jpg",
-        "author": "Elio Rossi",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+        "src": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Ponte_Vecchio_in_Florence.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Ponte_Vecchio_in_Florence.jpg",
+        "author": "Korinta",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
       },
-      "source": "wikipedia-pageimage:de",
-      "fileTitle": "File:Panoramamontevarchi.jpg",
+      "source": "manual-commons",
+      "fileTitle": "File:Ponte Vecchio in Florence.jpg",
       "dimensions": {
-        "width": 3072,
-        "height": 2304
+        "width": 5869,
+        "height": 3102
       },
+      "manualReviewApproved": true,
+      "manualMatchNote": "Ponte Vecchio, the unmistakable historic bridge in Florence.",
       "uncertain": null,
-      "details": "Montevarchi"
+      "details": null
     },
     {
       "id": "it-sarre",
@@ -324,51 +279,23 @@
         "lat": 45.7409,
         "lon": 7.2574
       },
-      "photo": null,
-      "source": null,
-      "fileTitle": null,
-      "dimensions": null,
-      "uncertain": "manual-review-rejected-non-destination-subject",
-      "details": null
-    },
-    {
-      "id": "it-friuli-venezia-giulia",
-      "name": "Friuli-Venezia Giulia",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/italy/friuli-venezia-giulia.js",
-      "coordinates": {
-        "lat": 46.07,
-        "lon": 13.2
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/6/62/Sarre_-_castello_reale_di_Sarre_-_2026-09-29_22-04-28_001.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Sarre_-_castello_reale_di_Sarre_-_2026-09-29_22-04-28_001.jpg",
+        "author": "BelPatty86",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
       },
-      "photo": null,
-      "source": null,
-      "fileTitle": null,
-      "dimensions": null,
-      "uncertain": "best-candidate-margin-too-small",
-      "details": [
-        "File:Stadio Friuli, Udine - panoramio.jpg",
-        "File:Stadio Friuli, Udine - panoramio - Iwonka rd.jpg",
-        "File:Stadio Friuli, Udine - panoramio - Iwonka rd (1).jpg",
-        "File:Slovenia 2 (36005241453).jpg",
-        "File:Physcia adscendens 169621546.jpg",
-        "File:Autumn Nations Series '24- Italia vs Argentina-15-Migliorato-NR (54141930355).jpg",
-        "File:Autumn Nations Series '24- Italia vs Argentina-3 (54140617082).jpg",
-        "File:Autumn Nations Series '24- Italia vs Argentina-5-Migliorato-NR (54141929970).jpg",
-        "File:Autumn Nations Series '24- Italia vs Argentina-8-Migliorato-NR (54140618052).jpg",
-        "File:Autumn Nations Series '24- Italia vs Argentina-28-Migliorato-NR (54141797004).jpg",
-        "File:Autumn Nations Series '24- Italia vs Argentina-57-Migliorato-NR (54141798449).jpg",
-        "File:Autumn Nations Series '24- Italia vs Argentina-66-Migliorato-NR (54141474711).jpg",
-        "File:Autumn Nations Series '24- Italia vs Argentina-69-Migliorato-NR (54141932700).jpg",
-        "File:Autumn Nations Series '24- Italia vs Argentina-70-Migliorato-NR (54141753253).jpg",
-        "File:Autumn Nations Series '24- Italia vs Argentina-104-Migliorato-NR (54141475631).jpg",
-        "File:Autumn Nations Series '24- Italia vs Argentina-73-Migliorato-NR (54141933165).jpg",
-        "File:Autumn Nations Series '24- Italia vs Argentina-143-Migliorato-NR (54141477181).jpg",
-        "File:Autumn Nations Series '24- Italia vs Argentina-212-Migliorato-NR (54140622957).jpg",
-        "File:Autumn Nations Series '24- Italia vs Argentina-216-Migliorato-NR (54141755598).jpg",
-        "File:Autumn Nations Series '24- Italia vs Argentina-223-Migliorato-NR (54141756403).jpg"
-      ]
+      "source": "manual-commons",
+      "fileTitle": "File:Sarre - castello reale di Sarre - 2026-09-29 22-04-28 001.jpg",
+      "dimensions": {
+        "width": 5184,
+        "height": 2908
+      },
+      "manualReviewApproved": true,
+      "manualMatchNote": "Castello Reale di Sarre, the royal castle in the municipality of Sarre.",
+      "uncertain": null,
+      "details": null
     },
     {
       "id": "it-codroipo",
@@ -381,33 +308,23 @@
         "lat": 45.9635,
         "lon": 12.9797
       },
-      "photo": null,
-      "source": null,
-      "fileTitle": null,
-      "dimensions": null,
-      "uncertain": "best-candidate-margin-too-small",
-      "details": [
-        "File:Goricizza nevicata 2009 - panoramio.jpg",
-        "File:Goricizza nevicata 2009 - panoramio (1).jpg",
-        "File:Goricizza nevicata 2009 - panoramio (2).jpg",
-        "File:Goricizza nevicata 2009 - panoramio (3).jpg",
-        "File:Bisturi Swann Morton model 3.jpg",
-        "File:Bisturi righello.jpg",
-        "File:Treno storico a Codroipo.jpg",
-        "File:Vista stazione dal binario 2.jpg",
-        "File:I-UD-Tagliamento.JPG",
-        "File:Gianna codroipo2.jpg",
-        "File:Map of comune of Codroipo (province of Udine, region Friuli-Venezia Giulia, Italy).svg",
-        "File:Codroipo, Province of Udine, Italy - panoramio.jpg",
-        "File:Dal ingrès principâl.jpg",
-        "File:Italien. Stellungen am Tagliamento bei Codroipo 22.-4.18. (BildID 15617669).jpg",
-        "File:Codroipo, balaustra con puttini in un giardino, 1850-1950 ca.jpg",
-        "File:Villa Manin Passariano (185619361).jpeg",
-        "File:Villa Manin Passariano (185619367).jpeg",
-        "File:Ponte della Delizia - vista da imbocco est 2021.12.04b.jpg",
-        "File:Ponte della Delizia - 1920 - costruzione ponte stradale calcestruzzo.png",
-        "File:Codroipo-Stemma.svg"
-      ]
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/3/33/Codroipo_-_Villa_Manin_-_2026-10-05_16-43-52_001.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Codroipo_-_Villa_Manin_-_2026-10-05_16-43-52_001.jpg",
+        "author": "Vick995",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "source": "manual-commons",
+      "fileTitle": "File:Codroipo - Villa Manin - 2026-10-05 16-43-52 001.jpg",
+      "dimensions": {
+        "width": 3712,
+        "height": 5568
+      },
+      "manualReviewApproved": true,
+      "manualMatchNote": "Villa Manin at Passariano, a locality within Codroipo.",
+      "uncertain": null,
+      "details": null
     },
     {
       "id": "it-pordenone",
@@ -420,11 +337,22 @@
         "lat": 45.956,
         "lon": 12.6605
       },
-      "photo": null,
-      "source": null,
-      "fileTitle": null,
-      "dimensions": null,
-      "uncertain": "manual-review-rejected-non-destination-subject",
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Pordenone_-_duomo_di_Pordenone_-_2026-09-14_05-17-18_001.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Pordenone_-_duomo_di_Pordenone_-_2026-09-14_05-17-18_001.jpg",
+        "author": "Graziano_Cannoletta",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "source": "manual-commons",
+      "fileTitle": "File:Pordenone - duomo di Pordenone - 2026-09-14 05-17-18 001.jpg",
+      "dimensions": {
+        "width": 7360,
+        "height": 4912
+      },
+      "manualReviewApproved": true,
+      "manualMatchNote": "Duomo di San Marco in Pordenone; Commons file has exact city geolocation.",
+      "uncertain": null,
       "details": null
     },
     {
@@ -438,37 +366,21 @@
         "lat": 44.2227,
         "lon": 12.0407
       },
-      "photo": null,
-      "source": null,
-      "fileTitle": null,
-      "dimensions": null,
-      "uncertain": "manual-review-rejected-non-destination-subject",
-      "details": null
-    },
-    {
-      "id": "it-toscana",
-      "name": "Toscana",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/italy/toscana.js",
-      "coordinates": {
-        "lat": 43.4,
-        "lon": 11
-      },
       "photo": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Moonfeld_toscana.jpg",
-        "filePage": "https://commons.wikimedia.org/wiki/File:Moonfeld_toscana.jpg",
-        "author": "Jürgen Kofler",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+        "src": "https://upload.wikimedia.org/wikipedia/commons/5/58/Forl%C3%AC_Piazza_Aurelio_Saffi_Abbazia_di_San_Mercuriale_2.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Forlì_Piazza_Aurelio_Saffi_Abbazia_di_San_Mercuriale_2.jpg",
+        "author": "Zairon",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
       },
-      "source": "commons-scored-geosearch",
-      "fileTitle": "File:Moonfeld toscana.jpg",
+      "source": "manual-commons",
+      "fileTitle": "File:Forlì Piazza Aurelio Saffi Abbazia di San Mercuriale 2.jpg",
       "dimensions": {
-        "width": 1600,
-        "height": 1200
+        "width": 2820,
+        "height": 4294
       },
+      "manualReviewApproved": true,
+      "manualMatchNote": "Piazza Aurelio Saffi and the Basilica of San Mercuriale in central Forlì.",
       "uncertain": null,
       "details": null
     },
@@ -483,72 +395,23 @@
         "lat": 42.2085,
         "lon": 12.7306
       },
-      "photo": null,
-      "source": null,
-      "fileTitle": null,
-      "dimensions": null,
-      "uncertain": "best-candidate-margin-too-small",
-      "details": [
-        "File:Abbazia di Farfa (Rieti, Italy) outlook from monte Acuziano.JPG",
-        "File:Abbazia di Farfa.JPG",
-        "File:Abbazia di Farfa campanile.JPG",
-        "File:431 Fara di Sabina, Eingang des Klosters (3909844306).jpg",
-        "File:Italy 2018-04-22 (42612947962).jpg",
-        "File:Italy 2018-04-22 (41944975414).jpg",
-        "File:Italy 2018-04-22 (41944976304).jpg",
-        "File:Fara in Sabina - Abbey of Farfa 2018-04-22 (28845282588).jpg",
-        "File:Fara in Sabina - Abbey of Farfa 2018-04-22 (42670106812).jpg",
-        "File:Italy 2018-04-22 (28845280528).jpg",
-        "File:Fara in Sabina - Abbey of Farfa 2018-04-22 (28845279918).jpg",
-        "File:Toffia - view on the village 2018-04-22 (42727396631).jpg",
-        "File:Italy 2018-04-22 (40916967310).jpg",
-        "File:Italy 2018-04-22 (40916967870).jpg",
-        "File:Italy 2018-04-22 (42021023654).jpg",
-        "File:Toffia - in the streets of the village 2018-04-22 (42021022644).jpg",
-        "File:Toffia - view on the village 2018-04-22 (42697583172).jpg",
-        "File:Toffia - view on the village 2018-04-22 (40936090180).jpg",
-        "File:Toffia - view on the village 2018-04-22 (40936090910).jpg",
-        "File:Italy 2018-04-22 (28884761418).jpg"
-      ]
-    },
-    {
-      "id": "it-campania",
-      "name": "Campania",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/italy/campania.js",
-      "coordinates": {
-        "lat": 40.7,
-        "lon": 14.8
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Abbazia_di_Farfa_anno_2011.png",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Abbazia_di_Farfa_anno_2011.png",
+        "author": "Jt-At",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
       },
-      "photo": null,
-      "source": null,
-      "fileTitle": null,
-      "dimensions": null,
-      "uncertain": "best-candidate-margin-too-small",
-      "details": [
-        "File:On the road to Paestum (6120750806).jpg",
-        "File:ISS053-E-50131 - View of Earth.jpg",
-        "File:ISS053-E-52358 - View of Earth.jpg",
-        "File:ISS053-E-54408 - View of Earth.jpg",
-        "File:ISS041-E-109456 - View of Earth.jpg",
-        "File:ISS042-E-255728 - View of Earth.jpg",
-        "File:ISS042-E-255729 - View of Earth.jpg",
-        "File:ISS042-E-269248 - View of Earth.jpg",
-        "File:ISS042-E-269249 - View of Earth.jpg",
-        "File:ISS064-E-40708 - View of Earth.jpg",
-        "File:Blasone Ruggiero.jpg",
-        "File:Proposed Arms of Campania (1910).svg",
-        "File:Latium et Campania.png",
-        "File:Sant'Angelo-in-Formis-basilika-apsides.jpg",
-        "File:Sant'Angelo-in-Formis-basilika-portal.jpg",
-        "File:Sant'Angelo-in-Formis-roof-and-columns.jpg",
-        "File:Sant'Angelo-in-Formis-Main-fresco.jpg",
-        "File:SalernoViewFromMontestella.jpg",
-        "File:Campania in Italy.svg",
-        "File:Napoli - Negozio di prodotti tipici Campani.jpg"
-      ]
+      "source": "manual-commons",
+      "fileTitle": "File:Abbazia di Farfa anno 2011.png",
+      "dimensions": {
+        "width": 4256,
+        "height": 2832
+      },
+      "manualReviewApproved": true,
+      "manualMatchNote": "Abbey of Farfa in Farfa, a historic frazione of the municipality of Fara in Sabina.",
+      "uncertain": null,
+      "details": null
     }
   ],
   "manualReviewRejectedIds": [
@@ -579,6 +442,10 @@
     "de-witten",
     "de-wittmund",
     "de-witzenhausen",
-    "de-elmshorn"
+    "de-elmshorn",
+    "sk-myjava",
+    "sk-partizanske",
+    "de-nienburg-weser",
+    "de-warendorf"
   ]
 }

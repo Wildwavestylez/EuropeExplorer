@@ -1,7 +1,7 @@
 import { destinationDiscoveryHtml } from "../../_lib/destination-discovery.js";
 
 const SITE="https://europe-explorer.org",SLUG="/places/italy/porto-sant-elpidio",ID="it-porto-sant-elpidio",LOCALES=["cs","de","en","es","fr","it","nl"],CENTER={lat:"43.258987",lon:"13.758662",zoom:"15"};
-const PHOTO={src:"https://commons.wikimedia.org/wiki/Special:FilePath/Pinewood_in_Porto_Sant%27Elpidio_and_sea.JPG?width=1600",filePage:"https://commons.wikimedia.org/wiki/File:Pinewood_in_Porto_Sant%27Elpidio_and_sea.JPG",author:"Austroungarika",license:"GFDL 1.2",licenseUrl:"https://www.gnu.org/licenses/old-licenses/fdl-1.2.html"};
+const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/b/b0/Ex_Cineteatro_Beniamino_Gigli.jpg",filePage:"https://commons.wikimedia.org/wiki/File:Ex_Cineteatro_Beniamino_Gigli.jpg",author:"Simo.Albo80",license:"CC BY-SA 4.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/4.0"};
 const N={cs:"Porto Sant’Elpidio",de:"Porto Sant’Elpidio",en:"Porto Sant’Elpidio",es:"Porto Sant’Elpidio",fr:"Porto Sant’Elpidio",it:"Porto Sant’Elpidio",nl:"Porto Sant’Elpidio"};
 const COUNTRY={cs:"Itálie",de:"Italien",en:"Italy",es:"Italia",fr:"Italie",it:"Italia",nl:"Italië"};
 const REGION={cs:"Marche",de:"Marken",en:"Marche",es:"Marcas",fr:"Marches",it:"Marche",nl:"De Marken"};

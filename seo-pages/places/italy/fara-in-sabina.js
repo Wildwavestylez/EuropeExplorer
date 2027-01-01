@@ -1,6 +1,6 @@
 import { destinationDiscoveryHtml } from "../../_lib/destination-discovery.js";
 const SITE="https://europe-explorer.org",SLUG="/places/italy/fara-in-sabina",ID="it-fara-in-sabina",LOCALES=["cs","de","en","es","fr","it","nl"],CENTER={lat:"42.2085",lon:"12.7306",zoom:"14"};
-const PHOTO={src:"https://www.italia.it/content/dam/tdh/en/interests/lazio/fara-in-sabina/fara-in-sabina/media/20220324151145-fara-in-sabina-lazio-shutterstock.jpg",filePage:"https://www.italia.it/en/lazio/fara-in-sabina",author:"Italia.it / image page",license:"source page (license not specified)",licenseUrl:"https://www.italia.it/en/lazio/fara-in-sabina",width:1600,height:1000};
+const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/4/4a/Abbazia_di_Farfa_anno_2011.png",filePage:"https://commons.wikimedia.org/wiki/File:Abbazia_di_Farfa_anno_2011.png",author:"Jt-At",license:"CC BY-SA 4.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/4.0"};
 const N={cs:"Fara in Sabina",de:"Fara in Sabina",en:"Fara in Sabina",es:"Fara in Sabina",fr:"Fara in Sabina",it:"Fara in Sabina",nl:"Fara in Sabina"};
 const COUNTRY={cs:"Itálie",de:"Italien",en:"Italy",es:"Italia",fr:"Italie",it:"Italia",nl:"Italië"},REGION={cs:"Lazio",de:"Latium",en:"Lazio",es:"Lacio",fr:"Latium",it:"Lazio",nl:"Latium"};
 const T={
