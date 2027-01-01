@@ -155,7 +155,7 @@ const used=new Set(Object.values(index.photos||{}).map(x=>x.src));
  for(const t of targets){const d=registry.destinations.find(x=>x.id===t.id);let r=null;const manual=trigger.manualCandidates?.[t.id];try{
    if(manual?.fileTitle){
     if(!manual.matchNote||!manual.matchNote.trim())r={uncertain:'manual-match-note-required'};
-    else{r=await commonsInfo(manual.fileTitle,d,'manual-commons',false);if(r?.photo){r.manualReviewApproved=true;r.manualMatchNote=manual.matchNote;}}
+    else{r=await commonsInfo(manual.fileTitle,d,'manual-commons',false);if(r?.photo){if(manual.attribution)r.photo.author=manual.attribution;r.manualReviewApproved=true;r.manualMatchNote=manual.matchNote;}}
    }else{for(const lang of ['de','cs','en']){r=await pageImage(d,lang);if(r?.photo)break;await new Promise(ok=>setTimeout(ok,150));}if(!r?.photo)r=await geoSearch(d);}
   }catch(e){r={uncertain:'api-error:'+e.message};}
   if(r?.photo&&reviewedRejectIds.has(t.id)&&!manual?.fileTitle)r={uncertain:'manual-review-rejected-non-destination-subject'};if(r?.photo){const dup=index.photos?.[t.duplicateOf]?.src;if(dup&&r.photo.src===dup)r={uncertain:'image-is-duplicate-of-'+t.duplicateOf};else if(used.has(r.photo.src))r={uncertain:'image-already-used-by-another-destination'};}
