@@ -45,7 +45,9 @@ for(const d of active){
  if(!d.route||!d.source_file)add(d,'*','registry-route-source-missing');
  if(!d.supported_languages||langs.some(l=>!d.supported_languages.includes(l)))add(d,'*','registry-languages-incomplete');
  const photo=photos[d.id];
- const sourceHasPhoto=/\bconst\s+PHOTO\s*=/.test(src)||/\bPHOTO\.(?:src|filePage|author|license)\b/.test(src)||/<img\b[^>]*(?:hero-photo|photo-wrap|class=["'][^"']*\bphoto\b)/i.test(src);
+ let sourceHasPhoto=/\bconst\s+PHOTO\s*=/.test(src)||/\bPHOTO\.(?:src|filePage|author|license)\b/.test(src)||/<img\b[^>]*(?:hero-photo|photo-wrap|class=["'][^"']*\bphoto\b)/i.test(src);
+ const jsonImport=/import\s+page\s+from\s+["']([^"']+\.json)["']\s+with\s+\{\s*type:\s*["']json["']\s*\}/m.exec(src);
+ if(jsonImport){const pageDataPath=path.resolve(path.dirname(sourcePath),jsonImport[1]);if(pageDataPath.startsWith(ROOT+path.sep)&&fs.existsSync(pageDataPath)){try{if(JSON.parse(fs.readFileSync(pageDataPath,'utf8')).photo)sourceHasPhoto=true;}catch{}}}
  if(activeRegionalHubIds.has(d.id)){
   if(photo||sourceHasPhoto)add(d,'*','regional-photo-present','Regional hub must not have a hero photo or reusable photo-index entry');
  }else if(!photo)add(d,'*','photo-missing-registry');
