@@ -15,8 +15,8 @@ const LANGS = {
     "hook": "Burgundsko-Franche-Comté vzniklo v roce 2016 sloučením Burgundska a Franche-Comté. Osm departementů propojuje vinice Côte-d’Or, lesy Morvanu, údolí Saôny a horskou krajinu Jury. Dijon připomíná moc burgundských vévodů a slavnou gastronomii, Beaune je proslulé Hospices a vinařskými aukcemi. Region spojuje vinařskou kulturu, průmyslovou tradici, historická města a rozsáhlou venkovskou krajinu.",
     "support": "Regionální rozcestník odkazuje na samostatné městské průvodce. Nemá vlastní fotografii, mapový bod ani blízké cíle.",
     "cta": "Prozkoumat region",
-    "discoveryHeading": "Města a místa Burgundska-Franche-Comté",
-    "discoveryIntro": "Prohlédněte si Dijon a Beaune, poté pokračujte do Besançonu, Montbéliardu, Lons-le-Saunier, Dole a Nevers.",
+    "discoveryHeading": "Města a příběhy Burgundska-Franche-Comté",
+    "discoveryIntro": "Prozkoumejte Dijon, Beaune, Besançon, Montbéliard, Lons-le-Saunier, Dole, Nevers, Cosne-Cours-sur-Loire, Vesoul, Héricourt, Mâcon a Chalon-sur-Saône.",
     "back": "Zpět na Francii",
     "tag": "REGIONÁLNÍ PRŮVODCE",
     "cards": [
@@ -47,6 +47,26 @@ const LANGS = {
       [
         "Nevers",
         "/places/france/nevers"
+      ],
+      [
+        "Cosne-Cours-sur-Loire",
+        "/places/france/cosne-cours-sur-loire"
+      ],
+      [
+        "Vesoul",
+        "/places/france/vesoul"
+      ],
+      [
+        "Héricourt",
+        "/places/france/hericourt"
+      ],
+      [
+        "Mâcon",
+        "/places/france/macon"
+      ],
+      [
+        "Chalon-sur-Saône",
+        "/places/france/chalon-sur-saone"
       ]
     ]
   },
@@ -59,8 +79,8 @@ const LANGS = {
     "hook": "Bourgogne-Franche-Comté entstand 2016 durch den Zusammenschluss von Burgund und Franche-Comté. Acht Départements verbinden die Weinberge der Côte-d’Or, die Wälder des Morvan, das Saônetal und den Jura. Dijon erinnert an die Macht der burgundischen Herzöge und eine berühmte Küche; Beaune ist für das Hospiz und seine Weinauktionen bekannt. Die Region vereint Weinbau, Industriegeschichte und historische Städte.",
     "support": "Dieser regionale Wegweiser verlinkt auf eigene Stadtführer. Er besitzt kein eigenes Foto, keinen Kartenpunkt und keine Nahziele.",
     "cta": "Region entdecken",
-    "discoveryHeading": "Städte und Orte in Bourgogne-Franche-Comté",
-    "discoveryIntro": "Entdecken Sie Dijon und Beaune sowie Besançon, Montbéliard, Lons-le-Saunier, Dole und Nevers.",
+    "discoveryHeading": "Städte und Geschichten der Bourgogne-Franche-Comté",
+    "discoveryIntro": "Entdecken Sie Dijon, Beaune, Besançon, Montbéliard, Lons-le-Saunier, Dole, Nevers, Cosne-Cours-sur-Loire, Vesoul, Héricourt, Mâcon und Chalon-sur-Saône.",
     "back": "Zurück nach Frankreich",
     "tag": "REGIONALER REISEFÜHRER",
     "cards": [
@@ -91,6 +111,26 @@ const LANGS = {
       [
         "Nevers",
         "/places/france/nevers"
+      ],
+      [
+        "Cosne-Cours-sur-Loire",
+        "/places/france/cosne-cours-sur-loire"
+      ],
+      [
+        "Vesoul",
+        "/places/france/vesoul"
+      ],
+      [
+        "Héricourt",
+        "/places/france/hericourt"
+      ],
+      [
+        "Mâcon",
+        "/places/france/macon"
+      ],
+      [
+        "Chalon-sur-Saône",
+        "/places/france/chalon-sur-saone"
       ]
     ]
   },
@@ -103,8 +143,8 @@ const LANGS = {
     "hook": "Bourgogne-Franche-Comté was created in 2016 by merging Burgundy and Franche-Comté. Its eight departments bring together the vineyards of the Côte-d’Or, the forests of the Morvan, the Saône valley and the Jura mountains. Dijon recalls the Dukes of Burgundy and celebrated regional food; Beaune is known for its historic Hospices and wine auction. The region connects wine traditions, industrial heritage and historic towns.",
     "support": "This regional hub links to individual city guides. It has no regional hero photo, map point or nearby-place list.",
     "cta": "Explore the region",
-    "discoveryHeading": "Cities and places in Bourgogne-Franche-Comté",
-    "discoveryIntro": "Explore Dijon and Beaune, then continue to Besançon, Montbéliard, Lons-le-Saunier, Dole and Nevers.",
+    "discoveryHeading": "Cities and stories of Bourgogne-Franche-Comté",
+    "discoveryIntro": "Explore Dijon, Beaune, Besançon, Montbéliard, Lons-le-Saunier, Dole, Nevers, Cosne-Cours-sur-Loire, Vesoul, Héricourt, Mâcon and Chalon-sur-Saône.",
     "back": "Back to France",
     "tag": "REGIONAL GUIDE",
     "cards": [
@@ -135,6 +175,26 @@ const LANGS = {
       [
         "Nevers",
         "/places/france/nevers"
+      ],
+      [
+        "Cosne-Cours-sur-Loire",
+        "/places/france/cosne-cours-sur-loire"
+      ],
+      [
+        "Vesoul",
+        "/places/france/vesoul"
+      ],
+      [
+        "Héricourt",
+        "/places/france/hericourt"
+      ],
+      [
+        "Mâcon",
+        "/places/france/macon"
+      ],
+      [
+        "Chalon-sur-Saône",
+        "/places/france/chalon-sur-saone"
       ]
     ]
   },
@@ -147,8 +207,8 @@ const LANGS = {
     "hook": "Borgoña-Franco Condado nació en 2016 de la unión de Borgoña y Franco Condado. Sus ocho departamentos reúnen los viñedos de Côte-d’Or, los bosques del Morvan, el valle del Saona y las montañas del Jura. Dijon recuerda el poder de los duques de Borgoña y su gastronomía; Beaune es conocida por sus Hospices y la subasta de vinos. La región combina tradición vitivinícola, patrimonio industrial y ciudades históricas.",
     "support": "Este directorio regional enlaza guías de ciudades. No tiene fotografía propia, punto en el mapa ni lista de lugares cercanos.",
     "cta": "Explorar la región",
-    "discoveryHeading": "Ciudades y lugares de Borgoña-Franco Condado",
-    "discoveryIntro": "Descubre Dijon y Beaune, y continúa hacia Besançon, Montbéliard, Lons-le-Saunier, Dole y Nevers.",
+    "discoveryHeading": "Ciudades e historias de Borgoña-Franco Condado",
+    "discoveryIntro": "Descubre Dijon, Beaune, Besançon, Montbéliard, Lons-le-Saunier, Dole, Nevers, Cosne-Cours-sur-Loire, Vesoul, Héricourt, Mâcon y Chalon-sur-Saône.",
     "back": "Volver a Francia",
     "tag": "GUÍA REGIONAL",
     "cards": [
@@ -179,6 +239,26 @@ const LANGS = {
       [
         "Nevers",
         "/places/france/nevers"
+      ],
+      [
+        "Cosne-Cours-sur-Loire",
+        "/places/france/cosne-cours-sur-loire"
+      ],
+      [
+        "Vesoul",
+        "/places/france/vesoul"
+      ],
+      [
+        "Héricourt",
+        "/places/france/hericourt"
+      ],
+      [
+        "Mâcon",
+        "/places/france/macon"
+      ],
+      [
+        "Chalon-sur-Saône",
+        "/places/france/chalon-sur-saone"
       ]
     ]
   },
@@ -191,8 +271,8 @@ const LANGS = {
     "hook": "La Bourgogne-Franche-Comté est née en 2016 de la fusion de la Bourgogne et de la Franche-Comté. Ses huit départements réunissent les vignobles de la Côte-d’Or, les forêts du Morvan, la vallée de la Saône et les reliefs du Jura. Dijon rappelle la puissance des ducs de Bourgogne et une gastronomie réputée ; Beaune est célèbre pour ses Hospices et sa vente aux enchères de vins. La région associe traditions viticoles, patrimoine industriel et villes historiques.",
     "support": "Ce guide régional renvoie vers des guides de villes. Il ne possède ni photographie propre, ni point cartographique, ni liste de lieux proches.",
     "cta": "Explorer la région",
-    "discoveryHeading": "Villes et lieux de Bourgogne-Franche-Comté",
-    "discoveryIntro": "Découvrez Dijon et Beaune, puis poursuivez vers Besançon, Montbéliard, Lons-le-Saunier, Dole et Nevers.",
+    "discoveryHeading": "Villes et histoires de Bourgogne-Franche-Comté",
+    "discoveryIntro": "Découvrez Dijon, Beaune, Besançon, Montbéliard, Lons-le-Saunier, Dole, Nevers, Cosne-Cours-sur-Loire, Vesoul, Héricourt, Mâcon et Chalon-sur-Saône.",
     "back": "Retour en France",
     "tag": "GUIDE RÉGIONAL",
     "cards": [
@@ -223,6 +303,26 @@ const LANGS = {
       [
         "Nevers",
         "/places/france/nevers"
+      ],
+      [
+        "Cosne-Cours-sur-Loire",
+        "/places/france/cosne-cours-sur-loire"
+      ],
+      [
+        "Vesoul",
+        "/places/france/vesoul"
+      ],
+      [
+        "Héricourt",
+        "/places/france/hericourt"
+      ],
+      [
+        "Mâcon",
+        "/places/france/macon"
+      ],
+      [
+        "Chalon-sur-Saône",
+        "/places/france/chalon-sur-saone"
       ]
     ]
   },
@@ -235,8 +335,8 @@ const LANGS = {
     "hook": "La Borgogna-Franca Contea è nata nel 2016 dalla fusione di Borgogna e Franca Contea. Gli otto dipartimenti comprendono i vigneti della Côte-d’Or, le foreste del Morvan, la valle della Saona e i rilievi del Giura. Digione ricorda il potere dei duchi di Borgogna e la sua gastronomia; Beaune è celebre per gli Hospices e l’asta dei vini. La regione unisce tradizioni vinicole, patrimonio industriale e città storiche.",
     "support": "Questa pagina regionale rimanda alle guide delle singole città. Non ha una fotografia propria, un punto sulla mappa o un elenco di luoghi vicini.",
     "cta": "Esplora la regione",
-    "discoveryHeading": "Città e luoghi della Borgogna-Franca Contea",
-    "discoveryIntro": "Scopri Digione e Beaune, poi prosegui verso Besançon, Montbéliard, Lons-le-Saunier, Dole e Nevers.",
+    "discoveryHeading": "Città e storie della Borgogna-Franca Contea",
+    "discoveryIntro": "Scopri Digione, Beaune, Besançon, Montbéliard, Lons-le-Saunier, Dole, Nevers, Cosne-Cours-sur-Loire, Vesoul, Héricourt, Mâcon e Chalon-sur-Saône.",
     "back": "Torna in Francia",
     "tag": "GUIDA REGIONALE",
     "cards": [
@@ -267,6 +367,26 @@ const LANGS = {
       [
         "Nevers",
         "/places/france/nevers"
+      ],
+      [
+        "Cosne-Cours-sur-Loire",
+        "/places/france/cosne-cours-sur-loire"
+      ],
+      [
+        "Vesoul",
+        "/places/france/vesoul"
+      ],
+      [
+        "Héricourt",
+        "/places/france/hericourt"
+      ],
+      [
+        "Mâcon",
+        "/places/france/macon"
+      ],
+      [
+        "Chalon-sur-Saône",
+        "/places/france/chalon-sur-saone"
       ]
     ]
   },
@@ -279,8 +399,8 @@ const LANGS = {
     "hook": "Bourgogne-Franche-Comté ontstond in 2016 door de samenvoeging van Bourgondië en Franche-Comté. De acht departementen omvatten de wijngaarden van de Côte-d’Or, de bossen van de Morvan, de Saônevallei en het Juragebergte. Dijon herinnert aan de hertogen van Bourgondië en de beroemde keuken; Beaune staat bekend om de historische Hospices en de wijnveiling. De regio verbindt wijntradities, industrieel erfgoed en historische steden.",
     "support": "Deze regionale hub verwijst naar afzonderlijke stadsgidsen. De regio heeft geen eigen foto, kaartpunt of lijst met nabijgelegen plaatsen.",
     "cta": "Ontdek de regio",
-    "discoveryHeading": "Steden en plaatsen in Bourgogne-Franche-Comté",
-    "discoveryIntro": "Ontdek Dijon en Beaune en reis daarna verder naar Besançon, Montbéliard, Lons-le-Saunier, Dole en Nevers.",
+    "discoveryHeading": "Steden en verhalen van Bourgogne-Franche-Comté",
+    "discoveryIntro": "Ontdek Dijon, Beaune, Besançon, Montbéliard, Lons-le-Saunier, Dole, Nevers, Cosne-Cours-sur-Loire, Vesoul, Héricourt, Mâcon en Chalon-sur-Saône.",
     "back": "Terug naar Frankrijk",
     "tag": "REGIONALE GIDS",
     "cards": [
@@ -311,6 +431,26 @@ const LANGS = {
       [
         "Nevers",
         "/places/france/nevers"
+      ],
+      [
+        "Cosne-Cours-sur-Loire",
+        "/places/france/cosne-cours-sur-loire"
+      ],
+      [
+        "Vesoul",
+        "/places/france/vesoul"
+      ],
+      [
+        "Héricourt",
+        "/places/france/hericourt"
+      ],
+      [
+        "Mâcon",
+        "/places/france/macon"
+      ],
+      [
+        "Chalon-sur-Saône",
+        "/places/france/chalon-sur-saone"
       ]
     ]
   }

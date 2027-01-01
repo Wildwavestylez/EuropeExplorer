@@ -1,0 +1,66 @@
+{
+  "id": "fr-vesoul",
+  "name": "Vesoul",
+  "country_code": "FR",
+  "type": "city",
+  "record_status": "active",
+  "publication_status": "source_implemented",
+  "deployment_verified": false,
+  "indexing_status": "unknown",
+  "route": "/places/france/vesoul",
+  "source_file": "seo-pages/places/france/vesoul.js",
+  "coordinates": {
+    "lat": 47.623644,
+    "lon": 6.156861
+  },
+  "parent_id": null,
+  "discovery_scope": "global",
+  "supported_languages": [
+    "cs",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "nl"
+  ],
+  "localized_names": {
+    "cs": "Vesoul",
+    "de": "Vesoul",
+    "en": "Vesoul",
+    "es": "Vesoul",
+    "fr": "Vesoul",
+    "it": "Vesoul",
+    "nl": "Vesoul"
+  },
+  "aliases": [
+    "Vesoul",
+    "Vesoul, France",
+    "Vesoul, Haute-Saône",
+    "Vesoul, Bourgogne-Franche-Comté"
+  ],
+  "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Vesoul_-_%C3%A9glise_Saint-Georges_-_vue_g%C3%A9n%C3%A9rale.jpg?width=1600",
+    "filePage": "https://commons.wikimedia.org/wiki/File:Vesoul_-_%C3%A9glise_Saint-Georges_-_vue_g%C3%A9n%C3%A9rale.jpg",
+    "author": "Remi Mathis",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "width": 3264,
+    "height": 2316
+  },
+  "sources": [
+    "https://www.vesoul.fr/sortir-bouger-se-divertir/les-incontournables/le-centre-ancien-de-vesoul.html",
+    "https://www.vesoul.fr/sortir-bouger-se-divertir/les-incontournables/la-motte.html",
+    "https://tourisme-vesoul.fr/incontournable/musee-municipal-de-vesoul/"
+  ],
+  "official_sources": [
+    "https://www.vesoul.fr/sortir-bouger-se-divertir/les-incontournables/le-centre-ancien-de-vesoul.html",
+    "https://www.vesoul.fr/sortir-bouger-se-divertir/les-incontournables/la-motte.html",
+    "https://tourisme-vesoul.fr/incontournable/musee-municipal-de-vesoul/"
+  ],
+  "editorial_notes": "Vesoul is a city in Bourgogne-Franche-Comté. This seven-language city landing page follows the approved Plzeň layout.",
+  "editorial_summary": "The Chapel of La Motte was consecrated in 1857, three years after the cholera epidemic.",
+  "source_notes": "Official city/tourism sources support the editorial history; Wikimedia Commons verifies the hero image author, dimensions and license.",
+  "created_from": "SEO_SEQUENCE item 2704",
+  "created_by": "Europe Explorer editorial workflow"
+}
