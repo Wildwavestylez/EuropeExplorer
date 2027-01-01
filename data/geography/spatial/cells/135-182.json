@@ -1,0 +1,42 @@
+{
+  "cell_id": "135-182",
+  "bounds": {
+    "minLat": 45,
+    "maxLat": 46,
+    "minLon": 2,
+    "maxLon": 3
+  },
+  "destinations": [
+    {
+      "id": "fr-aubusson",
+      "name": "Aubusson",
+      "route": "/places/france/aubusson",
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 45.9554,
+        "lon": 2.1675
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Aubusson",
+        "de": "Aubusson",
+        "en": "Aubusson",
+        "es": "Aubusson",
+        "fr": "Aubusson",
+        "it": "Aubusson",
+        "nl": "Aubusson"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}
