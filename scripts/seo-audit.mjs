@@ -13,6 +13,7 @@ const add=(d,lang,type,detail='')=>findings.push({id:d.id,name:d.name,country:d.
 const norm=s=>String(s||'').replace(/&amp;/g,'&').replace(/&quot;/g,'"').replace(/&#39;/g,"'").replace(/&nbsp;/g,' ').replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/<[^>]*>/g,' ').normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim();
 const hash=s=>crypto.createHash('sha256').update(norm(s)).digest('hex');
 const intros=new Map(), photoOwners=new Map();
+const activeByRoute=new Map(active.map(destination=>[destination.route,destination]));
 for(const d of active){
  const sourcePath=path.join(ROOT,d.source_file);
  if(!fs.existsSync(sourcePath)){add(d,'*','technical','Missing source file '+d.source_file);continue}
@@ -24,6 +25,9 @@ for(const d of active){
   if(fs.existsSync(htmlPath)){
    const html=fs.readFileSync(htmlPath,'utf8');
    if(!html.includes('<html lang="'+l+'"')&&!html.includes("<html lang='"+l+"'"))add(d,l,'missing-language','rendered locale HTML missing or wrong lang attribute');
+   const mainHtml=html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/i)?.[1]||'';
+   const mainText=norm(mainHtml.replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi,' ').replace(/<style\b[^>]*>[\s\S]*?<\/style>/gi,' '));
+   if(!mainHtml||mainText.length<250)add(d,l,'empty-render','main content text length '+mainText.length+'; expected at least 250');
    const h1html=html.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i)?.[1];
    const titlehtml=html.match(/<title[^>]*>([\s\S]*?)<\/title>/i)?.[1];
    if(!h1html)add(d,l,'missing-h1');
@@ -39,6 +43,27 @@ for(const d of active){
    if(!activeRegionalHubIds.has(d.id)&&d.discovery_scope!=='local_cluster'&&!html.includes('destination-discovery')&&!html.includes('west-bohemia-related')&&!html.includes('destination-local-cluster'))add(d,l,'nearest8-missing');
    const hero=html.match(/<img\b[^>]*class=["'][^"']*(?:hero-photo|hero-image)[^"']*["'][^>]*>/i);
    if(hero&&!/\balt=["'][^"']+?["']/i.test(hero[0]))add(d,l,'html-photo-alt-missing');
+   if(!activeRegionalHubIds.has(d.id)&&photos[d.id]){
+    if(!hero)add(d,l,'hero-photo-render-missing','photo index entry exists but rendered hero image is absent');
+    else{
+     const heroSrc=hero.match(/\bsrc=["']([^"']+)["']/i)?.[1]?.replace(/&amp;/g,'&');
+     if(heroSrc!==photos[d.id].src)add(d,l,'hero-photo-index-mismatch','rendered hero src differs from destination photo index');
+    }
+   }
+   const discovery=html.match(/<section id=["']destination-discovery["'][\s\S]*?<\/section>/i)?.[0];
+   if(discovery){
+    const cards=[...discovery.matchAll(/<a class=["']destination-discovery-card["'] href=["']([^"']+)["']>([\s\S]*?)<\/a>/gi)];
+    if(cards.length!==8)add(d,l,'nearest8-card-count','expected 8 image cards, found '+cards.length);
+    for(const card of cards){
+     const route=card[1].slice(('/'+l).length);
+     const target=activeByRoute.get(route);
+     if(!target){add(d,l,'nearest8-target-unregistered',route);continue;}
+     const expected=photos[target.id];
+     const actual=card[2].match(/<img\b[^>]*\bsrc=["']([^"']+)["']/i)?.[1]?.replace(/&amp;/g,'&');
+     if(!expected)add(d,l,'nearest8-photo-missing',target.id+' '+target.name);
+     else if(actual!==expected.src)add(d,l,'nearest8-photo-mismatch',target.id+' expected indexed image in card');
+    }
+   }
    const intro=html.match(/<p[^>]*class=["'][^"']*(?:lead|intro)[^"']*["'][^>]*>([\s\S]*?)<\/p>/i)?.[1];
    if(intro){const h=hash(intro);if(intros.has(h))add(d,l,'duplicate-intro','matches '+intros.get(h));else intros.set(h,d.id+'/'+l);}
   }else {add(d,l,'missing-language','rendered locale HTML not found');add(d,l,'html-not-rendered');}
