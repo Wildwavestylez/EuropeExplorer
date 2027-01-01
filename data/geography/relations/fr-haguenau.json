@@ -1,0 +1,467 @@
+{
+  "destination_id": "fr-haguenau",
+  "locales": {
+    "cs": [
+      {
+        "id": "fr-strasbourg",
+        "name": "Strasbourg",
+        "route": "/places/france/strasbourg",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "de-rastatt",
+        "name": "Rastatt",
+        "route": "/places/germany/rastatt",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "de-baden-baden",
+        "name": "Baden-Baden",
+        "route": "/places/germany/baden-baden",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "de-bad-bergzabern",
+        "name": "Bad Bergzabern",
+        "route": "/places/germany/bad-bergzabern",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "de-dahn",
+        "name": "Dahn",
+        "route": "/places/germany/dahn",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "de-gaggenau",
+        "name": "Gaggenau",
+        "route": "/places/germany/gaggenau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "de-offenburg",
+        "name": "Offenburg",
+        "route": "/places/germany/offenburg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "de-woerth-am-rhein",
+        "name": "Wörth am Rhein",
+        "route": "/places/germany/woerth-am-rhein",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 44
+      }
+    ],
+    "de": [
+      {
+        "id": "fr-strasbourg",
+        "name": "Straßburg",
+        "route": "/places/france/strasbourg",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "de-rastatt",
+        "name": "Rastatt",
+        "route": "/places/germany/rastatt",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "de-baden-baden",
+        "name": "Baden-Baden",
+        "route": "/places/germany/baden-baden",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "de-bad-bergzabern",
+        "name": "Bad Bergzabern",
+        "route": "/places/germany/bad-bergzabern",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "de-dahn",
+        "name": "Dahn",
+        "route": "/places/germany/dahn",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "de-gaggenau",
+        "name": "Gaggenau",
+        "route": "/places/germany/gaggenau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "de-offenburg",
+        "name": "Offenburg",
+        "route": "/places/germany/offenburg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "de-woerth-am-rhein",
+        "name": "Wörth am Rhein",
+        "route": "/places/germany/woerth-am-rhein",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 44
+      }
+    ],
+    "en": [
+      {
+        "id": "fr-strasbourg",
+        "name": "Strasbourg",
+        "route": "/places/france/strasbourg",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "de-rastatt",
+        "name": "Rastatt",
+        "route": "/places/germany/rastatt",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "de-baden-baden",
+        "name": "Baden-Baden",
+        "route": "/places/germany/baden-baden",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "de-bad-bergzabern",
+        "name": "Bad Bergzabern",
+        "route": "/places/germany/bad-bergzabern",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "de-dahn",
+        "name": "Dahn",
+        "route": "/places/germany/dahn",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "de-gaggenau",
+        "name": "Gaggenau",
+        "route": "/places/germany/gaggenau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "de-offenburg",
+        "name": "Offenburg",
+        "route": "/places/germany/offenburg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "de-woerth-am-rhein",
+        "name": "Wörth am Rhein",
+        "route": "/places/germany/woerth-am-rhein",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 44
+      }
+    ],
+    "es": [
+      {
+        "id": "fr-strasbourg",
+        "name": "Estrasburgo",
+        "route": "/places/france/strasbourg",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "de-rastatt",
+        "name": "Rastatt",
+        "route": "/places/germany/rastatt",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "de-baden-baden",
+        "name": "Baden-Baden",
+        "route": "/places/germany/baden-baden",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "de-bad-bergzabern",
+        "name": "Bad Bergzabern",
+        "route": "/places/germany/bad-bergzabern",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "de-dahn",
+        "name": "Dahn",
+        "route": "/places/germany/dahn",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "de-gaggenau",
+        "name": "Gaggenau",
+        "route": "/places/germany/gaggenau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "de-offenburg",
+        "name": "Offenburg",
+        "route": "/places/germany/offenburg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "de-woerth-am-rhein",
+        "name": "Wörth am Rhein",
+        "route": "/places/germany/woerth-am-rhein",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 44
+      }
+    ],
+    "fr": [
+      {
+        "id": "fr-strasbourg",
+        "name": "Strasbourg",
+        "route": "/places/france/strasbourg",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "de-rastatt",
+        "name": "Rastatt",
+        "route": "/places/germany/rastatt",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "de-baden-baden",
+        "name": "Baden-Baden",
+        "route": "/places/germany/baden-baden",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "de-bad-bergzabern",
+        "name": "Bad Bergzabern",
+        "route": "/places/germany/bad-bergzabern",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "de-dahn",
+        "name": "Dahn",
+        "route": "/places/germany/dahn",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "de-gaggenau",
+        "name": "Gaggenau",
+        "route": "/places/germany/gaggenau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "de-offenburg",
+        "name": "Offenburg",
+        "route": "/places/germany/offenburg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "de-woerth-am-rhein",
+        "name": "Wörth am Rhein",
+        "route": "/places/germany/woerth-am-rhein",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 44
+      }
+    ],
+    "it": [
+      {
+        "id": "fr-strasbourg",
+        "name": "Strasburgo",
+        "route": "/places/france/strasbourg",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "de-rastatt",
+        "name": "Rastatt",
+        "route": "/places/germany/rastatt",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "de-baden-baden",
+        "name": "Baden-Baden",
+        "route": "/places/germany/baden-baden",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "de-bad-bergzabern",
+        "name": "Bad Bergzabern",
+        "route": "/places/germany/bad-bergzabern",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "de-dahn",
+        "name": "Dahn",
+        "route": "/places/germany/dahn",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "de-gaggenau",
+        "name": "Gaggenau",
+        "route": "/places/germany/gaggenau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "de-offenburg",
+        "name": "Offenburg",
+        "route": "/places/germany/offenburg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "de-woerth-am-rhein",
+        "name": "Wörth am Rhein",
+        "route": "/places/germany/woerth-am-rhein",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 44
+      }
+    ],
+    "nl": [
+      {
+        "id": "fr-strasbourg",
+        "name": "Straatsburg",
+        "route": "/places/france/strasbourg",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "de-rastatt",
+        "name": "Rastatt",
+        "route": "/places/germany/rastatt",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "de-baden-baden",
+        "name": "Baden-Baden",
+        "route": "/places/germany/baden-baden",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "de-bad-bergzabern",
+        "name": "Bad Bergzabern",
+        "route": "/places/germany/bad-bergzabern",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "de-dahn",
+        "name": "Dahn",
+        "route": "/places/germany/dahn",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "de-gaggenau",
+        "name": "Gaggenau",
+        "route": "/places/germany/gaggenau",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "de-offenburg",
+        "name": "Offenburg",
+        "route": "/places/germany/offenburg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "de-woerth-am-rhein",
+        "name": "Wörth am Rhein",
+        "route": "/places/germany/woerth-am-rhein",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 44
+      }
+    ]
+  }
+}

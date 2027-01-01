@@ -378,6 +378,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "fr-mulhouse",
+      "name": "Mulhouse",
+      "route": "/places/france/mulhouse",
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.7508,
+        "lon": 7.3359
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Mulhouse",
+        "de": "Mulhouse",
+        "en": "Mulhouse",
+        "es": "Mulhouse",
+        "fr": "Mulhouse",
+        "it": "Mulhouse",
+        "nl": "Mulhouse"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }

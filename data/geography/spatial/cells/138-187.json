@@ -132,6 +132,68 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "fr-colmar",
+      "name": "Colmar",
+      "route": "/places/france/colmar",
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.0794,
+        "lon": 7.3585
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Colmar",
+        "de": "Colmar",
+        "en": "Colmar",
+        "es": "Colmar",
+        "fr": "Colmar",
+        "it": "Colmar",
+        "nl": "Colmar"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "fr-haguenau",
+      "name": "Haguenau",
+      "route": "/places/france/haguenau",
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.8172,
+        "lon": 7.7906
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Haguenau",
+        "de": "Haguenau",
+        "en": "Haguenau",
+        "es": "Haguenau",
+        "fr": "Haguenau",
+        "it": "Haguenau",
+        "nl": "Haguenau"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "fr-strasbourg",
       "name": "Strasbourg",
       "route": "/places/france/strasbourg",
