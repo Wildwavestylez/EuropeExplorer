@@ -8,6 +8,7 @@ export const LOCALES = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 // with a warning until a source file exists.
 export const COUNTRY_ROUTES = ['czechia', 'austria', 'italy', 'slovakia', 'slovenia', 'vatican', 'france']
 
+// Membership changes are covered by explicit regional-page targets, not by the shared renderer signature.
 export function getRegionRenderSignatureData(regionRegistry) {
   return (regionRegistry?.regions || []).map(region => {
     const { destination_ids, ...renderRelevantFields } = region

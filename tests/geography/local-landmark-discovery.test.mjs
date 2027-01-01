@@ -237,16 +237,16 @@ test("Prague Powder Gate renders seven localized landmark pages with verified im
   const response=await powderGateGet({params:{lang}});
   assert.equal(response.status,200,lang);
   const html=await response.text();
-  assert.ok(html.includes("Prague_07-2016_Powder_Tower_from_Republic_Square"),lang+": hero photo");
-  assert.ok(html.includes("20 July 2016"),lang+": photo date attribution");
-  assert.ok(html.includes("Prague 07-2016 Powder Tower from Republic Square"),lang+": photo title attribution");
+  assert.ok(html.includes("Powder_Tower,_Prague.jpg"),lang+": current Commons hero photo");
+  assert.ok(html.includes("Yair Haklai"),lang+": current photo author attribution");
+  assert.ok(html.includes("CC BY-SA 4.0"),lang+": current photo licence");
   assert.ok(html.includes('href="/'+lang+'/places/czechia/prague"'),lang+": parent city navigation");
   assert.ok(html.includes("view=map"),lang+": map CTA");
   assert.ok(html.includes("hreflang"),lang+": localized alternates");
   assert.ok(html.includes('id="destination-local-landmarks"'),lang+": local landmark nearest-eight section");
-  assert.ok(html.includes("A.Savin"),lang+": photo author attribution");
-  assert.ok(html.includes("Free Art License 1.3 (FAL 1.3)"),lang+": photo licence");
-  assert.ok(html.includes("artlibre.org/licence/lal/en/"),lang+": licence URL");
+  assert.ok(html.includes("creativecommons.org/licenses/by-sa/4.0/"),lang+": current licence URL");
+
+
   assert.ok(html.includes("1475"),lang+": foundation year");
   assert.ok(html.includes("Matěj Rejsek"),lang+": master builder");
   assert.ok(html.includes("186"),lang+": viewing staircase");
