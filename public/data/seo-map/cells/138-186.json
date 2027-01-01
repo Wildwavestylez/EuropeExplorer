@@ -1,0 +1,40 @@
+{
+  "cell_id": "138-186",
+  "bounds": {
+    "minLat": 48,
+    "maxLat": 49,
+    "minLon": 6,
+    "maxLon": 7
+  },
+  "destinations": [
+    {
+      "id": "fr-nancy",
+      "name": "Nancy",
+      "localized_names": {
+        "cs": "Nancy",
+        "de": "Nancy",
+        "en": "Nancy",
+        "es": "Nancy",
+        "fr": "Nancy",
+        "it": "Nancy",
+        "nl": "Nancy"
+      },
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.693227,
+        "lon": 6.183307
+      },
+      "route": "/places/france/nancy",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    }
+  ]
+}
