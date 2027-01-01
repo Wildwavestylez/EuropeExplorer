@@ -2712,7 +2712,7 @@ První společně potvrzené destinace v pořadí výroby:
 2685. Bar-le-Duc — HOTOVO
 2686. Verdun — HOTOVO
 2687. Metz — HOTOVO
-2688. Thionville
+2688. Thionville — HOTOVO
 2689. Strasbourg
 2690. Haguenau
 2691. Colmar
