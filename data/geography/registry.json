@@ -1,5 +1,5 @@
 {
-  "registry_version": 1975,
+  "registry_version": 1976,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2027-01-01",
   "supported_languages": [
@@ -105189,6 +105189,75 @@
       "editorial_summary": "Amiens propojuje gotickou katedrálu UNESCO, historickou čtvrť Saint-Leu, zvonici a vodní zahrady Hortillonnages.",
       "source_notes": "Amiens Tourism official pages: Notre-Dame Cathedral begun 1220, largely completed 1288, UNESCO since 1981, 145m long, 42m vault; Hortillonnages 300 hectares, 65km waterways, medieval market gardens; belfry and Jules Verne heritage. Wikimedia Commons image metadata and CC BY-SA 3.0.",
       "created_from": "seo_sequence_2657",
+      "created_by": "Europe Explorer editorial workflow"
+    },
+    {
+      "id": "fr-abbeville",
+      "name": "Abbeville",
+      "country_code": "FR",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/abbeville",
+      "source_file": "seo-pages/places/france/abbeville.js",
+      "coordinates": {
+        "lat": 50.10472,
+        "lon": 1.83194
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Abbeville",
+        "de": "Abbeville",
+        "en": "Abbeville",
+        "es": "Abbeville",
+        "fr": "Abbeville",
+        "it": "Abbeville",
+        "nl": "Abbeville"
+      },
+      "aliases": [
+        "Abbeville",
+        "Abbeville, Somme",
+        "Abbeville, France"
+      ],
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/1/12/Abbeville%2C_Coll%C3%A9giale_Saint-Vulfran.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Abbeville,_Collégiale_Saint-Vulfran.jpg",
+        "author": "Parsifall",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "width": 4000,
+        "height": 3000
+      },
+      "sources": [
+        "https://www.abbeville.fr/decouvrir-abbeville/histoire-de-la-ville/",
+        "https://www.abbeville.fr/decouvrir-abbeville/patrimoine-et-monuments/grands-monuments/",
+        "https://www.tourisme-baiedesomme.fr/en/discover/abbeville-coeur-culturel/",
+        "https://www.tourisme-baiedesomme.fr/patrimoine-culturel/collegiale-saint-vulfran/",
+        "https://commons.wikimedia.org/wiki/File:Abbeville,_Collégiale_Saint-Vulfran.jpg"
+      ],
+      "official_sources": [
+        "https://www.abbeville.fr/decouvrir-abbeville/histoire-de-la-ville/",
+        "https://www.abbeville.fr/decouvrir-abbeville/patrimoine-et-monuments/grands-monuments/",
+        "https://www.tourisme-baiedesomme.fr/en/discover/abbeville-coeur-culturel/",
+        "https://www.tourisme-baiedesomme.fr/patrimoine-culturel/collegiale-saint-vulfran/"
+      ],
+      "editorial_notes": "Map centre: Collégiale Saint-Vulfran, Parvis Saint-Vulfran, 50.10472, 1.83194, zoom 16. Hero photo: Collégiale Saint-Vulfran, Parsifall, CC BY-SA 3.0, Wikimedia Commons; original 4000×3000. Regional guide: Hauts-de-France. France postal-code layer not yet available.",
+      "editorial_summary": "Abbeville propojuje zvonici UNESCO z roku 1209, gotickou kolegiátní baziliku Saint-Vulfran, textilní minulost a mokřady zálivu Sommy.",
+      "source_notes": "City of Abbeville official history and monuments: medieval UNESCO belfry built 1209; Saint-Vulfran collegiate church construction from 1488 and nave completed 17th century; Boucher de Perthes prehistoric discoveries; royal textile manufactory founded by Josse Van Robais; railway 1847; bombing 20 May 1940 and reconstruction into 1960s. Baie de Somme tourism pages document Emonville gardens and 60ha Bouvaque wetlands. Wikimedia Commons image metadata: Parsifall, CC BY-SA 3.0.",
+      "created_from": "seo_sequence_2658",
       "created_by": "Europe Explorer editorial workflow"
     }
   ],

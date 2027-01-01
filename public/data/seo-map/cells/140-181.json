@@ -8,6 +8,35 @@
   },
   "destinations": [
     {
+      "id": "fr-abbeville",
+      "name": "Abbeville",
+      "localized_names": {
+        "cs": "Abbeville",
+        "de": "Abbeville",
+        "en": "Abbeville",
+        "es": "Abbeville",
+        "fr": "Abbeville",
+        "it": "Abbeville",
+        "nl": "Abbeville"
+      },
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.10472,
+        "lon": 1.83194
+      },
+      "route": "/places/france/abbeville",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
       "id": "fr-boulogne-sur-mer",
       "name": "Boulogne-sur-Mer",
       "localized_names": {
