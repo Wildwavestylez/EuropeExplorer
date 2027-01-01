@@ -1,5 +1,5 @@
 {
-  "registry_version": 1001,
+  "registry_version": 1002,
   "purpose": "Curated registry of regional hub pages for Europe Explorer. Separate from destination pages and the interactive map dataset. Membership is explicit and may overlap.",
   "updated_at": "2027-01-01",
   "supported_languages": [
@@ -5659,6 +5659,51 @@
       "created_from": "SEO_SEQUENCE item 2599 South Dalmatia regional landing page",
       "source_file": "seo-pages/places/croatia/south-dalmatia.js",
       "route": "/places/croatia/south-dalmatia"
+    },
+    {
+      "id": "fr-ile-de-france",
+      "name": "Île-de-France",
+      "country_codes": [
+        "FR"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Île-de-France",
+        "de": "Île-de-France",
+        "en": "Île-de-France",
+        "es": "Isla de Francia",
+        "fr": "Île-de-France",
+        "it": "Île-de-France",
+        "nl": "Île-de-France"
+      },
+      "aliases": [
+        "Île-de-France",
+        "Ile-de-France"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "FR"
+        ]
+      },
+      "editorial_notes": "Regionální průvodce administrativním regionem kolem Paříže. Region není samostatnou mapovou destinací, nemá vlastní mapový bod a nevstupuje do grafu Nearest 8; samostatné cíle jsou odkazovány pouze z redakčního přehledu.",
+      "created_from": "regional_hub_production",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/ile-de-france",
+      "source_file": "seo-pages/places/france/ile-de-france.js"
     }
   ]
 }
