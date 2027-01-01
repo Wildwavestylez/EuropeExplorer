@@ -2684,7 +2684,7 @@ První společně potvrzené destinace v pořadí výroby:
 2659. Beauvais — HOTOVO
 2660. Compiègne — HOTOVO
 2661. Laon — HOTOVO
-2662. Saint-Quentin
+2662. Saint-Quentin — HOTOVO
 
 2663. Normandie
 2664. Rouen
