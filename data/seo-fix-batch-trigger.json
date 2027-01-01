@@ -1,15 +1,73 @@
 {
   "mode": "dry-run",
-  "batch": "Idle after successful Europe-wide live photo URL repair",
+  "batch": "Europe follow-up: 7 residual live photo URL failures",
   "countryCode": "ALL",
-  "batchSize": 1,
+  "batchSize": 7,
   "batchOffset": 0,
   "expectedMissing": 0,
   "expectedDuplicatePhotos": 0,
   "applyAfterReview": false,
   "scriptRevision": "country-generic-live-url-repair-global-complete",
-  "runNote": "The 19-target global repair was successfully applied in workflow 53077940545, commit 588f0ca8f. This empty dry-run snapshot is intentionally idle and prevents accidental reapplication of the completed batch.",
+  "runNote": "Dry-run only. Pre-apply live photo health run 53077064642 on 32d9 found 26 broken URLs after the earlier German batch. The 19 non-DE targets were repaired in 588f0ca8. This follow-up covers the 7 additional residual URLs: 5 Germany (Contwig, Einbeck, Speyer, Trier, Zeulenroda-Triebes), Italy (Anzio), Slovakia (Brezno). The post-apply full health run 53078302561 is still running; no apply is authorized until its results and this dry-run are reviewed.",
   "reviewedRejectIds": [],
-  "targetSnapshot": [],
-  "manualCandidates": {}
+  "targetSnapshot": [
+    {
+      "id": "de-contwig",
+      "type": "photo-url-broken"
+    },
+    {
+      "id": "de-einbeck",
+      "type": "photo-url-broken"
+    },
+    {
+      "id": "de-speyer",
+      "type": "photo-url-broken"
+    },
+    {
+      "id": "de-trier",
+      "type": "photo-url-broken"
+    },
+    {
+      "id": "de-zeulenroda-triebes",
+      "type": "photo-url-broken"
+    },
+    {
+      "id": "it-anzio",
+      "type": "photo-url-broken"
+    },
+    {
+      "id": "sk-brezno",
+      "type": "photo-url-broken"
+    }
+  ],
+  "manualCandidates": {
+    "de-contwig": {
+      "fileTitle": "File:Contwig Ansicht.JPG",
+      "matchNote": "Commons category identifies this as a wide town view of Contwig, Südwestpfalz; exact place-name match and 3165×2144 original."
+    },
+    "de-einbeck": {
+      "fileTitle": "File:Einbeck, Marktplatz 13, 15, 17 20171106 -001.jpg",
+      "matchNote": "The file page identifies the historic Marktplatz buildings 13, 15 and 17 in Einbeck; exact city-centre match."
+    },
+    "de-speyer": {
+      "fileTitle": "File:20140706Speyrer_Dom.jpg",
+      "matchNote": "Existing destination-specific file page for Speyer Cathedral, the defining UNESCO-listed city landmark; regenerate the current original URL."
+    },
+    "de-trier": {
+      "fileTitle": "File:Porta Nigra Trier 01.jpg",
+      "matchNote": "The file page identifies the Porta Nigra in Trier; exact city landmark and CC BY-SA 4.0."
+    },
+    "de-zeulenroda-triebes": {
+      "fileTitle": "File:Rathaus Zeulenroda.JPG",
+      "matchNote": "Existing file page for the Rathaus of Zeulenroda; use the current original URL instead of the failing 1280px thumbnail."
+    },
+    "it-anzio": {
+      "fileTitle": "File:Anzio - casino 1160096.JPG",
+      "matchNote": "The file description explicitly identifies the Anzio Casino known as Il Paradiso del mare, designed by Cesare Bazzani; exact landmark cited in the destination editorial notes."
+    },
+    "sk-brezno": {
+      "fileTitle": "File:Brezno, Štefánikovo námestí (duben 2026).jpg",
+      "matchNote": "Existing file page identifies the historic Štefánikovo námestie in Brezno; regenerate the current original URL and preserve CC0 attribution metadata."
+    }
+  }
 }
