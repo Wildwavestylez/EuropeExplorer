@@ -836,6 +836,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'france/saint-germain-en-laye.js', slug: '/places/france/saint-germain-en-laye', name: 'Saint-Germain-en-Laye', lat: '48.89806', lon: '2.09611', mapLat: '48.89806', mapLon: '2.09611', entityType: 'City', storyMinLength: 700, storyMaxLength: 800, photoPolicy: 'required' },
   { file: 'france/evry-courcouronnes.js', slug: '/places/france/evry-courcouronnes', name: 'Évry-Courcouronnes', lat: '48.62491', lon: '2.43027', mapLat: '48.62491', mapLon: '2.43027', entityType: 'City', storyMinLength: 700, storyMaxLength: 800, photoPolicy: 'required' },
   { file: 'france/massy.js', slug: '/places/france/massy', name: 'Massy', lat: '48.730473', lon: '2.273259', mapLat: '48.730473', mapLon: '2.273259', entityType: 'City', storyMinLength: 700, storyMaxLength: 800, photoPolicy: 'required' },
+  { file: 'france/nanterre.js', slug: '/places/france/nanterre', name: 'Nanterre', lat: '48.890833', lon: '2.196111', mapLat: '48.890833', mapLon: '2.196111', entityType: 'City', storyMinLength: 700, storyMaxLength: 800, photoPolicy: 'required' },
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City', photoPolicy = 'required', storyMinLength, storyMaxLength }) {
