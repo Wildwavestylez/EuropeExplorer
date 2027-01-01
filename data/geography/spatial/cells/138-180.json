@@ -37,6 +37,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "fr-le-mans",
+      "name": "Le Mans",
+      "route": "/places/france/le-mans",
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.00917,
+        "lon": 0.19889
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Le Mans",
+        "de": "Le Mans",
+        "en": "Le Mans",
+        "es": "Le Mans",
+        "fr": "Le Mans",
+        "it": "Le Mans",
+        "nl": "Le Mans"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }

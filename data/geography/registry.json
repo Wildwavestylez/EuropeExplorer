@@ -1,5 +1,5 @@
 {
-  "registry_version": 2044,
+  "registry_version": 2045,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2027-01-01",
   "supported_languages": [
@@ -109761,6 +109761,72 @@
       "editorial_summary": "Château-Gontier-sur-Mayenne grew on the raised right bank of the Mayenne, where Fulk III Nerra, Count of Anjou, built a castle in the eleventh century to guard an important crossing between Anjou, Maine and Brittany. Little remains of the fortress, yet the town has kept its historic character. Narrow cobbled streets are lined with half-timbered houses and town mansions that recall the wealth once created by the linen trade. A striking landmark is the former Ursuline convent, now Le Carré cultural centre, with exhibitions and a varied arts programme. The Hôtel Fouquet houses the Museum of Art and History, whose collections include ancient marble works and paintings by European masters. Across the river, gardens and towpaths invite a slower visit.",
       "source_notes": "Department tourism sources document the eleventh-century castle of Fulk III Nerra, the town's medieval core, former Ursuline convent and Hôtel Fouquet museum; Commons confirms Fab5669, 5472×3648 and CC BY-SA 4.0 for the cloister photograph.",
       "created_from": "SEO_SEQUENCE item 2731",
+      "created_by": "Europe Explorer editorial workflow"
+    },
+    {
+      "id": "fr-le-mans",
+      "name": "Le Mans",
+      "country_code": "FR",
+      "type": "city",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/le-mans",
+      "source_file": "seo-pages/places/france/le-mans.js",
+      "coordinates": {
+        "lat": 48.00917,
+        "lon": 0.19889
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Le Mans",
+        "de": "Le Mans",
+        "en": "Le Mans",
+        "es": "Le Mans",
+        "fr": "Le Mans",
+        "it": "Le Mans",
+        "nl": "Le Mans"
+      },
+      "aliases": [
+        "Le Mans",
+        "Le Mans, France",
+        "Le Mans, Sarthe",
+        "Le Mans, Pays de la Loire"
+      ],
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Le_Mans_-_Cathedrale_St_Julien_ext_01.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Le_Mans_-_Cathedrale_St_Julien_ext_01.jpg",
+        "author": "Selbymay",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "width": 4416,
+        "height": 2925
+      },
+      "sources": [
+        "https://www.lemans-tourisme.com/en/discover/cite-plantagenet.html",
+        "https://www.sarthetourisme.com/en/incontournables/le-mans-la-cite-plantagenet/",
+        "https://www.lemans-tourisme.com/en/discover/cite-plantagenet.html",
+        "https://commons.wikimedia.org/wiki/File:Le_Mans_-_Cathedrale_St_Julien_ext_01.jpg"
+      ],
+      "official_sources": [
+        "https://www.lemans-tourisme.com/en/discover/cite-plantagenet.html",
+        "https://www.sarthetourisme.com/en/incontournables/le-mans-la-cite-plantagenet/"
+      ],
+      "editorial_notes": "Le Mans is a historic city on the Sarthe in Pays de la Loire. The seven-language landing page follows the Plzeň reference.",
+      "editorial_summary": "Le Mans grew beside the Sarthe, and its old town still forms an unusually coherent historic quarter. The Cité Plantagenêt is enclosed by remains of a Gallo-Roman wall built in the late third and early fourth centuries. Its bands of red brick and pale stone are decorated with intricate geometric patterns. Inside the walls, cobbled lanes wind between half-timbered houses and Renaissance mansions. Above them rises Saint-Julien Cathedral, where a Romanesque nave meets a Gothic choir and medieval stained glass fills the interior with colour. The city is closely linked with the Plantagenet dynasty: in 1128 Geoffrey of Anjou married Matilda here, and their son Henry, later Henry II of England, was born in Le Mans in 1133.",
+      "source_notes": "Tourism sources document the Cité Plantagenêt, its Gallo-Roman wall, Saint-Julien Cathedral and Plantagenet history; Commons confirms Selbymay, 4416×2925 and CC BY-SA 3.0 for the cathedral photograph.",
+      "created_from": "SEO_SEQUENCE item 2732",
       "created_by": "Europe Explorer editorial workflow"
     }
   ],
