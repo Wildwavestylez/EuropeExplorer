@@ -16,7 +16,7 @@ const LANGS = {
     "support": "Tento regionální rozcestník představuje Centre-Val de Loire jako celek. Městské průvodce budou doplňovány podle produkční sekvence.",
     "cta": "Prozkoumat region",
     "discoveryHeading": "Města a místa Centre-Val de Loire",
-    "discoveryIntro": "Poznejte Bourges a Vierzon – gotickou katedrálu, palác Jacquese Cœura i průmyslové dědictví kanálu Berry.",
+    "discoveryIntro": "Poznejte Bourges, Vierzon a Chartres – od gotické katedrály a vitráží po průmyslové dědictví kanálu Berry.",
     "back": "Zpět na Francii",
     "tag": "REGIONÁLNÍ PRŮVODCE",
     "cards": [
@@ -27,6 +27,10 @@ const LANGS = {
       [
         "Vierzon",
         "/places/france/vierzon"
+      ],
+      [
+        "Chartres",
+        "/places/france/chartres"
       ]
     ]
   },
@@ -40,7 +44,7 @@ const LANGS = {
     "support": "Dieser regionale Wegweiser stellt Centre-Val de Loire als Ganzes vor. Stadtführer werden gemäß der Produktionsreihenfolge ergänzt.",
     "cta": "Region entdecken",
     "discoveryHeading": "Städte und Orte in Centre-Val de Loire",
-    "discoveryIntro": "Entdecken Sie Bourges und Vierzon – die gotische Kathedrale, den Palast von Jacques Cœur und das industrielle Erbe des Canal de Berry.",
+    "discoveryIntro": "Entdecken Sie Bourges, Vierzon und Chartres – von gotischen Kathedralen und Glasfenstern bis zum industriellen Erbe des Canal de Berry.",
     "back": "Zurück nach Frankreich",
     "tag": "REGIONALER REISEFÜHRER",
     "cards": [
@@ -51,6 +55,10 @@ const LANGS = {
       [
         "Vierzon",
         "/places/france/vierzon"
+      ],
+      [
+        "Chartres",
+        "/places/france/chartres"
       ]
     ]
   },
@@ -64,7 +72,7 @@ const LANGS = {
     "support": "This regional hub presents Centre-Val de Loire as a whole. Individual city guides will be added in sequence as production progresses.",
     "cta": "Explore the region",
     "discoveryHeading": "Cities and places in Centre-Val de Loire",
-    "discoveryIntro": "Explore Bourges and Vierzon, from Gothic architecture and Jacques Cœur’s palace to the industrial heritage of the Canal de Berry.",
+    "discoveryIntro": "Explore Bourges, Vierzon and Chartres, from Gothic cathedrals and stained glass to the industrial heritage of the Canal de Berry.",
     "back": "Back to France",
     "tag": "REGIONAL GUIDE",
     "cards": [
@@ -75,6 +83,10 @@ const LANGS = {
       [
         "Vierzon",
         "/places/france/vierzon"
+      ],
+      [
+        "Chartres",
+        "/places/france/chartres"
       ]
     ]
   },
@@ -88,7 +100,7 @@ const LANGS = {
     "support": "Este directorio regional presenta Centre-Val de Loire en su conjunto. Las guías de ciudades se incorporarán según la secuencia de producción.",
     "cta": "Explorar la región",
     "discoveryHeading": "Ciudades y lugares de Centre-Val de Loire",
-    "discoveryIntro": "Descubre Bourges y Vierzon: arquitectura gótica, el palacio de Jacques Cœur y el patrimonio industrial del canal de Berry.",
+    "discoveryIntro": "Descubre Bourges, Vierzon y Chartres: catedrales góticas, vidrieras y el patrimonio industrial del canal de Berry.",
     "back": "Volver a Francia",
     "tag": "GUÍA REGIONAL",
     "cards": [
@@ -99,6 +111,10 @@ const LANGS = {
       [
         "Vierzon",
         "/places/france/vierzon"
+      ],
+      [
+        "Chartres",
+        "/places/france/chartres"
       ]
     ]
   },
@@ -112,7 +128,7 @@ const LANGS = {
     "support": "Ce guide régional présente le Centre-Val de Loire dans son ensemble. Les guides de villes seront ajoutés au fil de la séquence de production.",
     "cta": "Explorer la région",
     "discoveryHeading": "Villes et lieux du Centre-Val de Loire",
-    "discoveryIntro": "Découvrez Bourges et Vierzon : architecture gothique, palais de Jacques Cœur et patrimoine industriel du canal de Berry.",
+    "discoveryIntro": "Découvrez Bourges, Vierzon et Chartres : cathédrales gothiques, vitraux et patrimoine industriel du canal de Berry.",
     "back": "Retour en France",
     "tag": "GUIDE RÉGIONAL",
     "cards": [
@@ -123,6 +139,10 @@ const LANGS = {
       [
         "Vierzon",
         "/places/france/vierzon"
+      ],
+      [
+        "Chartres",
+        "/places/france/chartres"
       ]
     ]
   },
@@ -136,7 +156,7 @@ const LANGS = {
     "support": "Questa guida regionale presenta il Centre-Val de Loire nel suo insieme. Le guide delle città saranno aggiunte seguendo la sequenza di produzione.",
     "cta": "Esplora la regione",
     "discoveryHeading": "Città e luoghi del Centre-Val de Loire",
-    "discoveryIntro": "Scopri Bourges e Vierzon: architettura gotica, il palazzo di Jacques Cœur e il patrimonio industriale del canale di Berry.",
+    "discoveryIntro": "Scopri Bourges, Vierzon e Chartres: cattedrali gotiche, vetrate e patrimonio industriale del canale di Berry.",
     "back": "Torna alla Francia",
     "tag": "GUIDA REGIONALE",
     "cards": [
@@ -147,6 +167,10 @@ const LANGS = {
       [
         "Vierzon",
         "/places/france/vierzon"
+      ],
+      [
+        "Chartres",
+        "/places/france/chartres"
       ]
     ]
   },
@@ -160,7 +184,7 @@ const LANGS = {
     "support": "Deze regionale hub presenteert Centre-Val de Loire als geheel. Afzonderlijke stadsgidsen worden volgens de productievolgorde toegevoegd.",
     "cta": "Ontdek de regio",
     "discoveryHeading": "Steden en plaatsen in Centre-Val de Loire",
-    "discoveryIntro": "Ontdek Bourges en Vierzon: gotische architectuur, het paleis van Jacques Cœur en het industriële erfgoed van het Canal de Berry.",
+    "discoveryIntro": "Ontdek Bourges, Vierzon en Chartres: gotische kathedralen, glas-in-lood en het industriële erfgoed van het Canal de Berry.",
     "back": "Terug naar Frankrijk",
     "tag": "REGIONALE GIDS",
     "cards": [
@@ -171,6 +195,10 @@ const LANGS = {
       [
         "Vierzon",
         "/places/france/vierzon"
+      ],
+      [
+        "Chartres",
+        "/places/france/chartres"
       ]
     ]
   }

@@ -1,0 +1,68 @@
+{
+  "id": "fr-chartres",
+  "name": "Chartres",
+  "country_code": "FR",
+  "type": "city",
+  "record_status": "active",
+  "publication_status": "source_implemented",
+  "deployment_verified": false,
+  "indexing_status": "unknown",
+  "route": "/places/france/chartres",
+  "source_file": "seo-pages/places/france/chartres.js",
+  "coordinates": {
+    "lat": 48.4473,
+    "lon": 1.489
+  },
+  "parent_id": "fr-centre-val-de-loire",
+  "discovery_scope": "global",
+  "supported_languages": [
+    "cs",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "nl"
+  ],
+  "localized_names": {
+    "cs": "Chartres",
+    "de": "Chartres",
+    "en": "Chartres",
+    "es": "Chartres",
+    "fr": "Chartres",
+    "it": "Chartres",
+    "nl": "Chartres"
+  },
+  "aliases": [
+    "Chartres",
+    "Chartres, France",
+    "Chartres, Eure-et-Loir",
+    "Chartres, Centre-Val de Loire"
+  ],
+  "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Chartres-Cathedral.jpg?width=1600",
+    "filePage": "https://commons.wikimedia.org/wiki/File:Chartres-Cathedral.jpg",
+    "author": "MathKnight",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "width": 2606,
+    "height": 1966
+  },
+  "sources": [
+    "https://www.chartres-tourisme.com/en/explore/tours-and-visits/cathedrale-de-chartres-1360320",
+    "https://www.chartres-tourisme.com/les-incontournables/la-cathedrale/histoire-de-la-cathedrale-de-chartres",
+    "https://www.chartres-tourisme.com/les-incontournables/maison-picassiette",
+    "https://whc.unesco.org/en/list/81/"
+  ],
+  "official_sources": [
+    "https://www.chartres-tourisme.com/en/explore/tours-and-visits/cathedrale-de-chartres-1360320",
+    "https://www.chartres-tourisme.com/les-incontournables/la-cathedrale/histoire-de-la-cathedrale-de-chartres",
+    "https://www.chartres-tourisme.com/les-incontournables/maison-picassiette",
+    "https://whc.unesco.org/en/list/81/"
+  ],
+  "editorial_notes": "Chartres is a city in Centre-Val de Loire. Seven-language landing page follows the approved Plzeň layout.",
+  "editorial_summary": "In the Middle Ages, Chartres became one of western Europe’s most important pilgrimage centres. Notre-Dame Cathedral was built largely between 1194 and 1260, combining an unusually unified Gothic design with an exceptional programme of sculpture. Its nine portals and 176 stained-glass windows form an ensemble of rare completeness; the historic glass covers about 2,600 square metres. UNESCO added the cathedral to the World Heritage List in 1979. The surrounding streets preserve timber-framed houses, traces of the medieval walls and the Maison du Saumon, a striking merchant’s house from the late fifteenth and early sixteenth centuries. A very different artistic vision appears at Maison Picassiette. From 1938, Raymond Isidore decorated his home and garden with mosaics made from broken crockery, ceramics and coloured glass. Chartres therefore offers more than a monumental cathedral: it also tells the intimate story of an individual artist’s lifelong obsession.",
+  "source_notes": "Official C'Chartres Tourisme sources and UNESCO World Heritage record; Wikimedia Commons confirms author MathKnight, dimensions 2606x1966 and CC BY-SA 3.0.",
+  "created_from": "SEO_SEQUENCE item 2715",
+  "created_by": "Europe Explorer editorial workflow"
+}
