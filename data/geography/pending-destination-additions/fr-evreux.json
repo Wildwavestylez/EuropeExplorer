@@ -1,0 +1,67 @@
+{
+  "id": "fr-evreux",
+  "name": "Évreux",
+  "country_code": "FR",
+  "type": "city",
+  "significance_tier": "tier_2",
+  "record_status": "active",
+  "publication_status": "source_implemented",
+  "deployment_verified": false,
+  "indexing_status": "unknown",
+  "route": "/places/france/evreux",
+  "source_file": "seo-pages/places/france/evreux.js",
+  "coordinates": {
+    "lat": 49.0241,
+    "lon": 1.1508
+  },
+  "parent_id": null,
+  "discovery_scope": "global",
+  "supported_languages": [
+    "cs",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "nl"
+  ],
+  "localized_names": {
+    "cs": "Évreux",
+    "de": "Évreux",
+    "en": "Évreux",
+    "es": "Évreux",
+    "fr": "Évreux",
+    "it": "Évreux",
+    "nl": "Évreux"
+  },
+  "aliases": [
+    "Évreux",
+    "Evreux",
+    "Évreux, Eure"
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/7c/01_Cathedrale_Evreux.JPG",
+    "filePage": "https://commons.wikimedia.org/wiki/File:01_Cathedrale_Evreux.JPG",
+    "author": "Sergey Prokopenko",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "width": 4896,
+    "height": 2752
+  },
+  "sources": [
+    "https://www.evreux.fr/",
+    "https://www.evreuxnormandietourisme.com/",
+    "https://www.normandie-tourisme.fr/les-incontournables/evreux/",
+    "https://commons.wikimedia.org/wiki/File:01_Cathedrale_Evreux.JPG"
+  ],
+  "official_sources": [
+    "https://www.evreux.fr/",
+    "https://www.evreuxnormandietourisme.com/",
+    "https://www.normandie-tourisme.fr/les-incontournables/evreux/"
+  ],
+  "editorial_notes": "Map centre: Cathédrale Notre-Dame, Rue Charles Corbeau, 49.0241, 1.1508, zoom 16. Hero photo: Wikimedia Commons, author Sergey Prokopenko, CC BY-SA 3.0. Regional guide: Normandie. France postal-code layer not yet available.",
+  "editorial_summary": "Évreux propojuje římské Mediolanum Aulercorum, katedrálu Notre-Dame, Tour de l’Horloge a muzeum v bývalém biskupském paláci.",
+  "source_notes": "City history and heritage facts are based on the official tourism and heritage sources listed; Wikimedia Commons image metadata and licence are recorded.",
+  "created_from": "SEO_SEQUENCE item 2670",
+  "created_by": "Europe Explorer editorial workflow"
+}

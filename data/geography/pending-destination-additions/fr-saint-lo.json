@@ -1,0 +1,67 @@
+{
+  "id": "fr-saint-lo",
+  "name": "Saint-Lô",
+  "country_code": "FR",
+  "type": "city",
+  "significance_tier": "tier_2",
+  "record_status": "active",
+  "publication_status": "source_implemented",
+  "deployment_verified": false,
+  "indexing_status": "unknown",
+  "route": "/places/france/saint-lo",
+  "source_file": "seo-pages/places/france/saint-lo.js",
+  "coordinates": {
+    "lat": 49.115,
+    "lon": -1.09
+  },
+  "parent_id": null,
+  "discovery_scope": "global",
+  "supported_languages": [
+    "cs",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "nl"
+  ],
+  "localized_names": {
+    "cs": "Saint-Lô",
+    "de": "Saint-Lô",
+    "en": "Saint-Lô",
+    "es": "Saint-Lô",
+    "fr": "Saint-Lô",
+    "it": "Saint-Lô",
+    "nl": "Saint-Lô"
+  },
+  "aliases": [
+    "Saint-Lô",
+    "Saint Lo",
+    "Saint-Lô, Manche"
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/b1/FranceNormandieSaintLoRempartsOuest.jpg",
+    "filePage": "https://commons.wikimedia.org/wiki/File:FranceNormandieSaintLoRempartsOuest.jpg",
+    "author": "Ikmo-ned",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "width": 2816,
+    "height": 1901
+  },
+  "sources": [
+    "https://www.saint-lo.fr/",
+    "https://www.ot-saintloagglo.fr/",
+    "https://www.normandie-tourisme.fr/les-incontournables/saint-lo/",
+    "https://commons.wikimedia.org/wiki/File:FranceNormandieSaintLoRempartsOuest.jpg"
+  ],
+  "official_sources": [
+    "https://www.saint-lo.fr/",
+    "https://www.ot-saintloagglo.fr/",
+    "https://www.normandie-tourisme.fr/les-incontournables/saint-lo/"
+  ],
+  "editorial_notes": "Map centre: Église Notre-Dame, Place Général de Gaulle, 49.115, -1.09, zoom 16. Hero photo: Wikimedia Commons, author Ikmo-ned, CC BY-SA 3.0. Regional guide: Normandie. France postal-code layer not yet available.",
+  "editorial_summary": "Saint-Lô spojuje středověké hradby, kostel Notre-Dame, národní hřebčín a příběh téměř úplného zničení a poválečné obnovy.",
+  "source_notes": "City history and heritage facts are based on the official tourism and heritage sources listed; Wikimedia Commons image metadata and licence are recorded.",
+  "created_from": "SEO_SEQUENCE item 2668",
+  "created_by": "Europe Explorer editorial workflow"
+}

@@ -1,0 +1,67 @@
+{
+  "id": "fr-vernon",
+  "name": "Vernon",
+  "country_code": "FR",
+  "type": "city",
+  "significance_tier": "tier_2",
+  "record_status": "active",
+  "publication_status": "source_implemented",
+  "deployment_verified": false,
+  "indexing_status": "unknown",
+  "route": "/places/france/vernon",
+  "source_file": "seo-pages/places/france/vernon.js",
+  "coordinates": {
+    "lat": 49.0928,
+    "lon": 1.4632
+  },
+  "parent_id": null,
+  "discovery_scope": "global",
+  "supported_languages": [
+    "cs",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "nl"
+  ],
+  "localized_names": {
+    "cs": "Vernon",
+    "de": "Vernon",
+    "en": "Vernon",
+    "es": "Vernon",
+    "fr": "Vernon",
+    "it": "Vernon",
+    "nl": "Vernon"
+  },
+  "aliases": [
+    "Vernon",
+    "Vernon, Eure",
+    "Vernon, France"
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Alte_M%C3%BChle_in_Vernon_01.jpg",
+    "filePage": "https://commons.wikimedia.org/wiki/File:Alte_M%C3%BChle_in_Vernon_01.jpg",
+    "author": "Schorle",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "width": 5184,
+    "height": 3456
+  },
+  "sources": [
+    "https://www.vernon27.fr/",
+    "https://www.seine-eure-tourisme.fr/",
+    "https://www.normandie-tourisme.fr/les-incontournables/vernon/",
+    "https://commons.wikimedia.org/wiki/File:Alte_M%C3%BChle_in_Vernon_01.jpg"
+  ],
+  "official_sources": [
+    "https://www.vernon27.fr/",
+    "https://www.seine-eure-tourisme.fr/",
+    "https://www.normandie-tourisme.fr/les-incontournables/vernon/"
+  ],
+  "editorial_notes": "Map centre: Vieux Moulin, Rue Pierre Bonnard, 49.0928, 1.4632, zoom 16. Hero photo: Wikimedia Commons, author Schorle, CC BY-SA 4.0. Regional guide: Normandie. France postal-code layer not yet available.",
+  "editorial_summary": "Vernon je historické město na Seině se symbolem Vieux Moulin, kolegiátním kostelem Notre-Dame a blízkostí Giverny.",
+  "source_notes": "City history and heritage facts are based on the official tourism and heritage sources listed; Wikimedia Commons image metadata and licence are recorded.",
+  "created_from": "SEO_SEQUENCE item 2671",
+  "created_by": "Europe Explorer editorial workflow"
+}
