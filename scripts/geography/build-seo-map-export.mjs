@@ -267,12 +267,22 @@ if (addIndex !== -1) {
   if (!destinationId || process.argv.length !== addIndex + 2) throw new Error("Usage: node scripts/geography/build-seo-map-export.mjs --add <destination-id>");
   const previousManifest = readJson("public/data/seo-map/manifest.json");
   const activeCount = registry.destinations.filter(isPublicDestination).length;
-  if (previousManifest.destination_count !== activeCount - 1) {
-    // One-time migration: registry may contain pre-existing regional SEO pages that
-    // older map manifests excluded. Reconcile map data only; never regenerate SEO pages.
+  const destination = registry.destinations.find(item => item.id === destinationId && isPublicDestination(item));
+  const targetCellId = destination ? getSpatialCellId(destination.coordinates) : null;
+  const targetCellFile = targetCellId ? path.join(OUTPUT_DIR, "cells", targetCellId + ".json") : null;
+  const previousCellExists = Boolean(targetCellId
+    && previousManifest.cells?.some(cell => cell.id === targetCellId)
+    && fs.existsSync(targetCellFile));
+  const isSingleAddition = previousManifest.source_registry_version === registry.registry_version - 1
+    && previousManifest.destination_count === activeCount - 1;
+
+  if (!isSingleAddition || !previousCellExists) {
+    // Incremental writes are safe only when the prior manifest and target cell exist.
+    // If the target cell is absent, a full reconciliation preserves every active
+    // destination sharing that cell instead of writing only the newly added item.
     const output = buildSeoMapExport(registry);
     write(output);
-    console.log("Reconciled SEO map export against registry (regional eligibility migration): " + output.manifest.destination_count + " destinations, " + output.manifest.cell_count + " cells.");
+    console.log("Reconciled SEO map export against the current registry: " + output.manifest.destination_count + " destinations, " + output.manifest.cell_count + " cells.");
   } else {
     const incremental = buildIncrementalSeoMapExport(registry, destinationId, previousManifest);
     writeAtomically(path.join(OUTPUT_DIR, incremental.relativePath), stableJson(incremental.shard));
