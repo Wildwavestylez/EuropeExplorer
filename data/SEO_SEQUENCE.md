@@ -2708,7 +2708,7 @@ První společně potvrzené destinace v pořadí výroby:
 2681. Chaumont — HOTOVO
 2682. Saint-Dizier — HOTOVO
 2683. Nancy — HOTOVO
-2684. Vandœuvre-lès-Nancy
+2684. Vandœuvre-lès-Nancy — HOTOVO
 2685. Bar-le-Duc
 2686. Verdun
 2687. Metz
