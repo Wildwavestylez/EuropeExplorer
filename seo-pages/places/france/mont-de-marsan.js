@@ -5,7 +5,7 @@ const SLUG="/places/france/mont-de-marsan"
 const DESTINATION_ID="fr-mont-de-marsan"
 const CENTER={"lat":"43.890966","lon":"-0.502551","zoom":"16"}
 const SUPPORTED=["cs","de","en","es","fr","it","nl"]
-const PHOTO=null
+const PHOTO={"src":"https://commons.wikimedia.org/wiki/Special:FilePath/Donjon_de_Lacataye_in_Mont-de-Marsan_(1).jpg","filePage":"https://commons.wikimedia.org/wiki/File:Donjon_de_Lacataye_in_Mont-de-Marsan_(1).jpg","author":"Tournasol7","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","width":5145,"height":3989}
 const REGION_PATH="/places/france/nouvelle-aquitaine"
 const COUNTRY_PATH="/places/france"
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
@@ -25,7 +25,7 @@ const T={
     "storyTitle": "Od pevnosti k říčnímu přístavu",
     "factLabel": "Věděli jste?",
     "fact": "Mont-de-Marsan se stal prefekturou departementu Landes v roce 1790. Historický přístav na Midouze sloužil obchodu až do 19. století.",
-    "imageAlt": "",
+    "imageAlt": "Středověká věž Lacataye v Mont-de-Marsan",
     "back": "Zpět do Nové Akvitánie",
     "story": "Mont-de-Marsan založil ve 12. století Pierre de Marsan na místě, které nabízelo kontrolu nad vodními cestami Gaskoňska. Osada byla chráněna rozsáhlým opevněním a hradem Castelnau; ve 14. století zde Gaston Fébus posílil obranu a rozšířil hradní areál. Z někdejší středověké pevnosti se dochovaly části hradeb a především věž Lacataye, dnes spojená s muzeem Despiau-Wlérick. Město však nežilo jen z vojenského významu. Midou a Douze se zde spojují v řeku Midouze, po níž od středověku až do 19. století putovalo víno, obilí, med, dřevo i pryskyřičné produkty. Přístav spojoval vnitrozemí Landes s širšími obchodními trasami. Když Mont-de-Marsan v roce 1790 získal postavení prefektury, staré hradby postupně ustoupily náměstím a širším ulicím. Dnešní nábřeží a bývalá přístavní místa připomínají, jak zásadní byla řeka pro zdejší městský život."
   },
@@ -42,7 +42,7 @@ const T={
     "storyTitle": "Von der Festung zum Flusshafen",
     "factLabel": "Schon gewusst?",
     "fact": "1790 wurde Mont-de-Marsan Hauptstadt des Départements Landes. Der historische Hafen an der Midouze blieb bis ins 19. Jahrhundert ein wichtiger Handelsplatz.",
-    "imageAlt": "",
+    "imageAlt": "Der mittelalterliche Donjon Lacataye in Mont-de-Marsan",
     "back": "Zurück nach Nouvelle-Aquitaine",
     "story": "Pierre de Marsan gründete Mont-de-Marsan im 12. Jahrhundert an einem strategischen Ort der gascognischen Wasserwege. Eine große Befestigung schützte die Siedlung und das Schloss Castelnau; im 14. Jahrhundert ließ Gaston Fébus die Anlagen erweitern und verstärken. Von der mittelalterlichen Verteidigung sind Teile der Stadtmauer und vor allem der Donjon Lacataye erhalten, der heute mit dem Museum Despiau-Wlérick verbunden ist. Die Entwicklung der Stadt beruhte jedoch nicht allein auf ihrer militärischen Lage. Hier vereinigen sich Midou und Douze zur Midouze, auf der vom Mittelalter bis ins 19. Jahrhundert Waren aus dem Landesinneren transportiert wurden: Wein, Getreide, Honig, Holz und Harzprodukte. Der Flusshafen verband die Region mit überregionalen Handelswegen. Als Mont-de-Marsan 1790 Verwaltungssitz des Départements Landes wurde, wichen die alten Befestigungen nach und nach Plätzen und breiteren Straßen. Die heutigen Uferwege und Spuren des früheren Hafens erinnern daran, wie stark der Fluss das städtische Leben geprägt hat."
   },
@@ -59,7 +59,7 @@ const T={
     "storyTitle": "From fortified stronghold to river port",
     "factLabel": "Did you know?",
     "fact": "Mont-de-Marsan became the prefecture of the Landes in 1790. Its river port on the Midouze remained active until the nineteenth century.",
-    "imageAlt": "",
+    "imageAlt": "The medieval Lacataye keep in Mont-de-Marsan",
     "back": "Back to Nouvelle-Aquitaine",
     "story": "Pierre de Marsan founded Mont-de-Marsan in the twelfth century at a strategic point on the waterways of Gascony. A substantial fortress protected the settlement and the castle known as Castelnau; in the fourteenth century, Gaston Fébus enlarged the stronghold and reinforced its defences. Parts of the old walls survive, while the keep of Lacataye remains the most recognisable medieval landmark and now houses the Despiau-Wlérick museum. Yet the town’s fortunes depended as much on trade as on defence. The Midou and Douze meet here to form the Midouze, a river that carried goods from the Landes towards wider markets from the Middle Ages into the nineteenth century. Wine, grain, honey, timber and resin products passed through its busy port. In 1790 Mont-de-Marsan became the administrative centre of the new département of Landes, and the old fortifications gradually gave way to open squares and greener avenues. Today, the riverbanks and the former landing place offer a quieter view of the town’s commercial past, showing how closely its identity remains tied to the water."
   },
@@ -76,7 +76,7 @@ const T={
     "storyTitle": "De fortaleza medieval a puerto fluvial",
     "factLabel": "¿Sabías que…?",
     "fact": "Mont-de-Marsan se convirtió en prefectura del departamento de las Landas en 1790. Su puerto en la Midouze mantuvo actividad hasta el siglo XIX.",
-    "imageAlt": "",
+    "imageAlt": "La torre medieval de Lacataye en Mont-de-Marsan",
     "back": "Volver a Nueva Aquitania",
     "story": "Pierre de Marsan fundó Mont-de-Marsan en el siglo XII en un punto estratégico de las vías fluviales de Gascuña. Una gran fortaleza protegía el núcleo urbano y el castillo conocido como Castelnau; en el siglo XIV, Gaston Fébus amplió las defensas y reforzó el conjunto. De aquella ciudad fortificada se conservan algunos tramos de muralla y, sobre todo, la torre de Lacataye, hoy vinculada al museo Despiau-Wlérick. Sin embargo, la prosperidad local no dependía únicamente de la defensa. Aquí confluyen el Midou y el Douze para formar la Midouze, río por el que circularon mercancías de las Landas hacia otros mercados desde la Edad Media hasta el siglo XIX. Vino, cereales, miel, madera y productos resinosos pasaban por el antiguo puerto. En 1790 Mont-de-Marsan se convirtió en sede administrativa del nuevo departamento de las Landas y las fortificaciones fueron dejando paso a plazas y avenidas más amplias. Hoy, los paseos junto al agua y el antiguo embarcadero permiten reconocer la importancia que tuvo el río en la vida económica y urbana."
   },
@@ -93,7 +93,7 @@ const T={
     "storyTitle": "De la place forte au port fluvial",
     "factLabel": "Le saviez-vous ?",
     "fact": "Mont-de-Marsan devient préfecture des Landes en 1790. Son port sur la Midouze reste actif jusqu’au XIXe siècle.",
-    "imageAlt": "",
+    "imageAlt": "Le donjon médiéval de Lacataye à Mont-de-Marsan",
     "back": "Retour en Nouvelle-Aquitaine",
     "story": "Pierre de Marsan fonde Mont-de-Marsan au XIIe siècle, à un emplacement stratégique sur les voies d’eau de la Gascogne. Une vaste enceinte protège le bourg et le château du Castelnau ; au XIVe siècle, Gaston Fébus agrandit la forteresse et renforce ses défenses. De cet ensemble médiéval subsistent quelques portions de remparts et surtout le donjon de Lacataye, aujourd’hui associé au musée Despiau-Wlérick. Mais l’histoire de la ville ne se limite pas à son rôle militaire. Le Midou et la Douze s’y rejoignent pour former la Midouze, qui a longtemps transporté les marchandises des Landes vers d’autres marchés. Du Moyen Âge au XIXe siècle, vin, céréales, miel, bois et produits résineux transitaient par le port fluvial. En 1790, Mont-de-Marsan devient le chef-lieu du nouveau département des Landes ; les anciennes fortifications cèdent progressivement la place à des places et à de larges avenues. Aujourd’hui, les quais aménagés et l’ancien lieu de débarquement racontent encore l’importance du fleuve dans l’économie et l’identité de la cité."
   },
@@ -110,7 +110,7 @@ const T={
     "storyTitle": "Da fortezza medievale a porto fluviale",
     "factLabel": "Lo sapevi?",
     "fact": "Nel 1790 Mont-de-Marsan divenne capoluogo del dipartimento delle Landes. Il porto sulla Midouze rimase attivo fino al XIX secolo.",
-    "imageAlt": "",
+    "imageAlt": "Il torrione medievale di Lacataye a Mont-de-Marsan",
     "back": "Torna in Nuova Aquitania",
     "story": "Pierre de Marsan fondò Mont-de-Marsan nel XII secolo in un punto strategico delle vie d’acqua della Guascogna. Una grande fortificazione proteggeva l’abitato e il castello chiamato Castelnau; nel XIV secolo Gaston Fébus ampliò la rocca e ne rafforzò le difese. Di quell’impianto medievale restano alcuni tratti delle mura e soprattutto il torrione di Lacataye, oggi legato al museo Despiau-Wlérick. La fortuna della città, però, non dipendeva soltanto dalla sua funzione militare. Qui il Midou e la Douze si uniscono formando la Midouze, fiume che dal Medioevo al XIX secolo trasportava merci dalle Landes verso mercati più lontani. Vino, cereali, miele, legname e prodotti resinosi passavano per il porto fluviale. Nel 1790 Mont-de-Marsan divenne sede amministrativa del nuovo dipartimento delle Landes e le antiche fortificazioni lasciarono gradualmente spazio a piazze e viali più ampi. Oggi le rive e l’antico approdo raccontano quanto il fiume abbia inciso sull’economia e sull’identità urbana."
   },
@@ -127,7 +127,7 @@ const T={
     "storyTitle": "Van vestingstad tot rivierhaven",
     "factLabel": "Wist je dat?",
     "fact": "Mont-de-Marsan werd in 1790 de prefectuur van het departement Landes. De rivierhaven aan de Midouze bleef tot in de negentiende eeuw actief.",
-    "imageAlt": "",
+    "imageAlt": "De middeleeuwse donjon van Lacataye in Mont-de-Marsan",
     "back": "Terug naar Nouvelle-Aquitaine",
     "story": "Pierre de Marsan stichtte Mont-de-Marsan in de twaalfde eeuw op een strategische plek aan de waterwegen van Gascogne. Een groot verdedigingswerk beschermde de nederzetting en het kasteel Castelnau; in de veertiende eeuw breidde Gaston Fébus de vesting uit en versterkte hij de verdedigingswerken. Van het middeleeuwse geheel zijn delen van de stadsmuur en vooral de donjon van Lacataye bewaard gebleven. In de toren is tegenwoordig het museum Despiau-Wlérick gevestigd. De ontwikkeling van de stad draaide echter niet alleen om militaire macht. Hier komen de Midou en de Douze samen tot de Midouze, waarover vanaf de middeleeuwen tot in de negentiende eeuw goederen uit de Landes werden vervoerd. Wijn, graan, honing, hout en harsproducten passeerden de rivierhaven. In 1790 werd Mont-de-Marsan het bestuurlijke centrum van het nieuwe departement Landes. De oude verdedigingswerken maakten geleidelijk plaats voor pleinen en brede lanen. Langs de huidige oevers herinneren de aanlegplaatsen aan het handelsverleden en aan de blijvende band tussen stad en rivier."
   }
