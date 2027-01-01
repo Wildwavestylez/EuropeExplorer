@@ -39,6 +39,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "fr-reims",
+      "name": "Reims",
+      "route": "/places/france/reims",
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.2536,
+        "lon": 4.0339
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Reims",
+        "de": "Reims",
+        "en": "Reims",
+        "es": "Reims",
+        "fr": "Reims",
+        "it": "Reims",
+        "nl": "Reims"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "fr-sedan",
       "name": "Sedan",
       "route": "/places/france/sedan",
