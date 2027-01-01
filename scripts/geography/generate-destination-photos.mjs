@@ -12,7 +12,7 @@ const regionalHubIds=new Set((regions.regions||[]).filter(region=>region.record_
 const photos={};
 
 function photoObject(source,sourcePath){
- const jsonImport=/import\\s+page\\s+from\\s+["']([^"']+\\.json)["']\\s+with\\s+\\{\\s*type:\\s*["']json["']\\s*\\}/m.exec(source);
+ const jsonImport=/import\s+page\s+from\s+["']([^"']+\.json)["']\s+with\s+\{\s*type:\s*["']json["']\s*\}/m.exec(source);
  if(jsonImport){
   const pagePath=path.resolve(path.dirname(sourcePath),jsonImport[1]);
   if(pagePath.startsWith(ROOT+path.sep)&&fs.existsSync(pagePath)){
