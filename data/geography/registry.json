@@ -1,5 +1,5 @@
 {
-  "registry_version": 2027,
+  "registry_version": 2028,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2027-01-01",
   "supported_languages": [
@@ -108625,6 +108625,72 @@
       "editorial_summary": "Bourges traces its origins to Avaricum, the major oppidum of the Bituriges described by Julius Caesar. After the Roman conquest it became an administrative centre of Aquitania, and its position in the heart of Berry gave it lasting importance. Work on Saint-Étienne Cathedral began around 1195. Its five-aisled interior, built without a transept, is one of the boldest solutions in French Gothic architecture. The sculptures and stained glass survive as an unusually coherent ensemble, recognised by UNESCO in 1992. During the fourteenth and fifteenth centuries Bourges became a centre of royal power: Charles VII held court here during the Hundred Years’ War, while the merchant Jacques Cœur developed a trading network that reached across the Mediterranean. His palace, built between 1443 and 1451, is a masterpiece of late Gothic civic architecture. The old streets, timber-framed houses and gardens laid out in former defensive ditches still reveal the city’s historic prosperity.",
       "source_notes": "Official Bourges tourism and city history sources, UNESCO World Heritage record; Wikimedia Commons confirms author KoS, dimensions 3008x2000 and public-domain dedication.",
       "created_from": "SEO_SEQUENCE item 2713",
+      "created_by": "Europe Explorer editorial workflow"
+    },
+    {
+      "id": "fr-vierzon",
+      "name": "Vierzon",
+      "country_code": "FR",
+      "type": "city",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/vierzon",
+      "source_file": "seo-pages/places/france/vierzon.js",
+      "coordinates": {
+        "lat": 47.220934,
+        "lon": 2.06744
+      },
+      "parent_id": "fr-centre-val-de-loire",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Vierzon",
+        "de": "Vierzon",
+        "en": "Vierzon",
+        "es": "Vierzon",
+        "fr": "Vierzon",
+        "it": "Vierzon",
+        "nl": "Vierzon"
+      },
+      "aliases": [
+        "Vierzon",
+        "Vierzon, France",
+        "Vierzon, Cher",
+        "Vierzon, Centre-Val de Loire"
+      ],
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Vierzon_-_bassin_central_du_canal.JPG?width=1600",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Vierzon_-_bassin_central_du_canal.JPG",
+        "author": "Remi Mathis",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "width": 3264,
+        "height": 2448
+      },
+      "sources": [
+        "https://www.berrysolognetourisme.com/decouvrir-la-destination/vierzon-ville-industrielle-et-art-deco/",
+        "https://www.berrysolognetourisme.com/decouvrir-la-destination/au-fil-du-canal-de-berry/",
+        "https://www.berrysolognetourisme.com/decouvrir-la-destination/vierzon-ville-industrielle-et-art-deco/patrimoine-industriel-de-vierzon/"
+      ],
+      "official_sources": [
+        "https://www.berrysolognetourisme.com/decouvrir-la-destination/vierzon-ville-industrielle-et-art-deco/",
+        "https://www.berrysolognetourisme.com/decouvrir-la-destination/au-fil-du-canal-de-berry/",
+        "https://www.berrysolognetourisme.com/decouvrir-la-destination/vierzon-ville-industrielle-et-art-deco/patrimoine-industriel-de-vierzon/"
+      ],
+      "editorial_notes": "Vierzon is a city in Centre-Val de Loire. Seven-language landing page follows the approved Plzeň layout.",
+      "editorial_summary": "Vierzon grew at the meeting point of waterways and overland routes between Berry and Sologne. The Cher and Yèvre flow through the town, while the Canal de Berry added a 261-kilometre navigable route in the nineteenth century. Its basin and old lock recall the days when barges delivered raw materials to local works and carried finished goods away. Industrial growth was led by the Société Française de Vierzon, known for agricultural machinery, alongside railway workshops, porcelain makers, glassworks and textile factories. Their legacy remains visible in industrial buildings and the town’s architecture. Vierzon also has a notable Art Deco heritage, a medieval centre and the landscaped Square Lucien-Beaufrère. Today, the town links its technical history with river scenery and cycling routes that follow the canal towards the forests of Sologne.",
+      "source_notes": "Official Vierzon Berry-Sologne tourism sources; Wikimedia Commons confirms author Remi Mathis, dimensions 3264x2448 and CC BY-SA 3.0.",
+      "created_from": "SEO_SEQUENCE item 2714",
       "created_by": "Europe Explorer editorial workflow"
     }
   ],
