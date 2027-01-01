@@ -1,0 +1,42 @@
+{
+  "cell_id": "139-181",
+  "bounds": {
+    "minLat": 49,
+    "maxLat": 50,
+    "minLon": 1,
+    "maxLon": 2
+  },
+  "destinations": [
+    {
+      "id": "fr-rouen",
+      "name": "Rouen",
+      "route": "/places/france/rouen",
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.4432,
+        "lon": 1.0993
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Rouen",
+        "de": "Rouen",
+        "en": "Rouen",
+        "es": "Rouen",
+        "fr": "Rouen",
+        "it": "Rouen",
+        "nl": "Rouen"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "cell_id": "139-180",
+  "bounds": {
+    "minLat": 49,
+    "maxLat": 50,
+    "minLon": 0,
+    "maxLon": 1
+  },
+  "destinations": [
+    {
+      "id": "fr-le-havre",
+      "name": "Le Havre",
+      "route": "/places/france/le-havre",
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.4944,
+        "lon": 0.1079
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Le Havre",
+        "de": "Le Havre",
+        "en": "Le Havre",
+        "es": "Le Havre",
+        "fr": "Le Havre",
+        "it": "Le Havre",
+        "nl": "Le Havre"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "fr-lisieux",
+      "name": "Lisieux",
+      "route": "/places/france/lisieux",
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.1466,
+        "lon": 0.2293
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lisieux",
+        "de": "Lisieux",
+        "en": "Lisieux",
+        "es": "Lisieux",
+        "fr": "Lisieux",
+        "it": "Lisieux",
+        "nl": "Lisieux"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}

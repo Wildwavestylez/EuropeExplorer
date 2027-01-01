@@ -1,5 +1,5 @@
 {
-  "registry_version": 1980,
+  "registry_version": 1984,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2027-01-01",
   "supported_languages": [
@@ -105540,6 +105540,280 @@
       "editorial_summary": "Saint-Quentin propojuje římské Augusta Viromanduorum, gotickou baziliku a radnici se 173 sochami a rozsáhlé dědictví Art déco.",
       "source_notes": "City of Saint-Quentin official heritage: Roman Augusta Viromanduorum, Saint Quentin cult in 4th century, fortified in 9th century, municipal charter 1080, basilica construction from late 12th to 15th century, town hall Flamboyant Gothic with 173 sculptures, Ville d’art et d’histoire since 2006. Official tourism: 70–80% destruction in WWI and Art Deco reconstruction in 1920s; town centre rich in Art Deco architecture. Wikimedia Commons image metadata: Zairon, CC BY-SA 4.0.",
       "created_from": "seo_sequence_2662",
+      "created_by": "Europe Explorer editorial workflow"
+    },
+    {
+      "id": "fr-caen",
+      "name": "Caen",
+      "country_code": "FR",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/caen",
+      "source_file": "seo-pages/places/france/caen.js",
+      "coordinates": {
+        "lat": 49.1829,
+        "lon": -0.3707
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Caen",
+        "de": "Caen",
+        "en": "Caen",
+        "es": "Caen",
+        "fr": "Caen",
+        "it": "Caen",
+        "nl": "Caen"
+      },
+      "aliases": [
+        "Caen",
+        "Caen, Calvados",
+        "Caen, France"
+      ],
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/7/73/Caen_Ch%C3%A2teau_de_Caen_Blick_auf_die_Abbaye_aux_Hommes.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Caen_Ch%C3%A2teau_de_Caen_Blick_auf_die_Abbaye_aux_Hommes.jpg",
+        "author": "Zairon",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 4584,
+        "height": 3199
+      },
+      "sources": [
+        "https://caen.fr/visiter-labbaye-aux-hommes",
+        "https://musee-de-normandie.caen.fr/le-chateau-de-caen",
+        "https://caen.fr/annuaire-equipement/abbaye-aux-dames",
+        "https://en.normandie-tourisme.fr/unmissable-sites/caen/",
+        "https://commons.wikimedia.org/wiki/File:Caen_Ch%C3%A2teau_de_Caen_Blick_auf_die_Abbaye_aux_Hommes.jpg"
+      ],
+      "official_sources": [
+        "https://caen.fr/visiter-labbaye-aux-hommes",
+        "https://musee-de-normandie.caen.fr/le-chateau-de-caen",
+        "https://caen.fr/annuaire-equipement/abbaye-aux-dames",
+        "https://en.normandie-tourisme.fr/unmissable-sites/caen/"
+      ],
+      "editorial_notes": "Map centre: Château de Caen, Rue des Fossés Saint-Julien, 49.1829, -0.3707, zoom 16. Hero photo: Wikimedia Commons, author Zairon, CC BY-SA 4.0. Regional guide: Normandie. France postal-code layer not yet available.",
+      "editorial_summary": "Caen je městem Viléma Dobyvatele, hradu z 11. století, opatství Abbaye-aux-Hommes a Abbaye-aux-Dames i poválečné obnovy.",
+      "source_notes": "City history and heritage facts are based on the official tourism and heritage sources listed; image metadata and licence are from the linked Wikimedia Commons file.",
+      "created_from": "SEO_SEQUENCE item 2666",
+      "created_by": "Europe Explorer editorial workflow"
+    },
+    {
+      "id": "fr-le-havre",
+      "name": "Le Havre",
+      "country_code": "FR",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/le-havre",
+      "source_file": "seo-pages/places/france/le-havre.js",
+      "coordinates": {
+        "lat": 49.4944,
+        "lon": 0.1079
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Le Havre",
+        "de": "Le Havre",
+        "en": "Le Havre",
+        "es": "Le Havre",
+        "fr": "Le Havre",
+        "it": "Le Havre",
+        "nl": "Le Havre"
+      },
+      "aliases": [
+        "Le Havre",
+        "Le Havre, Seine-Maritime",
+        "Le Havre, France"
+      ],
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/4/46/LeHavre.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:LeHavre.jpg",
+        "author": "Erik Levilly / Ville du Havre",
+        "license": "CC BY 1.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/1.0/",
+        "width": 1777,
+        "height": 1192
+      },
+      "sources": [
+        "https://whc.unesco.org/en/list/1181",
+        "https://www.lehavre.fr/",
+        "https://www.normandie-tourisme.fr/les-incontournables/le-havre/",
+        "https://commons.wikimedia.org/wiki/File:LeHavre.jpg"
+      ],
+      "official_sources": [
+        "https://whc.unesco.org/en/list/1181",
+        "https://www.lehavre.fr/",
+        "https://www.normandie-tourisme.fr/les-incontournables/le-havre/"
+      ],
+      "editorial_notes": "Map centre: Hôtel de Ville, Place de l’Hôtel de Ville, 49.4944, 0.1079, zoom 16. Hero photo: Wikimedia Commons, author Erik Levilly / Ville du Havre, CC BY 1.0. Regional guide: Normandie. France postal-code layer not yet available.",
+      "editorial_summary": "Le Havre spojuje přístav založený roku 1517, poválečnou obnovu Augusta Perreta zapsanou UNESCO a výraznou věž kostela Saint-Joseph.",
+      "source_notes": "City history and heritage facts are based on the official tourism and heritage sources listed; image metadata and licence are from the linked Wikimedia Commons file.",
+      "created_from": "SEO_SEQUENCE item 2665",
+      "created_by": "Europe Explorer editorial workflow"
+    },
+    {
+      "id": "fr-lisieux",
+      "name": "Lisieux",
+      "country_code": "FR",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/lisieux",
+      "source_file": "seo-pages/places/france/lisieux.js",
+      "coordinates": {
+        "lat": 49.1466,
+        "lon": 0.2293
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lisieux",
+        "de": "Lisieux",
+        "en": "Lisieux",
+        "es": "Lisieux",
+        "fr": "Lisieux",
+        "it": "Lisieux",
+        "nl": "Lisieux"
+      },
+      "aliases": [
+        "Lisieux",
+        "Lisieux, Calvados",
+        "Lisieux, France"
+      ],
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/5/59/Lisieux_basilica.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Lisieux_basilica.jpg",
+        "author": "Yummifruitbat",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "width": 2288,
+        "height": 1712
+      },
+      "sources": [
+        "https://tourisme.lisieux-normandie.fr/en/explore/must-sees/basilica-of-sainte-therese/",
+        "https://tourisme.lisieux-normandie.fr/en/explore/places-to-go/visit-lisieux/",
+        "https://tourisme.lisieux-normandie.fr/en/explore/must-sees/lisieux-cathedral/",
+        "https://www.ville-lisieux.fr/fr/x79-Decouvrir-Lisieux.html",
+        "https://commons.wikimedia.org/wiki/File:Lisieux_basilica.jpg"
+      ],
+      "official_sources": [
+        "https://tourisme.lisieux-normandie.fr/en/explore/must-sees/basilica-of-sainte-therese/",
+        "https://tourisme.lisieux-normandie.fr/en/explore/places-to-go/visit-lisieux/",
+        "https://tourisme.lisieux-normandie.fr/en/explore/must-sees/lisieux-cathedral/",
+        "https://www.ville-lisieux.fr/fr/x79-Decouvrir-Lisieux.html"
+      ],
+      "editorial_notes": "Map centre: Basilique Sainte-Thérèse, Avenue Jean XXIII, 49.1466, 0.2293, zoom 16. Hero photo: Wikimedia Commons, author Yummifruitbat, CC BY-SA 2.0. Regional guide: Normandie. France postal-code layer not yet available.",
+      "editorial_summary": "Lisieux propojuje starověké kořeny Lexoviů, raně gotickou katedrálu Saint-Pierre a baziliku svaté Terezie, významné poutní místo.",
+      "source_notes": "City history and heritage facts are based on the official tourism and heritage sources listed; image metadata and licence are from the linked Wikimedia Commons file.",
+      "created_from": "SEO_SEQUENCE item 2667",
+      "created_by": "Europe Explorer editorial workflow"
+    },
+    {
+      "id": "fr-rouen",
+      "name": "Rouen",
+      "country_code": "FR",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/rouen",
+      "source_file": "seo-pages/places/france/rouen.js",
+      "coordinates": {
+        "lat": 49.4432,
+        "lon": 1.0993
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Rouen",
+        "de": "Rouen",
+        "en": "Rouen",
+        "es": "Rouen",
+        "fr": "Rouen",
+        "it": "Rouen",
+        "nl": "Rouen"
+      },
+      "aliases": [
+        "Rouen",
+        "Rouen, Seine-Maritime",
+        "Rouen, France"
+      ],
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Rouen_Cathedral.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Rouen_Cathedral.jpg",
+        "author": "Kaelkael",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "width": 3264,
+        "height": 2448
+      },
+      "sources": [
+        "https://en.visiterouen.com/heritages/history/",
+        "https://en.normandie-tourisme.fr/unmissable-sites/rouen/",
+        "https://www.normandie-tourisme.fr/les-incontournables/rouen/",
+        "https://www.normandie-tourisme.fr/decouverte/normandie-medievale/les-grands-personnages-du-moyen-age-en-normandie/jeanne-d-arc/",
+        "https://commons.wikimedia.org/wiki/File:Rouen_Cathedral.jpg"
+      ],
+      "official_sources": [
+        "https://en.visiterouen.com/heritages/history/",
+        "https://en.normandie-tourisme.fr/unmissable-sites/rouen/",
+        "https://www.normandie-tourisme.fr/les-incontournables/rouen/",
+        "https://www.normandie-tourisme.fr/decouverte/normandie-medievale/les-grands-personnages-du-moyen-age-en-normandie/jeanne-d-arc/"
+      ],
+      "editorial_notes": "Map centre: Cathédrale Notre-Dame, Place de la Cathédrale, 49.4432, 1.0993, zoom 16. Hero photo: Wikimedia Commons, author Kaelkael, CC BY-SA 3.0. Regional guide: Normandie. France postal-code layer not yet available.",
+      "editorial_summary": "Rouen propojuje římské Rotomagus, vikingské dějiny Normandie, gotickou katedrálu, Gros-Horloge a příběh Johanky z Arku.",
+      "source_notes": "City history and heritage facts are based on the official tourism and heritage sources listed; image metadata and licence are from the linked Wikimedia Commons file.",
+      "created_from": "SEO_SEQUENCE item 2664",
       "created_by": "Europe Explorer editorial workflow"
     }
   ],
