@@ -2758,7 +2758,7 @@ První společně potvrzené destinace v pořadí výroby:
 2728. Angers — HOTOVO
 2729. Cholet — HOTOVO
 2730. Laval — HOTOVO
-2731. Château-Gontier-sur-Mayenne
+2731. Château-Gontier-sur-Mayenne — HOTOVO
 2732. Le Mans
 2733. La Flèche
 2734. La Roche-sur-Yon
