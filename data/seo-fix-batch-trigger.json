@@ -1,14 +1,14 @@
 {
-  "mode": "apply",
+  "mode": "dry-run",
   "batch": "Germany batch 4 — final 17 audit findings, all previously reviewed/rejected",
-  "countryCode": "DE",
-  "batchSize": 3,
+  "countryCode": "IT",
+  "batchSize": 11,
   "batchOffset": 0,
-  "expectedMissing": 3,
+  "expectedMissing": 11,
   "expectedDuplicatePhotos": 0,
   "applyAfterReview": false,
   "scriptRevision": "country-generic",
-  "runNote": "Apply all three Commons-verified remaining German city photos from dry-run run 53064519864. In the same apply, strip hero photos from every active regional hub source/JSON page and clear all hub photo fields from registry and photo index. Do not weaken audit or checker.",
+  "runNote": "Manual Italian Commons batch: 11 exact local landmarks. Dry-run only; independently validate each Commons file's subject, author, allowed CC license, original dimensions, direct upload URL and duplicate status. Do not apply any uncertain candidate.",
   "reviewedRejectIds": [
     "it-sarre",
     "it-pordenone",
@@ -44,23 +44,63 @@
     "de-warendorf"
   ],
   "targetSnapshot": [
-    "de-remscheid",
-    "de-witzenhausen",
-    "de-elmshorn"
+    "it-giulianova",
+    "it-giugliano-in-campania",
+    "it-imperia",
+    "it-porto-sant-elpidio",
+    "it-venafro",
+    "it-firenze",
+    "it-sarre",
+    "it-codroipo",
+    "it-pordenone",
+    "it-forli",
+    "it-fara-in-sabina"
   ],
-  "previousDryRunWorkflowRun": 53064519864,
+  "previousDryRunWorkflowRun": null,
   "manualCandidates": {
-    "de-remscheid": {
-      "fileTitle": "File:Remscheid Panorama.jpg",
-      "matchNote": "Panoramic city view of Remscheid; a clearly identified city panorama, replacing the rejected CC BY-SA 3.0 DE bridge photo."
+    "it-giulianova": {
+      "fileTitle": "File:Duomo di San Flaviano-Giulianova.jpg",
+      "matchNote": "Duomo di San Flaviano in Giulianova, the town's principal historic church."
     },
-    "de-witzenhausen": {
-      "fileTitle": "File:Witzenhausen Altstadt vom Diebesturm ds wv 04 2010.jpg",
-      "matchNote": "View from the Diebesturm over Witzenhausen's historic town centre; Commons description explicitly identifies Witzenhausen."
+    "it-giugliano-in-campania": {
+      "fileTitle": "File:Giugliano in Campania - Chiesa di San Giovanni Evangelista - 2023.jpg",
+      "matchNote": "Chiesa di San Giovanni Evangelista, explicitly identified in Giugliano in Campania."
     },
-    "de-elmshorn": {
-      "fileTitle": "File:Elmshorn Gaswerk Wasserturm-01.jpg",
-      "matchNote": "Historic gasworks water tower in Elmshorn, a named local landmark."
+    "it-imperia": {
+      "fileTitle": "File:Imperia Porto Maurizio, cathédrale.jpg",
+      "matchNote": "Cathedral in Porto Maurizio, one of the two historic urban centres of Imperia."
+    },
+    "it-porto-sant-elpidio": {
+      "fileTitle": "File:Ex Cineteatro Beniamino Gigli.jpg",
+      "matchNote": "Former Cineteatro Beniamino Gigli, a named cultural landmark in Porto Sant'Elpidio."
+    },
+    "it-venafro": {
+      "fileTitle": "File:VenafroAssuntaFianco.jpg",
+      "matchNote": "Side view of the Concattedrale di Santa Maria Assunta in Venafro."
+    },
+    "it-firenze": {
+      "fileTitle": "File:Ponte Vecchio in Florence.jpg",
+      "matchNote": "Ponte Vecchio, the unmistakable historic bridge in Florence."
+    },
+    "it-sarre": {
+      "fileTitle": "File:Sarre - castello reale di Sarre - 2026-09-29 22-04-28 001.jpg",
+      "matchNote": "Castello Reale di Sarre, the royal castle in the municipality of Sarre."
+    },
+    "it-codroipo": {
+      "fileTitle": "File:Codroipo - Villa Manin - 2026-10-05 16-43-52 001.jpg",
+      "matchNote": "Villa Manin at Passariano, a locality within Codroipo."
+    },
+    "it-pordenone": {
+      "fileTitle": "File:Pordenone - duomo di Pordenone - 2026-09-14 05-17-18 001.jpg",
+      "matchNote": "Duomo di San Marco in Pordenone; Commons file has exact city geolocation."
+    },
+    "it-forli": {
+      "fileTitle": "File:Forlì Piazza Aurelio Saffi Abbazia di San Mercuriale 2.jpg",
+      "matchNote": "Piazza Aurelio Saffi and the Basilica of San Mercuriale in central Forlì."
+    },
+    "it-fara-in-sabina": {
+      "fileTitle": "File:Abbazia di Farfa anno 2011.png",
+      "matchNote": "Abbey of Farfa in Farfa, a historic frazione of the municipality of Fara in Sabina."
     }
   }
 }
