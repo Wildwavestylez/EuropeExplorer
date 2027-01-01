@@ -1,5 +1,5 @@
 {
-  "registry_version": 1013,
+  "registry_version": 1014,
   "purpose": "Curated registry of regional hub pages for Europe Explorer. Separate from destination pages and the interactive map dataset. Membership is explicit and may overlap.",
   "updated_at": "2027-01-01",
   "supported_languages": [
@@ -6035,7 +6035,8 @@
       "route": "/places/france/bretagne",
       "source_file": "seo-pages/places/france/bretagne.js",
       "destination_ids": [
-        "fr-saint-brieuc"
+        "fr-saint-brieuc",
+        "fr-lannion"
       ],
       "child_region_ids": [],
       "supported_languages": [

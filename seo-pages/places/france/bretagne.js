@@ -20,6 +20,10 @@ const LANGS = {
     "tag": "REGIONÁLNÍ PRŮVODCE",
     "cards": [
       [
+        "Lannion",
+        "/places/france/lannion"
+      ],
+      [
         "Saint-Brieuc",
         "/places/france/saint-brieuc"
       ]
@@ -38,6 +42,10 @@ const LANGS = {
     "back": "Zurück nach Frankreich",
     "tag": "REGIONALER REISEFÜHRER",
     "cards": [
+      [
+        "Lannion",
+        "/places/france/lannion"
+      ],
       [
         "Saint-Brieuc",
         "/places/france/saint-brieuc"
@@ -58,6 +66,10 @@ const LANGS = {
     "tag": "REGIONAL GUIDE",
     "cards": [
       [
+        "Lannion",
+        "/places/france/lannion"
+      ],
+      [
         "Saint-Brieuc",
         "/places/france/saint-brieuc"
       ]
@@ -76,6 +88,10 @@ const LANGS = {
     "back": "Volver a Francia",
     "tag": "GUÍA REGIONAL",
     "cards": [
+      [
+        "Lannion",
+        "/places/france/lannion"
+      ],
       [
         "Saint-Brieuc",
         "/places/france/saint-brieuc"
@@ -96,6 +112,10 @@ const LANGS = {
     "tag": "GUIDE RÉGIONAL",
     "cards": [
       [
+        "Lannion",
+        "/places/france/lannion"
+      ],
+      [
         "Saint-Brieuc",
         "/places/france/saint-brieuc"
       ]
@@ -115,6 +135,10 @@ const LANGS = {
     "tag": "GUIDA REGIONALE",
     "cards": [
       [
+        "Lannion",
+        "/places/france/lannion"
+      ],
+      [
         "Saint-Brieuc",
         "/places/france/saint-brieuc"
       ]
@@ -133,6 +157,10 @@ const LANGS = {
     "back": "Terug naar Frankrijk",
     "tag": "REGIONALE GIDS",
     "cards": [
+      [
+        "Lannion",
+        "/places/france/lannion"
+      ],
       [
         "Saint-Brieuc",
         "/places/france/saint-brieuc"

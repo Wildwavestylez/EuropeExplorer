@@ -880,6 +880,8 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'france/thionville.js', slug: '/places/france/thionville', name: 'Thionville', lat: '49.35795', lon: '6.16909', mapLat: '49.35795', mapLon: '6.16909', entityType: 'City', storyMinLength: 700, storyMaxLength: 800, photoPolicy: 'required' },
   { file: 'france/saint-dizier.js', slug: '/places/france/saint-dizier', name: 'Saint-Dizier', lat: '48.635469', lon: '4.951647', mapLat: '48.635469', mapLon: '4.951647', entityType: 'City', storyMinLength: 700, storyMaxLength: 800, photoPolicy: 'required' },
   { file: 'france/reims.js', slug: '/places/france/reims', name: 'Reims', lat: '49.2536', lon: '4.0339', mapLat: '49.2536', mapLon: '4.0339', entityType: 'City', storyMinLength: 700, storyMaxLength: 800, photoPolicy: 'required' },
+  { file: 'france/lannion.js', slug: '/places/france/lannion', name: 'Lannion', lat: '48.7329', lon: '-3.4559', mapLat: '48.73603', mapLon: '-3.45848', entityType: 'City', storyMinLength: 700, storyMaxLength: 800, photoPolicy: 'required' },
+
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City', photoPolicy = 'required', storyMinLength, storyMaxLength }) {
