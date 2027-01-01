@@ -1,0 +1,467 @@
+{
+  "destination_id": "fr-montbeliard",
+  "locales": {
+    "cs": [
+      {
+        "id": "ch-delemont",
+        "name": "Delémont",
+        "route": "/places/switzerland/delemont",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "ch-chasseral",
+        "name": "Chasseral",
+        "route": "/places/switzerland/chasseral",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 46
+      },
+      {
+        "id": "fr-mulhouse",
+        "name": "Mulhouse",
+        "route": "/places/france/mulhouse",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 48
+      },
+      {
+        "id": "ch-neuchatel",
+        "name": "Neuchâtel",
+        "route": "/places/switzerland/neuchatel",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 58
+      },
+      {
+        "id": "ch-basel",
+        "name": "Basilej",
+        "route": "/places/switzerland/basel",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 60
+      },
+      {
+        "id": "de-weil-am-rhein",
+        "name": "Weil am Rhein",
+        "route": "/places/germany/weil-am-rhein",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 62
+      },
+      {
+        "id": "ch-solothurn",
+        "name": "Solothurn",
+        "route": "/places/switzerland/solothurn",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 65
+      },
+      {
+        "id": "fr-besancon",
+        "name": "Besançon",
+        "route": "/places/france/besancon",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 66
+      }
+    ],
+    "de": [
+      {
+        "id": "ch-delemont",
+        "name": "Delémont",
+        "route": "/places/switzerland/delemont",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "ch-chasseral",
+        "name": "Chasseral",
+        "route": "/places/switzerland/chasseral",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 46
+      },
+      {
+        "id": "fr-mulhouse",
+        "name": "Mulhouse",
+        "route": "/places/france/mulhouse",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 48
+      },
+      {
+        "id": "ch-neuchatel",
+        "name": "Neuenburg",
+        "route": "/places/switzerland/neuchatel",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 58
+      },
+      {
+        "id": "ch-basel",
+        "name": "Basel",
+        "route": "/places/switzerland/basel",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 60
+      },
+      {
+        "id": "de-weil-am-rhein",
+        "name": "Weil am Rhein",
+        "route": "/places/germany/weil-am-rhein",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 62
+      },
+      {
+        "id": "ch-solothurn",
+        "name": "Solothurn",
+        "route": "/places/switzerland/solothurn",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 65
+      },
+      {
+        "id": "fr-besancon",
+        "name": "Besançon",
+        "route": "/places/france/besancon",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 66
+      }
+    ],
+    "en": [
+      {
+        "id": "ch-delemont",
+        "name": "Delémont",
+        "route": "/places/switzerland/delemont",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "ch-chasseral",
+        "name": "Chasseral",
+        "route": "/places/switzerland/chasseral",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 46
+      },
+      {
+        "id": "fr-mulhouse",
+        "name": "Mulhouse",
+        "route": "/places/france/mulhouse",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 48
+      },
+      {
+        "id": "ch-neuchatel",
+        "name": "Neuchâtel",
+        "route": "/places/switzerland/neuchatel",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 58
+      },
+      {
+        "id": "ch-basel",
+        "name": "Basel",
+        "route": "/places/switzerland/basel",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 60
+      },
+      {
+        "id": "de-weil-am-rhein",
+        "name": "Weil am Rhein",
+        "route": "/places/germany/weil-am-rhein",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 62
+      },
+      {
+        "id": "ch-solothurn",
+        "name": "Solothurn",
+        "route": "/places/switzerland/solothurn",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 65
+      },
+      {
+        "id": "fr-besancon",
+        "name": "Besançon",
+        "route": "/places/france/besancon",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 66
+      }
+    ],
+    "es": [
+      {
+        "id": "ch-delemont",
+        "name": "Delémont",
+        "route": "/places/switzerland/delemont",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "ch-chasseral",
+        "name": "Chasseral",
+        "route": "/places/switzerland/chasseral",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 46
+      },
+      {
+        "id": "fr-mulhouse",
+        "name": "Mulhouse",
+        "route": "/places/france/mulhouse",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 48
+      },
+      {
+        "id": "ch-neuchatel",
+        "name": "Neuchâtel",
+        "route": "/places/switzerland/neuchatel",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 58
+      },
+      {
+        "id": "ch-basel",
+        "name": "Basilea",
+        "route": "/places/switzerland/basel",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 60
+      },
+      {
+        "id": "de-weil-am-rhein",
+        "name": "Weil am Rhein",
+        "route": "/places/germany/weil-am-rhein",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 62
+      },
+      {
+        "id": "ch-solothurn",
+        "name": "Solothurn",
+        "route": "/places/switzerland/solothurn",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 65
+      },
+      {
+        "id": "fr-besancon",
+        "name": "Besançon",
+        "route": "/places/france/besancon",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 66
+      }
+    ],
+    "fr": [
+      {
+        "id": "ch-delemont",
+        "name": "Delémont",
+        "route": "/places/switzerland/delemont",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "ch-chasseral",
+        "name": "Chasseral",
+        "route": "/places/switzerland/chasseral",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 46
+      },
+      {
+        "id": "fr-mulhouse",
+        "name": "Mulhouse",
+        "route": "/places/france/mulhouse",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 48
+      },
+      {
+        "id": "ch-neuchatel",
+        "name": "Neuchâtel",
+        "route": "/places/switzerland/neuchatel",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 58
+      },
+      {
+        "id": "ch-basel",
+        "name": "Bâle",
+        "route": "/places/switzerland/basel",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 60
+      },
+      {
+        "id": "de-weil-am-rhein",
+        "name": "Weil am Rhein",
+        "route": "/places/germany/weil-am-rhein",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 62
+      },
+      {
+        "id": "ch-solothurn",
+        "name": "Soleure",
+        "route": "/places/switzerland/solothurn",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 65
+      },
+      {
+        "id": "fr-besancon",
+        "name": "Besançon",
+        "route": "/places/france/besancon",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 66
+      }
+    ],
+    "it": [
+      {
+        "id": "ch-delemont",
+        "name": "Delémont",
+        "route": "/places/switzerland/delemont",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "ch-chasseral",
+        "name": "Chasseral",
+        "route": "/places/switzerland/chasseral",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 46
+      },
+      {
+        "id": "fr-mulhouse",
+        "name": "Mulhouse",
+        "route": "/places/france/mulhouse",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 48
+      },
+      {
+        "id": "ch-neuchatel",
+        "name": "Neuchâtel",
+        "route": "/places/switzerland/neuchatel",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 58
+      },
+      {
+        "id": "ch-basel",
+        "name": "Basilea",
+        "route": "/places/switzerland/basel",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 60
+      },
+      {
+        "id": "de-weil-am-rhein",
+        "name": "Weil am Rhein",
+        "route": "/places/germany/weil-am-rhein",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 62
+      },
+      {
+        "id": "ch-solothurn",
+        "name": "Soletta",
+        "route": "/places/switzerland/solothurn",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 65
+      },
+      {
+        "id": "fr-besancon",
+        "name": "Besançon",
+        "route": "/places/france/besancon",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 66
+      }
+    ],
+    "nl": [
+      {
+        "id": "ch-delemont",
+        "name": "Delémont",
+        "route": "/places/switzerland/delemont",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "ch-chasseral",
+        "name": "Chasseral",
+        "route": "/places/switzerland/chasseral",
+        "country_code": "CH",
+        "type": "natural_place",
+        "distance_km": 46
+      },
+      {
+        "id": "fr-mulhouse",
+        "name": "Mulhouse",
+        "route": "/places/france/mulhouse",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 48
+      },
+      {
+        "id": "ch-neuchatel",
+        "name": "Neuchâtel",
+        "route": "/places/switzerland/neuchatel",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 58
+      },
+      {
+        "id": "ch-basel",
+        "name": "Basel",
+        "route": "/places/switzerland/basel",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 60
+      },
+      {
+        "id": "de-weil-am-rhein",
+        "name": "Weil am Rhein",
+        "route": "/places/germany/weil-am-rhein",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 62
+      },
+      {
+        "id": "ch-solothurn",
+        "name": "Solothurn",
+        "route": "/places/switzerland/solothurn",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 65
+      },
+      {
+        "id": "fr-besancon",
+        "name": "Besançon",
+        "route": "/places/france/besancon",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 66
+      }
+    ]
+  }
+}
