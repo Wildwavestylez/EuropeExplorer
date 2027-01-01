@@ -2686,11 +2686,11 @@ První společně potvrzené destinace v pořadí výroby:
 2661. Laon — HOTOVO
 2662. Saint-Quentin — HOTOVO
 
-2663. Normandie
-2664. Rouen
-2665. Le Havre
-2666. Caen
-2667. Lisieux
+2663. Normandie — HOTOVONormandie
+2664. Rouen — HOTOVORouen
+2665. Le Havre — HOTOVOLe Havre
+2666. Caen — HOTOVOCaen
+2667. Lisieux — HOTOVOLisieux
 2668. Saint-Lô
 2669. Cherbourg-en-Cotentin
 2670. Évreux
