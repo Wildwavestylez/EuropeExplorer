@@ -34,6 +34,14 @@ const LANGS = {
       [
         "Brest",
         "/places/france/brest"
+      ],
+      [
+        "Rennes",
+        "/places/france/rennes"
+      ],
+      [
+        "Saint-Malo",
+        "/places/france/saint-malo"
       ]
     ]
   },
@@ -65,6 +73,14 @@ const LANGS = {
       [
         "Brest",
         "/places/france/brest"
+      ],
+      [
+        "Rennes",
+        "/places/france/rennes"
+      ],
+      [
+        "Saint-Malo",
+        "/places/france/saint-malo"
       ]
     ]
   },
@@ -96,6 +112,14 @@ const LANGS = {
       [
         "Brest",
         "/places/france/brest"
+      ],
+      [
+        "Rennes",
+        "/places/france/rennes"
+      ],
+      [
+        "Saint-Malo",
+        "/places/france/saint-malo"
       ]
     ]
   },
@@ -127,6 +151,14 @@ const LANGS = {
       [
         "Brest",
         "/places/france/brest"
+      ],
+      [
+        "Rennes",
+        "/places/france/rennes"
+      ],
+      [
+        "Saint-Malo",
+        "/places/france/saint-malo"
       ]
     ]
   },
@@ -158,6 +190,14 @@ const LANGS = {
       [
         "Brest",
         "/places/france/brest"
+      ],
+      [
+        "Rennes",
+        "/places/france/rennes"
+      ],
+      [
+        "Saint-Malo",
+        "/places/france/saint-malo"
       ]
     ]
   },
@@ -189,6 +229,14 @@ const LANGS = {
       [
         "Brest",
         "/places/france/brest"
+      ],
+      [
+        "Rennes",
+        "/places/france/rennes"
+      ],
+      [
+        "Saint-Malo",
+        "/places/france/saint-malo"
       ]
     ]
   },
@@ -220,6 +268,14 @@ const LANGS = {
       [
         "Brest",
         "/places/france/brest"
+      ],
+      [
+        "Rennes",
+        "/places/france/rennes"
+      ],
+      [
+        "Saint-Malo",
+        "/places/france/saint-malo"
       ]
     ]
   }
