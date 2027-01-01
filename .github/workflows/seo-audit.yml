@@ -5,6 +5,12 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+
+# Serialize report refreshes so two audit runs cannot race while pushing to main.
+concurrency:
+  group: seo-active-page-audit-main
+  cancel-in-progress: false
+
 jobs:
   audit:
     runs-on: ubuntu-latest

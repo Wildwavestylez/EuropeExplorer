@@ -2744,11 +2744,11 @@ První společně potvrzené destinace v pořadí výroby:
 2715. Chartres — HOTOVO
 2716. Dreux — HOTOVO
 2717. Châteauroux — HOTOVO
-2718. Issoudun
-2719. Tours
-2720. Joué-lès-Tours
-2721. Blois
-2722. Romorantin-Lanthenay
+2718. Issoudun — HOTOVO
+2719. Tours — HOTOVO
+2720. Joué-lès-Tours — HOTOVO
+2721. Blois — HOTOVO
+2722. Romorantin-Lanthenay — HOTOVO
 2723. Orléans
 2724. Olivet
 
