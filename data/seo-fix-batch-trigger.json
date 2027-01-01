@@ -8,7 +8,7 @@
   "expectedDuplicatePhotos": 0,
   "applyAfterReview": false,
   "scriptRevision": "country-generic",
-  "runNote": "Manual German follow-up batch: Remscheid replacement panorama, Witzenhausen old town and Elmshorn gasworks tower. Dry-run only. During apply, remove all photos from all active regional hub sources (including JSON-backed pages), registry and photo index; checker audits all active hubs. Apply only Commons-verified candidates.",
+  "runNote": "Corrected exact Commons title for Witzenhausen. Dry-run only for the three remaining German cities. Apply only candidates whose Commons metadata validates; apply will also strip photos from every active regional hub source and clear registry/index metadata.",
   "reviewedRejectIds": [
     "it-sarre",
     "it-pordenone",
@@ -55,8 +55,8 @@
       "matchNote": "Panoramic city view of Remscheid; a clearly identified city panorama, replacing the rejected CC BY-SA 3.0 DE bridge photo."
     },
     "de-witzenhausen": {
-      "fileTitle": "File:Altstadt vom Diebesturm.jpg",
-      "matchNote": "View of Witzenhausen's historic old town from the Diebesturm, an identifiable landmark in the city."
+      "fileTitle": "File:Witzenhausen Altstadt vom Diebesturm ds wv 04 2010.jpg",
+      "matchNote": "View from the Diebesturm over Witzenhausen's historic town centre; Commons description explicitly identifies Witzenhausen."
     },
     "de-elmshorn": {
       "fileTitle": "File:Elmshorn Gaswerk Wasserturm-01.jpg",
