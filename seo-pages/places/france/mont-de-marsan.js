@@ -5,6 +5,7 @@ const SLUG="/places/france/mont-de-marsan"
 const DESTINATION_ID="fr-mont-de-marsan"
 const CENTER={"lat":"43.890966","lon":"-0.502551","zoom":"16"}
 const SUPPORTED=["cs","de","en","es","fr","it","nl"]
+// Wikimedia Commons attribution verified: Tournasol7, CC BY-SA 4.0.
 const PHOTO={"src":"https://commons.wikimedia.org/wiki/Special:FilePath/Donjon_de_Lacataye_in_Mont-de-Marsan_(1).jpg","filePage":"https://commons.wikimedia.org/wiki/File:Donjon_de_Lacataye_in_Mont-de-Marsan_(1).jpg","author":"Tournasol7","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","width":5145,"height":3989}
 const REGION_PATH="/places/france/nouvelle-aquitaine"
 const COUNTRY_PATH="/places/france"
