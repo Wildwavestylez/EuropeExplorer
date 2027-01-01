@@ -2703,7 +2703,7 @@ První společně potvrzené destinace v pořadí výroby:
 2676. Sedan — HOTOVO
 2677. Troyes — HOTOVO
 2678. Romilly-sur-Seine — HOTOVO
-2679. Châlons-en-Champagne
+2679. Châlons-en-Champagne — HOTOVO
 2680. Reims
 2681. Chaumont — HOTOVO
 2682. Saint-Dizier
