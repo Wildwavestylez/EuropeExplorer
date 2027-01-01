@@ -1,4 +1,4 @@
-// Static SEO cache refresh for verified photo batch 588f0ca8.
+// Final static SEO cache refresh for verified photo batch 588f0ca8.
 import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 const SITE='https://europe-explorer.org',SLUG='/places/italy/agrigento',ID='it-agrigento',CENTER={lat:'37.2922',lon:'13.5881',zoom:'16'},LOCALES=["cs","de","en","es","fr","it","nl"]
 const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/c/c7/Agrigento%2C_Tempio_della_Concordia_%282%29.jpg",filePage:"https://commons.wikimedia.org/wiki/File:Agrigento,_Tempio_della_Concordia_(2).jpg",author:"Palickap",license:"CC BY-SA 4.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/4.0"}

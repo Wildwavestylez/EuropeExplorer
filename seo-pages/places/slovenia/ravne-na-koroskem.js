@@ -1,4 +1,4 @@
-// Static SEO cache refresh retry after verified photo batch 588f0ca8.
+// Final static SEO cache refresh for verified photo batch 588f0ca8.
 import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 const SITE='https://europe-explorer.org', SLUG='/places/slovenia/ravne-na-koroskem', ID='si-ravne-na-koroskem'
 const CENTER={lat:'46.5435',lon:'14.9592',zoom:'16'}, LANGS=['cs','de','en','es','fr','it','nl']

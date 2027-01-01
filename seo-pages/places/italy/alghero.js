@@ -1,4 +1,4 @@
-// Static SEO cache refresh for verified photo batch 588f0ca8.
+// Final static SEO cache refresh for verified photo batch 588f0ca8.
 import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 const SITE='https://europe-explorer.org',SLUG='/places/italy/alghero',ID='it-alghero',CENTER={lat:'40.5579',lon:'8.3197',zoom:'16'},LOCALES=['cs','de','en','es','fr','it','nl']
 const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/f/f0/Alghero_Centro_Storico_Panorama.jpg",filePage:"https://commons.wikimedia.org/wiki/File:Alghero_Centro_Storico_Panorama.jpg",author:"S141739",license:"CC BY 3.0",licenseUrl:"https://creativecommons.org/licenses/by/3.0"}
