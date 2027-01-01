@@ -409,6 +409,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "fr-metz",
+      "name": "Metz",
+      "route": "/places/france/metz",
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.1203,
+        "lon": 6.1756
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Metz",
+        "de": "Metz",
+        "en": "Metz",
+        "es": "Metz",
+        "fr": "Metz",
+        "it": "Metz",
+        "nl": "Metz"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "registry_version": 2002,
+  "registry_version": 2003,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2027-01-01",
   "supported_languages": [
@@ -106972,6 +106972,76 @@
       "editorial_summary": "Verdun spojuje středověké církevní dědictví, podzemní citadelu, katedrálu Notre-Dame a Světové centrum míru v bývalém biskupském paláci.",
       "source_notes": "Oficiální městský web popisuje opatství Saint-Vanne, citadelu a výběr Neznámého vojína v roce 1920. Turistický web Verdun potvrzuje podzemní citadelu a World Centre for Peace; bývalý biskupský palác z 18. století navrhl Robert de Cotte a od roku 1993 v něm sídlí centrum míru. Fotografie křížové chodby katedrály Notre-Dame od Moncle na Wikimedia Commons, CC BY-SA 4.0.",
       "created_from": "SEO_SEQUENCE item 2686",
+      "created_by": "Europe Explorer editorial workflow"
+    },
+    {
+      "id": "fr-metz",
+      "name": "Metz",
+      "country_code": "FR",
+      "type": "city",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/metz",
+      "source_file": "seo-pages/places/france/metz.js",
+      "coordinates": {
+        "lat": 49.1203,
+        "lon": 6.1756
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Metz",
+        "de": "Metz",
+        "en": "Metz",
+        "es": "Metz",
+        "fr": "Metz",
+        "it": "Metz",
+        "nl": "Metz"
+      },
+      "aliases": [
+        "Metz",
+        "Metz, France",
+        "Metz, Moselle",
+        "Metz, Grand Est"
+      ],
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Metz_Kathedrale_abendlicht.jpg?width=1600",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Metz_Kathedrale_abendlicht.jpg",
+        "author": "Alfred Löhr",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 4624,
+        "height": 3468
+      },
+      "sources": [
+        "https://www.tourisme-metz.com/en/page/838145823-stained-glass-windows-in-saint-etienne-s-cathedral",
+        "https://www.tourisme-metz.com/en/page/838140157-german-gate",
+        "https://www.tourisme-metz.com/en/groups-and-school-groups/the-must-see-sites",
+        "https://www.tourisme-metz.com/en/discover-metz-metropole/the-history-of-metz-metropole",
+        "https://www.centrepompidou-metz.fr/en/centre-pompidou-metz/architecture",
+        "https://commons.wikimedia.org/wiki/File:Metz_Kathedrale_abendlicht.jpg"
+      ],
+      "official_sources": [
+        "https://www.tourisme-metz.com/en/page/838145823-stained-glass-windows-in-saint-etienne-s-cathedral",
+        "https://www.tourisme-metz.com/en/page/838140157-german-gate",
+        "https://www.tourisme-metz.com/en/groups-and-school-groups/the-must-see-sites",
+        "https://www.centrepompidou-metz.fr/en/centre-pompidou-metz/architecture"
+      ],
+      "editorial_notes": "Samostatná městská destinace Metz v departementu Moselle, region Grand Est, Francie; globální discovery scope. Historie sahá k římskému Divodurum na významné křižovatce. Katedrála Saint-Étienne vznikala v letech 1220–1520 a díky přibližně 6 500 m² vitráží se jí říká „Boží lucerna“; její okna zahrnují díla od středověku po 20. století včetně Marca Chagalla. Porte des Allemands je dochovaná středověká opevněná brána a most přes Seille (13.–16. století). Císařská čtvrť zachycuje německé období, Centre Pompidou-Metz bylo otevřeno v roce 2010 a navrhli je Shigeru Ban a Jean de Gastines. Město je známé zlatým vápencem Jaumont a zahradami. Mapový bod u katedrály: 49.1203,6.1756, zoom 16. Hero photo: Metz Kathedrale abendlicht.jpg, Alfred Löhr, Wikimedia Commons, CC BY-SA 4.0.",
+      "editorial_summary": "Metz spojuje gotickou katedrálu s 6 500 m² vitráží, středověkou Porte des Allemands, císařskou čtvrť a současnou architekturu Centre Pompidou-Metz.",
+      "source_notes": "Turistický úřad Metz uvádí výstavbu katedrály v letech 1220–1520, přibližně 6 500 m² vitráží a okna Chagalla; Porte des Allemands popisuje jako opevněnou bránu a most přes Seille, dochovanou část středověkých hradeb. Centre Pompidou-Metz bylo otevřeno v roce 2010; jeho architekturu navrhli Shigeru Ban a Jean de Gastines. Fotografie katedrály při večerním světle od Alfreda Löhra na Wikimedia Commons, CC BY-SA 4.0.",
+      "created_from": "SEO_SEQUENCE item 2687",
       "created_by": "Europe Explorer editorial workflow"
     }
   ],
