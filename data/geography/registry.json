@@ -1,5 +1,5 @@
 {
-  "registry_version": 2073,
+  "registry_version": 2074,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2027-01-01",
   "supported_languages": [
@@ -111670,6 +111670,63 @@
       ],
       "editorial_notes": "Map centre: Château de Pau, 43.294700, -0.375000, zoom 16. Hero photo: Wikimedia Commons File:Château de Pau.jpg by Wiskyfriend, CC BY-SA 3.0 Spain; author and licence verified on Commons.",
       "editorial_summary": "Pau developed around a medieval fortified settlement above the Gave. In the fourteenth century Gaston Fébus strengthened the castle and built the brick keep that bears his name, along with the Tour de la Monnaie. Pau became the capital of Béarn in 1464 and later a residence of the Albret dynasty and Kings of Navarre. Henry IV was born in the castle on 13 December 1553. Renaissance alterations opened the residence towards the Pyrenees; major restorations followed in the nineteenth century. The castle is now a national museum."
+    },
+    {
+      "id": "fr-bayonne",
+      "name": "Bayonne",
+      "country_code": "FR",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/bayonne",
+      "source_file": "seo-pages/places/france/bayonne.js",
+      "coordinates": {
+        "lat": 43.4924,
+        "lon": -1.4755
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bayonne",
+        "de": "Bayonne",
+        "en": "Bayonne",
+        "es": "Bayona",
+        "fr": "Bayonne",
+        "it": "Bayonne",
+        "nl": "Bayonne"
+      },
+      "aliases": [
+        "Bayonne",
+        "Bayona",
+        "Bayonne, France",
+        "Bayonne, Pyrénées-Atlantiques",
+        "Bayonne, Nouvelle-Aquitaine"
+      ],
+      "sources": [
+        "https://www.visitbayonne.com/en/discover/why-visit-bayonne/bayonne-a-city-of-art-and-history/",
+        "https://www.visitbayonne.com/en/discover/what-to-see-and-do-in-bayonne/visit-bayonne/five-must-sees-in-bayonne/",
+        "https://www.tourisme64.com/en/our-destinations/welcome-to-the-basque-country/bayonne/",
+        "https://commons.wikimedia.org/wiki/File:Cathedral_of_Saint_Mary_of_Bayonne.jpg"
+      ],
+      "official_sources": [
+        "https://www.visitbayonne.com/en/discover/why-visit-bayonne/bayonne-a-city-of-art-and-history/",
+        "https://www.visitbayonne.com/en/discover/what-to-see-and-do-in-bayonne/visit-bayonne/five-must-sees-in-bayonne/",
+        "https://www.tourisme64.com/en/our-destinations/welcome-to-the-basque-country/bayonne/"
+      ],
+      "editorial_notes": "Map centre: Grand Bayonne / Sainte-Marie Cathedral, 43.4924, -1.4755, zoom 16. Hero photo: Wikimedia Commons File:Cathedral of Saint Mary of Bayonne.jpg by FiorellaGonzalezGalecio, CC BY-SA 4.0; author and licence verified on Commons.",
+      "editorial_summary": "Bayonne developed at the confluence of the Adour and Nive. The fourth-century Roman castrum Lapurdum left traces in the old town. Medieval trade made the city a busy port; Sainte-Marie Cathedral replaced a Romanesque predecessor destroyed in 1258 and was rebuilt in Gothic style. Its cloister dates from the thirteenth and fourteenth centuries, and the cathedral is part of the UNESCO-listed French Routes of Santiago de Compostela since 1998. Vauban improved the city’s fortifications between 1680 and 1685."
     }
   ],
   "version": 1751

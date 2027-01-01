@@ -8,6 +8,35 @@
   },
   "destinations": [
     {
+      "id": "fr-bayonne",
+      "name": "Bayonne",
+      "localized_names": {
+        "cs": "Bayonne",
+        "de": "Bayonne",
+        "en": "Bayonne",
+        "es": "Bayona",
+        "fr": "Bayonne",
+        "it": "Bayonne",
+        "nl": "Bayonne"
+      },
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 43.4924,
+        "lon": -1.4755
+      },
+      "route": "/places/france/bayonne",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
       "id": "fr-dax",
       "name": "Dax",
       "localized_names": {
