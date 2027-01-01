@@ -2789,7 +2789,7 @@ První společně potvrzené destinace v pořadí výroby:
 2757. Mérignac — HOTOVO
 2758. Mont-de-Marsan — HOTOVO
 2759. Dax — HOTOVO
-2760. Agen
+2760. Agen — HOTOVO
 2761. Villeneuve-sur-Lot
 2762. Pau
 2763. Bayonne
