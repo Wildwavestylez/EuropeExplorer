@@ -1,5 +1,5 @@
 {
-  "registry_version": 1002,
+  "registry_version": 1003,
   "purpose": "Curated registry of regional hub pages for Europe Explorer. Separate from destination pages and the interactive map dataset. Membership is explicit and may overlap.",
   "updated_at": "2027-01-01",
   "supported_languages": [
@@ -5704,6 +5704,46 @@
       "indexing_status": "unknown",
       "route": "/places/france/ile-de-france",
       "source_file": "seo-pages/places/france/ile-de-france.js"
+    },
+    {
+      "id": "fr-hauts-de-france",
+      "name": "Hauts-de-France",
+      "country_codes": [
+        "FR"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/hauts-de-france",
+      "source_file": "seo-pages/places/france/hauts-de-france.js",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hauts-de-France",
+        "de": "Hauts-de-France",
+        "en": "Hauts-de-France",
+        "es": "Alta Francia",
+        "fr": "Hauts-de-France",
+        "it": "Alta Francia",
+        "nl": "Hauts-de-France"
+      },
+      "aliases": [
+        "Hauts-de-France",
+        "Nord-Pas-de-Calais-Picardie"
+      ],
+      "editorial_notes": "Regionální rozcestník administrativního regionu vzniklého 1. ledna 2016 sloučením Nord-Pas-de-Calais a Picardie. Bez fotografie, mapového bodu, mapového CTA a Nearest 8; samostatné městské průvodce jsou propojeny redakčními odkazy.",
+      "created_from": "SEO_SEQUENCE item 2650; regional administrative hub"
     }
   ]
 }

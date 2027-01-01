@@ -978,7 +978,8 @@ export const COUNTRY_GUIDES = {
           "fr": "Flandre, littoral de la Manche, Lille et patrimoine industriel.",
           "it": "Fiandre, costa della Manica, Lille e patrimonio industriale.",
           "nl": "Vlaanderen, de Kanaalkust, Lille en industrieel erfgoed."
-        }
+        },
+        "route": "/places/france/hauts-de-france"
       },
       {
         "names": {
