@@ -2783,7 +2783,7 @@ První společně potvrzené destinace v pořadí výroby:
 2751. Brive-la-Gaillarde — HOTOVO
 2752. Guéret — HOTOVO
 2753. Aubusson — HOTOVO
-2754. Périgueux
+2754. Périgueux — HOTOVO
 2755. Bergerac
 2756. Bordeaux
 2757. Mérignac
