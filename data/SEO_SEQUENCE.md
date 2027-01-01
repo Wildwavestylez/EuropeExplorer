@@ -2667,7 +2667,7 @@ První společně potvrzené destinace v pořadí výroby:
 2642. Nanterre — HOTOVO
 2643. Boulogne-Billancourt — HOTOVO
 2644. Bobigny — HOTOVO
-2645. Saint-Denis
+2645. Saint-Denis — HOTOVO
 2646. Créteil
 2647. Vitry-sur-Seine
 2648. Cergy
