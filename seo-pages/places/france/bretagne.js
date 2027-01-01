@@ -42,6 +42,14 @@ const LANGS = {
       [
         "Saint-Malo",
         "/places/france/saint-malo"
+      ],
+      [
+        "Vannes",
+        "/places/france/vannes"
+      ],
+      [
+        "Lorient",
+        "/places/france/lorient"
       ]
     ]
   },
@@ -81,6 +89,14 @@ const LANGS = {
       [
         "Saint-Malo",
         "/places/france/saint-malo"
+      ],
+      [
+        "Vannes",
+        "/places/france/vannes"
+      ],
+      [
+        "Lorient",
+        "/places/france/lorient"
       ]
     ]
   },
@@ -120,6 +136,14 @@ const LANGS = {
       [
         "Saint-Malo",
         "/places/france/saint-malo"
+      ],
+      [
+        "Vannes",
+        "/places/france/vannes"
+      ],
+      [
+        "Lorient",
+        "/places/france/lorient"
       ]
     ]
   },
@@ -159,6 +183,14 @@ const LANGS = {
       [
         "Saint-Malo",
         "/places/france/saint-malo"
+      ],
+      [
+        "Vannes",
+        "/places/france/vannes"
+      ],
+      [
+        "Lorient",
+        "/places/france/lorient"
       ]
     ]
   },
@@ -198,6 +230,14 @@ const LANGS = {
       [
         "Saint-Malo",
         "/places/france/saint-malo"
+      ],
+      [
+        "Vannes",
+        "/places/france/vannes"
+      ],
+      [
+        "Lorient",
+        "/places/france/lorient"
       ]
     ]
   },
@@ -237,6 +277,14 @@ const LANGS = {
       [
         "Saint-Malo",
         "/places/france/saint-malo"
+      ],
+      [
+        "Vannes",
+        "/places/france/vannes"
+      ],
+      [
+        "Lorient",
+        "/places/france/lorient"
       ]
     ]
   },
@@ -276,6 +324,14 @@ const LANGS = {
       [
         "Saint-Malo",
         "/places/france/saint-malo"
+      ],
+      [
+        "Vannes",
+        "/places/france/vannes"
+      ],
+      [
+        "Lorient",
+        "/places/france/lorient"
       ]
     ]
   }
