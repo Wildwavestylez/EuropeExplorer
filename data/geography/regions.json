@@ -1,7 +1,7 @@
 {
-  "registry_version": 1000,
+  "registry_version": 1001,
   "purpose": "Curated registry of regional hub pages for Europe Explorer. Separate from destination pages and the interactive map dataset. Membership is explicit and may overlap.",
-  "updated_at": "2026-12-31",
+  "updated_at": "2027-01-01",
   "supported_languages": [
     "cs",
     "de",
@@ -4676,6 +4676,94 @@
       "indexing_status": "unknown",
       "route": "/places/italy/abruzzo",
       "source_file": "seo-pages/places/italy/abruzzo.js"
+    },
+    {
+      "id": "it-campania",
+      "name": "Campania",
+      "country_codes": [
+        "IT"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kampánie",
+        "de": "Kampanien",
+        "en": "Campania",
+        "es": "Campania",
+        "fr": "Campanie",
+        "it": "Campania",
+        "nl": "Campania"
+      },
+      "aliases": [
+        "Campania",
+        "Kampanien",
+        "Campanie",
+        "Campania region",
+        "Regione Campania",
+        "Campania Italy"
+      ],
+      "editorial_notes": "Administrative regional hub for Campania. Seven-language regional overview; no hero photo, no map point and no Nearest 8 block.",
+      "created_from": "Existing active registry destination; regional hub classification reconciliation.",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/campania",
+      "source_file": "seo-pages/places/italy/campania.js"
+    },
+    {
+      "id": "it-friuli-venezia-giulia",
+      "name": "Friuli-Venezia Giulia",
+      "country_codes": [
+        "IT"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Furlansko-Julské Benátsko",
+        "de": "Friaul-Julisch Venetien",
+        "en": "Friuli Venezia Giulia",
+        "es": "Friuli-Venecia Julia",
+        "fr": "Frioul-Vénétie Julienne",
+        "it": "Friuli-Venezia Giulia",
+        "nl": "Friuli-Julisch Venetië"
+      },
+      "aliases": [
+        "Friuli-Venezia Giulia",
+        "Friuli Venezia Giulia",
+        "Friaul-Julisch Venetien",
+        "Friuli-Venecia Julia",
+        "Frioul-Vénétie Julienne",
+        "Regione Friuli-Venezia Giulia"
+      ],
+      "editorial_notes": "Administrative regional hub for Friuli-Venezia Giulia. Seven-language regional overview; no hero photo, no map point and no Nearest 8 block.",
+      "created_from": "Existing active registry destination; regional hub classification reconciliation.",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/friuli-venezia-giulia",
+      "source_file": "seo-pages/places/italy/friuli-venezia-giulia.js"
     },
     {
       "id": "it-sicilia",
