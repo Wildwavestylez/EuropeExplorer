@@ -1,5 +1,5 @@
 name: Live photo health
-# Final post-apply verification for the complete Wikimedia URL set after the 8-item repair batch.
+# Final post-apply verification for all active destination photos, including Paris (1484 indexed URLs).
 on:
   push:
     branches: [main]

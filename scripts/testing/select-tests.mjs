@@ -256,6 +256,14 @@ export function selectTestPlan(changedFiles, { globalRegistryChanged = true, loc
       continue
     }
 
+    if (file === 'scripts/geography/generate-destination-photos.mjs') {
+      add('destination-photos.test.mjs')
+      runBuild = true
+      hasApplicationChange = true
+      reasons.push('destination photo index generator changed; preserve photo metadata without rebuilding spatial network')
+      continue
+    }
+
     if (file.startsWith('scripts/geography/') || file.startsWith('data/geography/spatial/')) {
       runSpatial = true
       runBuild = true

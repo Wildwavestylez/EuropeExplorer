@@ -222,16 +222,20 @@ jobs:
           tests/geography/spatial-full-generation.test.mjs
 
       - name: Update destination photo index
-        if: steps.plan.outputs.run_full_geography == 'true' || (steps.plan.outputs.run_spatial == 'true' && steps.sync.outputs.incremental != 'true') || steps.sync.outputs.incremental_destination_id != '' || steps.registration.outputs.pending_destination_ids != ''
+        if: steps.plan.outputs.run_full_geography == 'true' || (steps.plan.outputs.run_spatial == 'true' && steps.sync.outputs.incremental != 'true') || steps.sync.outputs.incremental_destination_id != '' || steps.sync.outputs.incremental_region_id != '' || steps.registration.outputs.pending_destination_ids != ''
         run: |
-          # Reconcile the complete canonical index on incremental registration too.
-          # The strict check must see source edits to previously registered destinations.
-          npm run geography:photos:generate
+          if [ -n "${{ steps.sync.outputs.incremental_destination_id }}" ]; then
+            node scripts/geography/generate-destination-photos.mjs --add "${{ steps.sync.outputs.incremental_destination_id }}"
+          elif [ -n "${{ steps.sync.outputs.incremental_region_id }}" ]; then
+            node scripts/geography/generate-destination-photos.mjs --add "${{ steps.sync.outputs.incremental_region_id }}"
+          else
+            npm run geography:photos:generate
+          fi
 
       - name: Update SEO map export
-        if: steps.plan.outputs.run_full_geography == 'true' || (steps.plan.outputs.run_spatial == 'true' && steps.sync.outputs.incremental != 'true') || steps.sync.outputs.incremental_destination_id != '' || steps.registration.outputs.pending_destination_ids != ''
+        if: steps.plan.outputs.run_full_geography == 'true' || (steps.plan.outputs.run_spatial == 'true' && steps.sync.outputs.incremental != 'true') || steps.sync.outputs.incremental_destination_id != ''
         run: |
-          if [ -n "${{ steps.sync.outputs.incremental_destination_id }}" ] && [ -z "${{ steps.registration.outputs.pending_destination_ids }}" ]; then
+          if [ -n "${{ steps.sync.outputs.incremental_destination_id }}" ]; then
             node scripts/geography/build-seo-map-export.mjs --add "${{ steps.sync.outputs.incremental_destination_id }}"
           else
             npm run geography:seo-map:build

@@ -495,3 +495,11 @@ test('any pending destination file triggers generic registration regardless of s
   assert.match(registrationStep, /hashFiles\('data\/geography\/pending-destination-additions\/\*\.json'\) != ''/)
   assert.doesNotMatch(registrationStep, /it-sciacca\.json|EE_PENDING_DESTINATION_IDS: it-/)
 })
+
+test('destination photo generator changes select focused photo-index tests without spatial regeneration', () => {
+  const plan = selectTestPlan(['scripts/geography/generate-destination-photos.mjs'])
+  assert.deepEqual(plan.tests, ['destination-photos.test.mjs'])
+  assert.equal(plan.runSpatial, false)
+  assert.equal(plan.runFullGeography, false)
+  assert.equal(plan.runBuild, true)
+})
