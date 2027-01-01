@@ -1,5 +1,5 @@
 {
-  "registry_version": 1966,
+  "registry_version": 1967,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2027-01-01",
   "supported_languages": [
@@ -104585,6 +104585,73 @@
       "editorial_summary": "Vitry-sur-Seine prošlo od zahradnické obce přes významné průmyslové centrum k městu, které dnes spojuje průmyslové dědictví a současné umění v muzeu MAC VAL.",
       "source_notes": "City official pages: Seine navigation and industrialisation, first electrical plants in 1901, Poulenc chemical works in 1908, SNCF workshops 1926, population rise. MAC VAL city and museum pages: opened 17 November 2005, collection covers French contemporary art from 1950s. Ministry of Culture Muséofile: museum recognised as Musée de France in 2003. Commons image license options: CC BY-SA 3.0, CC BY 2.5 and GFDL.",
       "created_from": "seo_sequence_2647",
+      "created_by": "Europe Explorer editorial workflow"
+    },
+    {
+      "id": "fr-cergy",
+      "name": "Cergy",
+      "country_code": "FR",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/cergy",
+      "source_file": "seo-pages/places/france/cergy.js",
+      "coordinates": {
+        "lat": 49.03572,
+        "lon": 2.06208
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Cergy",
+        "de": "Cergy",
+        "en": "Cergy",
+        "es": "Cergy",
+        "fr": "Cergy",
+        "it": "Cergy",
+        "nl": "Cergy"
+      },
+      "aliases": [
+        "Cergy, Val-d’Oise",
+        "Cergy, France"
+      ],
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Place_des_Colonnes_Hubert_Renaud%2C_Cergy_05.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Place_des_Colonnes_Hubert_Renaud,_Cergy_05.jpg",
+        "author": "Sniper Zeta",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 3855,
+        "height": 2569
+      },
+      "sources": [
+        "https://tourisme.cergypontoise.fr/decouvrir/les-13-communes-de-cergy-pontoise/cergy/",
+        "https://tourisme.cergypontoise.fr/visiter/architecture/cergy-pontoise-lhistoire-des-villes-nouvelles/",
+        "https://www.cergy.fr/uploads/media/parcours-bords-d-oise.pdf",
+        "https://www.cergy.fr/fileadmin/cergy.fr/3-SERVICES/URBANISME/DOCS/DOCS_PLU/PLU_ARRETE_2024/Site_Patrimonial_Remarquable__SPR_/2024_CERGY_RAPPORT_PRESENTATION_SPR.pdf",
+        "https://commons.wikimedia.org/wiki/File:Place_des_Colonnes_Hubert_Renaud,_Cergy_05.jpg"
+      ],
+      "official_sources": [
+        "https://www.cergy.fr/accueil/",
+        "https://tourisme.cergypontoise.fr/decouvrir/les-13-communes-de-cergy-pontoise/cergy/",
+        "https://www.cergy.fr/uploads/media/parcours-bords-d-oise.pdf"
+      ],
+      "editorial_notes": "Map centre: old Cergy village / mairie, 49.03572, 2.06208, zoom 16. Hero photo: Tour Belvédère and Place des Colonnes Hubert Renaud, Sniper Zeta, CC BY-SA 4.0, Wikimedia Commons, original 3855×2569. Parent Île-de-France. France postal-code layer not yet available.",
+      "editorial_summary": "Cergy propojuje zachované historické jádro u Oise s novým městem Cergy-Pontoise a monumentální osou Axe Majeur.",
+      "source_notes": "Cergy-Pontoise tourism: old village, vineyards until 1974, selection as new town centre, Axe Majeur by Dani Karavan with 12 stations. City of Cergy: Saint-Christophe church historic monument (1913), old village. Agglomeration press kit: prefecture opened July 1970, first new town building. Wikimedia Commons image metadata and CC BY-SA 4.0 license.",
+      "created_from": "seo_sequence_2648",
       "created_by": "Europe Explorer editorial workflow"
     }
   ],
