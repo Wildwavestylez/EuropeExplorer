@@ -2756,7 +2756,7 @@ První společně potvrzené destinace v pořadí výroby:
 2726. Nantes — HOTOVO
 2727. Saint-Nazaire — HOTOVO
 2728. Angers — HOTOVO
-2729. Cholet
+2729. Cholet — HOTOVO
 2730. Laval
 2731. Château-Gontier-sur-Mayenne
 2732. Le Mans
