@@ -194,6 +194,13 @@ async function main(){
   report.items=reviewed.items;report.auditCounts=reviewed.auditCounts;report.summary={...reviewed.summary,applied:0};report.mode='apply';report.manualReviewRejectedIds=[...reviewedRejectIds];
   for(const item of report.items){if(reviewedRejectIds.has(item.id)&&item.photo&&!item.manualReviewApproved){item.photo=null;item.uncertain='manual-review-rejected-non-destination-subject';report.summary.found=Math.max(0,report.summary.found-1);report.summary.uncertain++;}}
   const out=JSON.parse(fs.readFileSync(INDEX,'utf8'));out.photos=out.photos||{};
+  const regionDoc=JSON.parse(fs.readFileSync(path.join(ROOT,'data/geography/regions.json'),'utf8')),hubRecords=(regionDoc.regions||[]).filter(r=>r.record_status==='active'&&['source_implemented','published'].includes(r.publication_status)&&r.route&&r.source_file),hubIds=new Set(hubRecords.map(r=>r.id));
+  let strippedHubSources=0,strippedHubJsonPages=0,clearedHubRegistryPhotos=0,clearedHubIndexPhotos=0;
+  for(const rel of new Set(hubRecords.map(r=>r.source_file))){const file=path.join(ROOT,rel);if(!fs.existsSync(file))continue;const original=fs.readFileSync(file,'utf8'),stripped=stripHubPhotoSource(original);if(stripped!==original){fs.writeFileSync(file,stripped);strippedHubSources++;}if(stripHubJsonPhoto(file))strippedHubJsonPages++;}
+  for(const d of registry.destinations){if(hubIds.has(d.id)&&d.photo){delete d.photo;clearedHubRegistryPhotos++;}}
+  for(const id of hubIds){if(out.photos[id]){delete out.photos[id];clearedHubIndexPhotos++;}}
+  fs.writeFileSync(REG,JSON.stringify(registry,null,2)+'\n');
+  console.log('Regional hub photo cleanup: '+strippedHubSources+' source files, '+strippedHubJsonPages+' JSON page records, '+clearedHubRegistryPhotos+' registry fields, '+clearedHubIndexPhotos+' photo-index entries cleared.');
   for(const item of report.items.filter(x=>x.photo)){
    const d=registry.destinations.find(x=>x.id===item.id),file=path.join(ROOT,d.source_file),p=item.photo;
    if(!d||d.country_code!==countryCode||d.source_file!==item.sourceFile||!fs.existsSync(file))throw Error('Apply target source/registry mismatch: '+item.id);
