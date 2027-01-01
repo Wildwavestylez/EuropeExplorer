@@ -39,6 +39,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "fr-saint-dizier",
+      "name": "Saint-Dizier",
+      "route": "/places/france/saint-dizier",
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.635469,
+        "lon": 4.951647
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Saint-Dizier",
+        "de": "Saint-Dizier",
+        "en": "Saint-Dizier",
+        "es": "Saint-Dizier",
+        "fr": "Saint-Dizier",
+        "it": "Saint-Dizier",
+        "nl": "Saint-Dizier"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "fr-troyes",
       "name": "Troyes",
       "route": "/places/france/troyes",
