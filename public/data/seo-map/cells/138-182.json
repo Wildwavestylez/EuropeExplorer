@@ -8,6 +8,35 @@
   },
   "destinations": [
     {
+      "id": "fr-meaux",
+      "name": "Meaux",
+      "localized_names": {
+        "cs": "Meaux",
+        "de": "Meaux",
+        "en": "Meaux",
+        "es": "Meaux",
+        "fr": "Meaux",
+        "it": "Meaux",
+        "nl": "Meaux"
+      },
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.960206,
+        "lon": 2.878924
+      },
+      "route": "/places/france/meaux",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
       "id": "fr-melun",
       "name": "Melun",
       "localized_names": {
