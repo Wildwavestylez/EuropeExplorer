@@ -8,6 +8,35 @@
   },
   "destinations": [
     {
+      "id": "fr-bourges",
+      "name": "Bourges",
+      "localized_names": {
+        "cs": "Bourges",
+        "de": "Bourges",
+        "en": "Bourges",
+        "es": "Bourges",
+        "fr": "Bourges",
+        "it": "Bourges",
+        "nl": "Bourges"
+      },
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.081,
+        "lon": 2.3988
+      },
+      "route": "/places/france/bourges",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
       "id": "fr-cosne-cours-sur-loire",
       "name": "Cosne-Cours-sur-Loire",
       "localized_names": {

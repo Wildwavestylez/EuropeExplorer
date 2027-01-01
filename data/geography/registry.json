@@ -1,5 +1,5 @@
 {
-  "registry_version": 2026,
+  "registry_version": 2027,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2027-01-01",
   "supported_languages": [
@@ -108557,6 +108557,74 @@
       "editorial_summary": "Construction of Saint-Étienne Cathedral in Sens began around 1130, placing it among the first generation of great Gothic buildings. Its broad nave and ribbed vaults reveal a new architectural language still taking shape. Sens was the seat of a powerful archbishopric, whose province included the Diocese of Paris until 1622. In the twelfth century, Thomas Becket found refuge here during his dispute with King Henry II of England. Beside the cathedral stands the Synodal Palace, built in the thirteenth century as a court and assembly hall. The archbishop’s palace, cathedral treasury and Orangerie garden complete a historic centre where religious, political and cultural authority converged.",
       "source_notes": "Official city/tourism sources support the editorial history; Wikimedia Commons verifies the hero image author, dimensions and license.",
       "created_from": "SEO_SEQUENCE item 2709",
+      "created_by": "Europe Explorer editorial workflow"
+    },
+    {
+      "id": "fr-bourges",
+      "name": "Bourges",
+      "country_code": "FR",
+      "type": "city",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/bourges",
+      "source_file": "seo-pages/places/france/bourges.js",
+      "coordinates": {
+        "lat": 47.081,
+        "lon": 2.3988
+      },
+      "parent_id": "fr-centre-val-de-loire",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bourges",
+        "de": "Bourges",
+        "en": "Bourges",
+        "es": "Bourges",
+        "fr": "Bourges",
+        "it": "Bourges",
+        "nl": "Bourges"
+      },
+      "aliases": [
+        "Bourges",
+        "Bourges, France",
+        "Bourges, Cher",
+        "Bourges, Centre-Val de Loire"
+      ],
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Cathedrale_Bourges.JPG?width=1600",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Cathedrale_Bourges.JPG",
+        "author": "KoS",
+        "license": "Public Domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "width": 3008,
+        "height": 2000
+      },
+      "sources": [
+        "https://www.bourgesberrytourisme.com/en/decouvrir/les-incontournables/la-cathedrale-saint-etienne-de-bourges/",
+        "https://www.bourgesberrytourisme.com/en/decouvrir/les-incontournables/le-palais-jacques-coeur/",
+        "https://whc.unesco.org/en/list/635/",
+        "https://www.bourges.fr/_en/site/introduction_bourges-history"
+      ],
+      "official_sources": [
+        "https://www.bourgesberrytourisme.com/en/decouvrir/les-incontournables/la-cathedrale-saint-etienne-de-bourges/",
+        "https://www.bourgesberrytourisme.com/en/decouvrir/les-incontournables/le-palais-jacques-coeur/",
+        "https://whc.unesco.org/en/list/635/",
+        "https://www.bourges.fr/_en/site/introduction_bourges-history"
+      ],
+      "editorial_notes": "Bourges is a city in Centre-Val de Loire. Seven-language landing page follows the approved Plzeň layout.",
+      "editorial_summary": "Bourges traces its origins to Avaricum, the major oppidum of the Bituriges described by Julius Caesar. After the Roman conquest it became an administrative centre of Aquitania, and its position in the heart of Berry gave it lasting importance. Work on Saint-Étienne Cathedral began around 1195. Its five-aisled interior, built without a transept, is one of the boldest solutions in French Gothic architecture. The sculptures and stained glass survive as an unusually coherent ensemble, recognised by UNESCO in 1992. During the fourteenth and fifteenth centuries Bourges became a centre of royal power: Charles VII held court here during the Hundred Years’ War, while the merchant Jacques Cœur developed a trading network that reached across the Mediterranean. His palace, built between 1443 and 1451, is a masterpiece of late Gothic civic architecture. The old streets, timber-framed houses and gardens laid out in former defensive ditches still reveal the city’s historic prosperity.",
+      "source_notes": "Official Bourges tourism and city history sources, UNESCO World Heritage record; Wikimedia Commons confirms author KoS, dimensions 3008x2000 and public-domain dedication.",
+      "created_from": "SEO_SEQUENCE item 2713",
       "created_by": "Europe Explorer editorial workflow"
     }
   ],
