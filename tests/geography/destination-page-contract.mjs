@@ -854,6 +854,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'france/beauvais.js', slug: '/places/france/beauvais', name: 'Beauvais', lat: '49.431917', lon: '2.081861', mapLat: '49.431917', mapLon: '2.081861', entityType: 'City', storyMinLength: 700, storyMaxLength: 800, photoPolicy: 'required' },
   { file: 'france/compiegne.js', slug: '/places/france/compiegne', name: 'Compiègne', lat: '49.4177', lon: '2.8261', mapLat: '49.4177', mapLon: '2.8261', entityType: 'City', storyMinLength: 700, storyMaxLength: 800, photoPolicy: 'required' },
   { file: 'france/laon.js', slug: '/places/france/laon', name: 'Laon', lat: '49.5643', lon: '3.625', mapLat: '49.5643', mapLon: '3.625', entityType: 'City', storyMinLength: 700, storyMaxLength: 800, photoPolicy: 'required' },
+  { file: 'france/saint-quentin.js', slug: '/places/france/saint-quentin', name: 'Saint-Quentin', lat: '49.847', lon: '3.28704', mapLat: '49.847', mapLon: '3.28704', entityType: 'City', storyMinLength: 700, storyMaxLength: 800, photoPolicy: 'required' },
   { file: 'france/argenteuil.js', slug: '/places/france/argenteuil', name: 'Argenteuil', lat: '48.942603', lon: '2.245919', mapLat: '48.942603', mapLon: '2.245919', entityType: 'City', storyMinLength: 700, storyMaxLength: 800, photoPolicy: 'required' },
 ])
 
