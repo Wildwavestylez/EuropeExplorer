@@ -1,0 +1,467 @@
+{
+  "destination_id": "fr-versailles",
+  "locales": {
+    "cs": [
+      {
+        "id": "fr-paris",
+        "name": "Paříž",
+        "route": "/places/france/paris",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "fr-melun",
+        "name": "Melun",
+        "route": "/places/france/melun",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 49
+      },
+      {
+        "id": "fr-meaux",
+        "name": "Meaux",
+        "route": "/places/france/meaux",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 58
+      },
+      {
+        "id": "de-merzig",
+        "name": "Merzig",
+        "route": "/places/germany/merzig",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 337
+      },
+      {
+        "id": "de-konz",
+        "name": "Konz",
+        "route": "/places/germany/konz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 338
+      },
+      {
+        "id": "de-dillingen-saar",
+        "name": "Dillingen/Saar",
+        "route": "/places/germany/dillingen-saar",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 341
+      },
+      {
+        "id": "de-saarlouis",
+        "name": "Saarlouis",
+        "route": "/places/germany/saarlouis",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 342
+      },
+      {
+        "id": "de-bitburg",
+        "name": "Bitburg",
+        "route": "/places/germany/bitburg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 344
+      }
+    ],
+    "de": [
+      {
+        "id": "fr-paris",
+        "name": "Paris",
+        "route": "/places/france/paris",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "fr-melun",
+        "name": "Melun",
+        "route": "/places/france/melun",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 49
+      },
+      {
+        "id": "fr-meaux",
+        "name": "Meaux",
+        "route": "/places/france/meaux",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 58
+      },
+      {
+        "id": "de-merzig",
+        "name": "Merzig",
+        "route": "/places/germany/merzig",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 337
+      },
+      {
+        "id": "de-konz",
+        "name": "Konz",
+        "route": "/places/germany/konz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 338
+      },
+      {
+        "id": "de-dillingen-saar",
+        "name": "Dillingen/Saar",
+        "route": "/places/germany/dillingen-saar",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 341
+      },
+      {
+        "id": "de-saarlouis",
+        "name": "Saarlouis",
+        "route": "/places/germany/saarlouis",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 342
+      },
+      {
+        "id": "de-bitburg",
+        "name": "Bitburg",
+        "route": "/places/germany/bitburg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 344
+      }
+    ],
+    "en": [
+      {
+        "id": "fr-paris",
+        "name": "Paris",
+        "route": "/places/france/paris",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "fr-melun",
+        "name": "Melun",
+        "route": "/places/france/melun",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 49
+      },
+      {
+        "id": "fr-meaux",
+        "name": "Meaux",
+        "route": "/places/france/meaux",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 58
+      },
+      {
+        "id": "de-merzig",
+        "name": "Merzig",
+        "route": "/places/germany/merzig",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 337
+      },
+      {
+        "id": "de-konz",
+        "name": "Konz",
+        "route": "/places/germany/konz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 338
+      },
+      {
+        "id": "de-dillingen-saar",
+        "name": "Dillingen/Saar",
+        "route": "/places/germany/dillingen-saar",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 341
+      },
+      {
+        "id": "de-saarlouis",
+        "name": "Saarlouis",
+        "route": "/places/germany/saarlouis",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 342
+      },
+      {
+        "id": "de-bitburg",
+        "name": "Bitburg",
+        "route": "/places/germany/bitburg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 344
+      }
+    ],
+    "es": [
+      {
+        "id": "fr-paris",
+        "name": "París",
+        "route": "/places/france/paris",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "fr-melun",
+        "name": "Melun",
+        "route": "/places/france/melun",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 49
+      },
+      {
+        "id": "fr-meaux",
+        "name": "Meaux",
+        "route": "/places/france/meaux",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 58
+      },
+      {
+        "id": "de-merzig",
+        "name": "Merzig",
+        "route": "/places/germany/merzig",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 337
+      },
+      {
+        "id": "de-konz",
+        "name": "Konz",
+        "route": "/places/germany/konz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 338
+      },
+      {
+        "id": "de-dillingen-saar",
+        "name": "Dillingen/Saar",
+        "route": "/places/germany/dillingen-saar",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 341
+      },
+      {
+        "id": "de-saarlouis",
+        "name": "Saarlouis",
+        "route": "/places/germany/saarlouis",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 342
+      },
+      {
+        "id": "de-bitburg",
+        "name": "Bitburg",
+        "route": "/places/germany/bitburg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 344
+      }
+    ],
+    "fr": [
+      {
+        "id": "fr-paris",
+        "name": "Paris",
+        "route": "/places/france/paris",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "fr-melun",
+        "name": "Melun",
+        "route": "/places/france/melun",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 49
+      },
+      {
+        "id": "fr-meaux",
+        "name": "Meaux",
+        "route": "/places/france/meaux",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 58
+      },
+      {
+        "id": "de-merzig",
+        "name": "Merzig",
+        "route": "/places/germany/merzig",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 337
+      },
+      {
+        "id": "de-konz",
+        "name": "Konz",
+        "route": "/places/germany/konz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 338
+      },
+      {
+        "id": "de-dillingen-saar",
+        "name": "Dillingen/Saar",
+        "route": "/places/germany/dillingen-saar",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 341
+      },
+      {
+        "id": "de-saarlouis",
+        "name": "Saarlouis",
+        "route": "/places/germany/saarlouis",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 342
+      },
+      {
+        "id": "de-bitburg",
+        "name": "Bitburg",
+        "route": "/places/germany/bitburg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 344
+      }
+    ],
+    "it": [
+      {
+        "id": "fr-paris",
+        "name": "Parigi",
+        "route": "/places/france/paris",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "fr-melun",
+        "name": "Melun",
+        "route": "/places/france/melun",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 49
+      },
+      {
+        "id": "fr-meaux",
+        "name": "Meaux",
+        "route": "/places/france/meaux",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 58
+      },
+      {
+        "id": "de-merzig",
+        "name": "Merzig",
+        "route": "/places/germany/merzig",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 337
+      },
+      {
+        "id": "de-konz",
+        "name": "Konz",
+        "route": "/places/germany/konz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 338
+      },
+      {
+        "id": "de-dillingen-saar",
+        "name": "Dillingen/Saar",
+        "route": "/places/germany/dillingen-saar",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 341
+      },
+      {
+        "id": "de-saarlouis",
+        "name": "Saarlouis",
+        "route": "/places/germany/saarlouis",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 342
+      },
+      {
+        "id": "de-bitburg",
+        "name": "Bitburg",
+        "route": "/places/germany/bitburg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 344
+      }
+    ],
+    "nl": [
+      {
+        "id": "fr-paris",
+        "name": "Parijs",
+        "route": "/places/france/paris",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "fr-melun",
+        "name": "Melun",
+        "route": "/places/france/melun",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 49
+      },
+      {
+        "id": "fr-meaux",
+        "name": "Meaux",
+        "route": "/places/france/meaux",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 58
+      },
+      {
+        "id": "de-merzig",
+        "name": "Merzig",
+        "route": "/places/germany/merzig",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 337
+      },
+      {
+        "id": "de-konz",
+        "name": "Konz",
+        "route": "/places/germany/konz",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 338
+      },
+      {
+        "id": "de-dillingen-saar",
+        "name": "Dillingen/Saar",
+        "route": "/places/germany/dillingen-saar",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 341
+      },
+      {
+        "id": "de-saarlouis",
+        "name": "Saarlouis",
+        "route": "/places/germany/saarlouis",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 342
+      },
+      {
+        "id": "de-bitburg",
+        "name": "Bitburg",
+        "route": "/places/germany/bitburg",
+        "country_code": "DE",
+        "type": "city",
+        "distance_km": 344
+      }
+    ]
+  }
+}

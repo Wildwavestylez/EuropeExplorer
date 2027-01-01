@@ -1,5 +1,5 @@
 {
-  "registry_version": 1956,
+  "registry_version": 1957,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2027-01-01",
   "supported_languages": [
@@ -103896,6 +103896,81 @@
       "editorial_summary": "Meaux spojuje středověké biskupské město kolem katedrály Saint-Étienne s moderní evropskou pamětí první bitvy na Marně a Muzea Velké války.",
       "source_notes": "Town charter granted in 1179; Gothic cathedral construction began in the late 12th century and continued over several centuries; Bossuet served as bishop of Meaux in the 17th century; First Battle of the Marne in September 1914; Great War Museum opened 11 November 2011 and holds about 70,000 objects and documents. Hero image author and CC0 1.0 verified on Wikimedia Commons.",
       "created_from": "seo_sequence_2637",
+      "created_by": "Europe Explorer editorial workflow",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "fr-versailles",
+      "name": "Versailles",
+      "country_code": "FR",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/versailles",
+      "source_file": "seo-pages/places/france/versailles.js",
+      "coordinates": {
+        "lat": 48.8049,
+        "lon": 2.1204
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Versailles",
+        "de": "Versailles",
+        "en": "Versailles",
+        "es": "Versalles",
+        "fr": "Versailles",
+        "it": "Versailles",
+        "nl": "Versailles"
+      },
+      "aliases": [
+        "Versailles, France",
+        "Versalles"
+      ],
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Fa%C3%A7ade_ND_de_Versailles.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Fa%C3%A7ade_ND_de_Versailles.jpg",
+        "author": "Thomon",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 3864,
+        "height": 5152
+      },
+      "created_at": "2027-01-01",
+      "updated_at": "2027-01-01",
+      "version": 1,
+      "description": "Versailles se proměnilo z malé vesnice v plánované město kolem královského dvora. Historické čtvrti Notre-Dame a Saint-Louis připomínají urbanismus a veřejný život éry Ludvíka XIV.",
+      "sources": [
+        "https://www.versailles.fr/65/decouvrir-versailles.htm",
+        "https://www.versailles.fr/222/decouvrir-versailles/histoire-de-versailles/versailles-depuis-son-origine.htm",
+        "https://www.versailles.fr/218/decouvrir-versailles/histoire-de-versailles/une-ville-historique.htm",
+        "https://www.versailles.fr/148/mairie/conseils-de-quartiers/saint-louis.htm",
+        "https://www.versailles.fr/26-9362/que-faire-a-versailles/fiche/si-saint-louis-m-etait-conte-grandes-et-petites-histoires-d-un-quartier.htm",
+        "https://commons.wikimedia.org/wiki/File:Fa%C3%A7ade_ND_de_Versailles.jpg",
+        "https://www.openstreetmap.org/?mlat=48.8049&mlon=2.1204#map=16/48.8049/2.1204"
+      ],
+      "official_sources": [
+        "https://www.versailles.fr/65/decouvrir-versailles.htm",
+        "https://www.versailles.fr/222/decouvrir-versailles/histoire-de-versailles/versailles-depuis-son-origine.htm",
+        "https://www.versailles.fr/218/decouvrir-versailles/histoire-de-versailles/une-ville-historique.htm",
+        "https://www.versailles.fr/148/mairie/conseils-de-quartiers/saint-louis.htm",
+        "https://www.versailles.fr/26-9362/que-faire-a-versailles/fiche/si-saint-louis-m-etait-conte-grandes-et-petites-histoires-d-un-quartier.htm"
+      ],
+      "editorial_notes": "City-centre map point: 48.8049, 2.1204, near Place d’Armes. The map CTA opens the global destination map; French postal-code coverage is not yet available. Discovery scope is global Nearest 8. Hero photo: Notre-Dame church façade; author Thomon; CC BY-SA 4.0; source and licence verified on Wikimedia Commons.",
+      "editorial_summary": "Versailles vyrostlo z malé vesnice v plánované město kolem královského dvora. Čtvrti Notre-Dame a Saint-Louis ukazují, jak se městský život rozvíjel vedle zámku.",
+      "source_notes": "Versailles was a small village in the early 17th century; Louis XIII built a hunting lodge in 1623; Louis XIV's new town plan began in 1671 with three avenues converging on Place d'Armes; Saint-Louis parish was created in 1730. Hero image author and CC BY-SA 4.0 verified on Wikimedia Commons.",
+      "created_from": "seo_sequence_2638",
       "created_by": "Europe Explorer editorial workflow",
       "discovery_scope": "global"
     }

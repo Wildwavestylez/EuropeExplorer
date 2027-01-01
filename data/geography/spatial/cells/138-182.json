@@ -99,6 +99,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "fr-versailles",
+      "name": "Versailles",
+      "route": "/places/france/versailles",
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.8049,
+        "lon": 2.1204
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Versailles",
+        "de": "Versailles",
+        "en": "Versailles",
+        "es": "Versalles",
+        "fr": "Versailles",
+        "it": "Versailles",
+        "nl": "Versailles"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
