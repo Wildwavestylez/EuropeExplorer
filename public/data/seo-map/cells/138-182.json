@@ -8,6 +8,35 @@
   },
   "destinations": [
     {
+      "id": "fr-bobigny",
+      "name": "Bobigny",
+      "localized_names": {
+        "cs": "Bobigny",
+        "de": "Bobigny",
+        "en": "Bobigny",
+        "es": "Bobigny",
+        "fr": "Bobigny",
+        "it": "Bobigny",
+        "nl": "Bobigny"
+      },
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.9061,
+        "lon": 2.44502
+      },
+      "route": "/places/france/bobigny",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
       "id": "fr-boulogne-billancourt",
       "name": "Boulogne-Billancourt",
       "localized_names": {

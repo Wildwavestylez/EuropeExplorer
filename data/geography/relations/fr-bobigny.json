@@ -1,0 +1,467 @@
+{
+  "destination_id": "fr-bobigny",
+  "locales": {
+    "cs": [
+      {
+        "id": "fr-paris",
+        "name": "Paříž",
+        "route": "/places/france/paris",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "fr-boulogne-billancourt",
+        "name": "Boulogne-Billancourt",
+        "route": "/places/france/boulogne-billancourt",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "fr-nanterre",
+        "name": "Nanterre",
+        "route": "/places/france/nanterre",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "fr-massy",
+        "name": "Massy",
+        "route": "/places/france/massy",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "fr-saint-germain-en-laye",
+        "name": "Saint-Germain-en-Laye",
+        "route": "/places/france/saint-germain-en-laye",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "fr-versailles",
+        "name": "Versailles",
+        "route": "/places/france/versailles",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "fr-evry-courcouronnes",
+        "name": "Évry-Courcouronnes",
+        "route": "/places/france/evry-courcouronnes",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "fr-meaux",
+        "name": "Meaux",
+        "route": "/places/france/meaux",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 32
+      }
+    ],
+    "de": [
+      {
+        "id": "fr-paris",
+        "name": "Paris",
+        "route": "/places/france/paris",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "fr-boulogne-billancourt",
+        "name": "Boulogne-Billancourt",
+        "route": "/places/france/boulogne-billancourt",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "fr-nanterre",
+        "name": "Nanterre",
+        "route": "/places/france/nanterre",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "fr-massy",
+        "name": "Massy",
+        "route": "/places/france/massy",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "fr-saint-germain-en-laye",
+        "name": "Saint-Germain-en-Laye",
+        "route": "/places/france/saint-germain-en-laye",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "fr-versailles",
+        "name": "Versailles",
+        "route": "/places/france/versailles",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "fr-evry-courcouronnes",
+        "name": "Évry-Courcouronnes",
+        "route": "/places/france/evry-courcouronnes",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "fr-meaux",
+        "name": "Meaux",
+        "route": "/places/france/meaux",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 32
+      }
+    ],
+    "en": [
+      {
+        "id": "fr-paris",
+        "name": "Paris",
+        "route": "/places/france/paris",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "fr-boulogne-billancourt",
+        "name": "Boulogne-Billancourt",
+        "route": "/places/france/boulogne-billancourt",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "fr-nanterre",
+        "name": "Nanterre",
+        "route": "/places/france/nanterre",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "fr-massy",
+        "name": "Massy",
+        "route": "/places/france/massy",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "fr-saint-germain-en-laye",
+        "name": "Saint-Germain-en-Laye",
+        "route": "/places/france/saint-germain-en-laye",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "fr-versailles",
+        "name": "Versailles",
+        "route": "/places/france/versailles",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "fr-evry-courcouronnes",
+        "name": "Évry-Courcouronnes",
+        "route": "/places/france/evry-courcouronnes",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "fr-meaux",
+        "name": "Meaux",
+        "route": "/places/france/meaux",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 32
+      }
+    ],
+    "es": [
+      {
+        "id": "fr-paris",
+        "name": "París",
+        "route": "/places/france/paris",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "fr-boulogne-billancourt",
+        "name": "Boulogne-Billancourt",
+        "route": "/places/france/boulogne-billancourt",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "fr-nanterre",
+        "name": "Nanterre",
+        "route": "/places/france/nanterre",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "fr-massy",
+        "name": "Massy",
+        "route": "/places/france/massy",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "fr-saint-germain-en-laye",
+        "name": "Saint-Germain-en-Laye",
+        "route": "/places/france/saint-germain-en-laye",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "fr-versailles",
+        "name": "Versalles",
+        "route": "/places/france/versailles",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "fr-evry-courcouronnes",
+        "name": "Évry-Courcouronnes",
+        "route": "/places/france/evry-courcouronnes",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "fr-meaux",
+        "name": "Meaux",
+        "route": "/places/france/meaux",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 32
+      }
+    ],
+    "fr": [
+      {
+        "id": "fr-paris",
+        "name": "Paris",
+        "route": "/places/france/paris",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "fr-boulogne-billancourt",
+        "name": "Boulogne-Billancourt",
+        "route": "/places/france/boulogne-billancourt",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "fr-nanterre",
+        "name": "Nanterre",
+        "route": "/places/france/nanterre",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "fr-massy",
+        "name": "Massy",
+        "route": "/places/france/massy",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "fr-saint-germain-en-laye",
+        "name": "Saint-Germain-en-Laye",
+        "route": "/places/france/saint-germain-en-laye",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "fr-versailles",
+        "name": "Versailles",
+        "route": "/places/france/versailles",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "fr-evry-courcouronnes",
+        "name": "Évry-Courcouronnes",
+        "route": "/places/france/evry-courcouronnes",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "fr-meaux",
+        "name": "Meaux",
+        "route": "/places/france/meaux",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 32
+      }
+    ],
+    "it": [
+      {
+        "id": "fr-paris",
+        "name": "Parigi",
+        "route": "/places/france/paris",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "fr-boulogne-billancourt",
+        "name": "Boulogne-Billancourt",
+        "route": "/places/france/boulogne-billancourt",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "fr-nanterre",
+        "name": "Nanterre",
+        "route": "/places/france/nanterre",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "fr-massy",
+        "name": "Massy",
+        "route": "/places/france/massy",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "fr-saint-germain-en-laye",
+        "name": "Saint-Germain-en-Laye",
+        "route": "/places/france/saint-germain-en-laye",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "fr-versailles",
+        "name": "Versailles",
+        "route": "/places/france/versailles",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "fr-evry-courcouronnes",
+        "name": "Évry-Courcouronnes",
+        "route": "/places/france/evry-courcouronnes",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "fr-meaux",
+        "name": "Meaux",
+        "route": "/places/france/meaux",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 32
+      }
+    ],
+    "nl": [
+      {
+        "id": "fr-paris",
+        "name": "Parijs",
+        "route": "/places/france/paris",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "fr-boulogne-billancourt",
+        "name": "Boulogne-Billancourt",
+        "route": "/places/france/boulogne-billancourt",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "fr-nanterre",
+        "name": "Nanterre",
+        "route": "/places/france/nanterre",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "fr-massy",
+        "name": "Massy",
+        "route": "/places/france/massy",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "fr-saint-germain-en-laye",
+        "name": "Saint-Germain-en-Laye",
+        "route": "/places/france/saint-germain-en-laye",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "fr-versailles",
+        "name": "Versailles",
+        "route": "/places/france/versailles",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "fr-evry-courcouronnes",
+        "name": "Évry-Courcouronnes",
+        "route": "/places/france/evry-courcouronnes",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "fr-meaux",
+        "name": "Meaux",
+        "route": "/places/france/meaux",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 32
+      }
+    ]
+  }
+}
