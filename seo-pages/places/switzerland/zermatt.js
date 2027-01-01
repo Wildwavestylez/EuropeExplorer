@@ -1,6 +1,6 @@
 import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 const SITE='https://europe-explorer.org',SLUG='/places/switzerland/zermatt',DESTINATION_ID='ch-zermatt',CENTER={lat:'46.0207',lon:'7.7491',zoom:'16'},SUPPORTED=['cs','de','en','es','fr','it','nl']
-const PHOTO={"src":"https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Matterhorn%2C_Zermatt.jpg/1280px-Matterhorn%2C_Zermatt.jpg","filePage":"https://commons.wikimedia.org/wiki/File:Matterhorn,_Zermatt.jpg","author":"Mikhail Hanief","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","width":1280,"height":854}
+const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/4/4b/Matterhorn%2C_Zermatt.jpg",filePage:"https://commons.wikimedia.org/wiki/File:Matterhorn,_Zermatt.jpg",author:"Mikhail Hanief",license:"CC BY-SA 4.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/4.0"}
 const COUNTRY={cs:'Švýcarsko',de:'Schweiz',en:'Switzerland',es:'Suiza',fr:'Suisse',it:'Svizzera',nl:'Zwitserland'}
 function esc(s=''){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 const shared={};

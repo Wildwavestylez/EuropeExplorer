@@ -7,7 +7,7 @@ const CENTER={lat:'45.8564',lon:'15.8078',zoom:'15'}
 const COUNTRY_PATH='/places/croatia/zagrebacka-zupanija'
 const REGION_PATH='/places/croatia/zagrebacka-zupanija'
 const SUPPORTED=['cs','de','en','es','fr','it','nl']
-const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Zapresic_Novi_Dvori_Jelacic.jpg',filePage:'https://commons.wikimedia.org/wiki/File:Zapresic_Novi_Dvori_Jelacic.jpg',author:'Unknown',license:'CC BY-SA 4.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/4.0/'}
+const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/3/3c/NOVI_DVORI_Zapre%C5%A1i%C4%87_2013_%2826%29.jpg",filePage:"https://commons.wikimedia.org/wiki/File:NOVI_DVORI_Zaprešić_2013_(26).jpg",author:"Miroslav.vajdic",license:"CC BY-SA 4.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/4.0"}
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
 function mapUrl(lang){return '/?view=map&country=HR&lang='+lang+'&lat='+CENTER.lat+'&lon='+CENTER.lon+'&zoom='+CENTER.zoom}
 const T={

@@ -1,7 +1,7 @@
 import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 const SITE='https://europe-explorer.org', SLUG='/places/slovenia/ravne-na-koroskem', ID='si-ravne-na-koroskem'
 const CENTER={lat:'46.5435',lon:'14.9592',zoom:'16'}, LANGS=['cs','de','en','es','fr','it','nl']
-const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Ravne_na_Koroskem_Slovenia.jpg?width=1800',filePage:'https://commons.wikimedia.org/wiki/File:Ravne_na_Koroskem_Slovenia.jpg',author:'Wikimedia contributor',license:'CC BY-SA 4.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/4.0/'}
+const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/4/44/Ravne_na_Koroskem%2C_castle.jpg",filePage:"https://commons.wikimedia.org/wiki/File:Ravne_na_Koroskem,_castle.jpg",author:"Ajznponar",license:"CC BY-SA 4.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/4.0"}
 const REGION='/places/slovenia/koroska', COUNTRY='/places/slovenia'
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
 const mapUrl=l=> '/?view=map&country=SI&lang='+l+'&lat='+CENTER.lat+'&lon='+CENTER.lon+'&zoom='+CENTER.zoom

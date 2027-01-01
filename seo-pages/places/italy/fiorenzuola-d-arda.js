@@ -1,6 +1,6 @@
 import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 const SITE='https://europe-explorer.org',SLUG='/places/italy/fiorenzuola-d-arda',ID='it-fiorenzuola-d-arda',CENTER={lat:'44.9214',lon:'9.9112',zoom:'16'},LOCALES=['cs','de','en','es','fr','it','nl']
-const PHOTO={"src":"https://commons.wikimedia.org/wiki/Special:FilePath/Collegiata%20di%20San%20Fiorenzo%20Fiorenzuola.jpg?width=1600","filePage":"https://commons.wikimedia.org/wiki/Category:Collegiata_di_San_Fiorenzo_(Fiorenzuola_d%27Arda)","author":"Wikimedia Commons contributors","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","width":1280,"height":853}
+const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/7/71/Chiesa_di_San_Fiorenzo_%28Fiorenzuola_d%27Arda%29_-_facciata_e_campanile_2022-07-18.jpg",filePage:"https://commons.wikimedia.org/wiki/File:Chiesa_di_San_Fiorenzo_(Fiorenzuola_d'Arda)_-_facciata_e_campanile_2022-07-18.jpg",author:"Parma1983",license:"CC BY-SA 4.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/4.0"}
 const COUNTRY={cs:'Itálie',de:'Italien',en:'Italy',es:'Italia',fr:'Italie',it:'Italia',nl:'Italië'}
 function escapeHtml(v=''){return String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c])}
 const T={

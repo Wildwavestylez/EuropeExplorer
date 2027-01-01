@@ -7,15 +7,7 @@ const CENTER = { lat: '47.4845', lon: '7.7342', zoom: '16' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const COUNTRY_PATH = '/places/switzerland'
 const REGION_PATH = '/places/switzerland/kanton-basel-landschaft'
-const PHOTO = {
-  src: 'https://commons.wikimedia.org/wiki/Special:FilePath/Liestal-hauptgasse03.jpg?width=960',
-  filePage: 'https://commons.wikimedia.org/wiki/File:Liestal-hauptgasse03.jpg',
-  author: 'Freaktalius',
-  license: 'CC BY-SA 4.0',
-  licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/',
-  width: 960,
-  height: 640
-}
+const PHOTO = {src:"https://upload.wikimedia.org/wikipedia/commons/f/fc/Rathaus_Liestal.jpg",filePage:"https://commons.wikimedia.org/wiki/File:Rathaus_Liestal.jpg",author:"Finkbeiner Andreas",license:"CC BY-SA 3.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/3.0"}
 function escapeHtml(value = '') {
   return String(value).replace(/[&<>"']/g, char => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[char])
 }

@@ -7,15 +7,7 @@ const CENTER = { lat: '47.3925', lon: '8.0406', zoom: '16' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const COUNTRY_PATH = '/places/switzerland'
 const REGION_PATH = '/places/switzerland/kanton-aargau'
-const PHOTO = {
-  src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Aarau.jpg/960px-Aarau.jpg',
-  filePage: 'https://commons.wikimedia.org/wiki/File:Aarau.jpg',
-  author: 'Freaktalius',
-  license: 'CC BY-SA 4.0',
-  licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/',
-  width: 960,
-  height: 640
-}
+const PHOTO = {src:"https://upload.wikimedia.org/wikipedia/commons/a/a1/Aarau.jpg",filePage:"https://commons.wikimedia.org/wiki/File:Aarau.jpg",author:"Freaktalius",license:"CC BY-SA 4.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/4.0"}
 function escapeHtml(value = '') {
   return String(value).replace(/[&<>"']/g, char => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[char])
 }

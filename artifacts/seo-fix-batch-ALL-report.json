@@ -1,0 +1,683 @@
+{
+  "generatedAt": "2027-01-01T02:47:20.343Z",
+  "mode": "apply",
+  "scope": "Europe photo audit and verified live-URL repair in bounded 19-target slices",
+  "criteria": {
+    "wikiPageimagePriority": [
+      "de",
+      "cs",
+      "en"
+    ],
+    "redirectMustResolveToExactRegistryNameOrAlias": true,
+    "commonsGeosearchRadiusMeters": 2000,
+    "filenameMustContainPlaceName": true,
+    "licenses": [
+      "CC0",
+      "Public domain",
+      "CC BY",
+      "CC BY-SA"
+    ],
+    "minimum": {
+      "width": 1200,
+      "height": 700
+    },
+    "excludedFilenameTypes": [
+      "maps",
+      "logos",
+      "icons",
+      "plans",
+      "diagrams",
+      "schematics"
+    ]
+  },
+  "auditCounts": {
+    "missing": 0,
+    "brokenUrl": 19,
+    "duplicatePhoto": 0,
+    "mismatch": false
+  },
+  "batch": {
+    "offset": 0,
+    "size": 19,
+    "total": 19,
+    "hasNext": false
+  },
+  "targetSnapshot": [
+    {
+      "id": "at-feldkirch",
+      "type": "photo-url-broken"
+    },
+    {
+      "id": "at-landeck",
+      "type": "photo-url-broken"
+    },
+    {
+      "id": "ch-aarau",
+      "type": "photo-url-broken"
+    },
+    {
+      "id": "ch-chur",
+      "type": "photo-url-broken"
+    },
+    {
+      "id": "ch-liestal",
+      "type": "photo-url-broken"
+    },
+    {
+      "id": "ch-matterhorn",
+      "type": "photo-url-broken"
+    },
+    {
+      "id": "ch-zermatt",
+      "type": "photo-url-broken"
+    },
+    {
+      "id": "sk-liptovsky-mikulas",
+      "type": "photo-url-broken"
+    },
+    {
+      "id": "it-cossato",
+      "type": "photo-url-broken"
+    },
+    {
+      "id": "it-padova",
+      "type": "photo-url-broken"
+    },
+    {
+      "id": "it-fiorenzuola-d-arda",
+      "type": "photo-url-broken"
+    },
+    {
+      "id": "it-quarrata",
+      "type": "photo-url-broken"
+    },
+    {
+      "id": "it-agrigento",
+      "type": "photo-url-broken"
+    },
+    {
+      "id": "it-alghero",
+      "type": "photo-url-broken"
+    },
+    {
+      "id": "si-ravne-na-koroskem",
+      "type": "photo-url-broken"
+    },
+    {
+      "id": "hr-zapresic",
+      "type": "photo-url-broken"
+    },
+    {
+      "id": "hr-sisak",
+      "type": "photo-url-broken"
+    },
+    {
+      "id": "hr-osijek",
+      "type": "photo-url-broken"
+    },
+    {
+      "id": "hr-medulin",
+      "type": "photo-url-broken"
+    }
+  ],
+  "summary": {
+    "targets": 19,
+    "found": 19,
+    "uncertain": 0,
+    "applied": 19
+  },
+  "items": [
+    {
+      "id": "at-feldkirch",
+      "name": "Feldkirch",
+      "type": "photo-url-broken",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/austria/feldkirch.js",
+      "coordinates": {
+        "lat": 47.2373,
+        "lon": 9.5981
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/7/72/Schattenburg_in_Feldkirch.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Schattenburg_in_Feldkirch.jpg",
+        "author": "Robinhood50",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "source": "manual-commons",
+      "fileTitle": "File:Schattenburg in Feldkirch.jpg",
+      "dimensions": {
+        "width": 2177,
+        "height": 1486
+      },
+      "manualReviewApproved": true,
+      "manualMatchNote": "Existing destination-specific Commons image for Feldkirch; refresh its current file URL because the indexed image URL returned HTTP 404.",
+      "uncertain": null,
+      "details": null
+    },
+    {
+      "id": "at-landeck",
+      "name": "Landeck",
+      "type": "photo-url-broken",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/austria/landeck.js",
+      "coordinates": {
+        "lat": 47.1392,
+        "lon": 10.5658
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/5/53/Landeck-02-Schloss-2006-gje.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Landeck-02-Schloss-2006-gje.jpg",
+        "author": "Gerd Eichmann",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "source": "manual-commons",
+      "fileTitle": "File:Landeck-02-Schloss-2006-gje.jpg",
+      "dimensions": {
+        "width": 2048,
+        "height": 3072
+      },
+      "manualReviewApproved": true,
+      "manualMatchNote": "Schloss Landeck, the historic castle above Landeck in Tyrol.",
+      "uncertain": null,
+      "details": null
+    },
+    {
+      "id": "ch-aarau",
+      "name": "Aarau",
+      "type": "photo-url-broken",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/switzerland/aarau.js",
+      "coordinates": {
+        "lat": 47.3925,
+        "lon": 8.0406
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Aarau.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Aarau.jpg",
+        "author": "Freaktalius",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "source": "manual-commons",
+      "fileTitle": "File:Aarau.jpg",
+      "dimensions": {
+        "width": 4000,
+        "height": 2665
+      },
+      "manualReviewApproved": true,
+      "manualMatchNote": "Existing destination-specific Commons image for Aarau; refresh its current file URL because the indexed image URL returned HTTP 404.",
+      "uncertain": null,
+      "details": null
+    },
+    {
+      "id": "ch-chur",
+      "name": "Chur",
+      "type": "photo-url-broken",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/switzerland/chur.js",
+      "coordinates": {
+        "lat": 46.8499,
+        "lon": 9.5329
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/5/52/Chur_in_Graub%C3%BCnden_%28Zwitserland%29_017.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Chur_in_Graubünden_(Zwitserland)_017.jpg",
+        "author": "Agnes Monkelbaan",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "source": "manual-commons",
+      "fileTitle": "File:Chur in Graubünden (Zwitserland) 017.jpg",
+      "dimensions": {
+        "width": 3256,
+        "height": 3344
+      },
+      "manualReviewApproved": true,
+      "manualMatchNote": "Chur old town (Altstadt), photographed in Chur itself; geotagged near the destination centre.",
+      "uncertain": null,
+      "details": null
+    },
+    {
+      "id": "ch-liestal",
+      "name": "Liestal",
+      "type": "photo-url-broken",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/switzerland/liestal.js",
+      "coordinates": {
+        "lat": 47.4845,
+        "lon": 7.7342
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Rathaus_Liestal.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Rathaus_Liestal.jpg",
+        "author": "Finkbeiner Andreas",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "source": "manual-commons",
+      "fileTitle": "File:Rathaus Liestal.jpg",
+      "dimensions": {
+        "width": 3000,
+        "height": 4000
+      },
+      "manualReviewApproved": true,
+      "manualMatchNote": "The historic town hall in Liestal's old town.",
+      "uncertain": null,
+      "details": null
+    },
+    {
+      "id": "ch-matterhorn",
+      "name": "Matterhorn",
+      "type": "photo-url-broken",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/switzerland/matterhorn.js",
+      "coordinates": {
+        "lat": 45.9763,
+        "lon": 7.6586
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/6/60/Matterhorn_from_Domh%C3%BCtte_-_2.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Matterhorn_from_Domhütte_-_2.jpg",
+        "author": "Photo: chil, on Camptocamp.org \n Derivative work: Zacharie Grossen",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "source": "manual-commons",
+      "fileTitle": "File:Matterhorn from Domhütte - 2.jpg",
+      "dimensions": {
+        "width": 1610,
+        "height": 1073
+      },
+      "manualReviewApproved": true,
+      "manualMatchNote": "Existing destination-specific Commons image for Matterhorn; refresh its current file URL because the indexed image URL returned HTTP 404.",
+      "uncertain": null,
+      "details": null
+    },
+    {
+      "id": "ch-zermatt",
+      "name": "Zermatt",
+      "type": "photo-url-broken",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/switzerland/zermatt.js",
+      "coordinates": {
+        "lat": 46.0207,
+        "lon": 7.7491
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Matterhorn%2C_Zermatt.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Matterhorn,_Zermatt.jpg",
+        "author": "Mikhail Hanief",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "source": "manual-commons",
+      "fileTitle": "File:Matterhorn, Zermatt.jpg",
+      "dimensions": {
+        "width": 6016,
+        "height": 4016
+      },
+      "manualReviewApproved": true,
+      "manualMatchNote": "Existing destination-specific Commons image for Zermatt; refresh its current file URL because the indexed image URL returned HTTP 404.",
+      "uncertain": null,
+      "details": null
+    },
+    {
+      "id": "sk-liptovsky-mikulas",
+      "name": "Liptovský Mikuláš",
+      "type": "photo-url-broken",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/slovakia/liptovsky-mikulas.js",
+      "coordinates": {
+        "lat": 49.083333,
+        "lon": 19.6125
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Liptovsk%C3%BD_Mikul%C3%A1%C5%A1%2C_N%C3%A1m%C4%9Bst%C3%AD_Osvoboditel%C5%AF_%28kv%C4%9Bten_2024%29.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Liptovský_Mikuláš,_Náměstí_Osvoboditelů_(květen_2024).jpg",
+        "author": "Vojtasekd",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      },
+      "source": "manual-commons",
+      "fileTitle": "File:Liptovský Mikuláš, Náměstí Osvoboditelů (květen 2024).jpg",
+      "dimensions": {
+        "width": 4080,
+        "height": 2296
+      },
+      "manualReviewApproved": true,
+      "manualMatchNote": "Existing destination-specific Commons image for Liptovský Mikuláš; refresh its current file URL because the indexed image URL returned HTTP 404.",
+      "uncertain": null,
+      "details": null
+    },
+    {
+      "id": "it-cossato",
+      "name": "Cossato",
+      "type": "photo-url-broken",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/italy/cossato.js",
+      "coordinates": {
+        "lat": 45.567,
+        "lon": 8.167
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Chiesa_cossato.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Chiesa_cossato.jpg",
+        "author": "F Ceragioli",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "source": "manual-commons",
+      "fileTitle": "File:Chiesa cossato.jpg",
+      "dimensions": {
+        "width": 3190,
+        "height": 2287
+      },
+      "manualReviewApproved": true,
+      "manualMatchNote": "The church in Cossato, Piedmont.",
+      "uncertain": null,
+      "details": null
+    },
+    {
+      "id": "it-padova",
+      "name": "Padova",
+      "type": "photo-url-broken",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/italy/padova.js",
+      "coordinates": {
+        "lat": 45.4064,
+        "lon": 11.8768
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Prato_della_valle_padua.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Prato_della_valle_padua.jpg",
+        "author": "Ts. Yesui",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "source": "manual-commons",
+      "fileTitle": "File:Prato della valle padua.jpg",
+      "dimensions": {
+        "width": 2250,
+        "height": 4000
+      },
+      "manualReviewApproved": true,
+      "manualMatchNote": "Prato della Valle, the monumental square in Padua.",
+      "uncertain": null,
+      "details": null
+    },
+    {
+      "id": "it-fiorenzuola-d-arda",
+      "name": "Fiorenzuola d’Arda",
+      "type": "photo-url-broken",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/italy/fiorenzuola-d-arda.js",
+      "coordinates": {
+        "lat": 44.9214,
+        "lon": 9.9112
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/7/71/Chiesa_di_San_Fiorenzo_%28Fiorenzuola_d%27Arda%29_-_facciata_e_campanile_2022-07-18.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Chiesa_di_San_Fiorenzo_(Fiorenzuola_d'Arda)_-_facciata_e_campanile_2022-07-18.jpg",
+        "author": "Parma1983",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "source": "manual-commons",
+      "fileTitle": "File:Chiesa di San Fiorenzo (Fiorenzuola d'Arda) - facciata e campanile 2022-07-18.jpg",
+      "dimensions": {
+        "width": 5184,
+        "height": 3888
+      },
+      "manualReviewApproved": true,
+      "manualMatchNote": "The façade and bell tower of the Collegiate Church of San Fiorenzo in Fiorenzuola d'Arda.",
+      "uncertain": null,
+      "details": null
+    },
+    {
+      "id": "it-quarrata",
+      "name": "Quarrata",
+      "type": "photo-url-broken",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/italy/quarrata.js",
+      "coordinates": {
+        "lat": 43.8475,
+        "lon": 10.9833
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Villa_la_magia%2C_giardino_12_veduta_su_quarrata.JPG",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Villa_la_magia,_giardino_12_veduta_su_quarrata.JPG",
+        "author": "sailko",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "source": "manual-commons",
+      "fileTitle": "File:Villa la magia, giardino 12 veduta su quarrata.JPG",
+      "dimensions": {
+        "width": 2816,
+        "height": 2112
+      },
+      "manualReviewApproved": true,
+      "manualMatchNote": "Existing destination-specific Commons image for Quarrata; refresh its current file URL because the indexed image URL returned HTTP 404.",
+      "uncertain": null,
+      "details": null
+    },
+    {
+      "id": "it-agrigento",
+      "name": "Agrigento",
+      "type": "photo-url-broken",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/italy/agrigento.js",
+      "coordinates": {
+        "lat": 37.2922,
+        "lon": 13.5881
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Agrigento%2C_Tempio_della_Concordia_%282%29.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Agrigento,_Tempio_della_Concordia_(2).jpg",
+        "author": "Palickap",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "source": "manual-commons",
+      "fileTitle": "File:Agrigento, Tempio della Concordia (2).jpg",
+      "dimensions": {
+        "width": 3696,
+        "height": 2546
+      },
+      "manualReviewApproved": true,
+      "manualMatchNote": "The Temple of Concordia in Agrigento's Valley of the Temples.",
+      "uncertain": null,
+      "details": null
+    },
+    {
+      "id": "it-alghero",
+      "name": "Alghero",
+      "type": "photo-url-broken",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/italy/alghero.js",
+      "coordinates": {
+        "lat": 40.5579,
+        "lon": 8.3197
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Alghero_Centro_Storico_Panorama.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Alghero_Centro_Storico_Panorama.jpg",
+        "author": "S141739",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+      },
+      "source": "manual-commons",
+      "fileTitle": "File:Alghero Centro Storico Panorama.jpg",
+      "dimensions": {
+        "width": 3072,
+        "height": 2304
+      },
+      "manualReviewApproved": true,
+      "manualMatchNote": "Panorama of Alghero's historic centre in Sardinia.",
+      "uncertain": null,
+      "details": null
+    },
+    {
+      "id": "si-ravne-na-koroskem",
+      "name": "Ravne na Koroškem",
+      "type": "photo-url-broken",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/slovenia/ravne-na-koroskem.js",
+      "coordinates": {
+        "lat": 46.5435,
+        "lon": 14.9592
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/4/44/Ravne_na_Koroskem%2C_castle.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Ravne_na_Koroskem,_castle.jpg",
+        "author": "Ajznponar",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "source": "manual-commons",
+      "fileTitle": "File:Ravne na Koroskem, castle.jpg",
+      "dimensions": {
+        "width": 3264,
+        "height": 2448
+      },
+      "manualReviewApproved": true,
+      "manualMatchNote": "The castle in Ravne na Koroškem, Slovenia.",
+      "uncertain": null,
+      "details": null
+    },
+    {
+      "id": "hr-zapresic",
+      "name": "Zaprešić",
+      "type": "photo-url-broken",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/croatia/zapresic.js",
+      "coordinates": {
+        "lat": 45.8564,
+        "lon": 15.8078
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/3/3c/NOVI_DVORI_Zapre%C5%A1i%C4%87_2013_%2826%29.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:NOVI_DVORI_Zaprešić_2013_(26).jpg",
+        "author": "Miroslav.vajdic",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "source": "manual-commons",
+      "fileTitle": "File:NOVI DVORI Zaprešić 2013 (26).jpg",
+      "dimensions": {
+        "width": 3648,
+        "height": 2736
+      },
+      "manualReviewApproved": true,
+      "manualMatchNote": "The Novi Dvori estate in Zaprešić, Croatia.",
+      "uncertain": null,
+      "details": null
+    },
+    {
+      "id": "hr-sisak",
+      "name": "Sisak",
+      "type": "photo-url-broken",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/croatia/sisak.js",
+      "coordinates": {
+        "lat": 45.487,
+        "lon": 16.375
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Sisak_Fortress%2C_Croatia_.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Sisak_Fortress,_Croatia_.jpg",
+        "author": "Kittykay18",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "source": "manual-commons",
+      "fileTitle": "File:Sisak Fortress, Croatia .jpg",
+      "dimensions": {
+        "width": 4032,
+        "height": 3024
+      },
+      "manualReviewApproved": true,
+      "manualMatchNote": "Sisak Fortress, the historic fortress landmark in Sisak; Commons page confirms author and CC BY-SA 4.0.",
+      "uncertain": null,
+      "details": null
+    },
+    {
+      "id": "hr-osijek",
+      "name": "Osijek",
+      "type": "photo-url-broken",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/croatia/osijek.js",
+      "coordinates": {
+        "lat": 45.555,
+        "lon": 18.6955
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/4/44/Tvr%C4%91a%2C_Osijek_02.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Tvrđa,_Osijek_02.jpg",
+        "author": "Pudelek",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "source": "manual-commons",
+      "fileTitle": "File:Tvrđa, Osijek 02.jpg",
+      "dimensions": {
+        "width": 4008,
+        "height": 2672
+      },
+      "manualReviewApproved": true,
+      "manualMatchNote": "Tvrđa, the historic fortress district in Osijek; Commons page confirms author and CC BY-SA 4.0.",
+      "uncertain": null,
+      "details": null
+    },
+    {
+      "id": "hr-medulin",
+      "name": "Medulin",
+      "type": "photo-url-broken",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/croatia/medulin.js",
+      "coordinates": {
+        "lat": 44.8222,
+        "lon": 13.935
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Medulin_Pomer_Panorama.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Medulin_Pomer_Panorama.jpg",
+        "author": "Clemens Stockner",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "source": "manual-commons",
+      "fileTitle": "File:Medulin Pomer Panorama.jpg",
+      "dimensions": {
+        "width": 4861,
+        "height": 2057
+      },
+      "manualReviewApproved": true,
+      "manualMatchNote": "The Pomer bay area near Medulin on the Istrian coast.",
+      "uncertain": null,
+      "details": null
+    }
+  ],
+  "manualReviewRejectedIds": []
+}

@@ -7,15 +7,7 @@ const CENTER = { lat: '47.2373', lon: '9.5981', zoom: '16' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const COUNTRY_PATH = '/places/austria'
 const REGION_PATH = '/places/austria/vorarlberg'
-const PHOTO = {
-  src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Schattenburg_in_Feldkirch.jpg/960px-Schattenburg_in_Feldkirch.jpg',
-  filePage: 'https://commons.wikimedia.org/wiki/File:Schattenburg_in_Feldkirch.jpg',
-  author: 'Robinhood50',
-  license: 'CC BY-SA 4.0',
-  licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/',
-  width: 960,
-  height: 655
-}
+const PHOTO = {src:"https://upload.wikimedia.org/wikipedia/commons/7/72/Schattenburg_in_Feldkirch.jpg",filePage:"https://commons.wikimedia.org/wiki/File:Schattenburg_in_Feldkirch.jpg",author:"Robinhood50",license:"CC BY-SA 4.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/4.0"}
 function escapeHtml(value = '') {
   return String(value).replace(/[&<>"']/g, char => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[char])
 }

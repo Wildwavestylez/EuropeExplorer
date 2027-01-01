@@ -1,6 +1,6 @@
 import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 const SITE='https://europe-explorer.org',SLUG='/places/italy/agrigento',ID='it-agrigento',CENTER={lat:'37.2922',lon:'13.5881',zoom:'16'},LOCALES=["cs","de","en","es","fr","it","nl"]
-const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Temple of Concordia Agrigento.jpg?width=1600',filePage:'https://commons.wikimedia.org/wiki/File:Temple_of_Concordia_Agrigento.jpg',author:'Sailko',license:'CC BY 3.0',licenseUrl:'https://creativecommons.org/licenses/by/3.0/'}
+const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/c/c7/Agrigento%2C_Tempio_della_Concordia_%282%29.jpg",filePage:"https://commons.wikimedia.org/wiki/File:Agrigento,_Tempio_della_Concordia_(2).jpg",author:"Palickap",license:"CC BY-SA 4.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/4.0"}
 const COUNTRY={cs:'Itálie',de:'Italien',en:'Italy',es:'Italia',fr:'Italie',it:'Italia',nl:'Italië'},REGION_NAME={cs:'Sicílie',de:'Sizilien',en:'Sicily',es:'Sicilia',fr:'Sicile',it:'Sicilia',nl:'Sicilië'}
 function escapeHtml(v=''){return String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c])}
 const T={
