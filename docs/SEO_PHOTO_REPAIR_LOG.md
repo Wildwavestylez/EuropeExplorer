@@ -121,3 +121,11 @@ Applied only Tarquinia (AlexanderVanLoon, CC BY-SA 4.0), Chieti (Valentina Bevil
 - Kufstein now has its own verified old-town photo (Zairon, CC BY-SA 4.0); Frankenberg (Eder) now has its own town-hall photo (Stefan Flöper, CC BY-SA 4.0); Korbach retains its correct St Kilian image.
 - Latest Germany reconciliation Validate #53053728911 and SEO audit #53053728980: SUCCESS. Cloudflare deployment a59f2f8c: SUCCESS with https://europe-explorer.org and https://www.europe-explorer.org.
 - No design, template or Plzeň visual-standard changes. Validation and photo-index checkers were not weakened.
+
+
+## Regional hub photo/classification correction — 2027-01-01
+
+- Reconciled Friuli-Venezia Giulia and Campania into \`data/geography/regions.json\`; both are now explicit active regional hubs, so the existing no-map/no-Nearest-8 rules apply.
+- Checked all 91 previously active regional hubs. Twelve had photo-index entries; removed their hero-photo declarations/markup and index entries. Affected IDs: ch-kanton-thurgau, ch-kanton-ticino, ch-kanton-neuchatel, ch-kanton-geneve, ch-kanton-jura, de-mecklenburg-vorpommern, de-schleswig-holstein, it-lazio, it-abruzzo, it-sicilia, si-primorsko-notranjska and si-obalno-kraska.
+- Removed hero photos from Friuli-Venezia Giulia and Campania as part of their new hub classification. The photo-index generator now excludes active regional hubs, and the SEO audit flags any regional hub photo instead of treating it as an ordinary missing-photo destination.
+- The 30 actual city/locality photo-missing targets remain in scope for manual Wikimedia/CC review. No design-system or Plzeň visual-standard changes; no checker thresholds were weakened.
