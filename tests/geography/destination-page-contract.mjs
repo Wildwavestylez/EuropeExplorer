@@ -848,6 +848,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'france/valenciennes.js', slug: '/places/france/valenciennes', name: 'Valenciennes', lat: '50.3579', lon: '3.5238', mapLat: '50.3579', mapLon: '3.5238', entityType: 'City', storyMinLength: 700, storyMaxLength: 800, photoPolicy: 'required' },
   { file: 'france/arras.js', slug: '/places/france/arras', name: 'Arras', lat: '50.2914', lon: '2.7775', mapLat: '50.2914', mapLon: '2.7775', entityType: 'City', storyMinLength: 700, storyMaxLength: 800, photoPolicy: 'required' },
   { file: 'france/calais.js', slug: '/places/france/calais', name: 'Calais', lat: '50.9513', lon: '1.8587', mapLat: '50.9513', mapLon: '1.8587', entityType: 'City', storyMinLength: 700, storyMaxLength: 800, photoPolicy: 'required' },
+  { file: 'france/boulogne-sur-mer.js', slug: '/places/france/boulogne-sur-mer', name: 'Boulogne-sur-Mer', lat: '50.7258', lon: '1.6155', mapLat: '50.7258', mapLon: '1.6155', entityType: 'City', storyMinLength: 700, storyMaxLength: 800, photoPolicy: 'required' },
   { file: 'france/argenteuil.js', slug: '/places/france/argenteuil', name: 'Argenteuil', lat: '48.942603', lon: '2.245919', mapLat: '48.942603', mapLon: '2.245919', entityType: 'City', storyMinLength: 700, storyMaxLength: 800, photoPolicy: 'required' },
 ])
 
