@@ -37,6 +37,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "fr-laval",
+      "name": "Laval",
+      "route": "/places/france/laval",
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.068383,
+        "lon": -0.769119
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Laval",
+        "de": "Laval",
+        "en": "Laval",
+        "es": "Laval",
+        "fr": "Laval",
+        "it": "Laval",
+        "nl": "Laval"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }

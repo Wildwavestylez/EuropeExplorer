@@ -1,5 +1,5 @@
 {
-  "registry_version": 2042,
+  "registry_version": 2043,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2027-01-01",
   "supported_languages": [
@@ -109624,6 +109624,73 @@
       "editorial_summary": "Cholet stands in the Mauges landscape between the Loire valley and the hedged countryside of the Vendée. The town became known for textile production, a trade that linked home-based weavers, small workshops and, later, factories. One of its last major witnesses is the Textile and Fashion Museum, housed in a former bleaching works built by Calixte Ouvrard in 1881. Working machinery and demonstrations explain the journey from fibre to fabric and recall the conditions of the people who once worked in the mills. Cholet’s red-and-white handkerchief is now the town’s best-known emblem. Its fame grew after Théodore Botrel’s 1900 song recalled the Vendée Wars; industrialist Léon Maret then began making the handkerchief described in the song.",
       "source_notes": "Cholet city and tourism sources document the 1881 former bleaching factory, its 1995 conversion to the Textile and Fashion Museum, the handkerchief tradition and the 1793 Vendée conflict; Commons confirms Selbymay, 4515x2956 and CC BY-SA 3.0.",
       "created_from": "SEO_SEQUENCE item 2729",
+      "created_by": "Europe Explorer editorial workflow"
+    },
+    {
+      "id": "fr-laval",
+      "name": "Laval",
+      "country_code": "FR",
+      "type": "city",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/laval",
+      "source_file": "seo-pages/places/france/laval.js",
+      "coordinates": {
+        "lat": 48.068383,
+        "lon": -0.769119
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Laval",
+        "de": "Laval",
+        "en": "Laval",
+        "es": "Laval",
+        "fr": "Laval",
+        "it": "Laval",
+        "nl": "Laval"
+      },
+      "aliases": [
+        "Laval",
+        "Laval, France",
+        "Laval, Mayenne",
+        "Laval, Pays de la Loire"
+      ],
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Ch%C3%A2teau_de_Laval-2018.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Laval-2018.jpg",
+        "author": "AirScott",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 3264,
+        "height": 2448
+      },
+      "sources": [
+        "https://patrimoine.laval.fr/lavalpatrimoine/le-chateau/",
+        "https://www.laval-tourisme.com/en/discover/historical-and-cultural-heritage/le-vieux-chateau/",
+        "https://www.destination-mayenne.com/en/our-tourist-offices/the-laval-region/",
+        "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Laval-2018.jpg"
+      ],
+      "official_sources": [
+        "https://patrimoine.laval.fr/lavalpatrimoine/le-chateau/",
+        "https://www.laval-tourisme.com/en/discover/historical-and-cultural-heritage/le-vieux-chateau/",
+        "https://www.destination-mayenne.com/en/our-tourist-offices/the-laval-region/"
+      ],
+      "editorial_notes": "Laval is a historic town on the Mayenne in Pays de la Loire. The seven-language landing page follows the Plzeň reference.",
+      "editorial_summary": "Laval grew beside the Mayenne around a castle established by Guy de Dénéré around 1020. The first earth-and-timber stronghold gave way to a stone fortress, whose round keep still dominates the old town. One of its most remarkable features is the timber defensive gallery, with beams dated to 1219–1221 and regarded among France’s oldest surviving structures of this kind. During the Renaissance, the residence gained grand façades decorated with finely carved tuffeau stone. Below the castle, the medieval Vieux-Pont crosses the river, while nearby lanes preserve half-timbered houses and traces of the former walls. Laval is also the birthplace of painter Henri Rousseau, known as Le Douanier, whose work is celebrated in the museum housed in the castle.",
+      "source_notes": "City and tourism sources date the castle foundation to around 1020 and the wooden hourd to 1219–1221; Commons identifies the castle photograph by AirScott under CC BY-SA 4.0.",
+      "created_from": "SEO_SEQUENCE item 2730",
       "created_by": "Europe Explorer editorial workflow"
     }
   ],
