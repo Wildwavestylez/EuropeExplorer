@@ -376,6 +376,16 @@ test('one destination addition regenerates the network without testing unrelated
 })
 
 
+test('a contract-only addition targets the newly added route without auditing unrelated destinations', () => {
+  const plan = selectTestPlan(['tests/geography/destination-page-contract.mjs'], {
+    changedContractRoutes: ['/places/france/paris']
+  })
+  assert.deepEqual(plan.contractSlugs, ['/places/france/paris'])
+  assert.ok(plan.tests.includes('destination-page-contract.test.mjs'))
+  assert.equal(plan.contractSlugs.includes('*'), false)
+  assert.equal(plan.runFullGeography, false)
+})
+
 test('adding a destination to the shared contract tests only that changed destination', () => {
   const targeted = selectTestPlan([
     'tests/geography/destination-page-contract.mjs',

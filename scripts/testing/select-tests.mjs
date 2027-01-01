@@ -89,7 +89,7 @@ function addDestinationChecksForRelationShard(file, add, contractSlugs) {
   }
 }
 
-export function selectTestPlan(changedFiles, { globalRegistryChanged = true, localRegistryChanged = true } = {}) {
+export function selectTestPlan(changedFiles, { globalRegistryChanged = true, localRegistryChanged = true, changedContractRoutes = [] } = {}) {
   const tests = new Set()
   const contractSlugs = new Set()
   const staticSeoTargetIds = new Set()
@@ -141,6 +141,10 @@ export function selectTestPlan(changedFiles, { globalRegistryChanged = true, loc
           .map(changed => changed.match(/^tests\/geography\/([^/]+)\.test\.mjs$/)?.[1])
           .filter(Boolean)
         let focusedContractFound = false
+        for (const route of changedContractRoutes) {
+          contractSlugs.add(route)
+          focusedContractFound = true
+        }
         for (const routeFile of destinationRouteChanges) {
           const route = CONTRACT_PAGE_ROUTES.get(routeFile)
           if (route) {
@@ -602,7 +606,23 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
       localRegistryChanged = true
     }
   }
-  const plan = selectTestPlan(changed, { globalRegistryChanged, localRegistryChanged })
+  let changedContractRoutes = []
+  if (changed.includes('tests/geography/destination-page-contract.mjs')) {
+    try {
+      const baseSource = execFileSync('git', ['show', base + ':tests/geography/destination-page-contract.mjs'], { cwd: ROOT, encoding: 'utf8' })
+      const routeMap = source => new Map([...source.matchAll(/\\{[^}]*file:\\s*'([^']+)'[^}]*slug:\\s*'([^']+)'[^}]*\\}/g)].map(match => [match[1], match[2]]))
+      const baseRoutes = routeMap(baseSource)
+      for (const [file, route] of CONTRACT_PAGE_ROUTES) {
+        if (baseRoutes.get(file) !== route) changedContractRoutes.push(route)
+      }
+      if ([...baseRoutes.keys()].some(file => !CONTRACT_PAGE_ROUTES.has(file))) changedContractRoutes.push('*')
+      if (changedContractRoutes.length === 0) changedContractRoutes.push('*')
+    } catch (error) {
+      console.warn('Unable to compare destination contract routes; retaining full contract audit.', error.message)
+      changedContractRoutes = ['*']
+    }
+  }
+  const plan = selectTestPlan(changed, { globalRegistryChanged, localRegistryChanged, changedContractRoutes })
   plan.registryChanged = changed.includes('data/geography/registry.json')
   plan.pendingRegistrationChanged = changed.some(file => file.startsWith('data/geography/pending-destination-additions/') && file.endsWith('.json'))
   if (outputFlag === '--github-output' && outputPath) writeGithubOutput(outputPath, plan)
