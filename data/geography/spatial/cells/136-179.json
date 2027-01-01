@@ -1,0 +1,42 @@
+{
+  "cell_id": "136-179",
+  "bounds": {
+    "minLat": 46,
+    "maxLat": 47,
+    "minLon": -1,
+    "maxLon": 0
+  },
+  "destinations": [
+    {
+      "id": "fr-niort",
+      "name": "Niort",
+      "route": "/places/france/niort",
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.324873,
+        "lon": -0.465012
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Niort",
+        "de": "Niort",
+        "en": "Niort",
+        "es": "Niort",
+        "fr": "Niort",
+        "it": "Niort",
+        "nl": "Niort"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}

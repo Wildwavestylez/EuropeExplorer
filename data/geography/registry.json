@@ -1,5 +1,5 @@
 {
-  "registry_version": 2074,
+  "registry_version": 2075,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2027-01-01",
   "supported_languages": [
@@ -111727,6 +111727,62 @@
       ],
       "editorial_notes": "Map centre: Grand Bayonne / Sainte-Marie Cathedral, 43.4924, -1.4755, zoom 16. Hero photo: Wikimedia Commons File:Cathedral of Saint Mary of Bayonne.jpg by FiorellaGonzalezGalecio, CC BY-SA 4.0; author and licence verified on Commons.",
       "editorial_summary": "Bayonne developed at the confluence of the Adour and Nive. The fourth-century Roman castrum Lapurdum left traces in the old town. Medieval trade made the city a busy port; Sainte-Marie Cathedral replaced a Romanesque predecessor destroyed in 1258 and was rebuilt in Gothic style. Its cloister dates from the thirteenth and fourteenth centuries, and the cathedral is part of the UNESCO-listed French Routes of Santiago de Compostela since 1998. Vauban improved the city’s fortifications between 1680 and 1685."
+    },
+    {
+      "id": "fr-niort",
+      "name": "Niort",
+      "country_code": "FR",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/niort",
+      "source_file": "seo-pages/places/france/niort.js",
+      "coordinates": {
+        "lat": 46.324873,
+        "lon": -0.465012
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Niort",
+        "de": "Niort",
+        "en": "Niort",
+        "es": "Niort",
+        "fr": "Niort",
+        "it": "Niort",
+        "nl": "Niort"
+      },
+      "aliases": [
+        "Niort",
+        "Niort, France",
+        "Niort, Deux-Sèvres",
+        "Niort, Nouvelle-Aquitaine"
+      ],
+      "sources": [
+        "https://www.vivre-a-niort.com/cadre-de-vie/decouvrir-niort/patrimoine-architectural/moyen-age/index.html",
+        "https://www.niortmaraispoitevin.com/en/explorer-la-destination/niort/niort-dans-lhistoire/",
+        "https://www.niortmaraispoitevin.com/en/explorer-la-destination/nos-sites-touristiques-incontournables/le-donjon-de-niort/",
+        "https://commons.wikimedia.org/wiki/File:Donjon_de_Niort_HDR.jpg"
+      ],
+      "official_sources": [
+        "https://www.vivre-a-niort.com/cadre-de-vie/decouvrir-niort/patrimoine-architectural/moyen-age/index.html",
+        "https://www.niortmaraispoitevin.com/en/explorer-la-destination/niort/niort-dans-lhistoire/",
+        "https://www.niortmaraispoitevin.com/en/explorer-la-destination/nos-sites-touristiques-incontournables/le-donjon-de-niort/"
+      ],
+      "editorial_notes": "Map centre: Donjon de Niort / Sèvre Niortaise, 46.324873, -0.465012, zoom 16. Hero photo: Wikimedia Commons File:Donjon de Niort HDR.jpg by Dominic Nelson, CC BY-SA 4.0; author and licence verified on Commons.",
+      "editorial_summary": "Niort developed beside the navigable Sèvre Niortaise. Henry II Plantagenet began building a fortified castle there from the mid-twelfth century; its twin keep is the surviving centre of a much larger complex. In 1203 Niort became one of the first French communes administered by a mayor and received royal commercial privileges. River trade supported markets and links with England and Flanders. Medieval walls extended for about 2.6 kilometres. The present Halles, built from 1867 to 1871 in iron, glass and steel in Baltard style, continue the town’s trading tradition."
     }
   ],
   "version": 1751
