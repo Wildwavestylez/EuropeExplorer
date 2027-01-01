@@ -81,6 +81,18 @@ for(const directory of ['data/geography/relations','data/geography/local-relatio
 
 
 const counts={};for(const f of findings)counts[f.type]=(counts[f.type]||0)+1;
+const registryDestinationIds=new Set(registry.destinations.map(d=>d.id));
+for(const r of regions.filter(r=>r.record_status==='active'&&['source_implemented','published'].includes(r.publication_status)&&r.route&&r.source_file)){
+ if(registryDestinationIds.has(r.id))continue;
+ const sourcePath=path.join(ROOT,r.source_file);let sourceHasPhoto=false;
+ if(fs.existsSync(sourcePath)){
+  const src=fs.readFileSync(sourcePath,'utf8');
+  sourceHasPhoto=/\bconst\s+PHOTO\s*=/.test(src)||/\bPHOTO\.(?:src|filePage|author|license)\b/.test(src)||/<img\b[^>]*(?:hero-photo|photo-wrap|class=["'][^"']*\bphoto\b)/i.test(src);
+  const jsonImport=/import\s+page\s+from\s+["']([^"']+\.json)["']\s+with\s+\{\s*type:\s*["']json["']\s*\}/m.exec(src);
+  if(jsonImport){const pageDataPath=path.resolve(path.dirname(sourcePath),jsonImport[1]);if(pageDataPath.startsWith(ROOT+path.sep)&&fs.existsSync(pageDataPath)){try{if(JSON.parse(fs.readFileSync(pageDataPath,'utf8')).photo)sourceHasPhoto=true;}catch{}}}
+ }
+ if(photos[r.id]||r.photo||sourceHasPhoto)add(r,'*','regional-photo-present','Regional hub source, JSON page data, registry metadata or photo index contains a photo');
+}
 const byCountry={};for(const f of findings){const k=f.country+'/'+f.area;(byCountry[k]??={});byCountry[k][f.type]=(byCountry[k][f.type]||0)+1}
 const groups={};for(const f of findings){const k=f.country+'/'+f.area;(groups[k]??=[]).push(f)}
 const regionalMapCount=[...mapIds].filter(id=>regionalById.has(id)).length;const regionalOwnShardCount=regionalHubs.filter(r=>fs.existsSync(path.join(ROOT,'data/geography/relations',r.id+'.json'))||fs.existsSync(path.join(ROOT,'data/geography/local-relations',r.id+'.json'))).length;
