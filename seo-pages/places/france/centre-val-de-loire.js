@@ -16,7 +16,7 @@ const LANGS = {
     "support": "Tento regionální rozcestník představuje Centre-Val de Loire jako celek. Městské průvodce budou doplňovány podle produkční sekvence.",
     "cta": "Prozkoumat region",
     "discoveryHeading": "Města a místa Centre-Val de Loire",
-    "discoveryIntro": "Poznejte Bourges, Vierzon, Chartres, Dreux a Châteauroux – od gotických katedrál a královské kaple po hrad Raoul a klášter Cordeliers.",
+    "discoveryIntro": "Poznejte Bourges, Vierzon, Chartres, Dreux, Châteauroux a Issoudun – od gotických katedrál a královské kaple po středověkou Bílou věž.",
     "back": "Zpět na Francii",
     "tag": "REGIONÁLNÍ PRŮVODCE",
     "cards": [
@@ -39,6 +39,10 @@ const LANGS = {
       [
         "Châteauroux",
         "/places/france/chateauroux"
+      ],
+      [
+        "Issoudun",
+        "/places/france/issoudun"
       ]
     ]
   },
@@ -52,7 +56,7 @@ const LANGS = {
     "support": "Dieser regionale Wegweiser stellt Centre-Val de Loire als Ganzes vor. Stadtführer werden gemäß der Produktionsreihenfolge ergänzt.",
     "cta": "Region entdecken",
     "discoveryHeading": "Städte und Orte in Centre-Val de Loire",
-    "discoveryIntro": "Entdecken Sie Bourges, Vierzon, Chartres, Dreux und Châteauroux – von gotischen Kathedralen und der königlichen Kapelle bis zu Château Raoul und dem Cordeliers-Kloster.",
+    "discoveryIntro": "Entdecken Sie Bourges, Vierzon, Chartres, Dreux, Châteauroux und Issoudun – von gotischen Kathedralen und der königlichen Kapelle bis zum mittelalterlichen Weißen Turm.",
     "back": "Zurück nach Frankreich",
     "tag": "REGIONALER REISEFÜHRER",
     "cards": [
@@ -75,6 +79,10 @@ const LANGS = {
       [
         "Châteauroux",
         "/places/france/chateauroux"
+      ],
+      [
+        "Issoudun",
+        "/places/france/issoudun"
       ]
     ]
   },
@@ -88,7 +96,7 @@ const LANGS = {
     "support": "This regional hub presents Centre-Val de Loire as a whole. Individual city guides will be added in sequence as production progresses.",
     "cta": "Explore the region",
     "discoveryHeading": "Cities and places in Centre-Val de Loire",
-    "discoveryIntro": "Explore Bourges, Vierzon, Chartres, Dreux and Châteauroux, from Gothic cathedrals and a royal chapel to Château Raoul and the Cordeliers Convent.",
+    "discoveryIntro": "Explore Bourges, Vierzon, Chartres, Dreux, Châteauroux and Issoudun, from Gothic cathedrals and a royal chapel to the medieval White Tower.",
     "back": "Back to France",
     "tag": "REGIONAL GUIDE",
     "cards": [
@@ -111,6 +119,10 @@ const LANGS = {
       [
         "Châteauroux",
         "/places/france/chateauroux"
+      ],
+      [
+        "Issoudun",
+        "/places/france/issoudun"
       ]
     ]
   },
@@ -124,7 +136,7 @@ const LANGS = {
     "support": "Este directorio regional presenta Centre-Val de Loire en su conjunto. Las guías de ciudades se incorporarán según la secuencia de producción.",
     "cta": "Explorar la región",
     "discoveryHeading": "Ciudades y lugares de Centre-Val de Loire",
-    "discoveryIntro": "Descubre Bourges, Vierzon, Chartres, Dreux y Châteauroux: catedrales góticas, una capilla real, Château Raoul y el convento de los Cordeliers.",
+    "discoveryIntro": "Descubre Bourges, Vierzon, Chartres, Dreux, Châteauroux e Issoudun: catedrales góticas, una capilla real y la medieval Torre Blanca.",
     "back": "Volver a Francia",
     "tag": "GUÍA REGIONAL",
     "cards": [
@@ -147,6 +159,10 @@ const LANGS = {
       [
         "Châteauroux",
         "/places/france/chateauroux"
+      ],
+      [
+        "Issoudun",
+        "/places/france/issoudun"
       ]
     ]
   },
@@ -160,7 +176,7 @@ const LANGS = {
     "support": "Ce guide régional présente le Centre-Val de Loire dans son ensemble. Les guides de villes seront ajoutés au fil de la séquence de production.",
     "cta": "Explorer la région",
     "discoveryHeading": "Villes et lieux du Centre-Val de Loire",
-    "discoveryIntro": "Découvrez Bourges, Vierzon, Chartres, Dreux et Châteauroux : cathédrales gothiques, chapelle royale, château Raoul et couvent des Cordeliers.",
+    "discoveryIntro": "Découvrez Bourges, Vierzon, Chartres, Dreux, Châteauroux et Issoudun : cathédrales gothiques, chapelle royale et Tour Blanche médiévale.",
     "back": "Retour en France",
     "tag": "GUIDE RÉGIONAL",
     "cards": [
@@ -183,6 +199,10 @@ const LANGS = {
       [
         "Châteauroux",
         "/places/france/chateauroux"
+      ],
+      [
+        "Issoudun",
+        "/places/france/issoudun"
       ]
     ]
   },
@@ -196,7 +216,7 @@ const LANGS = {
     "support": "Questa guida regionale presenta il Centre-Val de Loire nel suo insieme. Le guide delle città saranno aggiunte seguendo la sequenza di produzione.",
     "cta": "Esplora la regione",
     "discoveryHeading": "Città e luoghi del Centre-Val de Loire",
-    "discoveryIntro": "Scopri Bourges, Vierzon, Chartres, Dreux e Châteauroux: cattedrali gotiche, cappella reale, Château Raoul e convento dei Cordeliers.",
+    "discoveryIntro": "Scopri Bourges, Vierzon, Chartres, Dreux, Châteauroux e Issoudun: cattedrali gotiche, cappella reale e Torre Bianca medievale.",
     "back": "Torna alla Francia",
     "tag": "GUIDA REGIONALE",
     "cards": [
@@ -219,6 +239,10 @@ const LANGS = {
       [
         "Châteauroux",
         "/places/france/chateauroux"
+      ],
+      [
+        "Issoudun",
+        "/places/france/issoudun"
       ]
     ]
   },
@@ -232,7 +256,7 @@ const LANGS = {
     "support": "Deze regionale hub presenteert Centre-Val de Loire als geheel. Afzonderlijke stadsgidsen worden volgens de productievolgorde toegevoegd.",
     "cta": "Ontdek de regio",
     "discoveryHeading": "Steden en plaatsen in Centre-Val de Loire",
-    "discoveryIntro": "Ontdek Bourges, Vierzon, Chartres, Dreux en Châteauroux: gotische kathedralen, een koninklijke kapel, Château Raoul en het Cordeliersklooster.",
+    "discoveryIntro": "Ontdek Bourges, Vierzon, Chartres, Dreux, Châteauroux en Issoudun: gotische kathedralen, een koninklijke kapel en de middeleeuwse Witte Toren.",
     "back": "Terug naar Frankrijk",
     "tag": "REGIONALE GIDS",
     "cards": [
@@ -255,6 +279,10 @@ const LANGS = {
       [
         "Châteauroux",
         "/places/france/chateauroux"
+      ],
+      [
+        "Issoudun",
+        "/places/france/issoudun"
       ]
     ]
   }
