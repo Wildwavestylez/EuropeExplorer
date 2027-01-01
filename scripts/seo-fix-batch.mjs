@@ -192,7 +192,7 @@ if(process.argv.includes('--apply-report')){
   if(reviewed.auditCounts?.missing!==currentMissing||reviewed.auditCounts?.brokenUrl!==currentBrokenUrl||reviewed.auditCounts?.duplicatePhoto!==currentDuplicatePhotos)throw Error('Reviewed dry-run report is stale: audit counts no longer match current SEO_AUDIT.md. Run a fresh dry-run.');
   if(reviewed.batch?.offset!==batchOffset||reviewed.batch?.size!==batchSize||reviewed.batch?.total!==targetUniverse.length)throw Error('Reviewed dry-run batch/snapshot metadata mismatch. Run a fresh dry-run.');
   if(currentSlice.length!==reviewed.items.length||currentSlice.map(key).sort().join('\\n')!==reviewed.items.map(key).sort().join('\\n'))throw Error('Reviewed dry-run report does not match the current offset/size target snapshot. Run a fresh dry-run.');
-  for(const item of reviewed.items||[]){const d=registry.destinations.find(x=>x.id===item.id);if(!d||d.country_code!==countryCode||d.source_file!==item.sourceFile||!allTargets.some(t=>t.id===item.id&&t.type===item.type))throw Error('Reviewed dry-run item no longer matches current '+countryName+' audit/registry: '+item.id);}
+  for(const item of reviewed.items||[]){const d=registry.destinations.find(x=>x.id===item.id);if(!d||(countryCode!=='ALL'&&d.country_code!==countryCode)||d.source_file!==item.sourceFile||!allTargets.some(t=>t.id===item.id&&t.type===item.type))throw Error('Reviewed dry-run item no longer matches current '+countryName+' audit/registry: '+item.id);}
   report.items=reviewed.items;report.auditCounts=reviewed.auditCounts;report.summary={...reviewed.summary,applied:0};report.mode='apply';report.manualReviewRejectedIds=[...reviewedRejectIds];
   for(const item of report.items){if(reviewedRejectIds.has(item.id)&&item.photo&&!item.manualReviewApproved){item.photo=null;item.uncertain='manual-review-rejected-non-destination-subject';report.summary.found=Math.max(0,report.summary.found-1);report.summary.uncertain++;}}
   const out=JSON.parse(fs.readFileSync(INDEX,'utf8'));out.photos=out.photos||{};
@@ -205,7 +205,7 @@ if(process.argv.includes('--apply-report')){
   console.log('Regional hub photo cleanup: '+strippedHubSources+' source files, '+strippedHubJsonPages+' JSON page records, '+clearedHubRegistryPhotos+' registry fields, '+clearedHubIndexPhotos+' photo-index entries cleared.');
   for(const item of report.items.filter(x=>x.photo)){
    const d=registry.destinations.find(x=>x.id===item.id),file=path.join(ROOT,d.source_file),p=item.photo;
-   if(!d||d.country_code!==countryCode||d.source_file!==item.sourceFile||!fs.existsSync(file))throw Error('Apply target source/registry mismatch: '+item.id);
+   if(!d||(countryCode!=='ALL'&&d.country_code!==countryCode)||d.source_file!==item.sourceFile||!fs.existsSync(file))throw Error('Apply target source/registry mismatch: '+item.id);
    if(!p.src?.startsWith('https://upload.wikimedia.org/')||!p.filePage?.startsWith('https://commons.wikimedia.org/wiki/File:')||!p.author||!allowed.test(p.license)||!licenseUrlAllowed.test(p.licenseUrl||''))throw Error('Reviewed photo metadata failed strict validation: '+item.id);
    if(!item.dimensions||item.dimensions.width<minWidth||item.dimensions.height<minHeight)throw Error('Reviewed photo dimensions failed: '+item.id);
    fs.writeFileSync(file,patchSource(fs.readFileSync(file,'utf8'),p));out.photos[item.id]=p;report.summary.applied++;
