@@ -1,0 +1,68 @@
+{
+  "id": "fr-cergy",
+  "name": "Cergy",
+  "country_code": "FR",
+  "type": "city",
+  "significance_tier": "tier_2",
+  "record_status": "active",
+  "publication_status": "source_implemented",
+  "deployment_verified": false,
+  "indexing_status": "unknown",
+  "route": "/places/france/cergy",
+  "source_file": "seo-pages/places/france/cergy.js",
+  "coordinates": {
+    "lat": 49.03572,
+    "lon": 2.06208
+  },
+  "parent_id": null,
+  "discovery_scope": "global",
+  "supported_languages": [
+    "cs",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "nl"
+  ],
+  "localized_names": {
+    "cs": "Cergy",
+    "de": "Cergy",
+    "en": "Cergy",
+    "es": "Cergy",
+    "fr": "Cergy",
+    "it": "Cergy",
+    "nl": "Cergy"
+  },
+  "aliases": [
+    "Cergy, Val-d’Oise",
+    "Cergy, France"
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/65/Axe_majeur_de_Cergy_P1090788.JPG",
+    "filePage": "https://commons.wikimedia.org/wiki/File:Axe_majeur_de_Cergy_P1090788.JPG",
+    "author": "Pline",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "width": 3000,
+    "height": 4000
+  },
+  "sources": [
+    "https://www.cergypontoise.fr/cergy",
+    "https://tourisme.cergypontoise.fr/decouvrir/les-13-communes-de-cergy-pontoise/cergy/",
+    "https://www.cergy.fr/fileadmin/cergy.fr/3-SERVICES/URBANISME/DOCS/DOCS_PLU/PLU_ARRETE_2024/2.Rapport_Presentation/2.1_Diagnostic.pdf#page=19",
+    "https://www.cergypontoise.fr/sites/default/files/2022-06/07-2022_RAA_CC20220607_compressed.pdf#page=17",
+    "https://commons.wikimedia.org/wiki/File:Axe_majeur_de_Cergy_P1090788.JPG"
+  ],
+  "official_sources": [
+    "https://www.cergypontoise.fr/cergy",
+    "https://tourisme.cergypontoise.fr/decouvrir/les-13-communes-de-cergy-pontoise/cergy/",
+    "https://www.cergy.fr/fileadmin/cergy.fr/3-SERVICES/URBANISME/DOCS/DOCS_PLU/PLU_ARRETE_2024/2.Rapport_Presentation/2.1_Diagnostic.pdf#page=19",
+    "https://www.cergypontoise.fr/sites/default/files/2022-06/07-2022_RAA_CC20220607_compressed.pdf#page=17"
+  ],
+  "editorial_notes": "Map centre: Hôtel de Ville, 49.03572, 2.06208, zoom 16. Hero photo: Axe Majeur, Pline, CC BY-SA 3.0, Wikimedia Commons; original 3000×4000. Parent Île-de-France. France postal-code layer not yet available.",
+  "editorial_summary": "Cergy spojilo starou vesnici v meandru Oise s novým městem Cergy-Pontoise; jeho nejvýraznější dominantou je tříkilometrová osa Axe Majeur od Daniho Karavana.",
+  "source_notes": "Cergy-Pontoise official city page: village several centuries old, new town project, Axe Majeur over 3 km by Dani Karavan, regional heritage label. Cergy official PLU diagnostic: 2,895 inhabitants in 1968, first residents in 1972, development along Oise loop. CACP historical report: planning decisions in 1964/1965, EPA created in 1969, official new town in 1972.",
+  "created_from": "seo_sequence_2648",
+  "created_by": "Europe Explorer editorial workflow"
+}
