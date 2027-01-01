@@ -8,6 +8,35 @@
   },
   "destinations": [
     {
+      "id": "fr-epinal",
+      "name": "Épinal",
+      "localized_names": {
+        "cs": "Épinal",
+        "de": "Épinal",
+        "en": "Épinal",
+        "es": "Épinal",
+        "fr": "Épinal",
+        "it": "Épinal",
+        "nl": "Épinal"
+      },
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.1724,
+        "lon": 6.4494
+      },
+      "route": "/places/france/epinal",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
       "id": "fr-nancy",
       "name": "Nancy",
       "localized_names": {
@@ -26,6 +55,35 @@
         "lon": 6.183307
       },
       "route": "/places/france/nancy",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "fr-saint-die-des-vosges",
+      "name": "Saint-Dié-des-Vosges",
+      "localized_names": {
+        "cs": "Saint-Dié-des-Vosges",
+        "de": "Saint-Dié-des-Vosges",
+        "en": "Saint-Dié-des-Vosges",
+        "es": "Saint-Dié-des-Vosges",
+        "fr": "Saint-Dié-des-Vosges",
+        "it": "Saint-Dié-des-Vosges",
+        "nl": "Saint-Dié-des-Vosges"
+      },
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.2843,
+        "lon": 6.9491
+      },
+      "route": "/places/france/saint-die-des-vosges",
       "supported_languages": [
         "cs",
         "de",

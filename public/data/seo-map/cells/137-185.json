@@ -1,0 +1,40 @@
+{
+  "cell_id": "137-185",
+  "bounds": {
+    "minLat": 47,
+    "maxLat": 48,
+    "minLon": 5,
+    "maxLon": 6
+  },
+  "destinations": [
+    {
+      "id": "fr-dijon",
+      "name": "Dijon",
+      "localized_names": {
+        "cs": "Dijon",
+        "de": "Dijon",
+        "en": "Dijon",
+        "es": "Dijon",
+        "fr": "Dijon",
+        "it": "Dijon",
+        "nl": "Dijon"
+      },
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.322,
+        "lon": 5.0415
+      },
+      "route": "/places/france/dijon",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    }
+  ]
+}
