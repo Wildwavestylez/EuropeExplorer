@@ -1,5 +1,5 @@
 {
-  "registry_version": 1961,
+  "registry_version": 1962,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2027-01-01",
   "supported_languages": [
@@ -104244,6 +104244,71 @@
       "editorial_summary": "Nanterre propojuje galské kořeny a poutní tradici svaté Geneviève s katedrálou, univerzitou a moderním rozvojem v sousedství La Défense.",
       "source_notes": "Nanterre Tourism guide: Gallic settlement and Gallo-Roman necropolis; Saint Geneviève tradition around 422; railway 1837 and industrialisation; prefecture Hauts-de-Seine. Nanterre Tourism cathedral guide: 14th-century bell tower, 1930s church and protection since 2010. Université Paris Nanterre source: faculty founded 1964.",
       "created_from": "seo_sequence_2642",
+      "created_by": "Europe Explorer editorial workflow"
+    },
+    {
+      "id": "fr-boulogne-billancourt",
+      "name": "Boulogne-Billancourt",
+      "country_code": "FR",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/boulogne-billancourt",
+      "source_file": "seo-pages/places/france/boulogne-billancourt.js",
+      "coordinates": {
+        "lat": 48.83598,
+        "lon": 2.24058
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Boulogne-Billancourt",
+        "de": "Boulogne-Billancourt",
+        "en": "Boulogne-Billancourt",
+        "es": "Boulogne-Billancourt",
+        "fr": "Boulogne-Billancourt",
+        "it": "Boulogne-Billancourt",
+        "nl": "Boulogne-Billancourt"
+      },
+      "aliases": [
+        "Boulogne Billancourt",
+        "Boulogne-Billancourt, France"
+      ],
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/2/2a/%C3%8Ele_Seguin_001.JPG",
+        "filePage": "https://commons.wikimedia.org/wiki/File:%C3%8Ele_Seguin_001.JPG",
+        "author": "Moonik",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "width": 4288,
+        "height": 2848
+      },
+      "sources": [
+        "https://www.boulognebillancourt.com/ma-ville/histoire-et-patrimoine/historique-de-la-ville",
+        "https://www.ileseguin-rivesdeseine.fr/fr/histoire-et-chronologie",
+        "https://www.plan-du-patrimoine.fr/monument-historique/92/boulogne-billancourt/hotel-de-ville/PA00088077",
+        "https://commons.wikimedia.org/wiki/File:%C3%8Ele_Seguin_001.JPG"
+      ],
+      "official_sources": [
+        "https://www.boulognebillancourt.com/ma-ville/histoire-et-patrimoine/historique-de-la-ville",
+        "https://www.ileseguin-rivesdeseine.fr/fr/histoire-et-chronologie"
+      ],
+      "editorial_notes": "Map centre: Hôtel de Ville, 48.83598, 2.24058, zoom 16. Hero photo: Île Seguin after demolition of former Renault works, Moonik, CC BY-SA 3.0, Wikimedia Commons; original 4288×2848. Parent Île-de-France. France postal-code layer not yet available.",
+      "editorial_summary": "Boulogne-Billancourt vyrostlo ze dvou obcí, které spojila průmyslová éra Renault; někdejší tovární ostrov Île Seguin se mění v novou čtvrť.",
+      "source_notes": "City history page: 1860 union, 1898 Louis Renault workshops, official city name in 1925, town hall inaugurated in 1934, Renault factories closed in 1992. Île Seguin-Rives de Seine chronology confirms factory origins and closure date. Town hall heritage listing confirms Tony Garnier and 1934.",
+      "created_from": "seo_sequence_2643",
       "created_by": "Europe Explorer editorial workflow"
     }
   ],

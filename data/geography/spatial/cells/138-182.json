@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "fr-boulogne-billancourt",
+      "name": "Boulogne-Billancourt",
+      "route": "/places/france/boulogne-billancourt",
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.83598,
+        "lon": 2.24058
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Boulogne-Billancourt",
+        "de": "Boulogne-Billancourt",
+        "en": "Boulogne-Billancourt",
+        "es": "Boulogne-Billancourt",
+        "fr": "Boulogne-Billancourt",
+        "it": "Boulogne-Billancourt",
+        "nl": "Boulogne-Billancourt"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "fr-evry-courcouronnes",
       "name": "Évry-Courcouronnes",
       "route": "/places/france/evry-courcouronnes",
