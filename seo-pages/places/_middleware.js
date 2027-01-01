@@ -253,7 +253,6 @@ export async function onRequest(context){
  html=enforcePlzenLanguageLinkCss(html);
  html=stripLegacyPlaceCardGrids(html);if(!html.includes("</main>"))return htmlResponse(html,response);
  const existingDiscovery=html.match(/<section\b[^>]*\bid="destination-discovery"[^>]*>[\s\S]*?<\/section>/i);
- const hasGlobal=Boolean(existingDiscovery)||html.includes('id="west-bohemia-related"');
  const hasLocalCluster=html.includes('id="destination-local-cluster"')||html.includes('aria-label="Rome areas"')||html.includes('class="area-list"');
  const hasLocalLandmarks=html.includes('id="destination-local-landmarks"');
  const sections=[];
