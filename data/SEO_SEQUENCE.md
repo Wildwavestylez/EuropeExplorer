@@ -2767,7 +2767,7 @@ První společně potvrzené destinace v pořadí výroby:
 2736. Bretagne — HOTOVO
 2737. Saint-Brieuc — HOTOVO
 2738. Lannion — HOTOVO
-2739. Quimper
+2739. Quimper — HOTOVO
 2740. Brest
 2741. Rennes
 2742. Saint-Malo
