@@ -15,7 +15,7 @@ const LANGS = {
     "hook": "Nová Akvitánie je rozlehlý jihozápad Francie, kde se atlantské pobřeží s dunami a borovými lesy potkává s vinicemi, říčními údolími a horskou krajinou. Současný region vznikl v roce 2016 sloučením Akvitánie, Limousinu a Poitou-Charentes a zahrnuje dvanáct departementů. Bordeaux a jeho vinařské zázemí představují jednu tvář oblasti, zatímco La Rochelle, Baskicko, Dordogne a Limousin ukazují její mimořádnou geografickou i kulturní rozmanitost.",
     "support": "Tento regionální rozcestník propojuje městské průvodce Nové Akvitánie. Jde o textový přehled regionu, nikoli samostatnou mapovou destinaci; nemá fotografii, mapový bod ani mapové CTA.",
     "discoveryHeading": "Města a místa Nové Akvitánie",
-    "discoveryIntro": "Od komiksového Angoulême a koňakového Cognacu pokračujte k atlantickému přístavu La Rochelle, královskému arzenálu v Rochefortu, řemeslnému Tulle, historické Brive a gotickému Guéretu.",
+    "discoveryIntro": "Od atlantického přístavu La Rochelle a královského Rochefortu pokračujte do tapiseriového Aubussonu, říčního Tulle, historické Brive a Guéretu; dále do Périgueux, Bergeracu a Bordeaux.",
     "back": "Zpět na Francii",
     "tag": "REGIONÁLNÍ PRŮVODCE",
     "cards": [
@@ -46,6 +46,10 @@ const LANGS = {
       [
         "Guéret",
         "/places/france/gueret"
+      ],
+      [
+        "Aubusson",
+        "/places/france/aubusson"
       ]
     ]
   },
@@ -58,7 +62,7 @@ const LANGS = {
     "hook": "Nouvelle-Aquitaine umfasst den weiten Südwesten Frankreichs: Atlantikstrände und Pinienwälder treffen auf Weinlandschaften, Flusstäler und Gebirgsräume. Die heutige Region entstand 2016 aus dem Zusammenschluss von Aquitanien, Limousin und Poitou-Charentes und umfasst zwölf Départements. Bordeaux und seine Weinregion zeigen nur eine Seite; La Rochelle, das Baskenland, die Dordogne und das Limousin machen die landschaftliche und kulturelle Vielfalt deutlich.",
     "support": "Dieser regionale Wegweiser verbindet die Stadtführer von Nouvelle-Aquitaine. Er ist eine reine Textübersicht und kein eigenes Kartenziel: ohne Foto, Kartenpunkt oder Karten-CTA.",
     "discoveryHeading": "Städte und Orte in Nouvelle-Aquitaine",
-    "discoveryIntro": "Von Angoulême und Cognac führt die Entdeckung weiter zum Atlantikhafen La Rochelle, zum königlichen Arsenal von Rochefort, zum handwerklich geprägten Tulle, ins historische Brive und zum gotischen Guéret.",
+    "discoveryIntro": "Von La Rochelle und Rochefort führt der Weg weiter ins Tapisseriezentrum Aubusson, ins Flusstal von Tulle, nach Brive und Guéret sowie zu Périgueux, Bergerac und Bordeaux.",
     "back": "Zurück nach Frankreich",
     "tag": "REGIONALER REISEFÜHRER",
     "cards": [
@@ -89,6 +93,10 @@ const LANGS = {
       [
         "Guéret",
         "/places/france/gueret"
+      ],
+      [
+        "Aubusson",
+        "/places/france/aubusson"
       ]
     ]
   },
@@ -101,7 +109,7 @@ const LANGS = {
     "hook": "Nouvelle-Aquitaine spans a vast sweep of south-western France, where Atlantic dunes and pine forests meet vineyards, river valleys and mountain landscapes. The present region was created in 2016 by merging Aquitaine, Limousin and Poitou-Charentes, bringing together twelve departments. Bordeaux and its vineyards are only one part of the picture: La Rochelle, the Basque Country, the Dordogne and Limousin reveal a remarkable range of landscapes and local identities.",
     "support": "This regional guide connects the city pages of Nouvelle-Aquitaine. It is a text-only overview, not a standalone map destination: it has no photograph, map point or map CTA.",
     "discoveryHeading": "Cities and places in Nouvelle-Aquitaine",
-    "discoveryIntro": "From Angoulême and Cognac, continue to the Atlantic port of La Rochelle, Rochefort’s royal arsenal, craft-minded Tulle, historic Brive and Gothic Guéret.",
+    "discoveryIntro": "From La Rochelle and Rochefort, continue to tapestry-making Aubusson, river-set Tulle, Brive and Guéret, then on to Périgueux, Bergerac and Bordeaux.",
     "back": "Back to France",
     "tag": "REGIONAL GUIDE",
     "cards": [
@@ -132,6 +140,10 @@ const LANGS = {
       [
         "Guéret",
         "/places/france/gueret"
+      ],
+      [
+        "Aubusson",
+        "/places/france/aubusson"
       ]
     ]
   },
@@ -144,7 +156,7 @@ const LANGS = {
     "hook": "Nueva Aquitania abarca una extensa parte del suroeste de Francia, donde las dunas y los pinares atlánticos se encuentran con viñedos, valles fluviales y paisajes montañosos. La región actual nació en 2016 al unir Aquitania, Lemosín y Poitou-Charentes, y reúne doce departamentos. Burdeos y sus viñedos son solo una de sus facetas: La Rochelle, el País Vasco, Dordoña y Lemosín muestran su gran diversidad geográfica y cultural.",
     "support": "Esta guía regional conecta las páginas de las ciudades de Nueva Aquitania. Es un directorio exclusivamente textual, no un destino cartográfico: no tiene fotografía, punto de mapa ni CTA de mapa.",
     "discoveryHeading": "Ciudades y lugares de Nueva Aquitania",
-    "discoveryIntro": "Desde Angoulême y Cognac, continúa hacia el puerto atlántico de La Rochelle, el arsenal real de Rochefort, la tradición artesanal de Tulle, la histórica Brive y la Guéret gótica.",
+    "discoveryIntro": "Desde La Rochelle y Rochefort, continúa hacia Aubusson y su tapicería, Tulle junto al río, Brive y Guéret, y después Périgueux, Bergerac y Burdeos.",
     "back": "Volver a Francia",
     "tag": "GUÍA REGIONAL",
     "cards": [
@@ -175,6 +187,10 @@ const LANGS = {
       [
         "Guéret",
         "/places/france/gueret"
+      ],
+      [
+        "Aubusson",
+        "/places/france/aubusson"
       ]
     ]
   },
@@ -187,7 +203,7 @@ const LANGS = {
     "hook": "La Nouvelle-Aquitaine couvre une vaste partie du Sud-Ouest français, où les dunes et les forêts de pins du littoral atlantique côtoient vignobles, vallées fluviales et paysages de montagne. La région actuelle est née en 2016 de la fusion de l’Aquitaine, du Limousin et de Poitou-Charentes ; elle rassemble douze départements. Bordeaux et son vignoble n’en sont qu’un visage : La Rochelle, le Pays basque, la Dordogne et le Limousin témoignent d’une grande diversité de paysages et d’identités locales.",
     "support": "Ce guide régional relie les pages consacrées aux villes de Nouvelle-Aquitaine. Il s’agit d’un répertoire textuel, pas d’une destination cartographique : sans photo, point de carte ni CTA vers la carte.",
     "discoveryHeading": "Villes et lieux de Nouvelle-Aquitaine",
-    "discoveryIntro": "Depuis Angoulême et Cognac, poursuivez vers le port atlantique de La Rochelle, l’arsenal royal de Rochefort, les savoir-faire de Tulle, Brive et le Guéret gothique.",
+    "discoveryIntro": "Depuis La Rochelle et Rochefort, poursuivez vers Aubusson et sa tapisserie, Tulle au bord de la rivière, Brive et Guéret, puis Périgueux, Bergerac et Bordeaux.",
     "back": "Retour à la France",
     "tag": "GUIDE RÉGIONAL",
     "cards": [
@@ -218,6 +234,10 @@ const LANGS = {
       [
         "Guéret",
         "/places/france/gueret"
+      ],
+      [
+        "Aubusson",
+        "/places/france/aubusson"
       ]
     ]
   },
@@ -230,7 +250,7 @@ const LANGS = {
     "hook": "La Nuova Aquitania comprende una vasta parte della Francia sud-occidentale, dove dune e pinete atlantiche incontrano vigneti, valli fluviali e paesaggi montani. La regione attuale è nata nel 2016 dall’unione di Aquitania, Limosino e Poitou-Charentes e riunisce dodici dipartimenti. Bordeaux e i suoi vigneti sono solo un volto del territorio: La Rochelle, i Paesi Baschi, la Dordogna e il Limosino ne mostrano la notevole varietà geografica e culturale.",
     "support": "Questa guida regionale collega le pagine dedicate alle città della Nuova Aquitania. È un repertorio solo testuale, non una destinazione cartografica: senza fotografia, punto sulla mappa o CTA cartografica.",
     "discoveryHeading": "Città e luoghi della Nuova Aquitania",
-    "discoveryIntro": "Da Angoulême e Cognac si prosegue verso il porto atlantico di La Rochelle, l’arsenale reale di Rochefort, le tradizioni artigiane di Tulle, Brive e la gotica Guéret.",
+    "discoveryIntro": "Da La Rochelle e Rochefort si prosegue verso Aubusson e i suoi arazzi, Tulle sul fiume, Brive e Guéret, quindi Périgueux, Bergerac e Bordeaux.",
     "back": "Torna alla Francia",
     "tag": "GUIDA REGIONALE",
     "cards": [
@@ -261,6 +281,10 @@ const LANGS = {
       [
         "Guéret",
         "/places/france/gueret"
+      ],
+      [
+        "Aubusson",
+        "/places/france/aubusson"
       ]
     ]
   },
@@ -273,7 +297,7 @@ const LANGS = {
     "hook": "Nouvelle-Aquitaine beslaat een uitgestrekt deel van Zuidwest-Frankrijk, waar Atlantische duinen en dennenbossen samenkomen met wijngaarden, rivierdalen en berglandschappen. De huidige regio ontstond in 2016 uit de samenvoeging van Aquitaine, Limousin en Poitou-Charentes en telt twaalf departementen. Bordeaux en zijn wijnstreek vormen slechts één gezicht: La Rochelle, Baskenland, de Dordogne en Limousin tonen de grote landschappelijke en culturele verscheidenheid.",
     "support": "Deze regionale gids verbindt de stadspagina’s van Nouvelle-Aquitaine. Het is een tekstoverzicht en geen zelfstandige kaartbestemming: zonder foto, kaartpunt of kaart-CTA.",
     "discoveryHeading": "Steden en plaatsen in Nouvelle-Aquitaine",
-    "discoveryIntro": "Van Angoulême en Cognac gaat de ontdekking verder naar de Atlantische haven La Rochelle, het koninklijke arsenaal van Rochefort, het ambachtelijke Tulle, historisch Brive en het gotische Guéret.",
+    "discoveryIntro": "Van La Rochelle en Rochefort gaat de route verder naar tapijtstad Aubusson, het aan de rivier gelegen Tulle, Brive en Guéret, en daarna Périgueux, Bergerac en Bordeaux.",
     "back": "Terug naar Frankrijk",
     "tag": "REGIONALE GIDS",
     "cards": [
@@ -304,6 +328,10 @@ const LANGS = {
       [
         "Guéret",
         "/places/france/gueret"
+      ],
+      [
+        "Aubusson",
+        "/places/france/aubusson"
       ]
     ]
   }
