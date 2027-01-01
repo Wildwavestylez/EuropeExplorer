@@ -11,7 +11,7 @@ Generated: 2027-01-01 | Registry active published/source_implemented pages: 1498
 | Type | Count |
 |---|---:|
 | photo-missing-registry | 30 |
-| regional-photo-present | 1 |
+| regional-photo-present | 5 |
 
 ## Findings by country / area
 
@@ -28,7 +28,7 @@ Generated: 2027-01-01 | Registry active published/source_implemented pages: 1498
 | IT/it-molise | 1 |
 | IT/it-toscana | 1 |
 | IT/it-valle-daosta | 1 |
-| IT/— | 5 |
+| IT/— | 9 |
 | SK/Trenčianský kraj | 2 |
 
 ## Page-level findings
@@ -92,10 +92,14 @@ Generated: 2027-01-01 | Registry active published/source_implemented pages: 1498
 
 ### IT/—
 
+- **it-friuli-venezia-giulia — Friuli-Venezia Giulia** [*] regional-photo-present — Regional hub must not have a hero photo or reusable photo-index entry
 - **it-codroipo — Codroipo** [*] photo-missing-registry
 - **it-pordenone — Pordenone** [*] photo-missing-registry
 - **it-forli — Forlì** [*] photo-missing-registry
+- **it-lazio — Lazio** [*] regional-photo-present — Regional hub must not have a hero photo or reusable photo-index entry
 - **it-fara-in-sabina — Fara in Sabina** [*] photo-missing-registry
+- **it-abruzzo — Abruzzo** [*] regional-photo-present — Regional hub must not have a hero photo or reusable photo-index entry
+- **it-campania — Campania** [*] regional-photo-present — Regional hub must not have a hero photo or reusable photo-index entry
 - **it-sardegna — Sardegna** [*] regional-photo-present — Regional hub must not have a hero photo or reusable photo-index entry
 
 ### SK/Trenčianský kraj
