@@ -1,5 +1,5 @@
 {
-  "registry_version": 1009,
+  "registry_version": 1010,
   "purpose": "Curated registry of regional hub pages for Europe Explorer. Separate from destination pages and the interactive map dataset. Membership is explicit and may overlap.",
   "updated_at": "2027-01-01",
   "supported_languages": [
@@ -5985,7 +5985,10 @@
       "indexing_status": "unknown",
       "route": "/places/france/pays-de-la-loire",
       "source_file": "seo-pages/places/france/pays-de-la-loire.js",
-      "destination_ids": [],
+      "destination_ids": [
+        "fr-nantes",
+        "fr-saint-nazaire"
+      ],
       "child_region_ids": [],
       "supported_languages": [
         "cs",

@@ -2752,7 +2752,7 @@ První společně potvrzené destinace v pořadí výroby:
 2723. Orléans — HOTOVO
 2724. Olivet — HOTOVO
 
-2725. Pays de la Loire
+2725. Pays de la Loire — HOTOVO
 2726. Nantes
 2727. Saint-Nazaire
 2728. Angers
