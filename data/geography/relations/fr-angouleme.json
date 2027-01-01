@@ -27,6 +27,14 @@
         "distance_km": 92
       },
       {
+        "id": "fr-bergerac",
+        "name": "Bergerac",
+        "route": "/places/france/bergerac",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 92
+      },
+      {
         "id": "fr-la-rochelle",
         "name": "La Rochelle",
         "route": "/places/france/la-rochelle",
@@ -57,14 +65,6 @@
         "country_code": "FR",
         "type": "city",
         "distance_km": 145
-      },
-      {
-        "id": "fr-aubusson",
-        "name": "Aubusson",
-        "route": "/places/france/aubusson",
-        "country_code": "FR",
-        "type": "city",
-        "distance_km": 160
       }
     ],
     "de": [
@@ -93,6 +93,14 @@
         "distance_km": 92
       },
       {
+        "id": "fr-bergerac",
+        "name": "Bergerac",
+        "route": "/places/france/bergerac",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 92
+      },
+      {
         "id": "fr-la-rochelle",
         "name": "La Rochelle",
         "route": "/places/france/la-rochelle",
@@ -123,14 +131,6 @@
         "country_code": "FR",
         "type": "city",
         "distance_km": 145
-      },
-      {
-        "id": "fr-aubusson",
-        "name": "Aubusson",
-        "route": "/places/france/aubusson",
-        "country_code": "FR",
-        "type": "city",
-        "distance_km": 160
       }
     ],
     "en": [
@@ -159,6 +159,14 @@
         "distance_km": 92
       },
       {
+        "id": "fr-bergerac",
+        "name": "Bergerac",
+        "route": "/places/france/bergerac",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 92
+      },
+      {
         "id": "fr-la-rochelle",
         "name": "La Rochelle",
         "route": "/places/france/la-rochelle",
@@ -189,14 +197,6 @@
         "country_code": "FR",
         "type": "city",
         "distance_km": 145
-      },
-      {
-        "id": "fr-aubusson",
-        "name": "Aubusson",
-        "route": "/places/france/aubusson",
-        "country_code": "FR",
-        "type": "city",
-        "distance_km": 160
       }
     ],
     "es": [
@@ -225,6 +225,14 @@
         "distance_km": 92
       },
       {
+        "id": "fr-bergerac",
+        "name": "Bergerac",
+        "route": "/places/france/bergerac",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 92
+      },
+      {
         "id": "fr-la-rochelle",
         "name": "La Rochelle",
         "route": "/places/france/la-rochelle",
@@ -255,14 +263,6 @@
         "country_code": "FR",
         "type": "city",
         "distance_km": 145
-      },
-      {
-        "id": "fr-aubusson",
-        "name": "Aubusson",
-        "route": "/places/france/aubusson",
-        "country_code": "FR",
-        "type": "city",
-        "distance_km": 160
       }
     ],
     "fr": [
@@ -291,6 +291,14 @@
         "distance_km": 92
       },
       {
+        "id": "fr-bergerac",
+        "name": "Bergerac",
+        "route": "/places/france/bergerac",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 92
+      },
+      {
         "id": "fr-la-rochelle",
         "name": "La Rochelle",
         "route": "/places/france/la-rochelle",
@@ -321,14 +329,6 @@
         "country_code": "FR",
         "type": "city",
         "distance_km": 145
-      },
-      {
-        "id": "fr-aubusson",
-        "name": "Aubusson",
-        "route": "/places/france/aubusson",
-        "country_code": "FR",
-        "type": "city",
-        "distance_km": 160
       }
     ],
     "it": [
@@ -357,67 +357,9 @@
         "distance_km": 92
       },
       {
-        "id": "fr-la-rochelle",
-        "name": "La Rochelle",
-        "route": "/places/france/la-rochelle",
-        "country_code": "FR",
-        "type": "city",
-        "distance_km": 116
-      },
-      {
-        "id": "fr-brive-la-gaillarde",
-        "name": "Brive-la-Gaillarde",
-        "route": "/places/france/brive-la-gaillarde",
-        "country_code": "FR",
-        "type": "city",
-        "distance_km": 121
-      },
-      {
-        "id": "fr-tulle",
-        "name": "Tulle",
-        "route": "/places/france/tulle",
-        "country_code": "FR",
-        "type": "city",
-        "distance_km": 133
-      },
-      {
-        "id": "fr-gueret",
-        "name": "Guéret",
-        "route": "/places/france/gueret",
-        "country_code": "FR",
-        "type": "city",
-        "distance_km": 145
-      },
-      {
-        "id": "fr-aubusson",
-        "name": "Aubusson",
-        "route": "/places/france/aubusson",
-        "country_code": "FR",
-        "type": "city",
-        "distance_km": 160
-      }
-    ],
-    "nl": [
-      {
-        "id": "fr-cognac",
-        "name": "Cognac",
-        "route": "/places/france/cognac",
-        "country_code": "FR",
-        "type": "city",
-        "distance_km": 38
-      },
-      {
-        "id": "fr-perigueux",
-        "name": "Périgueux",
-        "route": "/places/france/perigueux",
-        "country_code": "FR",
-        "type": "city",
-        "distance_km": 68
-      },
-      {
-        "id": "fr-rochefort",
-        "name": "Rochefort",
-        "route": "/places/france/rochefort",
+        "id": "fr-bergerac",
+        "name": "Bergerac",
+        "route": "/places/france/bergerac",
         "country_code": "FR",
         "type": "city",
         "distance_km": 92
@@ -453,14 +395,72 @@
         "country_code": "FR",
         "type": "city",
         "distance_km": 145
-      },
+      }
+    ],
+    "nl": [
       {
-        "id": "fr-aubusson",
-        "name": "Aubusson",
-        "route": "/places/france/aubusson",
+        "id": "fr-cognac",
+        "name": "Cognac",
+        "route": "/places/france/cognac",
         "country_code": "FR",
         "type": "city",
-        "distance_km": 160
+        "distance_km": 38
+      },
+      {
+        "id": "fr-perigueux",
+        "name": "Périgueux",
+        "route": "/places/france/perigueux",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 68
+      },
+      {
+        "id": "fr-rochefort",
+        "name": "Rochefort",
+        "route": "/places/france/rochefort",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 92
+      },
+      {
+        "id": "fr-bergerac",
+        "name": "Bergerac",
+        "route": "/places/france/bergerac",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 92
+      },
+      {
+        "id": "fr-la-rochelle",
+        "name": "La Rochelle",
+        "route": "/places/france/la-rochelle",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 116
+      },
+      {
+        "id": "fr-brive-la-gaillarde",
+        "name": "Brive-la-Gaillarde",
+        "route": "/places/france/brive-la-gaillarde",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 121
+      },
+      {
+        "id": "fr-tulle",
+        "name": "Tulle",
+        "route": "/places/france/tulle",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 133
+      },
+      {
+        "id": "fr-gueret",
+        "name": "Guéret",
+        "route": "/places/france/gueret",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 145
       }
     ]
   }

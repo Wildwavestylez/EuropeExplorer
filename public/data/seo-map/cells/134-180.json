@@ -1,0 +1,40 @@
+{
+  "cell_id": "134-180",
+  "bounds": {
+    "minLat": 44,
+    "maxLat": 45,
+    "minLon": 0,
+    "maxLon": 1
+  },
+  "destinations": [
+    {
+      "id": "fr-bergerac",
+      "name": "Bergerac",
+      "localized_names": {
+        "cs": "Bergerac",
+        "de": "Bergerac",
+        "en": "Bergerac",
+        "es": "Bergerac",
+        "fr": "Bergerac",
+        "it": "Bergerac",
+        "nl": "Bergerac"
+      },
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 44.85052,
+        "lon": 0.48291
+      },
+      "route": "/places/france/bergerac",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "registry_version": 2065,
+  "registry_version": 2066,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2027-01-01",
   "supported_languages": [
@@ -111180,6 +111180,74 @@
       "editorial_summary": "Périgueux has a history that reaches far beyond the present town. Its predecessor, Vesunna, was the Roman centre of the Petrocorii, with origins in the first century BC. In the third century, a defensive wall enclosed the settlement, and builders reused stone blocks taken from earlier public monuments. A new focus emerged on the hill above the Isle: by the tenth century, a monastic and pilgrimage centre had formed around the shrine of Saint Front. Two urban communities grew alongside one another, the Cité and Puy-Saint-Front, and were united by an act in 1240. Today the cathedral of Saint-Front rises above the medieval streets, its domes and forms recalling Byzantine architecture. These overlapping histories still give the town its distinctive character.",
       "source_notes": "The City of Périgueux documents Vesunna, the medieval union of the Cité and Puy-Saint-Front in 1240, and the cathedral's UNESCO status since 1998. Wikimedia Commons confirms author Olivier2000 and public-domain dedication.",
       "created_from": "SEO_SEQUENCE item 2754",
+      "created_by": "Europe Explorer editorial workflow"
+    },
+    {
+      "id": "fr-bergerac",
+      "name": "Bergerac",
+      "country_code": "FR",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/bergerac",
+      "source_file": "seo-pages/places/france/bergerac.js",
+      "coordinates": {
+        "lat": 44.85052,
+        "lon": 0.48291
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bergerac",
+        "de": "Bergerac",
+        "en": "Bergerac",
+        "es": "Bergerac",
+        "fr": "Bergerac",
+        "it": "Bergerac",
+        "nl": "Bergerac"
+      },
+      "aliases": [
+        "Bergerac",
+        "Bergerac, France",
+        "Bergerac, Dordogne",
+        "Bergerac, Nouvelle-Aquitaine"
+      ],
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Bergerac_-_Place_de_la_Myrpe.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Bergerac_-_Place_de_la_Myrpe.jpg",
+        "author": "Benjamin Smith",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 6256,
+        "height": 4174
+      },
+      "sources": [
+        "https://www.bergerac.fr/decouvrir-bergerac/patrimoine/",
+        "https://www.bergerac.fr/directory/dordonha/",
+        "https://www.bergerac.fr/decouvrir-bergerac/atouts-de-bergerac/",
+        "https://commons.wikimedia.org/wiki/File:Bergerac_-_Place_de_la_Myrpe.jpg"
+      ],
+      "official_sources": [
+        "https://www.bergerac.fr/decouvrir-bergerac/patrimoine/",
+        "https://www.bergerac.fr/directory/dordonha/",
+        "https://www.bergerac.fr/decouvrir-bergerac/atouts-de-bergerac/"
+      ],
+      "editorial_notes": "Map centre: Place de la Myrpe and the old town, 44.85052, 0.48291, zoom 16. Hero photo: Bergerac - Place de la Myrpe.jpg, Benjamin Smith, CC BY-SA 4.0.",
+      "editorial_summary": "Bergerac grew on the banks of the Dordogne, and for centuries the river shaped the town’s fortunes. It linked the inland vineyards with the Atlantic, allowing local wine to travel to distant ports. Trading connections reached England, the Netherlands and other parts of northern Europe. The old centre still reflects that mercantile past through timber-framed houses, narrow streets and small squares that open towards the water. Place de la Myrpe is one of its most evocative corners, with historic façades and a statue of Cyrano, the literary figure Edmond Rostand made part of the town’s identity. Nearby are the old river port and the bridge across the Dordogne. The river and its banks remain a defining part of everyday life in the town.",
+      "source_notes": "Bergerac City documents the river trade, wine export, historic bridge and the Ville d’Art et d’Histoire label; Dordonha interprets the urban heritage. Wikimedia Commons confirms author Benjamin Smith and CC BY-SA 4.0.",
+      "created_from": "SEO_SEQUENCE item 2755",
       "created_by": "Europe Explorer editorial workflow"
     }
   ],
