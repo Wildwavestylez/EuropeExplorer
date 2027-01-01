@@ -2778,7 +2778,7 @@ První společně potvrzené destinace v pořadí výroby:
 2746. Angoulême — HOTOVO
 2747. Cognac — HOTOVO
 2748. La Rochelle — HOTOVO
-2749. Rochefort
+2749. Rochefort — HOTOVO
 2750. Tulle
 2751. Brive-la-Gaillarde
 2752. Guéret
