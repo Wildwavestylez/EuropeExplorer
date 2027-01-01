@@ -1,14 +1,14 @@
 {
   "mode": "dry-run",
-  "batch": "Europe follow-up: 7 residual live photo URL failures",
+  "batch": "Europe follow-up: 8 residual live photo URL failures",
   "countryCode": "ALL",
-  "batchSize": 7,
+  "batchSize": 8,
   "batchOffset": 0,
   "expectedMissing": 0,
   "expectedDuplicatePhotos": 0,
   "applyAfterReview": false,
-  "scriptRevision": "country-generic-live-url-repair-global-complete",
-  "runNote": "Dry-run only. Pre-apply live photo health run 53077064642 found 26 residual broken URLs after the earlier German batch. The 19 non-DE targets were repaired in 588f0ca8. This follow-up covers 7 additional residual URLs: 5 Germany (Contwig, Einbeck, Speyer, Trier, Zeulenroda-Triebes), Italy (Anzio), Slovakia (Brezno). First dry-run found 6/7; Brezno's old file page was not found, so this rerun uses the verified high-resolution Štefánikovo Square file. No apply is authorized until all 7 pass. Brezno attribution is normalized to the photographer's name, Patrik Kunec, rather than the Commons talk-page wrapper text.",
+  "scriptRevision": "country-generic-live-url-repair-json-page-aware",
+  "runNote": "Dry-run only. Full live photo health run 53078302561 found 8 residual failures after the 19-photo batch: 5 Germany (Contwig, Einbeck, Speyer, Trier, Zeulenroda-Triebes), Italy (Anzio), Slovakia (Brezno and Liptovský Mikuláš). Liptovský Mikuláš uses a shared renderer with page JSON as the source of truth; the previous script updated only an unused wrapper PHOTO object, so the old URL survived. The repair script now updates imported page JSON photo data as well as ordinary source modules. No apply until all 8 candidates pass.",
   "reviewedRejectIds": [],
   "targetSnapshot": [
     {
@@ -37,6 +37,10 @@
     },
     {
       "id": "sk-brezno",
+      "type": "photo-url-broken"
+    },
+    {
+      "id": "sk-liptovsky-mikulas",
       "type": "photo-url-broken"
     }
   ],
@@ -69,6 +73,11 @@
       "fileTitle": "File:Brezno - Štefánikovo nám. č. 13.JPG",
       "matchNote": "Historic burgher house at Štefánikovo Square in Brezno; Commons file page identifies the town and main-square location, original 3583×2436, CC BY-SA 4.0.",
       "attribution": "Patrik Kunec"
+    },
+    "sk-liptovsky-mikulas": {
+      "fileTitle": "File:Liptovský Mikuláš, Náměstí Osvoboditelů (květen 2024).jpg",
+      "matchNote": "High-resolution photo of Námestie Osloboditeľov in Liptovský Mikuláš; previously reviewed Commons file page, 4080×2296, CC BY 4.0. Update the shared-renderer page JSON as the source of truth.",
+      "attribution": "Vojtasekd"
     }
   }
 }

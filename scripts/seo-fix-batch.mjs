@@ -124,6 +124,26 @@ function patchSource(src,photo){
  src=src.replace(/Foto: [^·]+ · Wikimedia Commons · <a href="[^"]+">[^<]+<\/a>/g,'Foto: '+author+' · Wikimedia Commons · <a href="'+file+'">'+license+'</a>');
  return src;
 }
+function applyPhotoToSource(file, photo, id, dimensions) {
+ const sourceText = fs.readFileSync(file, 'utf8');
+ const pageImport = sourceText.match(/import\s+page\s+from\s+["']([^"']+\.json)["']/);
+ if (pageImport) {
+  const pageDataFile = path.resolve(path.dirname(file), pageImport[1]);
+  if (!fs.existsSync(pageDataFile)) throw new Error('Missing JSON-backed page data for ' + id + ': ' + pageDataFile);
+  const pageData = JSON.parse(fs.readFileSync(pageDataFile, 'utf8'));
+  const pagePhoto = pageData.photo && typeof pageData.photo === 'object' ? pageData.photo : {};
+  for (const key of ['src', 'filePage', 'author', 'license', 'licenseUrl', 'source']) {
+   if (photo[key] !== undefined) pagePhoto[key] = photo[key];
+  }
+  if (dimensions?.width) pagePhoto.width = dimensions.width;
+  if (dimensions?.height) pagePhoto.height = dimensions.height;
+  pageData.photo = pagePhoto;
+  fs.writeFileSync(pageDataFile, JSON.stringify(pageData, null, 2) + '\n');
+  console.log('Updated JSON-backed photo data for ' + id + ': ' + pageDataFile);
+  return;
+ }
+ fs.writeFileSync(file, patchSource(sourceText, photo));
+}
 function stripHubPhotoSource(source){
  let s=source;
  s=s.replace(/<meta\s+property=["']og:image["'][^>]*>/gi,"")
@@ -208,7 +228,7 @@ if(process.argv.includes('--apply-report')){
    if(!d||(countryCode!=='ALL'&&d.country_code!==countryCode)||d.source_file!==item.sourceFile||!fs.existsSync(file))throw Error('Apply target source/registry mismatch: '+item.id);
    if(!p.src?.startsWith('https://upload.wikimedia.org/')||!p.filePage?.startsWith('https://commons.wikimedia.org/wiki/File:')||!p.author||!allowed.test(p.license)||!licenseUrlAllowed.test(p.licenseUrl||''))throw Error('Reviewed photo metadata failed strict validation: '+item.id);
    if(!item.dimensions||item.dimensions.width<minWidth||item.dimensions.height<minHeight)throw Error('Reviewed photo dimensions failed: '+item.id);
-   fs.writeFileSync(file,patchSource(fs.readFileSync(file,'utf8'),p));out.photos[item.id]=p;report.summary.applied++;
+   applyPhotoToSource(file,p,item.id,item.dimensions);out.photos[item.id]=p;report.summary.applied++;
   }
   fs.writeFileSync(INDEX,JSON.stringify(out,null,2)+'\n');fs.writeFileSync(REPORT,JSON.stringify(report,null,2)+'\n');
   console.log('Applied '+report.summary.applied+' reviewed safe photos; '+report.summary.uncertain+' uncertain cases remain unchanged.');
@@ -227,7 +247,7 @@ const used=new Set(Object.values(index.photos||{}).map(x=>x.src));
  }
  fs.mkdirSync(path.dirname(REPORT),{recursive:true});fs.writeFileSync(REPORT,JSON.stringify(report,null,2)+'\n');
  console.log(countryName+' photo batch summary:',JSON.stringify(report.summary));console.log('Audit count check:',JSON.stringify(report.auditCounts));console.log('Verified candidates:');for(const i of report.items.filter(x=>x.photo))console.log('- '+i.id+' | '+i.name+' | '+i.source+' | '+i.fileTitle+' | '+i.photo.license+' | '+i.photo.author);console.log('Uncertain candidates:');for(const i of report.items.filter(x=>x.uncertain))console.log('- '+i.id+' | '+i.name+' | '+i.type+' | '+i.uncertain+(i.details?' | '+JSON.stringify(i.details):''));
- if(mode==='apply'){const regionDoc=JSON.parse(fs.readFileSync(path.join(ROOT,'data/geography/regions.json'),'utf8')),regionalHubIds=new Set((regionDoc.regions||[]).filter(r=>r.record_status==='active'&&['source_implemented','published'].includes(r.publication_status)&&r.route&&r.source_file).map(r=>r.id));for(const d of registry.destinations)if(regionalHubIds.has(d.id))delete d.photo;fs.writeFileSync(REG,JSON.stringify(registry,null,2)+'\n');const out=JSON.parse(fs.readFileSync(INDEX,'utf8'));out.photos=out.photos||{};for(const i of report.items.filter(x=>x.photo)){const d=registry.destinations.find(x=>x.id===i.id),file=path.join(ROOT,d.source_file);if(!fs.existsSync(file))throw Error('missing source '+d.source_file);fs.writeFileSync(file,patchSource(fs.readFileSync(file,'utf8'),i.photo));out.photos[i.id]=i.photo;report.summary.applied++;}fs.writeFileSync(INDEX,JSON.stringify(out,null,2)+'\n');fs.writeFileSync(REPORT,JSON.stringify(report,null,2)+'\n');console.log('Applied only verified photo matches for '+countryName+'; uncertain cases remain unchanged.');}
+ if(mode==='apply'){const regionDoc=JSON.parse(fs.readFileSync(path.join(ROOT,'data/geography/regions.json'),'utf8')),regionalHubIds=new Set((regionDoc.regions||[]).filter(r=>r.record_status==='active'&&['source_implemented','published'].includes(r.publication_status)&&r.route&&r.source_file).map(r=>r.id));for(const d of registry.destinations)if(regionalHubIds.has(d.id))delete d.photo;fs.writeFileSync(REG,JSON.stringify(registry,null,2)+'\n');const out=JSON.parse(fs.readFileSync(INDEX,'utf8'));out.photos=out.photos||{};for(const i of report.items.filter(x=>x.photo)){const d=registry.destinations.find(x=>x.id===i.id),file=path.join(ROOT,d.source_file);if(!fs.existsSync(file))throw Error('missing source '+d.source_file);applyPhotoToSource(file,i.photo,i.id,i.dimensions);out.photos[i.id]=i.photo;report.summary.applied++;}fs.writeFileSync(INDEX,JSON.stringify(out,null,2)+'\n');fs.writeFileSync(REPORT,JSON.stringify(report,null,2)+'\n');console.log('Applied only verified photo matches for '+countryName+'; uncertain cases remain unchanged.');}
  if(report.batch.hasNext)console.log('NEXT BATCH OFFSET: '+(batchOffset+targets.length));
 }
 main().catch(e=>{console.error(e.stack||e);process.exit(1);});
