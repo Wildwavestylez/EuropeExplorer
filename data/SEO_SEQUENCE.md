@@ -2771,12 +2771,12 @@ První společně potvrzené destinace v pořadí výroby:
 2740. Brest — HOTOVO
 2741. Rennes — HOTOVO
 2742. Saint-Malo — HOTOVO
-2743. Vannes
-2744. Lorient
+2743. Vannes — HOTOVO
+2744. Lorient — HOTOVO
 
-2745. Nouvelle-Aquitaine
-2746. Angoulême
-2747. Cognac
+2745. Nouvelle-Aquitaine — HOTOVO
+2746. Angoulême — HOTOVO
+2747. Cognac — HOTOVO
 2748. La Rochelle
 2749. Rochefort
 2750. Tulle
