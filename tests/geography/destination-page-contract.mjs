@@ -846,6 +846,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'france/lille.js', slug: '/places/france/lille', name: 'Lille', lat: '50.6372', lon: '3.063', mapLat: '50.6372', mapLon: '3.063', entityType: 'City', storyMinLength: 700, storyMaxLength: 800, photoPolicy: 'required' },
   { file: 'france/roubaix.js', slug: '/places/france/roubaix', name: 'Roubaix', lat: '50.692125', lon: '3.167667', mapLat: '50.692125', mapLon: '3.167667', entityType: 'City', storyMinLength: 700, storyMaxLength: 800, photoPolicy: 'required' },
   { file: 'france/valenciennes.js', slug: '/places/france/valenciennes', name: 'Valenciennes', lat: '50.3579', lon: '3.5238', mapLat: '50.3579', mapLon: '3.5238', entityType: 'City', storyMinLength: 700, storyMaxLength: 800, photoPolicy: 'required' },
+  { file: 'france/arras.js', slug: '/places/france/arras', name: 'Arras', lat: '50.2914', lon: '2.7775', mapLat: '50.2914', mapLon: '2.7775', entityType: 'City', storyMinLength: 700, storyMaxLength: 800, photoPolicy: 'required' },
   { file: 'france/argenteuil.js', slug: '/places/france/argenteuil', name: 'Argenteuil', lat: '48.942603', lon: '2.245919', mapLat: '48.942603', mapLon: '2.245919', entityType: 'City', storyMinLength: 700, storyMaxLength: 800, photoPolicy: 'required' },
 ])
 
