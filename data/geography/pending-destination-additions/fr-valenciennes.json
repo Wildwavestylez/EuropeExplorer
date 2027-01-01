@@ -1,0 +1,67 @@
+{
+  "id": "fr-valenciennes",
+  "name": "Valenciennes",
+  "country_code": "FR",
+  "type": "city",
+  "significance_tier": "tier_2",
+  "record_status": "active",
+  "publication_status": "source_implemented",
+  "deployment_verified": false,
+  "indexing_status": "unknown",
+  "route": "/places/france/valenciennes",
+  "source_file": "seo-pages/places/france/valenciennes.js",
+  "coordinates": {
+    "lat": 50.3579,
+    "lon": 3.5238
+  },
+  "parent_id": null,
+  "discovery_scope": "global",
+  "supported_languages": [
+    "cs",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "nl"
+  ],
+  "localized_names": {
+    "cs": "Valenciennes",
+    "de": "Valenciennes",
+    "en": "Valenciennes",
+    "es": "Valenciennes",
+    "fr": "Valenciennes",
+    "it": "Valenciennes",
+    "nl": "Valenciennes"
+  },
+  "aliases": [
+    "Valenciennes",
+    "Valenciennes, Nord",
+    "Valenciennes, France"
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Valenciennes-place_d%27armes.jpg",
+    "filePage": "https://commons.wikimedia.org/wiki/File:Valenciennes-place_d%27armes.jpg",
+    "author": "R59",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "width": 2048,
+    "height": 1536
+  },
+  "sources": [
+    "https://www.tourismevalenciennes.fr/decouvrir/villes-villages/decouvrir-valenciennes/",
+    "https://www.tourismevalenciennes.fr/offres/valenciennes-a-lessentiel-valenciennes-fr-5420818/",
+    "https://sites-vauban.org/en/node/7819",
+    "https://commons.wikimedia.org/wiki/File:Valenciennes-place_d%27armes.jpg"
+  ],
+  "official_sources": [
+    "https://www.tourismevalenciennes.fr/decouvrir/villes-villages/decouvrir-valenciennes/",
+    "https://www.tourismevalenciennes.fr/offres/valenciennes-a-lessentiel-valenciennes-fr-5420818/",
+    "https://sites-vauban.org/en/node/7819"
+  ],
+  "editorial_notes": "Map centre: Place d’Armes, 50.357900, 3.523800, zoom 16. Hero photo: Place d’Armes in winter, R59, CC BY-SA 3.0, Wikimedia Commons; original 2048×1536. Regional guide: Hauts-de-France. France postal-code layer not yet available.",
+  "editorial_summary": "Valenciennes propojuje středověké město na soutoku řek, uměleckou tradici Watteaua a Carpeauxe a pozůstatky někdejší pevnosti.",
+  "source_notes": "Valenciennes Tourism and Convention Bureau: Watteau, Carpeaux, old town, Saint-Géry and Fine Arts Museum inaugurated 1909; first municipal museum 1834. Network of Vauban Major Sites: city at Escaut/Rhonelle confluence, Roman and medieval fortifications, dismantled 1889–1893. Wikimedia Commons image metadata and CC BY-SA 3.0.",
+  "created_from": "seo_sequence_2653",
+  "created_by": "Europe Explorer editorial workflow"
+}
