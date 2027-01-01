@@ -11,6 +11,22 @@
         "distance_km": 36
       },
       {
+        "id": "fr-dole",
+        "name": "Dole",
+        "route": "/places/france/dole",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "fr-lons-le-saunier",
+        "name": "Lons-le-Saunier",
+        "route": "/places/france/lons-le-saunier",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 67
+      },
+      {
         "id": "fr-besancon",
         "name": "Besançon",
         "route": "/places/france/besancon",
@@ -25,6 +41,14 @@
         "country_code": "FR",
         "type": "city",
         "distance_km": 123
+      },
+      {
+        "id": "fr-nevers",
+        "name": "Nevers",
+        "route": "/places/france/nevers",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 127
       },
       {
         "id": "ch-geneve",
@@ -41,30 +65,6 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 148
-      },
-      {
-        "id": "fr-troyes",
-        "name": "Troyes",
-        "route": "/places/france/troyes",
-        "country_code": "FR",
-        "type": "city",
-        "distance_km": 153
-      },
-      {
-        "id": "fr-montbeliard",
-        "name": "Montbéliard",
-        "route": "/places/france/montbeliard",
-        "country_code": "FR",
-        "type": "city",
-        "distance_km": 157
-      },
-      {
-        "id": "ch-neuchatel",
-        "name": "Neuchâtel",
-        "route": "/places/switzerland/neuchatel",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 159
       }
     ],
     "de": [
@@ -75,6 +75,22 @@
         "country_code": "FR",
         "type": "city",
         "distance_km": 36
+      },
+      {
+        "id": "fr-dole",
+        "name": "Dole",
+        "route": "/places/france/dole",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "fr-lons-le-saunier",
+        "name": "Lons-le-Saunier",
+        "route": "/places/france/lons-le-saunier",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 67
       },
       {
         "id": "fr-besancon",
@@ -91,6 +107,14 @@
         "country_code": "FR",
         "type": "city",
         "distance_km": 123
+      },
+      {
+        "id": "fr-nevers",
+        "name": "Nevers",
+        "route": "/places/france/nevers",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 127
       },
       {
         "id": "ch-geneve",
@@ -107,30 +131,6 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 148
-      },
-      {
-        "id": "fr-troyes",
-        "name": "Troyes",
-        "route": "/places/france/troyes",
-        "country_code": "FR",
-        "type": "city",
-        "distance_km": 153
-      },
-      {
-        "id": "fr-montbeliard",
-        "name": "Montbéliard",
-        "route": "/places/france/montbeliard",
-        "country_code": "FR",
-        "type": "city",
-        "distance_km": 157
-      },
-      {
-        "id": "ch-neuchatel",
-        "name": "Neuenburg",
-        "route": "/places/switzerland/neuchatel",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 159
       }
     ],
     "en": [
@@ -141,6 +141,22 @@
         "country_code": "FR",
         "type": "city",
         "distance_km": 36
+      },
+      {
+        "id": "fr-dole",
+        "name": "Dole",
+        "route": "/places/france/dole",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "fr-lons-le-saunier",
+        "name": "Lons-le-Saunier",
+        "route": "/places/france/lons-le-saunier",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 67
       },
       {
         "id": "fr-besancon",
@@ -157,6 +173,14 @@
         "country_code": "FR",
         "type": "city",
         "distance_km": 123
+      },
+      {
+        "id": "fr-nevers",
+        "name": "Nevers",
+        "route": "/places/france/nevers",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 127
       },
       {
         "id": "ch-geneve",
@@ -173,30 +197,6 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 148
-      },
-      {
-        "id": "fr-troyes",
-        "name": "Troyes",
-        "route": "/places/france/troyes",
-        "country_code": "FR",
-        "type": "city",
-        "distance_km": 153
-      },
-      {
-        "id": "fr-montbeliard",
-        "name": "Montbéliard",
-        "route": "/places/france/montbeliard",
-        "country_code": "FR",
-        "type": "city",
-        "distance_km": 157
-      },
-      {
-        "id": "ch-neuchatel",
-        "name": "Neuchâtel",
-        "route": "/places/switzerland/neuchatel",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 159
       }
     ],
     "es": [
@@ -207,6 +207,22 @@
         "country_code": "FR",
         "type": "city",
         "distance_km": 36
+      },
+      {
+        "id": "fr-dole",
+        "name": "Dole",
+        "route": "/places/france/dole",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "fr-lons-le-saunier",
+        "name": "Lons-le-Saunier",
+        "route": "/places/france/lons-le-saunier",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 67
       },
       {
         "id": "fr-besancon",
@@ -223,6 +239,14 @@
         "country_code": "FR",
         "type": "city",
         "distance_km": 123
+      },
+      {
+        "id": "fr-nevers",
+        "name": "Nevers",
+        "route": "/places/france/nevers",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 127
       },
       {
         "id": "ch-geneve",
@@ -239,30 +263,6 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 148
-      },
-      {
-        "id": "fr-troyes",
-        "name": "Troyes",
-        "route": "/places/france/troyes",
-        "country_code": "FR",
-        "type": "city",
-        "distance_km": 153
-      },
-      {
-        "id": "fr-montbeliard",
-        "name": "Montbéliard",
-        "route": "/places/france/montbeliard",
-        "country_code": "FR",
-        "type": "city",
-        "distance_km": 157
-      },
-      {
-        "id": "ch-neuchatel",
-        "name": "Neuchâtel",
-        "route": "/places/switzerland/neuchatel",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 159
       }
     ],
     "fr": [
@@ -273,6 +273,22 @@
         "country_code": "FR",
         "type": "city",
         "distance_km": 36
+      },
+      {
+        "id": "fr-dole",
+        "name": "Dole",
+        "route": "/places/france/dole",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "fr-lons-le-saunier",
+        "name": "Lons-le-Saunier",
+        "route": "/places/france/lons-le-saunier",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 67
       },
       {
         "id": "fr-besancon",
@@ -289,6 +305,14 @@
         "country_code": "FR",
         "type": "city",
         "distance_km": 123
+      },
+      {
+        "id": "fr-nevers",
+        "name": "Nevers",
+        "route": "/places/france/nevers",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 127
       },
       {
         "id": "ch-geneve",
@@ -305,30 +329,6 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 148
-      },
-      {
-        "id": "fr-troyes",
-        "name": "Troyes",
-        "route": "/places/france/troyes",
-        "country_code": "FR",
-        "type": "city",
-        "distance_km": 153
-      },
-      {
-        "id": "fr-montbeliard",
-        "name": "Montbéliard",
-        "route": "/places/france/montbeliard",
-        "country_code": "FR",
-        "type": "city",
-        "distance_km": 157
-      },
-      {
-        "id": "ch-neuchatel",
-        "name": "Neuchâtel",
-        "route": "/places/switzerland/neuchatel",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 159
       }
     ],
     "it": [
@@ -339,6 +339,22 @@
         "country_code": "FR",
         "type": "city",
         "distance_km": 36
+      },
+      {
+        "id": "fr-dole",
+        "name": "Dole",
+        "route": "/places/france/dole",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "fr-lons-le-saunier",
+        "name": "Lons-le-Saunier",
+        "route": "/places/france/lons-le-saunier",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 67
       },
       {
         "id": "fr-besancon",
@@ -355,6 +371,14 @@
         "country_code": "FR",
         "type": "city",
         "distance_km": 123
+      },
+      {
+        "id": "fr-nevers",
+        "name": "Nevers",
+        "route": "/places/france/nevers",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 127
       },
       {
         "id": "ch-geneve",
@@ -371,30 +395,6 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 148
-      },
-      {
-        "id": "fr-troyes",
-        "name": "Troyes",
-        "route": "/places/france/troyes",
-        "country_code": "FR",
-        "type": "city",
-        "distance_km": 153
-      },
-      {
-        "id": "fr-montbeliard",
-        "name": "Montbéliard",
-        "route": "/places/france/montbeliard",
-        "country_code": "FR",
-        "type": "city",
-        "distance_km": 157
-      },
-      {
-        "id": "ch-neuchatel",
-        "name": "Neuchâtel",
-        "route": "/places/switzerland/neuchatel",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 159
       }
     ],
     "nl": [
@@ -405,6 +405,22 @@
         "country_code": "FR",
         "type": "city",
         "distance_km": 36
+      },
+      {
+        "id": "fr-dole",
+        "name": "Dole",
+        "route": "/places/france/dole",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "fr-lons-le-saunier",
+        "name": "Lons-le-Saunier",
+        "route": "/places/france/lons-le-saunier",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 67
       },
       {
         "id": "fr-besancon",
@@ -423,6 +439,14 @@
         "distance_km": 123
       },
       {
+        "id": "fr-nevers",
+        "name": "Nevers",
+        "route": "/places/france/nevers",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 127
+      },
+      {
         "id": "ch-geneve",
         "name": "Genève",
         "route": "/places/switzerland/geneve",
@@ -437,30 +461,6 @@
         "country_code": "CH",
         "type": "city",
         "distance_km": 148
-      },
-      {
-        "id": "fr-troyes",
-        "name": "Troyes",
-        "route": "/places/france/troyes",
-        "country_code": "FR",
-        "type": "city",
-        "distance_km": 153
-      },
-      {
-        "id": "fr-montbeliard",
-        "name": "Montbéliard",
-        "route": "/places/france/montbeliard",
-        "country_code": "FR",
-        "type": "city",
-        "distance_km": 157
-      },
-      {
-        "id": "ch-neuchatel",
-        "name": "Neuchâtel",
-        "route": "/places/switzerland/neuchatel",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 159
       }
     ]
   }

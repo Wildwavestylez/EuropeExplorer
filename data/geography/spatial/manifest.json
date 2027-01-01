@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "generation_mode": "full_spatial_index_bootstrap",
-  "source_registry_version": 2014,
+  "source_registry_version": 2017,
   "cell_size_degrees": 1,
-  "destination_count": 1464,
-  "cell_count": 187,
+  "destination_count": 1467,
+  "cell_count": 189,
   "cells": [
     {
       "id": "125-194",
@@ -1707,6 +1707,56 @@
       "radius_km": 67.993368
     },
     {
+      "id": "136-183",
+      "file": "data/geography/spatial/cells/136-183.json",
+      "destination_count": 1,
+      "locale_counts": {
+        "cs": 1,
+        "de": 1,
+        "en": 1,
+        "es": 1,
+        "fr": 1,
+        "it": 1,
+        "nl": 1
+      },
+      "bounds": {
+        "minLat": 46,
+        "maxLat": 47,
+        "minLon": 3,
+        "maxLon": 4
+      },
+      "center": {
+        "lat": 46.5,
+        "lon": 3.5
+      },
+      "radius_km": 67.595629
+    },
+    {
+      "id": "136-185",
+      "file": "data/geography/spatial/cells/136-185.json",
+      "destination_count": 1,
+      "locale_counts": {
+        "cs": 1,
+        "de": 1,
+        "en": 1,
+        "es": 1,
+        "fr": 1,
+        "it": 1,
+        "nl": 1
+      },
+      "bounds": {
+        "minLat": 46,
+        "maxLat": 47,
+        "minLon": 5,
+        "maxLon": 6
+      },
+      "center": {
+        "lat": 46.5,
+        "lon": 5.5
+      },
+      "radius_km": 67.595629
+    },
+    {
       "id": "136-186",
       "file": "data/geography/spatial/cells/136-186.json",
       "destination_count": 4,
@@ -1984,15 +2034,15 @@
     {
       "id": "137-185",
       "file": "data/geography/spatial/cells/137-185.json",
-      "destination_count": 1,
+      "destination_count": 2,
       "locale_counts": {
-        "cs": 1,
-        "de": 1,
-        "en": 1,
-        "es": 1,
-        "fr": 1,
-        "it": 1,
-        "nl": 1
+        "cs": 2,
+        "de": 2,
+        "en": 2,
+        "es": 2,
+        "fr": 2,
+        "it": 2,
+        "nl": 2
       },
       "bounds": {
         "minLat": 47,

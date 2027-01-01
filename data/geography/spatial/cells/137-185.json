@@ -37,6 +37,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "fr-dole",
+      "name": "Dole",
+      "route": "/places/france/dole",
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.0923,
+        "lon": 5.492
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Dole",
+        "de": "Dole",
+        "en": "Dole",
+        "es": "Dole",
+        "fr": "Dole",
+        "it": "Dole",
+        "nl": "Dole"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }

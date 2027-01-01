@@ -1,0 +1,467 @@
+{
+  "destination_id": "fr-dole",
+  "locales": {
+    "cs": [
+      {
+        "id": "fr-dijon",
+        "name": "Dijon",
+        "route": "/places/france/dijon",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "fr-besancon",
+        "name": "Besançon",
+        "route": "/places/france/besancon",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "fr-lons-le-saunier",
+        "name": "Lons-le-Saunier",
+        "route": "/places/france/lons-le-saunier",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 47
+      },
+      {
+        "id": "fr-beaune",
+        "name": "Beaune",
+        "route": "/places/france/beaune",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "ch-lausanne",
+        "name": "Lausanne",
+        "route": "/places/switzerland/lausanne",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 108
+      },
+      {
+        "id": "fr-montbeliard",
+        "name": "Montbéliard",
+        "route": "/places/france/montbeliard",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 109
+      },
+      {
+        "id": "ch-neuchatel",
+        "name": "Neuchâtel",
+        "route": "/places/switzerland/neuchatel",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 109
+      },
+      {
+        "id": "ch-geneve",
+        "name": "Genève",
+        "route": "/places/switzerland/geneve",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 111
+      }
+    ],
+    "de": [
+      {
+        "id": "fr-dijon",
+        "name": "Dijon",
+        "route": "/places/france/dijon",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "fr-besancon",
+        "name": "Besançon",
+        "route": "/places/france/besancon",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "fr-lons-le-saunier",
+        "name": "Lons-le-Saunier",
+        "route": "/places/france/lons-le-saunier",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 47
+      },
+      {
+        "id": "fr-beaune",
+        "name": "Beaune",
+        "route": "/places/france/beaune",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "ch-lausanne",
+        "name": "Lausanne",
+        "route": "/places/switzerland/lausanne",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 108
+      },
+      {
+        "id": "fr-montbeliard",
+        "name": "Montbéliard",
+        "route": "/places/france/montbeliard",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 109
+      },
+      {
+        "id": "ch-neuchatel",
+        "name": "Neuenburg",
+        "route": "/places/switzerland/neuchatel",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 109
+      },
+      {
+        "id": "ch-geneve",
+        "name": "Genf",
+        "route": "/places/switzerland/geneve",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 111
+      }
+    ],
+    "en": [
+      {
+        "id": "fr-dijon",
+        "name": "Dijon",
+        "route": "/places/france/dijon",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "fr-besancon",
+        "name": "Besançon",
+        "route": "/places/france/besancon",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "fr-lons-le-saunier",
+        "name": "Lons-le-Saunier",
+        "route": "/places/france/lons-le-saunier",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 47
+      },
+      {
+        "id": "fr-beaune",
+        "name": "Beaune",
+        "route": "/places/france/beaune",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "ch-lausanne",
+        "name": "Lausanne",
+        "route": "/places/switzerland/lausanne",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 108
+      },
+      {
+        "id": "fr-montbeliard",
+        "name": "Montbéliard",
+        "route": "/places/france/montbeliard",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 109
+      },
+      {
+        "id": "ch-neuchatel",
+        "name": "Neuchâtel",
+        "route": "/places/switzerland/neuchatel",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 109
+      },
+      {
+        "id": "ch-geneve",
+        "name": "Geneva",
+        "route": "/places/switzerland/geneve",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 111
+      }
+    ],
+    "es": [
+      {
+        "id": "fr-dijon",
+        "name": "Dijon",
+        "route": "/places/france/dijon",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "fr-besancon",
+        "name": "Besançon",
+        "route": "/places/france/besancon",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "fr-lons-le-saunier",
+        "name": "Lons-le-Saunier",
+        "route": "/places/france/lons-le-saunier",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 47
+      },
+      {
+        "id": "fr-beaune",
+        "name": "Beaune",
+        "route": "/places/france/beaune",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "ch-lausanne",
+        "name": "Lausana",
+        "route": "/places/switzerland/lausanne",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 108
+      },
+      {
+        "id": "fr-montbeliard",
+        "name": "Montbéliard",
+        "route": "/places/france/montbeliard",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 109
+      },
+      {
+        "id": "ch-neuchatel",
+        "name": "Neuchâtel",
+        "route": "/places/switzerland/neuchatel",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 109
+      },
+      {
+        "id": "ch-geneve",
+        "name": "Ginebra",
+        "route": "/places/switzerland/geneve",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 111
+      }
+    ],
+    "fr": [
+      {
+        "id": "fr-dijon",
+        "name": "Dijon",
+        "route": "/places/france/dijon",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "fr-besancon",
+        "name": "Besançon",
+        "route": "/places/france/besancon",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "fr-lons-le-saunier",
+        "name": "Lons-le-Saunier",
+        "route": "/places/france/lons-le-saunier",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 47
+      },
+      {
+        "id": "fr-beaune",
+        "name": "Beaune",
+        "route": "/places/france/beaune",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "ch-lausanne",
+        "name": "Lausanne",
+        "route": "/places/switzerland/lausanne",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 108
+      },
+      {
+        "id": "fr-montbeliard",
+        "name": "Montbéliard",
+        "route": "/places/france/montbeliard",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 109
+      },
+      {
+        "id": "ch-neuchatel",
+        "name": "Neuchâtel",
+        "route": "/places/switzerland/neuchatel",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 109
+      },
+      {
+        "id": "ch-geneve",
+        "name": "Genève",
+        "route": "/places/switzerland/geneve",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 111
+      }
+    ],
+    "it": [
+      {
+        "id": "fr-dijon",
+        "name": "Dijon",
+        "route": "/places/france/dijon",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "fr-besancon",
+        "name": "Besançon",
+        "route": "/places/france/besancon",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "fr-lons-le-saunier",
+        "name": "Lons-le-Saunier",
+        "route": "/places/france/lons-le-saunier",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 47
+      },
+      {
+        "id": "fr-beaune",
+        "name": "Beaune",
+        "route": "/places/france/beaune",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "ch-lausanne",
+        "name": "Losanna",
+        "route": "/places/switzerland/lausanne",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 108
+      },
+      {
+        "id": "fr-montbeliard",
+        "name": "Montbéliard",
+        "route": "/places/france/montbeliard",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 109
+      },
+      {
+        "id": "ch-neuchatel",
+        "name": "Neuchâtel",
+        "route": "/places/switzerland/neuchatel",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 109
+      },
+      {
+        "id": "ch-geneve",
+        "name": "Ginevra",
+        "route": "/places/switzerland/geneve",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 111
+      }
+    ],
+    "nl": [
+      {
+        "id": "fr-dijon",
+        "name": "Dijon",
+        "route": "/places/france/dijon",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "fr-besancon",
+        "name": "Besançon",
+        "route": "/places/france/besancon",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "fr-lons-le-saunier",
+        "name": "Lons-le-Saunier",
+        "route": "/places/france/lons-le-saunier",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 47
+      },
+      {
+        "id": "fr-beaune",
+        "name": "Beaune",
+        "route": "/places/france/beaune",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "ch-lausanne",
+        "name": "Lausanne",
+        "route": "/places/switzerland/lausanne",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 108
+      },
+      {
+        "id": "fr-montbeliard",
+        "name": "Montbéliard",
+        "route": "/places/france/montbeliard",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 109
+      },
+      {
+        "id": "ch-neuchatel",
+        "name": "Neuchâtel",
+        "route": "/places/switzerland/neuchatel",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 109
+      },
+      {
+        "id": "ch-geneve",
+        "name": "Genève",
+        "route": "/places/switzerland/geneve",
+        "country_code": "CH",
+        "type": "city",
+        "distance_km": 111
+      }
+    ]
+  }
+}

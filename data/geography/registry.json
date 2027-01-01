@@ -1,5 +1,5 @@
 {
-  "registry_version": 2014,
+  "registry_version": 2017,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2027-01-01",
   "supported_languages": [
@@ -107757,6 +107757,208 @@
       "editorial_summary": "The town grew around a castle on a rocky spur above the meeting of the Allan and Lizaine rivers. In 1397, the marriage of heiress Henriette d’Orbe to Eberhard of Württemberg linked the county to a German principality. For four centuries, court culture and Lutheran Protestantism shaped Montbéliard’s identity and architecture. The castle, with its Henriette and Frédéric towers, now houses a museum and tells the story of the Württemberg rulers. The architect Heinrich Schickhardt also left a lasting mark. In modern times the area became known for industry and the nearby Peugeot works at Sochaux.",
       "source_notes": "Official local tourism/city sources support the editorial content; Wikimedia Commons verifies the hero image author, dimensions and license.",
       "created_from": "SEO_SEQUENCE item 2699",
+      "created_by": "Europe Explorer editorial workflow"
+    },
+    {
+      "id": "fr-dole",
+      "name": "Dole",
+      "country_code": "FR",
+      "type": "city",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/dole",
+      "source_file": "seo-pages/places/france/dole.js",
+      "coordinates": {
+        "lat": 47.0923,
+        "lon": 5.492
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Dole",
+        "de": "Dole",
+        "en": "Dole",
+        "es": "Dole",
+        "fr": "Dole",
+        "it": "Dole",
+        "nl": "Dole"
+      },
+      "aliases": [
+        "Dole",
+        "Dole, France",
+        "Dole, Jura",
+        "Dole, Bourgogne-Franche-Comté"
+      ],
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Dole_-_Basilique_40.jpg?width=1600",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Dole_-_Basilique_40.jpg",
+        "author": "Christophe.Finot",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "width": 3025,
+        "height": 2177
+      },
+      "sources": [
+        "https://www.doledujura.fr/fileadmin/DOLE_DU_JURA_DECOUVRIR_DOLE/S_INSTALLER_A_DOLE/Livret_d_accueil_2022-net.pdf",
+        "https://www.doletourisme.fr/patrimoine-culturel.htm",
+        "https://www.jura-tourism.com/vivre-le-jura/visiter/villes-et-villages/dole/",
+        "https://www.juramusees.fr/site/maison-natale-de-louis-pasteur/"
+      ],
+      "official_sources": [
+        "https://www.doledujura.fr/fileadmin/DOLE_DU_JURA_DECOUVRIR_DOLE/S_INSTALLER_A_DOLE/Livret_d_accueil_2022-net.pdf",
+        "https://www.doletourisme.fr/patrimoine-culturel.htm",
+        "https://www.jura-tourism.com/vivre-le-jura/visiter/villes-et-villages/dole/",
+        "https://www.juramusees.fr/site/maison-natale-de-louis-pasteur/"
+      ],
+      "editorial_notes": "Dole is a city in Bourgogne-Franche-Comté. This seven-language city landing page follows the approved Plzeň layout.",
+      "editorial_summary": "Dole developed beside a fortress above the Doubs and became an important centre of the County of Burgundy in the Middle Ages. From the fifteenth century it housed the regional parliament and a university, retaining its status as a capital until French forces captured it in 1674. Its Renaissance heritage is embodied by the collegiate church of Notre-Dame, built in the sixteenth century after the town was devastated under Louis XI. The tall tower still rises above the old roofs. Nearby, the Canal des Tanneurs winds through the former tanners’ quarter, giving Dole its nickname, the “little Venice of the Jura”. Louis Pasteur was born in a house beside the canal on 27 December 1822; it is now a museum exploring his life and scientific work. The Chat Perché walking route, inspired by writer Marcel Aymé’s childhood in Dole, links the historic lanes and landmarks.",
+      "source_notes": "Official city/tourism sources support the editorial history; Wikimedia Commons verifies the hero image author, dimensions and license.",
+      "created_from": "SEO_SEQUENCE item 2701",
+      "created_by": "Europe Explorer editorial workflow"
+    },
+    {
+      "id": "fr-lons-le-saunier",
+      "name": "Lons-le-Saunier",
+      "country_code": "FR",
+      "type": "city",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/lons-le-saunier",
+      "source_file": "seo-pages/places/france/lons-le-saunier.js",
+      "coordinates": {
+        "lat": 46.6754,
+        "lon": 5.555
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lons-le-Saunier",
+        "de": "Lons-le-Saunier",
+        "en": "Lons-le-Saunier",
+        "es": "Lons-le-Saunier",
+        "fr": "Lons-le-Saunier",
+        "it": "Lons-le-Saunier",
+        "nl": "Lons-le-Saunier"
+      },
+      "aliases": [
+        "Lons-le-Saunier",
+        "Lons-le-Saunier, France",
+        "Lons-le-Saunier, Jura",
+        "Lons-le-Saunier, Bourgogne-Franche-Comté"
+      ],
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Place_de_la_libert%C3%A9_a_Lons_le_Saunier.JPG?width=1600",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Place_de_la_libert%C3%A9_a_Lons_le_Saunier.JPG",
+        "author": "Toutaitanous",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "width": 3527,
+        "height": 2361
+      },
+      "sources": [
+        "https://www.jura-tourism.com/vivre-le-jura/visiter/villes-et-villages/lons-le-saunier/",
+        "https://www.jura-tourism.com/vivre-le-jura/pratiquer/cures-thermales-bien-etre/thermes-de-lons-le-saunier/",
+        "https://lonslesaunier.fr/wp-content/uploads/2025/03/5.1.3-Perimetre-Delimite-des-Abords-des-MH-Notice-de-presentation-Modification-n%C2%B02.pdf"
+      ],
+      "official_sources": [
+        "https://www.jura-tourism.com/vivre-le-jura/visiter/villes-et-villages/lons-le-saunier/",
+        "https://www.jura-tourism.com/vivre-le-jura/pratiquer/cures-thermales-bien-etre/thermes-de-lons-le-saunier/",
+        "https://lonslesaunier.fr/wp-content/uploads/2025/03/5.1.3-Perimetre-Delimite-des-Abords-des-MH-Notice-de-presentation-Modification-n%C2%B02.pdf"
+      ],
+      "editorial_notes": "Lons-le-Saunier is a city in Bourgogne-Franche-Comté. This seven-language city landing page follows the approved Plzeň layout.",
+      "editorial_summary": "Lons-le-Saunier is the historic centre of the Lédonie area, where salt was extracted and processed as far back as antiquity. Its saline springs gave the town economic importance and later supported the growth of its thermal spa. The heart of the centre is Place de la Liberté, framed by arcades and shops; nearby stand an Italian-style theatre and the Romanesque church of Saint-Désiré. The town is also the birthplace of composer Claude-Joseph Rouget de Lisle, author of La Marseillaise, whose statue recalls this cultural legacy. A more recent local story is told at the Maison de La Vache qui Rit, a museum devoted to the cheese brand that originated here. The Parc des Bains and its historic spa building connect the town centre with the first slopes of the Jura.",
+      "source_notes": "Official city/tourism sources support the editorial history; Wikimedia Commons verifies the hero image author, dimensions and license.",
+      "created_from": "SEO_SEQUENCE item 2700",
+      "created_by": "Europe Explorer editorial workflow"
+    },
+    {
+      "id": "fr-nevers",
+      "name": "Nevers",
+      "country_code": "FR",
+      "type": "city",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/nevers",
+      "source_file": "seo-pages/places/france/nevers.js",
+      "coordinates": {
+        "lat": 46.9896,
+        "lon": 3.1594
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Nevers",
+        "de": "Nevers",
+        "en": "Nevers",
+        "es": "Nevers",
+        "fr": "Nevers",
+        "it": "Nevers",
+        "nl": "Nevers"
+      },
+      "aliases": [
+        "Nevers",
+        "Nevers, France",
+        "Nevers, Nièvre",
+        "Nevers, Bourgogne-Franche-Comté"
+      ],
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Nevers-Palais_ducal.JPG?width=1600",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Nevers-Palais_ducal.JPG",
+        "author": "Bh.souzani",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "width": 2592,
+        "height": 1728
+      },
+      "sources": [
+        "https://www.nevers.fr/decouvrir-nevers/histoire/nevers",
+        "https://www.nevers.fr/decouvrir-nevers/patrimoine/edifices-publics/le-palais-ducal",
+        "https://www.nevers.fr/decouvrir-nevers/patrimoine/eglises-et-chapelles/cathedrale-saint-cyr-et-sainte-julitte",
+        "https://www.nevers.fr/decouvrir-nevers/la-faience/histoire-de-la-faience"
+      ],
+      "official_sources": [
+        "https://www.nevers.fr/decouvrir-nevers/histoire/nevers",
+        "https://www.nevers.fr/decouvrir-nevers/patrimoine/edifices-publics/le-palais-ducal",
+        "https://www.nevers.fr/decouvrir-nevers/patrimoine/eglises-et-chapelles/cathedrale-saint-cyr-et-sainte-julitte",
+        "https://www.nevers.fr/decouvrir-nevers/la-faience/histoire-de-la-faience"
+      ],
+      "editorial_notes": "Nevers is a city in Bourgogne-Franche-Comté. This seven-language city landing page follows the approved Plzeň layout.",
+      "editorial_summary": "Nevers became a bishop’s seat in the sixth century, and its strategic position above the Loire led to fortification in 1194. The Ducal Palace took shape in the fifteenth century, when Jean de Clamecy began building a new residence in 1464; later generations gave it a striking Renaissance façade. The Cathedral of Saint-Cyr-et-Sainte-Julitte is unusual for its two apses: the Romanesque choir from the eleventh century faces west, while the Gothic nave followed fires in the thirteenth and fourteenth centuries. Nevers is also renowned for faience pottery, introduced by craftsmen from Mantua in Italy at the end of the sixteenth century. By the seventeenth century the town had become one of France’s leading centres for the craft, celebrated for its deep cobalt shade known as “Bleu de Nevers”. The Museum of Faience and Fine Arts keeps that tradition alive.",
+      "source_notes": "Official city/tourism sources support the editorial history; Wikimedia Commons verifies the hero image author, dimensions and license.",
+      "created_from": "SEO_SEQUENCE item 2702",
       "created_by": "Europe Explorer editorial workflow"
     }
   ],

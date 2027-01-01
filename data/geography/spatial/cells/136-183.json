@@ -1,0 +1,42 @@
+{
+  "cell_id": "136-183",
+  "bounds": {
+    "minLat": 46,
+    "maxLat": 47,
+    "minLon": 3,
+    "maxLon": 4
+  },
+  "destinations": [
+    {
+      "id": "fr-nevers",
+      "name": "Nevers",
+      "route": "/places/france/nevers",
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.9896,
+        "lon": 3.1594
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Nevers",
+        "de": "Nevers",
+        "en": "Nevers",
+        "es": "Nevers",
+        "fr": "Nevers",
+        "it": "Nevers",
+        "nl": "Nevers"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "cell_id": "136-185",
+  "bounds": {
+    "minLat": 46,
+    "maxLat": 47,
+    "minLon": 5,
+    "maxLon": 6
+  },
+  "destinations": [
+    {
+      "id": "fr-lons-le-saunier",
+      "name": "Lons-le-Saunier",
+      "route": "/places/france/lons-le-saunier",
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.6754,
+        "lon": 5.555
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lons-le-Saunier",
+        "de": "Lons-le-Saunier",
+        "en": "Lons-le-Saunier",
+        "es": "Lons-le-Saunier",
+        "fr": "Lons-le-Saunier",
+        "it": "Lons-le-Saunier",
+        "nl": "Lons-le-Saunier"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}

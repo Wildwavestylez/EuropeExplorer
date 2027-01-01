@@ -3,12 +3,28 @@
   "locales": {
     "cs": [
       {
+        "id": "fr-dole",
+        "name": "Dole",
+        "route": "/places/france/dole",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
         "id": "fr-montbeliard",
         "name": "Montbéliard",
         "route": "/places/france/montbeliard",
         "country_code": "FR",
         "type": "city",
         "distance_km": 66
+      },
+      {
+        "id": "fr-lons-le-saunier",
+        "name": "Lons-le-Saunier",
+        "route": "/places/france/lons-le-saunier",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 72
       },
       {
         "id": "ch-neuchatel",
@@ -49,25 +65,17 @@
         "country_code": "FR",
         "type": "city",
         "distance_km": 93
-      },
-      {
-        "id": "ch-fribourg",
-        "name": "Fribourg",
-        "route": "/places/switzerland/fribourg",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 99
-      },
-      {
-        "id": "ch-delemont",
-        "name": "Delémont",
-        "route": "/places/switzerland/delemont",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 101
       }
     ],
     "de": [
+      {
+        "id": "fr-dole",
+        "name": "Dole",
+        "route": "/places/france/dole",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 43
+      },
       {
         "id": "fr-montbeliard",
         "name": "Montbéliard",
@@ -75,6 +83,14 @@
         "country_code": "FR",
         "type": "city",
         "distance_km": 66
+      },
+      {
+        "id": "fr-lons-le-saunier",
+        "name": "Lons-le-Saunier",
+        "route": "/places/france/lons-le-saunier",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 72
       },
       {
         "id": "ch-neuchatel",
@@ -115,25 +131,17 @@
         "country_code": "FR",
         "type": "city",
         "distance_km": 93
-      },
-      {
-        "id": "ch-fribourg",
-        "name": "Freiburg im Üechtland",
-        "route": "/places/switzerland/fribourg",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 99
-      },
-      {
-        "id": "ch-delemont",
-        "name": "Delémont",
-        "route": "/places/switzerland/delemont",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 101
       }
     ],
     "en": [
+      {
+        "id": "fr-dole",
+        "name": "Dole",
+        "route": "/places/france/dole",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 43
+      },
       {
         "id": "fr-montbeliard",
         "name": "Montbéliard",
@@ -141,6 +149,14 @@
         "country_code": "FR",
         "type": "city",
         "distance_km": 66
+      },
+      {
+        "id": "fr-lons-le-saunier",
+        "name": "Lons-le-Saunier",
+        "route": "/places/france/lons-le-saunier",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 72
       },
       {
         "id": "ch-neuchatel",
@@ -181,25 +197,17 @@
         "country_code": "FR",
         "type": "city",
         "distance_km": 93
-      },
-      {
-        "id": "ch-fribourg",
-        "name": "Fribourg",
-        "route": "/places/switzerland/fribourg",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 99
-      },
-      {
-        "id": "ch-delemont",
-        "name": "Delémont",
-        "route": "/places/switzerland/delemont",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 101
       }
     ],
     "es": [
+      {
+        "id": "fr-dole",
+        "name": "Dole",
+        "route": "/places/france/dole",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 43
+      },
       {
         "id": "fr-montbeliard",
         "name": "Montbéliard",
@@ -207,6 +215,14 @@
         "country_code": "FR",
         "type": "city",
         "distance_km": 66
+      },
+      {
+        "id": "fr-lons-le-saunier",
+        "name": "Lons-le-Saunier",
+        "route": "/places/france/lons-le-saunier",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 72
       },
       {
         "id": "ch-neuchatel",
@@ -247,25 +263,17 @@
         "country_code": "FR",
         "type": "city",
         "distance_km": 93
-      },
-      {
-        "id": "ch-fribourg",
-        "name": "Friburgo",
-        "route": "/places/switzerland/fribourg",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 99
-      },
-      {
-        "id": "ch-delemont",
-        "name": "Delémont",
-        "route": "/places/switzerland/delemont",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 101
       }
     ],
     "fr": [
+      {
+        "id": "fr-dole",
+        "name": "Dole",
+        "route": "/places/france/dole",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 43
+      },
       {
         "id": "fr-montbeliard",
         "name": "Montbéliard",
@@ -273,6 +281,14 @@
         "country_code": "FR",
         "type": "city",
         "distance_km": 66
+      },
+      {
+        "id": "fr-lons-le-saunier",
+        "name": "Lons-le-Saunier",
+        "route": "/places/france/lons-le-saunier",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 72
       },
       {
         "id": "ch-neuchatel",
@@ -313,25 +329,17 @@
         "country_code": "FR",
         "type": "city",
         "distance_km": 93
-      },
-      {
-        "id": "ch-fribourg",
-        "name": "Fribourg",
-        "route": "/places/switzerland/fribourg",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 99
-      },
-      {
-        "id": "ch-delemont",
-        "name": "Delémont",
-        "route": "/places/switzerland/delemont",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 101
       }
     ],
     "it": [
+      {
+        "id": "fr-dole",
+        "name": "Dole",
+        "route": "/places/france/dole",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 43
+      },
       {
         "id": "fr-montbeliard",
         "name": "Montbéliard",
@@ -339,6 +347,14 @@
         "country_code": "FR",
         "type": "city",
         "distance_km": 66
+      },
+      {
+        "id": "fr-lons-le-saunier",
+        "name": "Lons-le-Saunier",
+        "route": "/places/france/lons-le-saunier",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 72
       },
       {
         "id": "ch-neuchatel",
@@ -379,25 +395,17 @@
         "country_code": "FR",
         "type": "city",
         "distance_km": 93
-      },
-      {
-        "id": "ch-fribourg",
-        "name": "Friburgo",
-        "route": "/places/switzerland/fribourg",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 99
-      },
-      {
-        "id": "ch-delemont",
-        "name": "Delémont",
-        "route": "/places/switzerland/delemont",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 101
       }
     ],
     "nl": [
+      {
+        "id": "fr-dole",
+        "name": "Dole",
+        "route": "/places/france/dole",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 43
+      },
       {
         "id": "fr-montbeliard",
         "name": "Montbéliard",
@@ -405,6 +413,14 @@
         "country_code": "FR",
         "type": "city",
         "distance_km": 66
+      },
+      {
+        "id": "fr-lons-le-saunier",
+        "name": "Lons-le-Saunier",
+        "route": "/places/france/lons-le-saunier",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 72
       },
       {
         "id": "ch-neuchatel",
@@ -445,22 +461,6 @@
         "country_code": "FR",
         "type": "city",
         "distance_km": 93
-      },
-      {
-        "id": "ch-fribourg",
-        "name": "Fribourg",
-        "route": "/places/switzerland/fribourg",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 99
-      },
-      {
-        "id": "ch-delemont",
-        "name": "Delémont",
-        "route": "/places/switzerland/delemont",
-        "country_code": "CH",
-        "type": "city",
-        "distance_km": 101
       }
     ]
   }
