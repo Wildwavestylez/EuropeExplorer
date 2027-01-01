@@ -5,7 +5,7 @@ const SLUG='/places/germany/peine'
 const DESTINATION_ID='de-peine'
 const CENTER={lat:'52.32355',lon:'10.22581',zoom:'16'}
 const SUPPORTED=['cs','de','en','es','fr','it','nl']
-const PHOTO={"src":"https://upload.wikimedia.org/wikipedia/commons/5/5e/Peine_Altes_Rathaus_2010.jpg","filePage":"https://commons.wikimedia.org/wiki/File:Peine_Altes_Rathaus_2010.jpg","author":"Clemensfranz","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0/"}
+const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/2/27/Peine_Altes_Rathaus_2010.jpg",filePage:"https://commons.wikimedia.org/wiki/File:Peine_Altes_Rathaus_2010.jpg",author:"Clemensfranz",license:"CC BY-SA 3.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/3.0"}
 const COUNTRY_PATH='/places/germany'
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
 function mapUrl(lang){return '/?view=map&country=DE&lang='+lang+'&lat='+CENTER.lat+'&lon='+CENTER.lon+'&zoom='+CENTER.zoom}

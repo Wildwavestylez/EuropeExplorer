@@ -5,7 +5,7 @@ const SLUG='/places/germany/braunschweig'
 const DESTINATION_ID='de-braunschweig'
 const CENTER={lat:'52.0230',lon:'10.5415',zoom:'16' }
 const SUPPORTED=['cs','de','en','es','fr','it','nl']
-const PHOTO={"src":"https://commons.wikimedia.org/wiki/Special:FilePath/Dom%C3%A4ne_Braunschweig_01.jpg?width=1800","filePage":"https://commons.wikimedia.org/wiki/File:Dom%C3%A4ne_Braunschweig_01.jpg","author":"GeorgDerReisende","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/"}
+const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/2/26/Braunschweiger_Rathaus%2C_vom_Burgplatz_aus.jpg",filePage:"https://commons.wikimedia.org/wiki/File:Braunschweiger_Rathaus,_vom_Burgplatz_aus.jpg",author:"Dcsenbm",license:"CC BY-SA 3.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/3.0"}
 const REGION_PATH='/places/germany/niedersachsen'
 const COUNTRY_PATH='/places/germany'
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))

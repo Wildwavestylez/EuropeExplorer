@@ -2,7 +2,7 @@ import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 
 const SITE='https://europe-explorer.org', SLUG='/places/germany/stendal', DESTINATION_ID='de-stendal'
 const CENTER={lat:'52.6069',lon:'11.8587',zoom:'16'}, SUPPORTED=['cs','de','en','es','fr','it','nl']
-const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Stendal_Marienkirche.jpg?width=1800',filePage:'https://commons.wikimedia.org/wiki/File:Stendal_Marienkirche.jpg',author:'Wikimedia Commons contributor',license:'CC BY-SA 4.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/4.0/'}
+const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/f/fc/Marienkirche_Stendal.jpg",filePage:"https://commons.wikimedia.org/wiki/File:Marienkirche_Stendal.jpg",author:"The original uploader was  Björn Gäde  at  German Wikipedia .",license:"CC BY-SA 3.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/3.0/"}
 const REGION_PATH='/places/germany/sachsen-anhalt', COUNTRY_PATH='/places/germany'
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
 function mapUrl(lang){return '/?view=map&country=DE&lang='+lang+'&lat='+CENTER.lat+'&lon='+CENTER.lon+'&zoom='+CENTER.zoom}

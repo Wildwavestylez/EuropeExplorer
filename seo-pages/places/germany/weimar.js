@@ -2,7 +2,7 @@ import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 
 const SITE='https://europe-explorer.org', SLUG='/places/germany/weimar', DESTINATION_ID='de-weimar'
 const CENTER={lat:'50.9795',lon:'11.3290',zoom:'17'}, SUPPORTED=['cs','de','en','es','fr','it','nl']
-const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Weimar_Marktplatz_mit_Rathaus.jpg?width=1800',filePage:'https://commons.wikimedia.org/wiki/File:Weimar_Marktplatz_mit_Rathaus.jpg',author:'Wikimedia Commons contributors',license:'CC BY-SA 3.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/3.0/'}
+const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/4/45/Rathaus_Weimar%2C_frontal_view_from_Marktplatz.jpg",filePage:"https://commons.wikimedia.org/wiki/File:Rathaus_Weimar,_frontal_view_from_Marktplatz.jpg",author:"Sanfilm",license:"CC0",licenseUrl:"https://creativecommons.org/publicdomain/zero/1.0/"}
 const REGION_PATH='/places/germany/thueringen', COUNTRY_PATH='/places/germany'
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
 function mapUrl(lang){return '/?view=map&country=DE&lang='+lang+'&lat='+CENTER.lat+'&lon='+CENTER.lon+'&zoom='+CENTER.zoom}

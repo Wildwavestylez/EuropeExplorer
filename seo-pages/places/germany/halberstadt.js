@@ -2,13 +2,7 @@ const SITE = 'https://europe-explorer.org'
 const SLUG = '/places/germany/halberstadt'
 const CENTER = { lat: '51.8955', lon: '11.0477', zoom: '16' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
-const PHOTO = {
-  src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Halberstadt.png/960px-Halberstadt.png',
-  filePage: 'https://commons.wikimedia.org/wiki/File:Halberstadt.png',
-  author: 'Hdrathen',
-  license: 'CC BY-SA 4.0',
-  licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/'
-}
+const PHOTO = {src:"https://upload.wikimedia.org/wikipedia/commons/d/d7/Halberstadt.png",filePage:"https://commons.wikimedia.org/wiki/File:Halberstadt.png",author:"Hdrathen",license:"CC BY-SA 4.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/4.0"}
 const COUNTRY = {
   cs: 'Německo', de: 'Deutschland', en: 'Germany',
   es: 'Alemania', fr: 'Allemagne', it: 'Germania', nl: 'Duitsland'

@@ -5,7 +5,7 @@ const SLUG='/places/germany/northeim'
 const DESTINATION_ID='de-northeim'
 const CENTER={lat:'51.7060',lon:'10.0000',zoom:'16'}
 const SUPPORTED=['cs','de','en','es','fr','it','nl']
-const PHOTO={"src":"https://upload.wikimedia.org/wikipedia/commons/3/3e/Half-timbered_building_Northeim.JPG","filePage":"https://commons.wikimedia.org/wiki/File:Half-timbered_building_Northeim.JPG","author":"Anaconda74","license":"CC0 1.0","licenseUrl":"https://creativecommons.org/publicdomain/zero/1.0/"}
+const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/9/94/Half-timbered_building_Northeim.JPG",filePage:"https://commons.wikimedia.org/wiki/File:Half-timbered_building_Northeim.JPG",author:"Anaconda74",license:"CC0",licenseUrl:"https://creativecommons.org/publicdomain/zero/1.0/"}
 const COUNTRY_PATH='/places/germany'
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
 function mapUrl(lang){return '/?view=map&country=DE&lang='+lang+'&lat='+CENTER.lat+'&lon='+CENTER.lon+'&zoom='+CENTER.zoom}

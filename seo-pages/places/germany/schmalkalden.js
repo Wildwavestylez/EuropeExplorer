@@ -5,7 +5,7 @@ const SLUG='/places/germany/schmalkalden'
 const DESTINATION_ID='de-schmalkalden'
 const CENTER={lat:'50.7218',lon:'10.4517',zoom:'17'}
 const SUPPORTED=['cs','de','en','es','fr','it','nl']
-const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Schloss_Wilhelmsburg_Schmalkalden.jpg?width=1800',filePage:'https://commons.wikimedia.org/wiki/File:Schloss_Wilhelmsburg_Schmalkalden.jpg',author:'Wikimedia Commons contributors',license:'CC BY-SA',licenseUrl:'https://creativecommons.org/licenses/by-sa/4.0/'}
+const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/6/62/M017F004_Schloss_Wilhelmsburg_und_Kirche_St._Georg_in_Schmalkalden.jpg",filePage:"https://commons.wikimedia.org/wiki/File:M017F004_Schloss_Wilhelmsburg_und_Kirche_St._Georg_in_Schmalkalden.jpg",author:"August Geyler",license:"CC BY-SA 4.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/4.0"}
 const REGION_PATH='/places/germany/thueringen',COUNTRY_PATH='/places/germany'
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
 function mapUrl(lang){return '/?view=map&country=DE&lang='+lang+'&lat='+CENTER.lat+'&lon='+CENTER.lon+'&zoom='+CENTER.zoom}

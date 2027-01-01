@@ -2,7 +2,7 @@ import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 
 const SITE='https://europe-explorer.org', SLUG='/places/germany/gera', DESTINATION_ID='de-gera'
 const CENTER={lat:'50.8803',lon:'12.0819',zoom:'17'}, SUPPORTED=['cs','de','en','es','fr','it','nl']
-const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Kraemerbruecke_und_Aegidienkirche_Gera_2017.jpg?width=1800',filePage:'https://commons.wikimedia.org/wiki/File:Kraemerbruecke_und_Aegidienkirche_Gera_2017.jpg',author:'Neptuul',license:'CC BY-SA 4.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/4.0/'}
+const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/b/b1/Gera_Mark_1_Rathaus.jpg",filePage:"https://commons.wikimedia.org/wiki/File:Gera_Mark_1_Rathaus.jpg",author:"Radler59",license:"CC BY-SA 4.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/4.0"}
 const REGION_PATH='/places/germany/thueringen', COUNTRY_PATH='/places/germany'
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
 function mapUrl(lang){return '/?view=map&country=DE&lang='+lang+'&lat='+CENTER.lat+'&lon='+CENTER.lon+'&zoom='+CENTER.zoom}

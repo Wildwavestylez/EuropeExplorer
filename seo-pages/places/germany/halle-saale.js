@@ -2,7 +2,7 @@ import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 
 const SITE='https://europe-explorer.org', SLUG='/places/germany/halle-saale', DESTINATION_ID='de-halle-saale'
 const CENTER={lat:'51.4828',lon:'11.9690',zoom:'17'}, SUPPORTED=['cs','de','en','es','fr','it','nl']
-const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Marktkirche_Halle_Saale.jpg?width=1800',filePage:'https://commons.wikimedia.org/wiki/File:Marktkirche_Halle_Saale.jpg',author:'Wikimedia Commons contributors',license:'CC BY-SA 4.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/4.0/'}
+const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/a/a6/Halle_%28Saale%29%2C_Marktplatz%2C_Marktkirche_von_Westen_20170718_005.jpg",filePage:"https://commons.wikimedia.org/wiki/File:Halle_(Saale),_Marktplatz,_Marktkirche_von_Westen_20170718_005.jpg",author:"Tilman2007",license:"CC BY-SA 4.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/4.0"}
 const COUNTRY_PATH='/places/germany'
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
 function mapUrl(lang){return '/?view=map&country=DE&lang='+lang+'&lat='+CENTER.lat+'&lon='+CENTER.lon+'&zoom='+CENTER.zoom}

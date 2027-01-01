@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2027-01-01T00:48:45.782Z",
+  "generatedAt": "2027-01-01T02:35:47.485Z",
   "mode": "apply",
-  "scope": "Germany photo audit in bounded 3-target slices; current audit-derived target scope",
+  "scope": "Germany photo audit and verified live-URL repair in bounded 39-target slices",
   "criteria": {
     "wikiPageimagePriority": [
       "de",
@@ -31,157 +31,1313 @@
     ]
   },
   "auditCounts": {
-    "missing": 3,
+    "missing": 0,
+    "brokenUrl": 39,
     "duplicatePhoto": 0,
     "mismatch": false
   },
   "batch": {
     "offset": 0,
-    "size": 3,
-    "total": 3,
+    "size": 39,
+    "total": 39,
     "hasNext": false
   },
   "targetSnapshot": [
     {
-      "id": "de-remscheid",
-      "type": "photo-missing-registry"
+      "id": "de-bad-bevensen",
+      "type": "photo-url-broken"
     },
     {
-      "id": "de-witzenhausen",
-      "type": "photo-missing-registry"
+      "id": "de-bad-doberan",
+      "type": "photo-url-broken"
     },
     {
-      "id": "de-elmshorn",
-      "type": "photo-missing-registry"
+      "id": "de-bad-duerkheim",
+      "type": "photo-url-broken"
+    },
+    {
+      "id": "de-bad-kreuznach",
+      "type": "photo-url-broken"
+    },
+    {
+      "id": "de-birkenfeld",
+      "type": "photo-url-broken"
+    },
+    {
+      "id": "de-braunschweig",
+      "type": "photo-url-broken"
+    },
+    {
+      "id": "de-buchen-odenwald",
+      "type": "photo-url-broken"
+    },
+    {
+      "id": "de-cochem",
+      "type": "photo-url-broken"
+    },
+    {
+      "id": "de-eberswalde",
+      "type": "photo-url-broken"
+    },
+    {
+      "id": "de-frankfurt-oder",
+      "type": "photo-url-broken"
+    },
+    {
+      "id": "de-gera",
+      "type": "photo-url-broken"
+    },
+    {
+      "id": "de-goslar",
+      "type": "photo-url-broken"
+    },
+    {
+      "id": "de-halberstadt",
+      "type": "photo-url-broken"
+    },
+    {
+      "id": "de-halle-saale",
+      "type": "photo-url-broken"
+    },
+    {
+      "id": "de-heilbronn",
+      "type": "photo-url-broken"
+    },
+    {
+      "id": "de-hohr-grenzhausen",
+      "type": "photo-url-broken"
+    },
+    {
+      "id": "de-homberg-efze",
+      "type": "photo-url-broken"
+    },
+    {
+      "id": "de-ilmenau",
+      "type": "photo-url-broken"
+    },
+    {
+      "id": "de-metzingen",
+      "type": "photo-url-broken"
+    },
+    {
+      "id": "de-mosbach",
+      "type": "photo-url-broken"
+    },
+    {
+      "id": "de-northeim",
+      "type": "photo-url-broken"
+    },
+    {
+      "id": "de-oranienburg",
+      "type": "photo-url-broken"
+    },
+    {
+      "id": "de-peine",
+      "type": "photo-url-broken"
+    },
+    {
+      "id": "de-perleberg",
+      "type": "photo-url-broken"
+    },
+    {
+      "id": "de-rodalben",
+      "type": "photo-url-broken"
+    },
+    {
+      "id": "de-schmalkalden",
+      "type": "photo-url-broken"
+    },
+    {
+      "id": "de-schmoelln",
+      "type": "photo-url-broken"
+    },
+    {
+      "id": "de-schwabisch-gmuend",
+      "type": "photo-url-broken"
+    },
+    {
+      "id": "de-stendal",
+      "type": "photo-url-broken"
+    },
+    {
+      "id": "de-strausberg",
+      "type": "photo-url-broken"
+    },
+    {
+      "id": "de-teltow",
+      "type": "photo-url-broken"
+    },
+    {
+      "id": "de-tuttlingen",
+      "type": "photo-url-broken"
+    },
+    {
+      "id": "de-waiblingen",
+      "type": "photo-url-broken"
+    },
+    {
+      "id": "de-waren-mueritz",
+      "type": "photo-url-broken"
+    },
+    {
+      "id": "de-weimar",
+      "type": "photo-url-broken"
+    },
+    {
+      "id": "de-wilhelmshaven",
+      "type": "photo-url-broken"
+    },
+    {
+      "id": "de-wittstock-dosse",
+      "type": "photo-url-broken"
+    },
+    {
+      "id": "de-worms",
+      "type": "photo-url-broken"
+    },
+    {
+      "id": "de-bremen",
+      "type": "photo-url-broken"
     }
   ],
   "summary": {
-    "targets": 3,
-    "found": 3,
+    "targets": 39,
+    "found": 39,
     "uncertain": 0,
-    "applied": 3
+    "applied": 39
   },
   "items": [
     {
-      "id": "de-remscheid",
-      "name": "Remscheid",
-      "type": "photo-missing-registry",
+      "id": "de-bad-bevensen",
+      "name": "Bad Bevensen",
+      "type": "photo-url-broken",
       "duplicateOf": null,
       "area": "—",
-      "sourceFile": "seo-pages/places/germany/remscheid.js",
+      "sourceFile": "seo-pages/places/germany/bad-bevensen.js",
       "coordinates": {
-        "lat": 51.179,
-        "lon": 7.189
+        "lat": 53.0794,
+        "lon": 10.5819
       },
       "photo": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/8/85/Remscheid_Panorama.jpg",
-        "filePage": "https://commons.wikimedia.org/wiki/File:Remscheid_Panorama.jpg",
-        "author": "Johannes1024",
-        "license": "CC BY 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+        "src": "https://upload.wikimedia.org/wikipedia/commons/2/23/Allee_in_Bad_Bevensen.JPG",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Allee_in_Bad_Bevensen.JPG",
+        "author": "Wolf1949",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
       },
       "source": "manual-commons",
-      "fileTitle": "File:Remscheid Panorama.jpg",
+      "fileTitle": "File:Allee in Bad Bevensen.JPG",
       "dimensions": {
-        "width": 7082,
-        "height": 2857
+        "width": 4345,
+        "height": 3280
       },
       "manualReviewApproved": true,
-      "manualMatchNote": "Panoramic city view of Remscheid; a clearly identified city panorama, replacing the rejected CC BY-SA 3.0 DE bridge photo.",
+      "manualMatchNote": "Tree-lined avenue in Bad Bevensen's spa park.",
       "uncertain": null,
       "details": null
     },
     {
-      "id": "de-witzenhausen",
-      "name": "Witzenhausen",
-      "type": "photo-missing-registry",
+      "id": "de-bad-doberan",
+      "name": "Bad Doberan",
+      "type": "photo-url-broken",
       "duplicateOf": null,
       "area": "—",
-      "sourceFile": "seo-pages/places/germany/witzenhausen.js",
+      "sourceFile": "seo-pages/places/germany/bad-doberan.js",
       "coordinates": {
-        "lat": 51.3419,
-        "lon": 9.8554
+        "lat": 54.1075,
+        "lon": 11.9095
       },
       "photo": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/d/de/Witzenhausen_Altstadt_vom_Diebesturm_ds_wv_04_2010.jpg",
-        "filePage": "https://commons.wikimedia.org/wiki/File:Witzenhausen_Altstadt_vom_Diebesturm_ds_wv_04_2010.jpg",
-        "author": "Dirk Schmidt  (Celsius auf Wikivoyage)",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
-      },
-      "source": "manual-commons",
-      "fileTitle": "File:Witzenhausen Altstadt vom Diebesturm ds wv 04 2010.jpg",
-      "dimensions": {
-        "width": 3100,
-        "height": 800
-      },
-      "manualReviewApproved": true,
-      "manualMatchNote": "View from the Diebesturm over Witzenhausen's historic town centre; Commons description explicitly identifies Witzenhausen.",
-      "uncertain": null,
-      "details": null
-    },
-    {
-      "id": "de-elmshorn",
-      "name": "Elmshorn",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/elmshorn.js",
-      "coordinates": {
-        "lat": 53.7537,
-        "lon": 9.6538
-      },
-      "photo": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/2/23/Elmshorn_Gaswerk_Wasserturm-01.jpg",
-        "filePage": "https://commons.wikimedia.org/wiki/File:Elmshorn_Gaswerk_Wasserturm-01.jpg",
-        "author": "Radler59  (  talk  )",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/5/53/00_3523_Doberan_Minster_-_Bad_Doberan.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:00_3523_Doberan_Minster_-_Bad_Doberan.jpg",
+        "author": "W. Bulach",
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
       },
       "source": "manual-commons",
-      "fileTitle": "File:Elmshorn Gaswerk Wasserturm-01.jpg",
+      "fileTitle": "File:00 3523 Doberan Minster - Bad Doberan.jpg",
       "dimensions": {
-        "width": 3957,
-        "height": 5935
+        "width": 4500,
+        "height": 3000
       },
       "manualReviewApproved": true,
-      "manualMatchNote": "Historic gasworks water tower in Elmshorn, a named local landmark.",
+      "manualMatchNote": "Existing destination-specific Commons image for Bad Doberan; refresh the current file URL because its indexed image URL returned HTTP 404.",
+      "uncertain": null,
+      "details": null
+    },
+    {
+      "id": "de-bad-duerkheim",
+      "name": "Bad Dürkheim",
+      "type": "photo-url-broken",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/bad-duerkheim.js",
+      "coordinates": {
+        "lat": 49.46465,
+        "lon": 8.17043
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Bad_D%C3%BCrkheim.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Bad_Dürkheim.jpg",
+        "author": "Wolkenkratzer",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "source": "manual-commons",
+      "fileTitle": "File:Bad Dürkheim.jpg",
+      "dimensions": {
+        "width": 2400,
+        "height": 1350
+      },
+      "manualReviewApproved": true,
+      "manualMatchNote": "Existing destination-specific Commons image for Bad Dürkheim; refresh the current file URL because its indexed image URL returned HTTP 404.",
+      "uncertain": null,
+      "details": null
+    },
+    {
+      "id": "de-bad-kreuznach",
+      "name": "Bad Kreuznach",
+      "type": "photo-url-broken",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/bad-kreuznach.js",
+      "coordinates": {
+        "lat": 49.8452,
+        "lon": 7.8579
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Brueckenhaeuser_Kreuznach_1.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Brueckenhaeuser_Kreuznach_1.jpg",
+        "author": "Axolotl Nr. 733",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "source": "manual-commons",
+      "fileTitle": "File:Brueckenhaeuser Kreuznach 1.jpg",
+      "dimensions": {
+        "width": 2304,
+        "height": 1728
+      },
+      "manualReviewApproved": true,
+      "manualMatchNote": "Existing destination-specific Commons image for Bad Kreuznach; refresh the current file URL because its indexed image URL returned HTTP 404.",
+      "uncertain": null,
+      "details": null
+    },
+    {
+      "id": "de-birkenfeld",
+      "name": "Birkenfeld",
+      "type": "photo-url-broken",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/birkenfeld.js",
+      "coordinates": {
+        "lat": 49.649228,
+        "lon": 7.163664
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Birkenfeld-nahe-vom-burgberg.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Birkenfeld-nahe-vom-burgberg.jpg",
+        "author": "Blueduck4711",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "source": "manual-commons",
+      "fileTitle": "File:Birkenfeld-nahe-vom-burgberg.jpg",
+      "dimensions": {
+        "width": 3888,
+        "height": 2592
+      },
+      "manualReviewApproved": true,
+      "manualMatchNote": "Existing destination-specific Commons image for Birkenfeld; refresh the current file URL because its indexed image URL returned HTTP 404.",
+      "uncertain": null,
+      "details": null
+    },
+    {
+      "id": "de-braunschweig",
+      "name": "Braunschweig",
+      "type": "photo-url-broken",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/braunschweig.js",
+      "coordinates": {
+        "lat": 52.023,
+        "lon": 10.5415
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/2/26/Braunschweiger_Rathaus%2C_vom_Burgplatz_aus.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Braunschweiger_Rathaus,_vom_Burgplatz_aus.jpg",
+        "author": "Dcsenbm",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "source": "manual-commons",
+      "fileTitle": "File:Braunschweiger Rathaus, vom Burgplatz aus.jpg",
+      "dimensions": {
+        "width": 1920,
+        "height": 2560
+      },
+      "manualReviewApproved": true,
+      "manualMatchNote": "Historic town hall on Burgplatz in Braunschweig.",
+      "uncertain": null,
+      "details": null
+    },
+    {
+      "id": "de-buchen-odenwald",
+      "name": "Buchen (Odenwald)",
+      "type": "photo-url-broken",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/buchen-odenwald.js",
+      "coordinates": {
+        "lat": 49.5218,
+        "lon": 9.3238
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Buchen_%28Odenwald%29_Stadtturm_2685.JPG",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Buchen_(Odenwald)_Stadtturm_2685.JPG",
+        "author": "GFreihalter",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "source": "manual-commons",
+      "fileTitle": "File:Buchen (Odenwald) Stadtturm 2685.JPG",
+      "dimensions": {
+        "width": 3264,
+        "height": 4896
+      },
+      "manualReviewApproved": true,
+      "manualMatchNote": "Existing destination-specific Commons image for Buchen (Odenwald); refresh the current file URL because its indexed image URL returned HTTP 404.",
+      "uncertain": null,
+      "details": null
+    },
+    {
+      "id": "de-cochem",
+      "name": "Cochem",
+      "type": "photo-url-broken",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/cochem.js",
+      "coordinates": {
+        "lat": 50.1458,
+        "lon": 7.1639
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Cochem.Reichsburg.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Cochem.Reichsburg.jpg",
+        "author": "Caledonian",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "source": "manual-commons",
+      "fileTitle": "File:Cochem.Reichsburg.jpg",
+      "dimensions": {
+        "width": 3648,
+        "height": 2736
+      },
+      "manualReviewApproved": true,
+      "manualMatchNote": "Reichsburg Cochem above the Moselle town.",
+      "uncertain": null,
+      "details": null
+    },
+    {
+      "id": "de-eberswalde",
+      "name": "Eberswalde",
+      "type": "photo-url-broken",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/eberswalde.js",
+      "coordinates": {
+        "lat": 52.8347,
+        "lon": 13.8195
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Wunderlich-haus-er%C3%B6ffnung.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Wunderlich-haus-eröffnung.jpg",
+        "author": "Ralf Roletschek",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "source": "manual-commons",
+      "fileTitle": "File:Wunderlich-haus-eröffnung.jpg",
+      "dimensions": {
+        "width": 2272,
+        "height": 1704
+      },
+      "manualReviewApproved": true,
+      "manualMatchNote": "Paul-Wunderlich-Haus in Eberswalde; Commons file metadata confirms CC BY-SA 3.0.",
+      "uncertain": null,
+      "details": null
+    },
+    {
+      "id": "de-frankfurt-oder",
+      "name": "Frankfurt (Oder)",
+      "type": "photo-url-broken",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/frankfurt-oder.js",
+      "coordinates": {
+        "lat": 52.3434,
+        "lon": 14.5538
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Stadtbr%C3%BCcke_Frankfurt_%28Oder%29.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Stadtbrücke_Frankfurt_(Oder).jpg",
+        "author": "Lukas Beck",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "source": "manual-commons",
+      "fileTitle": "File:Stadtbrücke Frankfurt (Oder).jpg",
+      "dimensions": {
+        "width": 4000,
+        "height": 3000
+      },
+      "manualReviewApproved": true,
+      "manualMatchNote": "High-resolution 4,000 × 3,000 image of the city bridge over the Oder in Frankfurt (Oder); Commons metadata confirms CC BY-SA 4.0.",
+      "uncertain": null,
+      "details": null
+    },
+    {
+      "id": "de-gera",
+      "name": "Gera",
+      "type": "photo-url-broken",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/gera.js",
+      "coordinates": {
+        "lat": 50.8803,
+        "lon": 12.0819
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Gera_Mark_1_Rathaus.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Gera_Mark_1_Rathaus.jpg",
+        "author": "Radler59",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "source": "manual-commons",
+      "fileTitle": "File:Gera Mark 1 Rathaus.jpg",
+      "dimensions": {
+        "width": 3809,
+        "height": 5713
+      },
+      "manualReviewApproved": true,
+      "manualMatchNote": "Town hall at the market square in Gera.",
+      "uncertain": null,
+      "details": null
+    },
+    {
+      "id": "de-goslar",
+      "name": "Goslar",
+      "type": "photo-url-broken",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/goslar.js",
+      "coordinates": {
+        "lat": 51.9059,
+        "lon": 10.4272
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/9/99/Goslar%2C_die_Kaiserpfalz.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Goslar,_die_Kaiserpfalz.jpg",
+        "author": "Dguendel",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+      },
+      "source": "manual-commons",
+      "fileTitle": "File:Goslar, die Kaiserpfalz.jpg",
+      "dimensions": {
+        "width": 2523,
+        "height": 1672
+      },
+      "manualReviewApproved": true,
+      "manualMatchNote": "Existing destination-specific Commons image for Goslar; refresh the current file URL because its indexed image URL returned HTTP 404.",
+      "uncertain": null,
+      "details": null
+    },
+    {
+      "id": "de-halberstadt",
+      "name": "Halberstadt",
+      "type": "photo-url-broken",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/halberstadt.js",
+      "coordinates": {
+        "lat": 51.8955,
+        "lon": 11.0477
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Halberstadt.png",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Halberstadt.png",
+        "author": "Hdrathen",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "source": "manual-commons",
+      "fileTitle": "File:Halberstadt.png",
+      "dimensions": {
+        "width": 3812,
+        "height": 2859
+      },
+      "manualReviewApproved": true,
+      "manualMatchNote": "Existing destination-specific Commons image for Halberstadt; refresh the current file URL because its indexed image URL returned HTTP 404.",
+      "uncertain": null,
+      "details": null
+    },
+    {
+      "id": "de-halle-saale",
+      "name": "Halle (Saale)",
+      "type": "photo-url-broken",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/halle-saale.js",
+      "coordinates": {
+        "lat": 51.4828,
+        "lon": 11.969
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Halle_%28Saale%29%2C_Marktplatz%2C_Marktkirche_von_Westen_20170718_005.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Halle_(Saale),_Marktplatz,_Marktkirche_von_Westen_20170718_005.jpg",
+        "author": "Tilman2007",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "source": "manual-commons",
+      "fileTitle": "File:Halle (Saale), Marktplatz, Marktkirche von Westen 20170718 005.jpg",
+      "dimensions": {
+        "width": 5996,
+        "height": 4003
+      },
+      "manualReviewApproved": true,
+      "manualMatchNote": "Marktkirche on the Hallmarkt in Halle (Saale); Commons file metadata confirms CC BY-SA 4.0.",
+      "uncertain": null,
+      "details": null
+    },
+    {
+      "id": "de-heilbronn",
+      "name": "Heilbronn",
+      "type": "photo-url-broken",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/heilbronn.js",
+      "coordinates": {
+        "lat": 49.1402,
+        "lon": 9.2186
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Heilbronn-stadtsilhouette.JPG",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Heilbronn-stadtsilhouette.JPG",
+        "author": "peter schmelzle",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "source": "manual-commons",
+      "fileTitle": "File:Heilbronn-stadtsilhouette.JPG",
+      "dimensions": {
+        "width": 2048,
+        "height": 1536
+      },
+      "manualReviewApproved": true,
+      "manualMatchNote": "High-resolution 2,048 × 1,536 city skyline of Heilbronn with St Kilian's Church and Hafenmarkt tower; Commons metadata confirms CC BY-SA 3.0.",
+      "uncertain": null,
+      "details": null
+    },
+    {
+      "id": "de-hohr-grenzhausen",
+      "name": "Höhr-Grenzhausen",
+      "type": "photo-url-broken",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/hohr-grenzhausen.js",
+      "coordinates": {
+        "lat": 50.435,
+        "lon": 7.6711
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/6/6c/HoehrGrenzhausenGrenzhausenKeramikmuseum2.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:HoehrGrenzhausenGrenzhausenKeramikmuseum2.jpg",
+        "author": "LigaDue",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "source": "manual-commons",
+      "fileTitle": "File:HoehrGrenzhausenGrenzhausenKeramikmuseum2.jpg",
+      "dimensions": {
+        "width": 4241,
+        "height": 2832
+      },
+      "manualReviewApproved": true,
+      "manualMatchNote": "Existing destination-specific Commons image for Höhr-Grenzhausen; refresh the current file URL because its indexed image URL returned HTTP 404.",
+      "uncertain": null,
+      "details": null
+    },
+    {
+      "id": "de-homberg-efze",
+      "name": "Homberg (Efze)",
+      "type": "photo-url-broken",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/homberg-efze.js",
+      "coordinates": {
+        "lat": 51.0328,
+        "lon": 9.4038
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Homberg_%28efze%29.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Homberg_(efze).jpg",
+        "author": "Leeno-polo",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "source": "manual-commons",
+      "fileTitle": "File:Homberg (efze).jpg",
+      "dimensions": {
+        "width": 5312,
+        "height": 2988
+      },
+      "manualReviewApproved": true,
+      "manualMatchNote": "High-resolution 5,312 × 2,988 photo of the historic half-timbered townscape in Homberg (Efze); Commons metadata confirms CC BY-SA 4.0.",
+      "uncertain": null,
+      "details": null
+    },
+    {
+      "id": "de-ilmenau",
+      "name": "Ilmenau",
+      "type": "photo-url-broken",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/ilmenau.js",
+      "coordinates": {
+        "lat": 50.6833,
+        "lon": 10.9167
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/a/af/Ilmenau%2C_Kickelhahn%2C_am_Goetheh%C3%A4uschen.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Ilmenau,_Kickelhahn,_am_Goethehäuschen.jpg",
+        "author": "Dguendel",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      },
+      "source": "manual-commons",
+      "fileTitle": "File:Ilmenau, Kickelhahn, am Goethehäuschen.jpg",
+      "dimensions": {
+        "width": 2764,
+        "height": 1843
+      },
+      "manualReviewApproved": true,
+      "manualMatchNote": "Existing destination-specific Commons image for Ilmenau; refresh the current file URL because its indexed image URL returned HTTP 404.",
+      "uncertain": null,
+      "details": null
+    },
+    {
+      "id": "de-metzingen",
+      "name": "Metzingen",
+      "type": "photo-url-broken",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/metzingen.js",
+      "coordinates": {
+        "lat": 48.54075,
+        "lon": 9.28664
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Metzingen%2C_Kelternplatz_%2801%29.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Metzingen,_Kelternplatz_(01).jpg",
+        "author": "John Mz",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "source": "manual-commons",
+      "fileTitle": "File:Metzingen, Kelternplatz (01).jpg",
+      "dimensions": {
+        "width": 3648,
+        "height": 2736
+      },
+      "manualReviewApproved": true,
+      "manualMatchNote": "Historic Kelternplatz in Metzingen.",
+      "uncertain": null,
+      "details": null
+    },
+    {
+      "id": "de-mosbach",
+      "name": "Mosbach",
+      "type": "photo-url-broken",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/mosbach.js",
+      "coordinates": {
+        "lat": 49.352,
+        "lon": 9.1455
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/8/8c/201203071345_Mosbach.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:201203071345_Mosbach.jpg",
+        "author": "Hartmann Linge",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "source": "manual-commons",
+      "fileTitle": "File:201203071345 Mosbach.jpg",
+      "dimensions": {
+        "width": 3812,
+        "height": 2864
+      },
+      "manualReviewApproved": true,
+      "manualMatchNote": "Existing destination-specific Commons image for Mosbach; refresh the current file URL because its indexed image URL returned HTTP 404.",
+      "uncertain": null,
+      "details": null
+    },
+    {
+      "id": "de-northeim",
+      "name": "Northeim",
+      "type": "photo-url-broken",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/northeim.js",
+      "coordinates": {
+        "lat": 51.706,
+        "lon": 10
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/9/94/Half-timbered_building_Northeim.JPG",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Half-timbered_building_Northeim.JPG",
+        "author": "Anaconda74",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "source": "manual-commons",
+      "fileTitle": "File:Half-timbered building Northeim.JPG",
+      "dimensions": {
+        "width": 3456,
+        "height": 2592
+      },
+      "manualReviewApproved": true,
+      "manualMatchNote": "Existing destination-specific Commons image for Northeim; refresh the current file URL because its indexed image URL returned HTTP 404.",
+      "uncertain": null,
+      "details": null
+    },
+    {
+      "id": "de-oranienburg",
+      "name": "Oranienburg",
+      "type": "photo-url-broken",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/oranienburg.js",
+      "coordinates": {
+        "lat": 52.7548,
+        "lon": 13.2367
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/d/de/Oranienburg_Castle.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Oranienburg_Castle.jpg",
+        "author": "Kds11",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "source": "manual-commons",
+      "fileTitle": "File:Oranienburg Castle.jpg",
+      "dimensions": {
+        "width": 5184,
+        "height": 3456
+      },
+      "manualReviewApproved": true,
+      "manualMatchNote": "Oranienburg Palace and its historic grounds.",
+      "uncertain": null,
+      "details": null
+    },
+    {
+      "id": "de-peine",
+      "name": "Peine",
+      "type": "photo-url-broken",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/peine.js",
+      "coordinates": {
+        "lat": 52.32355,
+        "lon": 10.22581
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/2/27/Peine_Altes_Rathaus_2010.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Peine_Altes_Rathaus_2010.jpg",
+        "author": "Clemensfranz",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "source": "manual-commons",
+      "fileTitle": "File:Peine Altes Rathaus 2010.jpg",
+      "dimensions": {
+        "width": 3872,
+        "height": 2592
+      },
+      "manualReviewApproved": true,
+      "manualMatchNote": "Existing destination-specific Commons image for Peine; refresh the current file URL because its indexed image URL returned HTTP 404.",
+      "uncertain": null,
+      "details": null
+    },
+    {
+      "id": "de-perleberg",
+      "name": "Perleberg",
+      "type": "photo-url-broken",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/perleberg.js",
+      "coordinates": {
+        "lat": 53.0774,
+        "lon": 11.8628
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/a/af/Rathaus_Perleberg_Ostseite_2011.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Rathaus_Perleberg_Ostseite_2011.jpg",
+        "author": "Clemensfranz",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "source": "manual-commons",
+      "fileTitle": "File:Rathaus Perleberg Ostseite 2011.jpg",
+      "dimensions": {
+        "width": 3691,
+        "height": 2471
+      },
+      "manualReviewApproved": true,
+      "manualMatchNote": "Existing destination-specific Commons image for Perleberg; refresh the current file URL because its indexed image URL returned HTTP 404.",
+      "uncertain": null,
+      "details": null
+    },
+    {
+      "id": "de-rodalben",
+      "name": "Rodalben",
+      "type": "photo-url-broken",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/rodalben.js",
+      "coordinates": {
+        "lat": 49.2369,
+        "lon": 7.6393
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/4/42/Rodalben-Bruderfelsen-06-2017-gje.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Rodalben-Bruderfelsen-06-2017-gje.jpg",
+        "author": "Gerd Eichmann",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      },
+      "source": "manual-commons",
+      "fileTitle": "File:Rodalben-Bruderfelsen-06-2017-gje.jpg",
+      "dimensions": {
+        "width": 5184,
+        "height": 3456
+      },
+      "manualReviewApproved": true,
+      "manualMatchNote": "Existing destination-specific Commons image for Rodalben; refresh the current file URL because its indexed image URL returned HTTP 404.",
+      "uncertain": null,
+      "details": null
+    },
+    {
+      "id": "de-schmalkalden",
+      "name": "Schmalkalden",
+      "type": "photo-url-broken",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/schmalkalden.js",
+      "coordinates": {
+        "lat": 50.7218,
+        "lon": 10.4517
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/6/62/M017F004_Schloss_Wilhelmsburg_und_Kirche_St._Georg_in_Schmalkalden.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:M017F004_Schloss_Wilhelmsburg_und_Kirche_St._Georg_in_Schmalkalden.jpg",
+        "author": "August Geyler",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "source": "manual-commons",
+      "fileTitle": "File:M017F004 Schloss Wilhelmsburg und Kirche St. Georg in Schmalkalden.jpg",
+      "dimensions": {
+        "width": 3963,
+        "height": 3963
+      },
+      "manualReviewApproved": true,
+      "manualMatchNote": "Schloss Wilhelmsburg and St. George's Church in Schmalkalden.",
+      "uncertain": null,
+      "details": null
+    },
+    {
+      "id": "de-schmoelln",
+      "name": "Schmölln",
+      "type": "photo-url-broken",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/schmoelln.js",
+      "coordinates": {
+        "lat": 50.8964,
+        "lon": 12.3548
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/0/03/Schm%C3%B6lln_Markt.JPG",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Schmölln_Markt.JPG",
+        "author": "Agash C",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "source": "manual-commons",
+      "fileTitle": "File:Schmölln Markt.JPG",
+      "dimensions": {
+        "width": 4912,
+        "height": 3264
+      },
+      "manualReviewApproved": true,
+      "manualMatchNote": "Market square in Schmölln.",
+      "uncertain": null,
+      "details": null
+    },
+    {
+      "id": "de-schwabisch-gmuend",
+      "name": "Schwäbisch Gmünd",
+      "type": "photo-url-broken",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/schwabisch-gmuend.js",
+      "coordinates": {
+        "lat": 48.7994,
+        "lon": 9.7984
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Heilig_Kreuz_M%C3%BCnster_in_Schw%C3%A4bisch_Gm%C3%BCnd.JPG",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Heilig_Kreuz_Münster_in_Schwäbisch_Gmünd.JPG",
+        "author": "Alexander Weller",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "source": "manual-commons",
+      "fileTitle": "File:Heilig Kreuz Münster in Schwäbisch Gmünd.JPG",
+      "dimensions": {
+        "width": 4608,
+        "height": 3456
+      },
+      "manualReviewApproved": true,
+      "manualMatchNote": "Existing destination-specific Commons image for Schwäbisch Gmünd; refresh the current file URL because its indexed image URL returned HTTP 404.",
+      "uncertain": null,
+      "details": null
+    },
+    {
+      "id": "de-stendal",
+      "name": "Stendal",
+      "type": "photo-url-broken",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/stendal.js",
+      "coordinates": {
+        "lat": 52.6069,
+        "lon": 11.8587
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Marienkirche_Stendal.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Marienkirche_Stendal.jpg",
+        "author": "The original uploader was  Björn Gäde  at  German Wikipedia .",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "source": "manual-commons",
+      "fileTitle": "File:Marienkirche Stendal.jpg",
+      "dimensions": {
+        "width": 1536,
+        "height": 2048
+      },
+      "manualReviewApproved": true,
+      "manualMatchNote": "St. Mary's Church in Stendal.",
+      "uncertain": null,
+      "details": null
+    },
+    {
+      "id": "de-strausberg",
+      "name": "Strausberg",
+      "type": "photo-url-broken",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/strausberg.js",
+      "coordinates": {
+        "lat": 52.5786,
+        "lon": 13.8783
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Strausberg_Strausseef%C3%A4hre.JPG",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Strausberg_Strausseefähre.JPG",
+        "author": "Kvikk",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "source": "manual-commons",
+      "fileTitle": "File:Strausberg Strausseefähre.JPG",
+      "dimensions": {
+        "width": 3660,
+        "height": 2250
+      },
+      "manualReviewApproved": true,
+      "manualMatchNote": "Existing destination-specific Commons image for Strausberg; refresh the current file URL because its indexed image URL returned HTTP 404.",
+      "uncertain": null,
+      "details": null
+    },
+    {
+      "id": "de-teltow",
+      "name": "Teltow",
+      "type": "photo-url-broken",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/teltow.js",
+      "coordinates": {
+        "lat": 52.4026,
+        "lon": 13.264
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/b/ba/%22Rath_Haus%22%2C_Altes_Rathaus_in_Teltow_%282026%29.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:\"Rath_Haus\",_Altes_Rathaus_in_Teltow_(2026).jpg",
+        "author": "JoachimKohler-HB",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "source": "manual-commons",
+      "fileTitle": "File:\"Rath Haus\", Altes Rathaus in Teltow (2026).jpg",
+      "dimensions": {
+        "width": 3840,
+        "height": 2560
+      },
+      "manualReviewApproved": true,
+      "manualMatchNote": "Existing destination-specific Commons image for Teltow; refresh the current file URL because its indexed image URL returned HTTP 404.",
+      "uncertain": null,
+      "details": null
+    },
+    {
+      "id": "de-tuttlingen",
+      "name": "Tuttlingen",
+      "type": "photo-url-broken",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/tuttlingen.js",
+      "coordinates": {
+        "lat": 47.9846,
+        "lon": 8.8177
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Landappbw_964923_1818_Burgruine_Honberg_Tuttlingen.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Landappbw_964923_1818_Burgruine_Honberg_Tuttlingen.jpg",
+        "author": "Dietrich Krieger",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "source": "manual-commons",
+      "fileTitle": "File:Landappbw 964923 1818 Burgruine Honberg Tuttlingen.jpg",
+      "dimensions": {
+        "width": 2600,
+        "height": 1194
+      },
+      "manualReviewApproved": true,
+      "manualMatchNote": "Ruins of Honberg Castle above Tuttlingen.",
+      "uncertain": null,
+      "details": null
+    },
+    {
+      "id": "de-waiblingen",
+      "name": "Waiblingen",
+      "type": "photo-url-broken",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/waiblingen.js",
+      "coordinates": {
+        "lat": 48.8318,
+        "lon": 9.3143
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Hochwachturm_Waiblingen.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Hochwachturm_Waiblingen.jpg",
+        "author": "Mandes Rupp",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "source": "manual-commons",
+      "fileTitle": "File:Hochwachturm Waiblingen.jpg",
+      "dimensions": {
+        "width": 1920,
+        "height": 2463
+      },
+      "manualReviewApproved": true,
+      "manualMatchNote": "Hochwachtturm in Waiblingen's old town.",
+      "uncertain": null,
+      "details": null
+    },
+    {
+      "id": "de-waren-mueritz",
+      "name": "Waren (Müritz)",
+      "type": "photo-url-broken",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/waren-mueritz.js",
+      "coordinates": {
+        "lat": 53.511,
+        "lon": 12.68795
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/4/44/Waren_%28M%C3%BCritz%29_%28September_2024%29_1.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Waren_(Müritz)_(September_2024)_1.jpg",
+        "author": "Romzig",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "source": "manual-commons",
+      "fileTitle": "File:Waren (Müritz) (September 2024) 1.jpg",
+      "dimensions": {
+        "width": 4985,
+        "height": 3323
+      },
+      "manualReviewApproved": true,
+      "manualMatchNote": "Existing destination-specific Commons image for Waren (Müritz); refresh the current file URL because its indexed image URL returned HTTP 404.",
+      "uncertain": null,
+      "details": null
+    },
+    {
+      "id": "de-weimar",
+      "name": "Weimar",
+      "type": "photo-url-broken",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/weimar.js",
+      "coordinates": {
+        "lat": 50.9795,
+        "lon": 11.329
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/4/45/Rathaus_Weimar%2C_frontal_view_from_Marktplatz.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Rathaus_Weimar,_frontal_view_from_Marktplatz.jpg",
+        "author": "Sanfilm",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "source": "manual-commons",
+      "fileTitle": "File:Rathaus Weimar, frontal view from Marktplatz.jpg",
+      "dimensions": {
+        "width": 4640,
+        "height": 3472
+      },
+      "manualReviewApproved": true,
+      "manualMatchNote": "Town hall on the market square in Weimar.",
+      "uncertain": null,
+      "details": null
+    },
+    {
+      "id": "de-wilhelmshaven",
+      "name": "Wilhelmshaven",
+      "type": "photo-url-broken",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/wilhelmshaven.js",
+      "coordinates": {
+        "lat": 53.5167,
+        "lon": 8.1367
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/d/d8/J38_568_Wilhelmshaven%2C_S%C3%BCdstrand.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:J38_568_Wilhelmshaven,_Südstrand.jpg",
+        "author": "Falk2",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "source": "manual-commons",
+      "fileTitle": "File:J38 568 Wilhelmshaven, Südstrand.jpg",
+      "dimensions": {
+        "width": 5934,
+        "height": 3956
+      },
+      "manualReviewApproved": true,
+      "manualMatchNote": "The Südstrand waterfront in Wilhelmshaven.",
+      "uncertain": null,
+      "details": null
+    },
+    {
+      "id": "de-wittstock-dosse",
+      "name": "Wittstock/Dosse",
+      "type": "photo-url-broken",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/wittstock-dosse.js",
+      "coordinates": {
+        "lat": 53.163,
+        "lon": 12.485
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/d/db/20030703260DR_Wittstock_%28Dosse%29_Alte_Bischofsburg.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:20030703260DR_Wittstock_(Dosse)_Alte_Bischofsburg.jpg",
+        "author": "Jörg Blobelt",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "source": "manual-commons",
+      "fileTitle": "File:20030703260DR Wittstock (Dosse) Alte Bischofsburg.jpg",
+      "dimensions": {
+        "width": 2560,
+        "height": 1518
+      },
+      "manualReviewApproved": true,
+      "manualMatchNote": "The Alte Bischofsburg in Wittstock/Dosse.",
+      "uncertain": null,
+      "details": null
+    },
+    {
+      "id": "de-worms",
+      "name": "Worms",
+      "type": "photo-url-broken",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/worms.js",
+      "coordinates": {
+        "lat": 49.6329,
+        "lon": 8.3595
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Wormser_Dom.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Wormser_Dom.jpg",
+        "author": "Jens Martin Graunke",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "source": "manual-commons",
+      "fileTitle": "File:Wormser Dom.jpg",
+      "dimensions": {
+        "width": 3648,
+        "height": 2736
+      },
+      "manualReviewApproved": true,
+      "manualMatchNote": "Existing destination-specific Commons image for Worms; refresh the current file URL because its indexed image URL returned HTTP 404.",
+      "uncertain": null,
+      "details": null
+    },
+    {
+      "id": "de-bremen",
+      "name": "Bremen",
+      "type": "photo-url-broken",
+      "duplicateOf": null,
+      "area": "—",
+      "sourceFile": "seo-pages/places/germany/bremen.js",
+      "coordinates": {
+        "lat": 53.0758,
+        "lon": 8.8072
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/2/28/Bremen_Marktplatz.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Bremen_Marktplatz.jpg",
+        "author": "StefanSch89",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "source": "manual-commons",
+      "fileTitle": "File:Bremen Marktplatz.jpg",
+      "dimensions": {
+        "width": 5472,
+        "height": 3648
+      },
+      "manualReviewApproved": true,
+      "manualMatchNote": "Bremen's historic market square with the town hall.",
       "uncertain": null,
       "details": null
     }
   ],
-  "manualReviewRejectedIds": [
-    "it-sarre",
-    "it-pordenone",
-    "it-forli",
-    "it-fara-in-sabina",
-    "it-campania",
-    "it-giugliano-in-campania",
-    "it-imperia",
-    "it-firenze",
-    "it-giulianova",
-    "it-porto-sant-elpidio",
-    "it-venafro",
-    "it-friuli-venezia-giulia",
-    "it-codroipo",
-    "de-geestland",
-    "de-alfeld-leine",
-    "de-celle",
-    "de-garbsen",
-    "de-kz-gedenkstaette-dachau",
-    "de-maintal",
-    "de-bad-belzig",
-    "de-moormerland",
-    "de-nordhausen",
-    "de-remscheid",
-    "de-storkow-mark",
-    "de-witten",
-    "de-wittmund",
-    "de-witzenhausen",
-    "de-elmshorn",
-    "sk-myjava",
-    "sk-partizanske",
-    "de-nienburg-weser",
-    "de-warendorf"
-  ]
+  "manualReviewRejectedIds": []
 }

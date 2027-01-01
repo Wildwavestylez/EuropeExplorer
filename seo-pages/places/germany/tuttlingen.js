@@ -4,7 +4,7 @@ const SLUG='/places/germany/tuttlingen'
 const DESTINATION_ID='de-tuttlingen'
 const CENTER={lat:'47.9846',lon:'8.8177',zoom:'15'}
 const SUPPORTED=['cs','de','en','es','fr','it','nl']
-const PHOTO={"src":"https://commons.wikimedia.org/wiki/Special:FilePath/Tuttlingen_Honberg.jpg?width=1800","filePage":"https://commons.wikimedia.org/wiki/File:Tuttlingen_Honberg.jpg","author":"Wikimedia Commons contributor","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0/"}
+const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/e/e7/Landappbw_964923_1818_Burgruine_Honberg_Tuttlingen.jpg",filePage:"https://commons.wikimedia.org/wiki/File:Landappbw_964923_1818_Burgruine_Honberg_Tuttlingen.jpg",author:"Dietrich Krieger",license:"CC0",licenseUrl:"https://creativecommons.org/publicdomain/zero/1.0/"}
 const REGION_PATH='/places/germany/baden-wuerttemberg'
 const COUNTRY_PATH='/places/germany'
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))

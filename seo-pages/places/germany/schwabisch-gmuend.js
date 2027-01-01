@@ -5,7 +5,7 @@ const SLUG='/places/germany/schwabisch-gmuend'
 const DESTINATION_ID='de-schwabisch-gmuend'
 const CENTER={lat:'48.7994',lon:'9.7984',zoom:'17'}
 const SUPPORTED=['cs','de','en','es','fr','it','nl']
-const PHOTO={"src":"https://upload.wikimedia.org/wikipedia/commons/8/8e/Heilig_Kreuz_M%C3%BCnster_in_Schw%C3%A4bisch_Gm%C3%BCnd.JPG","filePage":"https://commons.wikimedia.org/wiki/File:Heilig_Kreuz_M%C3%BCnster_in_Schw%C3%A4bisch_Gm%C3%BCnd.JPG","author":"Alexander Weller","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/"}
+const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/7/7f/Heilig_Kreuz_M%C3%BCnster_in_Schw%C3%A4bisch_Gm%C3%BCnd.JPG",filePage:"https://commons.wikimedia.org/wiki/File:Heilig_Kreuz_Münster_in_Schwäbisch_Gmünd.JPG",author:"Alexander Weller",license:"CC BY-SA 4.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/4.0"}
 const REGION_PATH='/places/germany/baden-wuerttemberg'
 const COUNTRY_PATH='/places/germany'
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))

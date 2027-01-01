@@ -2,7 +2,7 @@ import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 
 const SITE='https://europe-explorer.org', SLUG='/places/germany/schmoelln', DESTINATION_ID='de-schmoelln'
 const CENTER={lat:'50.8964',lon:'12.3548',zoom:'17'}, SUPPORTED=['cs','de','en','es','fr','it','nl']
-const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Schm%C3%B6lln_Markt.jpg?width=1800',filePage:'https://commons.wikimedia.org/wiki/File:Schm%C3%B6lln_Markt.jpg',author:'Wikimedia Commons contributors',license:'CC BY-SA',licenseUrl:'https://creativecommons.org/licenses/by-sa/4.0/'}
+const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/0/03/Schm%C3%B6lln_Markt.JPG",filePage:"https://commons.wikimedia.org/wiki/File:Schmölln_Markt.JPG",author:"Agash C",license:"CC BY-SA 3.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/3.0"}
 const REGION_PATH='/places/germany/thueringen', COUNTRY_PATH='/places/germany'
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
 function mapUrl(lang){return '/?view=map&country=DE&lang='+lang+'&lat='+CENTER.lat+'&lon='+CENTER.lon+'&zoom='+CENTER.zoom}

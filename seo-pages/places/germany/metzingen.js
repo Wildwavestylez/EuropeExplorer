@@ -6,7 +6,7 @@ const SLUG='/places/germany/metzingen'
 const DESTINATION_ID='de-metzingen'
 const CENTER={lat:'48.54075',lon:'9.28664',zoom:'17'}
 const SUPPORTED=['cs','de','en','es','fr','it','nl']
-const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Metzingen%2C_7K_-_Herrschaftkelter_von_S%C3%BCd-Osten.jpg?width=1800',filePage:'https://commons.wikimedia.org/wiki/File:Metzingen,_7K_-_Herrschaftkelter_von_S%C3%BCd-Osten.jpg',author:'Vux',license:'CC BY-SA 3.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/3.0/'}
+const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/a/aa/Metzingen%2C_Kelternplatz_%2801%29.jpg",filePage:"https://commons.wikimedia.org/wiki/File:Metzingen,_Kelternplatz_(01).jpg",author:"John Mz",license:"CC BY-SA 3.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/3.0"}
 const REGION_PATH='/places/germany/baden-wuerttemberg'
 const COUNTRY_PATH='/places/germany'
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))

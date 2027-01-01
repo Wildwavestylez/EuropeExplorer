@@ -5,7 +5,7 @@ const SLUG='/places/germany/goslar'
 const DESTINATION_ID='de-goslar'
 const CENTER={lat:'51.9059',lon:'10.4272',zoom:'16'}
 const SUPPORTED=['cs','de','en','es','fr','it','nl']
-const PHOTO={src:'https://upload.wikimedia.org/wikipedia/commons/8/8b/Goslar%2C_die_Kaiserpfalz.jpg',filePage:'https://commons.wikimedia.org/wiki/File:Goslar,_die_Kaiserpfalz.jpg',author:'Dguendel',license:'CC BY 3.0',licenseUrl:'https://creativecommons.org/licenses/by/3.0'}
+const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/9/99/Goslar%2C_die_Kaiserpfalz.jpg",filePage:"https://commons.wikimedia.org/wiki/File:Goslar,_die_Kaiserpfalz.jpg",author:"Dguendel",license:"CC BY 3.0",licenseUrl:"https://creativecommons.org/licenses/by/3.0"}
 const COUNTRY_PATH='/places/germany'
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
 function mapUrl(lang){return '/?view=map&country=DE&lang='+lang+'&lat='+CENTER.lat+'&lon='+CENTER.lon+'&zoom='+CENTER.zoom}

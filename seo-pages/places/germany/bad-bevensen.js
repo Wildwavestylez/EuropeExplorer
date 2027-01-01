@@ -2,7 +2,7 @@ import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 
 const SITE='https://europe-explorer.org', SLUG='/places/germany/bad-bevensen', DESTINATION_ID='de-bad-bevensen'
 const CENTER={lat:'53.0794',lon:'10.5819',zoom:'15'}, SUPPORTED=['cs','de','en','es','fr','it','nl']
-const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Bad_Bevensen_Kurpark.jpg',filePage:'https://commons.wikimedia.org/wiki/Category:Bad_Bevensen',author:'Wikimedia Commons contributors',license:'CC BY-SA',licenseUrl:'https://creativecommons.org/licenses/by-sa/4.0/'}
+const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/2/23/Allee_in_Bad_Bevensen.JPG",filePage:"https://commons.wikimedia.org/wiki/File:Allee_in_Bad_Bevensen.JPG",author:"Wolf1949",license:"CC0",licenseUrl:"https://creativecommons.org/publicdomain/zero/1.0/"}
 const REGION_PATH='/places/germany/niedersachsen', COUNTRY_PATH='/places/germany'
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
 function mapUrl(lang){return '/?view=map&country=DE&lang='+lang+'&lat='+CENTER.lat+'&lon='+CENTER.lon+'&zoom='+CENTER.zoom}

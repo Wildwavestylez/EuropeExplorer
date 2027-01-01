@@ -5,7 +5,7 @@ const SLUG='/places/germany/waiblingen'
 const DESTINATION_ID='de-waiblingen'
 const CENTER={lat:'48.8318',lon:'9.3143',zoom:'17'}
 const SUPPORTED=['cs','de','en','es','fr','it','nl']
-const PHOTO={"src":"https://commons.wikimedia.org/wiki/Special:FilePath/Hochwachtturm_Waiblingen.jpg","filePage":"https://commons.wikimedia.org/wiki/File:Hochwachtturm_Waiblingen.jpg","author":"Mandes Rupp","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/"}
+const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/f/f6/Hochwachturm_Waiblingen.jpg",filePage:"https://commons.wikimedia.org/wiki/File:Hochwachturm_Waiblingen.jpg",author:"Mandes Rupp",license:"CC BY-SA 4.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/4.0"}
 const REGION_PATH='/places/germany/baden-wuerttemberg'
 const COUNTRY_PATH='/places/germany'
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))

@@ -2,7 +2,7 @@ import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 
 const SITE='https://europe-explorer.org', SLUG='/places/germany/wittstock-dosse', DESTINATION_ID='de-wittstock-dosse'
 const CENTER={lat:'53.1630',lon:'12.4850',zoom:'16'}, SUPPORTED=['cs','de','en','es','fr','it','nl']
-const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Wittstock/Dosse_20030703260DR_Wittstock_(Dosse)_Alte_Bischofsburg.jpg?width=1800',filePage:'https://commons.wikimedia.org/wiki/File:Wittstock/Dosse_20030703260DR_Wittstock_(Dosse)_Alte_Bischofsburg.jpg',author:'Dr. Jörg Blobelt',license:'CC BY-SA 4.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/4.0/'}
+const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/d/db/20030703260DR_Wittstock_%28Dosse%29_Alte_Bischofsburg.jpg",filePage:"https://commons.wikimedia.org/wiki/File:20030703260DR_Wittstock_(Dosse)_Alte_Bischofsburg.jpg",author:"Jörg Blobelt",license:"CC BY-SA 4.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/4.0"}
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
 function mapUrl(lang){return '/?view=map&country=DE&lang='+lang+'&lat='+CENTER.lat+'&lon='+CENTER.lon+'&zoom='+CENTER.zoom}
 const T={

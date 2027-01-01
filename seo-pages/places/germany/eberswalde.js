@@ -2,7 +2,7 @@ import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 
 const SITE='https://europe-explorer.org', SLUG='/places/germany/eberswalde', DESTINATION_ID='de-eberswalde'
 const CENTER={lat:'52.8347',lon:'13.8195',zoom:'17'}, SUPPORTED=['cs','de','en','es','fr','it','nl']
-const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Paul-Wunderlich-Haus_Eberswalde.jpg?width=1800',filePage:'https://commons.wikimedia.org/wiki/File:Paul-Wunderlich-Haus_Eberswalde.jpg',author:'Wikimedia Commons contributors',license:'CC BY-SA 4.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/4.0/'}
+const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/b/b8/Wunderlich-haus-er%C3%B6ffnung.jpg",filePage:"https://commons.wikimedia.org/wiki/File:Wunderlich-haus-eröffnung.jpg",author:"Ralf Roletschek",license:"CC BY-SA 3.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/3.0/"}
 const COUNTRY_PATH='/places/germany'
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
 function mapUrl(lang){return '/?view=map&country=DE&lang='+lang+'&lat='+CENTER.lat+'&lon='+CENTER.lon+'&zoom='+CENTER.zoom}

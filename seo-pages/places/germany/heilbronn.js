@@ -5,7 +5,7 @@ const SLUG='/places/germany/heilbronn'
 const DESTINATION_ID='de-heilbronn'
 const CENTER={lat:'49.1402',lon:'9.2186',zoom:'17'}
 const SUPPORTED=['cs','de','en','es','fr','it','nl']
-const PHOTO={"src":"https://upload.wikimedia.org/wikipedia/commons/3/3f/Heilbronn_Kilian_Church_01082010.JPG","filePage":"https://commons.wikimedia.org/wiki/File:Heilbronn_Kilian_Church_01082010.JPG","author":"Zonk43","license":"Public domain","licenseUrl":"https://commons.wikimedia.org/wiki/File:Heilbronn_Kilian_Church_01082010.JPG"}
+const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/f/fe/Heilbronn-stadtsilhouette.JPG",filePage:"https://commons.wikimedia.org/wiki/File:Heilbronn-stadtsilhouette.JPG",author:"peter schmelzle",license:"CC BY-SA 3.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/3.0"}
 const REGION_PATH='/places/germany/baden-wuerttemberg'
 const COUNTRY_PATH='/places/germany'
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
