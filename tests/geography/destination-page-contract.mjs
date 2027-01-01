@@ -922,6 +922,7 @@ export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, map
   }
   requireMatch(/"@type":"BreadcrumbList"/, 'breadcrumb structured data')
   requireMatch(new RegExp('"@type":"' + entityType + '"'), 'destination structured data')
+  if (html.includes('"alternateName":["Paris","Paříž","París","Parigi","Parijs"]')) failures.push('structured-data alternate names must belong to this destination')
   if (!html.includes('lat=' + mapLat + '&')) failures.push('destination-specific map latitude')
   if (!html.includes('lon=' + mapLon + '&')) failures.push('destination-specific map longitude')
 
