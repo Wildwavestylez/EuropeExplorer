@@ -1,0 +1,67 @@
+{
+  "id": "fr-strasbourg",
+  "name": "Strasbourg",
+  "country_code": "FR",
+  "type": "city",
+  "record_status": "active",
+  "publication_status": "source_implemented",
+  "deployment_verified": false,
+  "indexing_status": "unknown",
+  "route": "/places/france/strasbourg",
+  "source_file": "seo-pages/places/france/strasbourg.js",
+  "coordinates": {
+    "lat": 48.5819,
+    "lon": 7.75
+  },
+  "parent_id": null,
+  "discovery_scope": "global",
+  "supported_languages": [
+    "cs",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "nl"
+  ],
+  "localized_names": {
+    "cs": "Strasbourg",
+    "de": "Straßburg",
+    "en": "Strasbourg",
+    "es": "Estrasburgo",
+    "fr": "Strasbourg",
+    "it": "Strasburgo",
+    "nl": "Straatsburg"
+  },
+  "aliases": [
+    "Strasbourg",
+    "Strasbourg, France",
+    "Strasbourg, Bas-Rhin",
+    "Strasbourg, Grand Est"
+  ],
+  "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Strasbourg_Cathedral.jpg?width=1600",
+    "filePage": "https://commons.wikimedia.org/wiki/File:Strasbourg_Cathedral.jpg",
+    "author": "Jonathan Martz",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "width": 3790,
+    "height": 2868
+  },
+  "sources": [
+    "https://www.visitstrasbourg.fr/en/discover/unesco/",
+    "https://www.visitstrasbourg.fr/en/discover/must-see-attractions/",
+    "https://www.strasbourg.eu/en/web/strasbourg-int/petite-france",
+    "https://www.unesco.org/en"
+  ],
+  "official_sources": [
+    "https://www.visitstrasbourg.fr/en/discover/unesco/",
+    "https://www.visitstrasbourg.fr/en/discover/must-see-attractions/",
+    "https://www.strasbourg.eu/en/web/strasbourg-int/petite-france"
+  ],
+  "editorial_notes": "Strasbourg is the prefecture of Bas-Rhin in Grand Est. The Roman settlement Argentoratum occupied this strategic Rhine crossing. The historic Grande Île is surrounded by the Ill; Notre-Dame Cathedral's spire reaches 142 m. The Petite France quarter preserves timber-framed houses associated with millers, tanners and fishermen. UNESCO listed Grande Île in 1988 and added the Neustadt district in 2017. Map centre at the cathedral: 48.5819, 7.7500, zoom 16. Hero photo: Strasbourg Cathedral.jpg by Jonathan Martz, Wikimedia Commons, CC BY-SA 3.0.",
+  "editorial_summary": "A Franco-German crossroads shaped by the cathedral, canal-side Petite France and a UNESCO-listed urban landscape.",
+  "source_notes": "Strasbourg tourism authority documents the Grande Île/Neustadt UNESCO designation and the cathedral; Strasbourg city site documents Petite France's medieval development. Wikimedia Commons image page verifies author Jonathan Martz, dimensions and CC BY-SA 3.0.",
+  "created_from": "SEO_SEQUENCE item 2689",
+  "created_by": "Europe Explorer editorial workflow"
+}
