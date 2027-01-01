@@ -8,6 +8,35 @@
   },
   "destinations": [
     {
+      "id": "fr-evreux",
+      "name": "Évreux",
+      "localized_names": {
+        "cs": "Évreux",
+        "de": "Évreux",
+        "en": "Évreux",
+        "es": "Évreux",
+        "fr": "Évreux",
+        "it": "Évreux",
+        "nl": "Évreux"
+      },
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.0241,
+        "lon": 1.1508
+      },
+      "route": "/places/france/evreux",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
       "id": "fr-rouen",
       "name": "Rouen",
       "localized_names": {
@@ -26,6 +55,35 @@
         "lon": 1.0993
       },
       "route": "/places/france/rouen",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "fr-vernon",
+      "name": "Vernon",
+      "localized_names": {
+        "cs": "Vernon",
+        "de": "Vernon",
+        "en": "Vernon",
+        "es": "Vernon",
+        "fr": "Vernon",
+        "it": "Vernon",
+        "nl": "Vernon"
+      },
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.0928,
+        "lon": 1.4632
+      },
+      "route": "/places/france/vernon",
       "supported_languages": [
         "cs",
         "de",

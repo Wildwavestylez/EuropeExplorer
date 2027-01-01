@@ -1,0 +1,69 @@
+{
+  "cell_id": "139-178",
+  "bounds": {
+    "minLat": 49,
+    "maxLat": 50,
+    "minLon": -2,
+    "maxLon": -1
+  },
+  "destinations": [
+    {
+      "id": "fr-cherbourg-en-cotentin",
+      "name": "Cherbourg-en-Cotentin",
+      "localized_names": {
+        "cs": "Cherbourg-en-Cotentin",
+        "de": "Cherbourg-en-Cotentin",
+        "en": "Cherbourg-en-Cotentin",
+        "es": "Cherbourg-en-Cotentin",
+        "fr": "Cherbourg-en-Cotentin",
+        "it": "Cherbourg-en-Cotentin",
+        "nl": "Cherbourg-en-Cotentin"
+      },
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.6337,
+        "lon": -1.6221
+      },
+      "route": "/places/france/cherbourg-en-cotentin",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "fr-saint-lo",
+      "name": "Saint-Lô",
+      "localized_names": {
+        "cs": "Saint-Lô",
+        "de": "Saint-Lô",
+        "en": "Saint-Lô",
+        "es": "Saint-Lô",
+        "fr": "Saint-Lô",
+        "it": "Saint-Lô",
+        "nl": "Saint-Lô"
+      },
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.115,
+        "lon": -1.09
+      },
+      "route": "/places/france/saint-lo",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    }
+  ]
+}
