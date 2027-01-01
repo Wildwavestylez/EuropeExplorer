@@ -24,7 +24,7 @@ async function addOne(id){
   const source=existing.source_file
   if(!source||!fs.existsSync(path.join(ROOT,source)))throw new Error('Registered destination source missing: '+id)
   if(existing.route!=='/places/italy/'+id.replace(/^it-/,'')||!Array.isArray(existing.supported_languages)||!locales.every(locale=>existing.supported_languages.includes(locale)))throw new Error('Existing destination registration mismatch: '+id)
-  if(id!=='it-sicilia'&&existing.parent_id!=='it-sicilia')throw new Error('Sicily city parent mismatch: '+id)
+  if(requested.join(',')===targets.join(',')&&id!=='it-sicilia'&&existing.parent_id!=='it-sicilia')throw new Error('Sicily city parent mismatch: '+id)
   if(fs.existsSync(full)){
    const parsed=JSON.parse(fs.readFileSync(full,'utf8')),records=Array.isArray(parsed)?parsed:[parsed]
    if(records.length!==1||records[0].id!==id||records[0].route!==existing.route)throw new Error('Pending record conflicts with existing destination: '+id)
@@ -47,7 +47,8 @@ async function addOne(id){
  const expectedType=id==='it-sicilia'?'region':'city'
  if(item.type!==expectedType||item.discovery_scope==='local_cluster'||item.record_status!=='active'||!['source_implemented','published'].includes(item.publication_status))throw new Error('Expected active implemented global '+expectedType+': '+id)
  if(expectedType==='region'&&item.parent_id!==null)throw new Error('Sicilia region must be a top-level destination')
- if(expectedType==='city'&&item.parent_id!=='it-sicilia')throw new Error('Sicily city must use parent_id it-sicilia: '+id)
+ if(expectedType==='city'&&requested.join(',')===targets.join(',')&&item.parent_id!=='it-sicilia')throw new Error('Sicily city must use parent_id it-sicilia: '+id)
+ if(expectedType==='city'&&requested.join(',')!==targets.join(',')&&item.parent_id!==null){const parent=registry.destinations.find(destination=>destination.id===item.parent_id);if(!parent||parent.type!=='region'||parent.country_code!==item.country_code)throw new Error('City parent must be an existing region in the same country, or null: '+id)}
  if(!item.source_file||!fs.existsSync(path.join(ROOT,item.source_file)))throw new Error('Missing destination source: '+item.source_file)
  if(!Array.isArray(item.supported_languages)||!locales.every(locale=>item.supported_languages.includes(locale)))throw new Error('Destination must support all seven locales: '+id)
  if(!Number.isFinite(item.coordinates?.lat)||!Number.isFinite(item.coordinates?.lon))throw new Error('Invalid destination coordinates: '+id)

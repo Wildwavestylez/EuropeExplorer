@@ -1,0 +1,67 @@
+{
+  "id": "fr-roubaix",
+  "name": "Roubaix",
+  "country_code": "FR",
+  "type": "city",
+  "significance_tier": "tier_2",
+  "record_status": "active",
+  "publication_status": "source_implemented",
+  "deployment_verified": false,
+  "indexing_status": "unknown",
+  "route": "/places/france/roubaix",
+  "source_file": "seo-pages/places/france/roubaix.js",
+  "coordinates": {
+    "lat": 50.692125,
+    "lon": 3.167667
+  },
+  "parent_id": null,
+  "discovery_scope": "global",
+  "supported_languages": [
+    "cs",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "nl"
+  ],
+  "localized_names": {
+    "cs": "Roubaix",
+    "de": "Roubaix",
+    "en": "Roubaix",
+    "es": "Roubaix",
+    "fr": "Roubaix",
+    "it": "Roubaix",
+    "nl": "Roubaix"
+  },
+  "aliases": [
+    "Roubaix",
+    "Roubaix, Nord",
+    "Roubaix, France"
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/a/aa/La_Piscine%2C_Roubaix.jpg",
+    "filePage": "https://commons.wikimedia.org/wiki/File:La_Piscine,_Roubaix.jpg",
+    "author": "Nicolas von Kospoth (Triggerhappy)",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
+    "width": 1609,
+    "height": 2148
+  },
+  "sources": [
+    "https://www.roubaix-lapiscine.com/histoire/",
+    "https://www.roubaix-lapiscine.com/le-projet/",
+    "https://www.roubaix-lapiscine.com/wp-content/uploads/2015/04/DP-R%C3%A9ouverture-La-Piscine.pdf#page=17",
+    "https://commons.wikimedia.org/wiki/File:La_Piscine,_Roubaix.jpg"
+  ],
+  "official_sources": [
+    "https://www.roubaix-lapiscine.com/histoire/",
+    "https://www.roubaix-lapiscine.com/le-projet/",
+    "https://www.roubaix-lapiscine.com/wp-content/uploads/2015/04/DP-R%C3%A9ouverture-La-Piscine.pdf#page=17"
+  ],
+  "editorial_notes": "Map centre: La Piscine – Musée d’art et d’industrie André Diligent, 50.692125, 3.167667, zoom 16. Hero photo: former pool hall at La Piscine, Nicolas von Kospoth (Triggerhappy), CC BY-SA 2.5, Wikimedia Commons; original 1609×2148. Regional guide: Hauts-de-France. France postal-code layer not yet available.",
+  "editorial_summary": "Roubaix proměnilo někdejší textilní průmysl v kulturní dědictví; symbolem obnovy je muzeum La Piscine v bývalých městských lázních.",
+  "source_notes": "La Piscine official museum timeline: industrial museum 1835; public swimming pool opened 1932, closed 1985; museum opened 2001; extension 2018. Wikimedia Commons image metadata and CC BY-SA 2.5.",
+  "created_from": "seo_sequence_2652",
+  "created_by": "Europe Explorer editorial workflow"
+}
