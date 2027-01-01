@@ -882,6 +882,8 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'france/reims.js', slug: '/places/france/reims', name: 'Reims', lat: '49.2536', lon: '4.0339', mapLat: '49.2536', mapLon: '4.0339', entityType: 'City', storyMinLength: 700, storyMaxLength: 800, photoPolicy: 'required' },
   { file: 'france/lannion.js', slug: '/places/france/lannion', name: 'Lannion', lat: '48.7329', lon: '-3.4559', mapLat: '48.73603', mapLon: '-3.45848', entityType: 'City', storyMinLength: 700, storyMaxLength: 800, photoPolicy: 'required' },
 
+  { file: 'france/quimper.js', slug: '/places/france/quimper', name: 'Quimper', lat: '47.996', lon: '-4.1027', mapLat: '47.99615', mapLon: '-4.10292', entityType: 'City', storyMinLength: 700, storyMaxLength: 800, photoPolicy: 'required' },
+
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City', photoPolicy = 'required', storyMinLength, storyMaxLength }) {

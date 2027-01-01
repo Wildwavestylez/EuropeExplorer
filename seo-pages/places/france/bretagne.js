@@ -26,6 +26,10 @@ const LANGS = {
       [
         "Saint-Brieuc",
         "/places/france/saint-brieuc"
+      ],
+      [
+        "Quimper",
+        "/places/france/quimper"
       ]
     ]
   },
@@ -49,6 +53,10 @@ const LANGS = {
       [
         "Saint-Brieuc",
         "/places/france/saint-brieuc"
+      ],
+      [
+        "Quimper",
+        "/places/france/quimper"
       ]
     ]
   },
@@ -72,6 +80,10 @@ const LANGS = {
       [
         "Saint-Brieuc",
         "/places/france/saint-brieuc"
+      ],
+      [
+        "Quimper",
+        "/places/france/quimper"
       ]
     ]
   },
@@ -95,6 +107,10 @@ const LANGS = {
       [
         "Saint-Brieuc",
         "/places/france/saint-brieuc"
+      ],
+      [
+        "Quimper",
+        "/places/france/quimper"
       ]
     ]
   },
@@ -118,6 +134,10 @@ const LANGS = {
       [
         "Saint-Brieuc",
         "/places/france/saint-brieuc"
+      ],
+      [
+        "Quimper",
+        "/places/france/quimper"
       ]
     ]
   },
@@ -141,6 +161,10 @@ const LANGS = {
       [
         "Saint-Brieuc",
         "/places/france/saint-brieuc"
+      ],
+      [
+        "Quimper",
+        "/places/france/quimper"
       ]
     ]
   },
@@ -164,6 +188,10 @@ const LANGS = {
       [
         "Saint-Brieuc",
         "/places/france/saint-brieuc"
+      ],
+      [
+        "Quimper",
+        "/places/france/quimper"
       ]
     ]
   }
