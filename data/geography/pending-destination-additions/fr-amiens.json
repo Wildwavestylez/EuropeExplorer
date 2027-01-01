@@ -1,0 +1,67 @@
+{
+  "id": "fr-amiens",
+  "name": "Amiens",
+  "country_code": "FR",
+  "type": "city",
+  "significance_tier": "tier_2",
+  "record_status": "active",
+  "publication_status": "source_implemented",
+  "deployment_verified": false,
+  "indexing_status": "unknown",
+  "route": "/places/france/amiens",
+  "source_file": "seo-pages/places/france/amiens.js",
+  "coordinates": {
+    "lat": 49.8946,
+    "lon": 2.3018
+  },
+  "parent_id": null,
+  "discovery_scope": "global",
+  "supported_languages": [
+    "cs",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "nl"
+  ],
+  "localized_names": {
+    "cs": "Amiens",
+    "de": "Amiens",
+    "en": "Amiens",
+    "es": "Amiens",
+    "fr": "Amiens",
+    "it": "Amiens",
+    "nl": "Amiens"
+  },
+  "aliases": [
+    "Amiens",
+    "Amiens, Somme",
+    "Amiens, France"
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/9/97/Cath%C3%A9drale_Notre-Dame_d%27Amiens.jpg",
+    "filePage": "https://commons.wikimedia.org/wiki/File:Cath%C3%A9drale_Notre-Dame_d%27Amiens.jpg",
+    "author": "Lipinski",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "width": 3000,
+    "height": 4000
+  },
+  "sources": [
+    "https://www.amiens-tourisme.com/en/incontournables/notre-dame-damiens-cathedral/",
+    "https://www.amiens-tourisme.com/en/incontournables/the-hortillonnages/",
+    "https://www.amiens-tourisme.com/en/explore/discover-our-universes/cultureheritage/",
+    "https://commons.wikimedia.org/wiki/File:Cath%C3%A9drale_Notre-Dame_d%27Amiens.jpg"
+  ],
+  "official_sources": [
+    "https://www.amiens-tourisme.com/en/incontournables/notre-dame-damiens-cathedral/",
+    "https://www.amiens-tourisme.com/en/incontournables/the-hortillonnages/",
+    "https://www.amiens-tourisme.com/en/explore/discover-our-universes/cultureheritage/"
+  ],
+  "editorial_notes": "Map centre: Cathédrale Notre-Dame d’Amiens, Place Notre-Dame, 49.8946, 2.3018, zoom 16. Hero photo: Cathédrale Notre-Dame d’Amiens, Lipinski, CC BY-SA 3.0, Wikimedia Commons; original 3000×4000. Regional guide: Hauts-de-France. France postal-code layer not yet available.",
+  "editorial_summary": "Amiens propojuje gotickou katedrálu UNESCO, historickou čtvrť Saint-Leu, zvonici a vodní zahrady Hortillonnages.",
+  "source_notes": "Amiens Tourism official pages: Notre-Dame Cathedral begun 1220, largely completed 1288, UNESCO since 1981, 145m long, 42m vault; Hortillonnages 300 hectares, 65km waterways, medieval market gardens; belfry and Jules Verne heritage. Wikimedia Commons image metadata and CC BY-SA 3.0.",
+  "created_from": "seo_sequence_2657",
+  "created_by": "Europe Explorer editorial workflow"
+}
