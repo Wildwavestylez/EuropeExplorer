@@ -1,4 +1,4 @@
-// Static SEO cache refresh for verified photo batch 588f0ca8.
+// Static SEO cache refresh retry after verified photo batch 588f0ca8.
 import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 
 const SITE='https://europe-explorer.org',SLUG='/places/italy/quarrata',ID='it-quarrata',LOCALES=['cs','de','en','es','fr','it','nl'],CENTER={lat:'43.8475',lon:'10.9833',zoom:'15'}

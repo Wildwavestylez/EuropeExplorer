@@ -1,4 +1,4 @@
-// Static SEO cache refresh for verified photo batch 588f0ca8.
+// Static SEO cache refresh retry after verified photo batch 588f0ca8.
 import page from "../../_data/liptovsky-mikulas-page.json" with { type: "json" };
 import { renderSlovakiaCityPage } from "../../_lib/slovakia-city-page.js";
 

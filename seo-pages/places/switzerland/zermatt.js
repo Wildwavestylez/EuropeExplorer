@@ -1,4 +1,4 @@
-// Static SEO cache refresh for verified photo batch 588f0ca8.
+// Static SEO cache refresh retry after verified photo batch 588f0ca8.
 import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 const SITE='https://europe-explorer.org',SLUG='/places/switzerland/zermatt',DESTINATION_ID='ch-zermatt',CENTER={lat:'46.0207',lon:'7.7491',zoom:'16'},SUPPORTED=['cs','de','en','es','fr','it','nl']
 const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/4/4b/Matterhorn%2C_Zermatt.jpg",filePage:"https://commons.wikimedia.org/wiki/File:Matterhorn,_Zermatt.jpg",author:"Mikhail Hanief",license:"CC BY-SA 4.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/4.0"}

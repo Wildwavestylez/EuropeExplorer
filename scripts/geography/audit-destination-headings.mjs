@@ -65,9 +65,19 @@ for (const file of pageFiles) {
       const h1 = one(html, /<h1[^>]*>([\s\S]*?)<\/h1>/i, 'H1', file, locale).replace(/<[^>]+>/g, '')
       const title = one(html, /<title[^>]*>([\s\S]*?)<\/title>/i, 'SEO title', file, locale)
       const og = one(html, /<meta[^>]+property=["']og:title["'][^>]+content=["']([^"']+)["'][^>]*>/i, 'Open Graph title', file, locale)
-      const breadcrumbMatches = [...html.matchAll(/aria-current=["']page["'][^>]*>([\s\S]*?)<\/[^>]+>/gi)]
-      if (!breadcrumbMatches.length) throw new Error(file + ' [' + locale + '] missing current breadcrumb')
-      const breadcrumb = decode(breadcrumbMatches[breadcrumbMatches.length - 1][1].trim()).replace(/<[^>]+>/g, '')
+      const breadcrumbContainerMatch = html.match(/<(nav|div)\b(?=[^>]*(?:aria-label=["']Breadcrumb["']|class=["'][^"']*\b(?:crumb|breadcrumb)\b[^"']*["']))[^>]*>([\s\S]*?)<\/\1>/i)
+      if (!breadcrumbContainerMatch) throw new Error(file + ' [' + locale + '] missing breadcrumb container')
+      const breadcrumbHtml = breadcrumbContainerMatch[2]
+      const currentBreadcrumbMatches = [...breadcrumbHtml.matchAll(/aria-current=["']page["'][^>]*>([\s\S]*?)<\/[^>]+>/gi)]
+      let breadcrumb
+      if (currentBreadcrumbMatches.length) {
+        breadcrumb = decode(currentBreadcrumbMatches[currentBreadcrumbMatches.length - 1][1].trim()).replace(/<[^>]+>/g, '').trim()
+      } else {
+        const breadcrumbText = decode(breadcrumbHtml.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim())
+        const breadcrumbParts = breadcrumbText.split(/\s*(?:›|»|·|>|→|\/)\s*/).filter(Boolean)
+        breadcrumb = (breadcrumbParts[breadcrumbParts.length - 1] || '').trim()
+      }
+      if (!breadcrumb) throw new Error(file + ' [' + locale + '] missing current breadcrumb label')
       const h1Identity = h1.trim()
       const titleIdentity = identity(title, 'SEO title', file, locale)
       const ogIdentity = identity(og, 'OG title', file, locale)
