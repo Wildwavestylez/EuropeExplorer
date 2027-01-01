@@ -2673,8 +2673,8 @@ První společně potvrzené destinace v pořadí výroby:
 2648. Cergy — HOTOVO
 2649. Argenteuil — HOTOVO
 2650. Hauts-de-France — HOTOVO
-2651. Lille
-2652. Roubaix
+2651. Lille — HOTOVO
+2652. Roubaix — HOTOVO
 2653. Valenciennes
 2654. Arras
 2655. Calais
