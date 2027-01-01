@@ -37,6 +37,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "fr-cholet",
+      "name": "Cholet",
+      "route": "/places/france/cholet",
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.068207,
+        "lon": -0.897542
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Cholet",
+        "de": "Cholet",
+        "en": "Cholet",
+        "es": "Cholet",
+        "fr": "Cholet",
+        "it": "Cholet",
+        "nl": "Cholet"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
