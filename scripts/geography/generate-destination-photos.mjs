@@ -6,6 +6,9 @@ const ROOT=path.resolve(path.dirname(fileURLToPath(import.meta.url)),"../..");
 const REGISTRY_PATH=path.join(ROOT,"data/geography/registry.json");
 const OUTPUT_PATH=path.join(ROOT,"data/geography/destination-photos.json");
 const registry=JSON.parse(fs.readFileSync(REGISTRY_PATH,"utf8"));
+const REGIONS_PATH=path.join(ROOT,"data/geography/regions.json");
+const regions=JSON.parse(fs.readFileSync(REGIONS_PATH,"utf8"));
+const regionalHubIds=new Set((regions.regions||[]).filter(region=>region.record_status==="active"&&["source_implemented","published"].includes(region.publication_status)&&region.route&&region.source_file).map(region=>region.id));
 const photos={};
 
 function photoObject(source,sourcePath){
@@ -60,6 +63,7 @@ if(addIndex!==-1){
  if(!destinationId||process.argv.length!==addIndex+2)throw new Error("Usage: node scripts/geography/generate-destination-photos.mjs --add <destination-id>");
  const current=fs.existsSync(OUTPUT_PATH)?JSON.parse(fs.readFileSync(OUTPUT_PATH,"utf8")):{photos:{}};
  const destination=(registry.destinations||[]).find(item=>item.id===destinationId);
+ if(regionalHubIds.has(destinationId)){current.photos=current.photos||{};delete current.photos[destinationId];fs.writeFileSync(OUTPUT_PATH,JSON.stringify(current,null,2)+"\n");console.log("Regional hub excluded from destination photo index: "+destinationId);process.exit(0);}
  if(!destination||destination.record_status!=="active"||!["source_implemented","published"].includes(destination.publication_status)||!destination.source_file)throw new Error("Incremental photo destination must be active and published: "+destinationId);
  const sourcePath=path.resolve(ROOT,destination.source_file);
  if(!sourcePath.startsWith(ROOT+path.sep)||!fs.existsSync(sourcePath))throw new Error("Missing page source for photo update: "+destinationId);
@@ -77,6 +81,7 @@ if(addIndex!==-1){
  process.exit(0);
 }
 for(const destination of registry.destinations||[]){
+ if(regionalHubIds.has(destination.id))continue;
  if(destination.record_status!=="active"||!["source_implemented","published"].includes(destination.publication_status)||!destination.source_file)continue;
  const sourcePath=path.resolve(ROOT,destination.source_file);
  if(!sourcePath.startsWith(ROOT+path.sep)||!fs.existsSync(sourcePath))continue;
