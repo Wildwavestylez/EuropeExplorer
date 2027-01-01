@@ -1,0 +1,40 @@
+{
+  "cell_id": "135-181",
+  "bounds": {
+    "minLat": 45,
+    "maxLat": 46,
+    "minLon": 1,
+    "maxLon": 2
+  },
+  "destinations": [
+    {
+      "id": "fr-tulle",
+      "name": "Tulle",
+      "localized_names": {
+        "cs": "Tulle",
+        "de": "Tulle",
+        "en": "Tulle",
+        "es": "Tulle",
+        "fr": "Tulle",
+        "it": "Tulle",
+        "nl": "Tulle"
+      },
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 45.2680283,
+        "lon": 1.7709016
+      },
+      "route": "/places/france/tulle",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    }
+  ]
+}
