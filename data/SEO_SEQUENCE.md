@@ -2691,11 +2691,11 @@ První společně potvrzené destinace v pořadí výroby:
 2665. Le Havre — HOTOVO
 2666. Caen — HOTOVO
 2667. Lisieux — HOTOVO
-2668. Saint-Lô
-2669. Cherbourg-en-Cotentin
-2670. Évreux
-2671. Vernon
-2672. Alençon
+2668. Saint-Lô — HOTOVO
+2669. Cherbourg-en-Cotentin — HOTOVO
+2670. Évreux — HOTOVO
+2671. Vernon — HOTOVO
+2672. Alençon — HOTOVO
 2673. Flers
 
 2674. Grand Est
