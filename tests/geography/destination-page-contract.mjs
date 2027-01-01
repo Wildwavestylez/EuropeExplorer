@@ -850,6 +850,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'france/calais.js', slug: '/places/france/calais', name: 'Calais', lat: '50.9513', lon: '1.8587', mapLat: '50.9513', mapLon: '1.8587', entityType: 'City', storyMinLength: 700, storyMaxLength: 800, photoPolicy: 'required' },
   { file: 'france/boulogne-sur-mer.js', slug: '/places/france/boulogne-sur-mer', name: 'Boulogne-sur-Mer', lat: '50.7258', lon: '1.6155', mapLat: '50.7258', mapLon: '1.6155', entityType: 'City', storyMinLength: 700, storyMaxLength: 800, photoPolicy: 'required' },
   { file: 'france/amiens.js', slug: '/places/france/amiens', name: 'Amiens', lat: '49.8946', lon: '2.3018', mapLat: '49.8946', mapLon: '2.3018', entityType: 'City', storyMinLength: 700, storyMaxLength: 800, photoPolicy: 'required' },
+  { file: 'france/abbeville.js', slug: '/places/france/abbeville', name: 'Abbeville', lat: '50.10472', lon: '1.83194', mapLat: '50.10472', mapLon: '1.83194', entityType: 'City', storyMinLength: 700, storyMaxLength: 800, photoPolicy: 'required' },
   { file: 'france/argenteuil.js', slug: '/places/france/argenteuil', name: 'Argenteuil', lat: '48.942603', lon: '2.245919', mapLat: '48.942603', mapLon: '2.245919', entityType: 'City', storyMinLength: 700, storyMaxLength: 800, photoPolicy: 'required' },
 ])
 
