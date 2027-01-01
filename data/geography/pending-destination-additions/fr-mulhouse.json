@@ -1,0 +1,64 @@
+{
+  "id": "fr-mulhouse",
+  "name": "Mulhouse",
+  "country_code": "FR",
+  "type": "city",
+  "record_status": "active",
+  "publication_status": "source_implemented",
+  "deployment_verified": false,
+  "indexing_status": "unknown",
+  "route": "/places/france/mulhouse",
+  "source_file": "seo-pages/places/france/mulhouse.js",
+  "coordinates": {
+    "lat": 47.7508,
+    "lon": 7.3359
+  },
+  "parent_id": null,
+  "discovery_scope": "global",
+  "supported_languages": [
+    "cs",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "nl"
+  ],
+  "localized_names": {
+    "cs": "Mulhouse",
+    "de": "Mulhouse",
+    "en": "Mulhouse",
+    "es": "Mulhouse",
+    "fr": "Mulhouse",
+    "it": "Mulhouse",
+    "nl": "Mulhouse"
+  },
+  "aliases": [
+    "Mulhouse",
+    "Mulhouse, France",
+    "Mulhouse, Haut-Rhin",
+    "Mulhouse, Grand Est"
+  ],
+  "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Mulhouse_-_Town_hall.jpg?width=1600",
+    "filePage": "https://commons.wikimedia.org/wiki/File:Mulhouse_-_Town_hall.jpg",
+    "author": "Wladyslaw Sojka",
+    "license": "CC BY-SA 3.0 DE",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "width": 3772,
+    "height": 2520
+  },
+  "sources": [
+    "https://www.tourisme-mulhouse.com/en/experiences/historical-center/",
+    "https://www.mulhouse.fr/decouvrir-mulhouse/histoire-patrimoine/"
+  ],
+  "official_sources": [
+    "https://www.tourisme-mulhouse.com/en/experiences/historical-center/",
+    "https://www.mulhouse.fr/decouvrir-mulhouse/histoire-patrimoine/"
+  ],
+  "editorial_notes": "Mulhouse is a city in Grand Est. This seven-language landing page follows the approved Plzeň layout. Hero photo author, dimensions and license are verified on Wikimedia Commons.",
+  "editorial_summary": "Mulhouse holds an unusual place in Alsatian history. It became a free imperial town in 1308 and drew closer to the Swiss cantons during the fifteenth and sixteenth centuries. As an independent republic, it retained its status until 1798, when it joined France. Textile manufacturing transformed the town: its first printed-fabric manufactory opened in 1746, and during the nineteenth century Mulhouse became one of Europe’s major textile centres. Former factory sites, workers’ housing and the Museum of Printed Textiles preserve that legacy. The historic heart is Place de la Réunion, framed by the sixteenth-century town hall in Rhenish Renaissance style and Temple Saint-Étienne. The Cité de l’Automobile displays celebrated vehicles, while the Cité du Train explores railway history.",
+  "source_notes": "Official local tourism/city sources support the editorial history; Wikimedia Commons verifies the hero image author, dimensions and license.",
+  "created_from": "SEO_SEQUENCE item 2692",
+  "created_by": "Europe Explorer editorial workflow"
+}

@@ -1,0 +1,63 @@
+{
+  "id": "fr-colmar",
+  "name": "Colmar",
+  "country_code": "FR",
+  "type": "city",
+  "record_status": "active",
+  "publication_status": "source_implemented",
+  "deployment_verified": false,
+  "indexing_status": "unknown",
+  "route": "/places/france/colmar",
+  "source_file": "seo-pages/places/france/colmar.js",
+  "coordinates": {
+    "lat": 48.0794,
+    "lon": 7.3585
+  },
+  "parent_id": null,
+  "discovery_scope": "global",
+  "supported_languages": [
+    "cs",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "nl"
+  ],
+  "localized_names": {
+    "cs": "Colmar",
+    "de": "Colmar",
+    "en": "Colmar",
+    "es": "Colmar",
+    "fr": "Colmar",
+    "it": "Colmar",
+    "nl": "Colmar"
+  },
+  "aliases": [
+    "Colmar",
+    "Colmar, France",
+    "Colmar, Haut-Rhin",
+    "Colmar, Grand Est"
+  ],
+  "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Colmar_%28France%29_4.3.2025_1.jpg?width=1600",
+    "filePage": "https://commons.wikimedia.org/wiki/File:Colmar_(France)_4.3.2025_1.jpg",
+    "author": "Karlheinz Klingbeil",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "width": 8256,
+    "height": 5504
+  },
+  "sources": [
+    "https://www.tourisme-colmar.com/en/visit/",
+    "https://commons.wikimedia.org/wiki/Colmar"
+  ],
+  "official_sources": [
+    "https://www.tourisme-colmar.com/en/visit/"
+  ],
+  "editorial_notes": "Colmar is a city in Grand Est. This seven-language landing page follows the approved Plzeň layout. Hero photo author, dimensions and license are verified on Wikimedia Commons.",
+  "editorial_summary": "Colmar appears in written records in the ninth century and received town rights in 1226. Its position on routes between the Rhine and the Vosges helped it grow into a centre of crafts, trade and wine production. The old streets preserve the Gothic Koïfhus, a former customs house completed in 1480, the Renaissance Maison Pfister and half-timbered houses beside the canals of Petite Venise. Above the centre rises the collegiate church of Saint-Martin, built mainly in the thirteenth and fourteenth centuries. A former Dominican convent now houses the Unterlinden Museum, renowned for the Isenheim Altarpiece. Colmar is also the birthplace of Auguste Bartholdi, creator of the Statue of Liberty. Vineyards surrounding the town have made Colmar a leading centre of Alsatian wine culture.",
+  "source_notes": "Official local tourism/city sources support the editorial history; Wikimedia Commons verifies the hero image author, dimensions and license.",
+  "created_from": "SEO_SEQUENCE item 2691",
+  "created_by": "Europe Explorer editorial workflow"
+}
