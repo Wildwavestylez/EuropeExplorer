@@ -192,7 +192,7 @@ export async function onRequestGet({ params }) {
       '@context': 'https://schema.org',
       '@type': 'TouristDestination',
       name: pageName,
-      alternateName: ['Normandie', 'Normandy', 'Normandía'],
+      alternateName: ['New Aquitaine', 'Aquitaine', 'Limousin', 'Poitou-Charentes', 'Nueva Aquitania', 'Nová Akvitánie'],
       containedInPlace: { '@type': 'Country', name: 'France' },
       description: t.description,
       url: canonical
