@@ -610,7 +610,7 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
   if (changed.includes('tests/geography/destination-page-contract.mjs')) {
     try {
       const baseSource = execFileSync('git', ['show', base + ':tests/geography/destination-page-contract.mjs'], { cwd: ROOT, encoding: 'utf8' })
-      const routeMap = source => new Map([...source.matchAll(/\\{[^}]*file:\\s*'([^']+)'[^}]*slug:\\s*'([^']+)'[^}]*\\}/g)].map(match => [match[1], match[2]]))
+      const routeMap = source => new Map([...source.matchAll(/\{[^}]*file:\s*'([^']+)'[^}]*slug:\s*'([^']+)'[^}]*\}/g)].map(match => [match[1], match[2]]))
       const baseRoutes = routeMap(baseSource)
       for (const [file, route] of CONTRACT_PAGE_ROUTES) {
         if (baseRoutes.get(file) !== route) changedContractRoutes.push(route)
