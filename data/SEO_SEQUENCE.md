@@ -2672,7 +2672,7 @@ První společně potvrzené destinace v pořadí výroby:
 2647. Vitry-sur-Seine — HOTOVO
 2648. Cergy — HOTOVO
 2649. Argenteuil — HOTOVO
-2650. Hauts-de-France
+2650. Hauts-de-France — HOTOVO
 2651. Lille
 2652. Roubaix
 2653. Valenciennes
