@@ -5,7 +5,7 @@ const SLUG='/places/germany/einbeck'
 const DESTINATION_ID='de-einbeck'
 const CENTER={lat:'51.8200',lon:'9.8700',zoom:'16'}
 const SUPPORTED=['cs','de','en','es','fr','it','nl']
-const PHOTO={"src":"https://upload.wikimedia.org/wikipedia/commons/3/3e/Einbeck%2C_Marktplatz_13%2C_15%2C_17_20171106_-001.jpg","filePage":"https://commons.wikimedia.org/wiki/File:Einbeck,_Marktplatz_13,_15,_17_20171106_-001.jpg","author":"Tilman2007","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/"}
+const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/6/64/Einbeck%2C_Marktplatz_13%2C_15%2C_17_20171106_-001.jpg",filePage:"https://commons.wikimedia.org/wiki/File:Einbeck,_Marktplatz_13,_15,_17_20171106_-001.jpg",author:"Tilman2007",license:"CC BY-SA 4.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/4.0"}
 const COUNTRY_PATH='/places/germany'
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
 function mapUrl(lang){return '/?view=map&country=DE&lang='+lang+'&lat='+CENTER.lat+'&lon='+CENTER.lon+'&zoom='+CENTER.zoom}

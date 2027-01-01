@@ -6,7 +6,7 @@ const SLUG = '/places/italy/anzio'
 const CENTER = { lat: '41.447333', lon: '12.628600', zoom: '16' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const COUNTRY = { cs: 'Itálie', de: 'Italien', en: 'Italy', es: 'Italia', fr: 'Italie', it: 'Italia', nl: 'Italië' }
-const PHOTO = { src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Anzio_-_casino_1160096.JPG/1024px-Anzio_-_casino_1160096.JPG', filePage: 'https://commons.wikimedia.org/wiki/File:Anzio_-_casino_1160096.JPG', author: 'Lalupa', license: 'CC BY-SA 3.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0/' }
+const PHOTO = {src:"https://upload.wikimedia.org/wikipedia/commons/8/8c/Anzio_-_casino_1160096.JPG",filePage:"https://commons.wikimedia.org/wiki/File:Anzio_-_casino_1160096.JPG",author:"Lalupa",license:"CC BY-SA 3.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/3.0"}
 
 const LANGS = {
   "cs": {
