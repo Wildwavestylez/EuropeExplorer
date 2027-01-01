@@ -1,0 +1,467 @@
+{
+  "destination_id": "fr-cognac",
+  "locales": {
+    "cs": [
+      {
+        "id": "fr-angouleme",
+        "name": "Angoulême",
+        "route": "/places/france/angouleme",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "fr-la-roche-sur-yon",
+        "name": "La Roche-sur-Yon",
+        "route": "/places/france/la-roche-sur-yon",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 137
+      },
+      {
+        "id": "fr-les-sables-d-olonne",
+        "name": "Les Sables-d'Olonne",
+        "route": "/places/france/les-sables-d-olonne",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 143
+      },
+      {
+        "id": "fr-cholet",
+        "name": "Cholet",
+        "route": "/places/france/cholet",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 158
+      },
+      {
+        "id": "fr-nantes",
+        "name": "Nantes",
+        "route": "/places/france/nantes",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 193
+      },
+      {
+        "id": "fr-angers",
+        "name": "Angers",
+        "route": "/places/france/angers",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 198
+      },
+      {
+        "id": "fr-chateauroux",
+        "name": "Châteauroux",
+        "route": "/places/france/chateauroux",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 198
+      },
+      {
+        "id": "fr-joue-les-tours",
+        "name": "Joué-lès-Tours",
+        "route": "/places/france/joue-les-tours",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 199
+      }
+    ],
+    "de": [
+      {
+        "id": "fr-angouleme",
+        "name": "Angoulême",
+        "route": "/places/france/angouleme",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "fr-la-roche-sur-yon",
+        "name": "La Roche-sur-Yon",
+        "route": "/places/france/la-roche-sur-yon",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 137
+      },
+      {
+        "id": "fr-les-sables-d-olonne",
+        "name": "Les Sables-d'Olonne",
+        "route": "/places/france/les-sables-d-olonne",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 143
+      },
+      {
+        "id": "fr-cholet",
+        "name": "Cholet",
+        "route": "/places/france/cholet",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 158
+      },
+      {
+        "id": "fr-nantes",
+        "name": "Nantes",
+        "route": "/places/france/nantes",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 193
+      },
+      {
+        "id": "fr-angers",
+        "name": "Angers",
+        "route": "/places/france/angers",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 198
+      },
+      {
+        "id": "fr-chateauroux",
+        "name": "Châteauroux",
+        "route": "/places/france/chateauroux",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 198
+      },
+      {
+        "id": "fr-joue-les-tours",
+        "name": "Joué-lès-Tours",
+        "route": "/places/france/joue-les-tours",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 199
+      }
+    ],
+    "en": [
+      {
+        "id": "fr-angouleme",
+        "name": "Angoulême",
+        "route": "/places/france/angouleme",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "fr-la-roche-sur-yon",
+        "name": "La Roche-sur-Yon",
+        "route": "/places/france/la-roche-sur-yon",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 137
+      },
+      {
+        "id": "fr-les-sables-d-olonne",
+        "name": "Les Sables-d'Olonne",
+        "route": "/places/france/les-sables-d-olonne",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 143
+      },
+      {
+        "id": "fr-cholet",
+        "name": "Cholet",
+        "route": "/places/france/cholet",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 158
+      },
+      {
+        "id": "fr-nantes",
+        "name": "Nantes",
+        "route": "/places/france/nantes",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 193
+      },
+      {
+        "id": "fr-angers",
+        "name": "Angers",
+        "route": "/places/france/angers",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 198
+      },
+      {
+        "id": "fr-chateauroux",
+        "name": "Châteauroux",
+        "route": "/places/france/chateauroux",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 198
+      },
+      {
+        "id": "fr-joue-les-tours",
+        "name": "Joué-lès-Tours",
+        "route": "/places/france/joue-les-tours",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 199
+      }
+    ],
+    "es": [
+      {
+        "id": "fr-angouleme",
+        "name": "Angoulême",
+        "route": "/places/france/angouleme",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "fr-la-roche-sur-yon",
+        "name": "La Roche-sur-Yon",
+        "route": "/places/france/la-roche-sur-yon",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 137
+      },
+      {
+        "id": "fr-les-sables-d-olonne",
+        "name": "Les Sables-d'Olonne",
+        "route": "/places/france/les-sables-d-olonne",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 143
+      },
+      {
+        "id": "fr-cholet",
+        "name": "Cholet",
+        "route": "/places/france/cholet",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 158
+      },
+      {
+        "id": "fr-nantes",
+        "name": "Nantes",
+        "route": "/places/france/nantes",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 193
+      },
+      {
+        "id": "fr-angers",
+        "name": "Angers",
+        "route": "/places/france/angers",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 198
+      },
+      {
+        "id": "fr-chateauroux",
+        "name": "Châteauroux",
+        "route": "/places/france/chateauroux",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 198
+      },
+      {
+        "id": "fr-joue-les-tours",
+        "name": "Joué-lès-Tours",
+        "route": "/places/france/joue-les-tours",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 199
+      }
+    ],
+    "fr": [
+      {
+        "id": "fr-angouleme",
+        "name": "Angoulême",
+        "route": "/places/france/angouleme",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "fr-la-roche-sur-yon",
+        "name": "La Roche-sur-Yon",
+        "route": "/places/france/la-roche-sur-yon",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 137
+      },
+      {
+        "id": "fr-les-sables-d-olonne",
+        "name": "Les Sables-d'Olonne",
+        "route": "/places/france/les-sables-d-olonne",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 143
+      },
+      {
+        "id": "fr-cholet",
+        "name": "Cholet",
+        "route": "/places/france/cholet",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 158
+      },
+      {
+        "id": "fr-nantes",
+        "name": "Nantes",
+        "route": "/places/france/nantes",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 193
+      },
+      {
+        "id": "fr-angers",
+        "name": "Angers",
+        "route": "/places/france/angers",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 198
+      },
+      {
+        "id": "fr-chateauroux",
+        "name": "Châteauroux",
+        "route": "/places/france/chateauroux",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 198
+      },
+      {
+        "id": "fr-joue-les-tours",
+        "name": "Joué-lès-Tours",
+        "route": "/places/france/joue-les-tours",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 199
+      }
+    ],
+    "it": [
+      {
+        "id": "fr-angouleme",
+        "name": "Angoulême",
+        "route": "/places/france/angouleme",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "fr-la-roche-sur-yon",
+        "name": "La Roche-sur-Yon",
+        "route": "/places/france/la-roche-sur-yon",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 137
+      },
+      {
+        "id": "fr-les-sables-d-olonne",
+        "name": "Les Sables-d'Olonne",
+        "route": "/places/france/les-sables-d-olonne",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 143
+      },
+      {
+        "id": "fr-cholet",
+        "name": "Cholet",
+        "route": "/places/france/cholet",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 158
+      },
+      {
+        "id": "fr-nantes",
+        "name": "Nantes",
+        "route": "/places/france/nantes",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 193
+      },
+      {
+        "id": "fr-angers",
+        "name": "Angers",
+        "route": "/places/france/angers",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 198
+      },
+      {
+        "id": "fr-chateauroux",
+        "name": "Châteauroux",
+        "route": "/places/france/chateauroux",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 198
+      },
+      {
+        "id": "fr-joue-les-tours",
+        "name": "Joué-lès-Tours",
+        "route": "/places/france/joue-les-tours",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 199
+      }
+    ],
+    "nl": [
+      {
+        "id": "fr-angouleme",
+        "name": "Angoulême",
+        "route": "/places/france/angouleme",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "fr-la-roche-sur-yon",
+        "name": "La Roche-sur-Yon",
+        "route": "/places/france/la-roche-sur-yon",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 137
+      },
+      {
+        "id": "fr-les-sables-d-olonne",
+        "name": "Les Sables-d'Olonne",
+        "route": "/places/france/les-sables-d-olonne",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 143
+      },
+      {
+        "id": "fr-cholet",
+        "name": "Cholet",
+        "route": "/places/france/cholet",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 158
+      },
+      {
+        "id": "fr-nantes",
+        "name": "Nantes",
+        "route": "/places/france/nantes",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 193
+      },
+      {
+        "id": "fr-angers",
+        "name": "Angers",
+        "route": "/places/france/angers",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 198
+      },
+      {
+        "id": "fr-chateauroux",
+        "name": "Châteauroux",
+        "route": "/places/france/chateauroux",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 198
+      },
+      {
+        "id": "fr-joue-les-tours",
+        "name": "Joué-lès-Tours",
+        "route": "/places/france/joue-les-tours",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 199
+      }
+    ]
+  }
+}
