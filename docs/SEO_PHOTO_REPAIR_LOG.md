@@ -140,3 +140,17 @@ Applied only Tarquinia (AlexanderVanLoon, CC BY-SA 4.0), Chieti (Valentina Bevil
 - The active regional hub set remains 93. Audit isolation reports zero map points, zero own Nearest 8 shards and zero incoming Nearest 8 references. Friuli-Venezia Giulia, Campania, Lazio and Abruzzo source pages were checked and contain no hero photo declarations, photo metadata or image tags. Hub photo-index and registry-photo counts are zero.
 - Validation run #53065981274 completed SUCCESS for the pre-apply trigger commit. The photo apply workflow #53065981123 completed SUCCESS, including its \`geography:photos:generate\` and \`build:ci\` / SEO audit step. A fresh dedicated Validate run against the final photo commit is requested by the follow-up documentation commit; canonical production deployment for the final photo commit is still being verified.
 - No branches or PRs were created. No checker threshold was weakened and no design/Plzeň standard was changed.
+
+
+## 2027-01-01 — Germany live photo URL 404 repair
+
+- Confirmed two independent symptoms: the blank SEO shell was caused by stale Cloudflare Functions/HTML cache surviving a deployment boundary, not by registry deactivation. The final mainline fix keeps static SEO routes outside the Functions cache; the cache-key experiment and stale-shell regression test are recorded in commits `76a825f1`, `777630d6`, `345506e8` and `4f7f1c7d`.
+- Separately, the live photo URL audit found 39 active German destination photo URLs returning HTTP 404. The old photo-index URLs were stale/invalid; this was not destination deactivation. The repair refreshed source-page `PHOTO` metadata and rebuilt `data/geography/destination-photos.json` from verified Wikimedia Commons file metadata.
+- Final dry-run: workflow `53076437347`, 39/39 candidates found, 0 uncertain, 0 duplicate-photo conflicts, 0 snapshot mismatch.
+- Apply: workflow `53076694949` SUCCESS; resulting repair commit `b4611ef02`.
+- Baden-Württemberg subset: Buchen (Odenwald), Heilbronn, Metzingen, Mosbach, Schwäbisch Gmünd, Tuttlingen and Waiblingen (7/7 repaired). Aalen and Geislingen an der Steige were not among the 404s and their live pages rendered correctly.
+- Hessen: Homberg (Efze) (1/1 repaired).
+- Rhineland-Palatinate: Bad Dürkheim, Bad Kreuznach, Birkenfeld, Cochem, Höhr-Grenzhausen, Rodalben and Worms (7/7 repaired).
+- Other German targets repaired: Bad Bevensen, Bad Doberan, Braunschweig, Eberswalde, Frankfurt (Oder), Gera, Goslar, Halberstadt, Halle (Saale), Ilmenau, Northeim, Oranienburg, Peine, Perleberg, Schmalkalden, Schmölln, Stendal, Strausberg, Teltow, Waren (Müritz), Weimar, Wilhelmshaven, Wittstock/Dosse and Bremen.
+- Live render checks on the production Pages deployment returned HTTP 200 with a destination H1 and main content for Karlsruhe, Schwäbisch Gmünd, Aalen, Geislingen an der Steige, Wörth am Rhein, Bremen, Oldenburg and Brake. The deployment carried both canonical aliases `europe-explorer.org` and `www.europe-explorer.org`.
+- The first global URL audit also found 19 active non-German 404s (Austria, Switzerland, Italy, Slovenia, Croatia and Slovakia); those are the next repair batch. The live checker treats 404, 429 and unverified outcomes as blocking and is deliberately rate-limited to avoid false results.

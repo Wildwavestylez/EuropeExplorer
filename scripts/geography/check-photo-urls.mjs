@@ -1,6 +1,8 @@
 import fs from 'node:fs'
 import path from 'node:path'
 
+// Blocking live audit for active destination photos: 404, 429 and unverified responses remain failures.
+
 const ROOT = process.cwd()
 const registry = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/geography/registry.json'), 'utf8'))
 const photos = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/geography/destination-photos.json'), 'utf8')).photos || {}
