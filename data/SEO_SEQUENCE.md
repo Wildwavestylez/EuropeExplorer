@@ -2665,7 +2665,7 @@ První společně potvrzené destinace v pořadí výroby:
 2640. Évry-Courcouronnes — HOTOVO
 2641. Massy — HOTOVO
 2642. Nanterre — HOTOVO
-2643. Boulogne-Billancourt
+2643. Boulogne-Billancourt — HOTOVO
 2644. Bobigny
 2645. Saint-Denis
 2646. Créteil
