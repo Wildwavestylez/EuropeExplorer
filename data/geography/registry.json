@@ -1,5 +1,5 @@
 {
-  "registry_version": 1968,
+  "registry_version": 1970,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2027-01-01",
   "supported_languages": [
@@ -104719,6 +104719,140 @@
       "editorial_summary": "Argenteuil propojuje impresionistickou krajinu Seiny, historické vinařství a baziliku Saint-Denys.",
       "source_notes": "City of Argenteuil tourism guide: vineyard history, wine production and decline; Basilica Saint-Denys by Théodore Ballu, completed 1865, organ 1867, minor basilica 1898. National Gallery of Art: Monet settled in Argenteuil in 1871 and worked with other Impressionists. French heritage event portal: basilica heritage and Sainte Tunique relic. Wikimedia Commons image metadata and CC BY-SA 4.0 license.",
       "created_from": "seo_sequence_2649",
+      "created_by": "Europe Explorer editorial workflow"
+    },
+    {
+      "id": "fr-lille",
+      "name": "Lille",
+      "country_code": "FR",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/lille",
+      "source_file": "seo-pages/places/france/lille.js",
+      "coordinates": {
+        "lat": 50.6372,
+        "lon": 3.063
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lille",
+        "de": "Lille",
+        "en": "Lille",
+        "es": "Lille",
+        "fr": "Lille",
+        "it": "Lille",
+        "nl": "Lille"
+      },
+      "aliases": [
+        "Lille",
+        "Lille, Nord",
+        "Lille, France"
+      ],
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/0/02/Lille_grand_place_pano.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Lille_grand_place_pano.jpg",
+        "author": "Velvet",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "width": 2601,
+        "height": 1700
+      },
+      "sources": [
+        "https://en.lilletourism.com/explore/hello-architecture-and-heritage/history-of-lille/",
+        "https://en.lilletourism.com/explore/lille-and-the-surrounding-area/museums-and-tourist-attractions/",
+        "https://parcdelacitadelle.lille.fr/en/node/699",
+        "https://commons.wikimedia.org/wiki/File:Lille_grand_place_pano.jpg"
+      ],
+      "official_sources": [
+        "https://en.lilletourism.com/explore/hello-architecture-and-heritage/history-of-lille/",
+        "https://en.lilletourism.com/explore/lille-and-the-surrounding-area/museums-and-tourist-attractions/",
+        "https://parcdelacitadelle.lille.fr/en/node/699"
+      ],
+      "editorial_notes": "Map centre: Grand Place / Place du Général-de-Gaulle, 50.6372, 3.0630, zoom 16. Hero photo: Grand Place, Velvet, CC BY-SA 3.0, Wikimedia Commons; original 2601×1700. Regional guide: Hauts-de-France. France postal-code layer not yet available.",
+      "editorial_summary": "Lille spojuje vlámské obchodní dědictví, citadelu Vaubana, průmyslovou minulost a současné kulturní centrum na hranici s Belgií.",
+      "source_notes": "Lille Tourism history: charter 1066; Deûle trading port; French conquest 1667; Vauban citadel; industrial textile and metal industries; expansion 1858; later cultural and transport transformation; European Capital of Culture 2004. Wikimedia Commons image metadata and CC BY-SA 3.0.",
+      "created_from": "seo_sequence_2651",
+      "created_by": "Europe Explorer editorial workflow"
+    },
+    {
+      "id": "fr-roubaix",
+      "name": "Roubaix",
+      "country_code": "FR",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/roubaix",
+      "source_file": "seo-pages/places/france/roubaix.js",
+      "coordinates": {
+        "lat": 50.692125,
+        "lon": 3.167667
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Roubaix",
+        "de": "Roubaix",
+        "en": "Roubaix",
+        "es": "Roubaix",
+        "fr": "Roubaix",
+        "it": "Roubaix",
+        "nl": "Roubaix"
+      },
+      "aliases": [
+        "Roubaix",
+        "Roubaix, Nord",
+        "Roubaix, France"
+      ],
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/a/aa/La_Piscine%2C_Roubaix.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:La_Piscine,_Roubaix.jpg",
+        "author": "Nicolas von Kospoth (Triggerhappy)",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
+        "width": 1609,
+        "height": 2148
+      },
+      "sources": [
+        "https://www.roubaix-lapiscine.com/histoire/",
+        "https://www.roubaix-lapiscine.com/le-projet/",
+        "https://www.roubaix-lapiscine.com/wp-content/uploads/2015/04/DP-R%C3%A9ouverture-La-Piscine.pdf#page=17",
+        "https://commons.wikimedia.org/wiki/File:La_Piscine,_Roubaix.jpg"
+      ],
+      "official_sources": [
+        "https://www.roubaix-lapiscine.com/histoire/",
+        "https://www.roubaix-lapiscine.com/le-projet/",
+        "https://www.roubaix-lapiscine.com/wp-content/uploads/2015/04/DP-R%C3%A9ouverture-La-Piscine.pdf#page=17"
+      ],
+      "editorial_notes": "Map centre: La Piscine – Musée d’art et d’industrie André Diligent, 50.692125, 3.167667, zoom 16. Hero photo: former pool hall at La Piscine, Nicolas von Kospoth (Triggerhappy), CC BY-SA 2.5, Wikimedia Commons; original 1609×2148. Regional guide: Hauts-de-France. France postal-code layer not yet available.",
+      "editorial_summary": "Roubaix proměnilo někdejší textilní průmysl v kulturní dědictví; symbolem obnovy je muzeum La Piscine v bývalých městských lázních.",
+      "source_notes": "La Piscine official museum timeline: industrial museum 1835; public swimming pool opened 1932, closed 1985; museum opened 2001; extension 2018. Wikimedia Commons image metadata and CC BY-SA 2.5.",
+      "created_from": "seo_sequence_2652",
       "created_by": "Europe Explorer editorial workflow"
     }
   ],

@@ -1,0 +1,73 @@
+{
+  "cell_id": "140-183",
+  "bounds": {
+    "minLat": 50,
+    "maxLat": 51,
+    "minLon": 3,
+    "maxLon": 4
+  },
+  "destinations": [
+    {
+      "id": "fr-lille",
+      "name": "Lille",
+      "route": "/places/france/lille",
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.6372,
+        "lon": 3.063
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lille",
+        "de": "Lille",
+        "en": "Lille",
+        "es": "Lille",
+        "fr": "Lille",
+        "it": "Lille",
+        "nl": "Lille"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "fr-roubaix",
+      "name": "Roubaix",
+      "route": "/places/france/roubaix",
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.692125,
+        "lon": 3.167667
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Roubaix",
+        "de": "Roubaix",
+        "en": "Roubaix",
+        "es": "Roubaix",
+        "fr": "Roubaix",
+        "it": "Roubaix",
+        "nl": "Roubaix"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}
