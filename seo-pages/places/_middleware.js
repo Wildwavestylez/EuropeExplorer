@@ -252,7 +252,8 @@ export async function onRequest(context){
  html=enforceDisclosureAndLanguagePlacement(html,lang,page);
  html=enforcePlzenLanguageLinkCss(html);
  html=stripLegacyPlaceCardGrids(html);if(!html.includes("</main>"))return htmlResponse(html,response);
- const hasGlobal=html.includes('id="destination-discovery"')||html.includes('id="west-bohemia-related"');
+ const existingDiscovery=html.match(/<section\b[^>]*\bid="destination-discovery"[^>]*>[\s\S]*?<\/section>/i);
+ const hasGlobal=Boolean(existingDiscovery)||html.includes('id="west-bohemia-related"');
  const hasLocalCluster=html.includes('id="destination-local-cluster"')||html.includes('aria-label="Rome areas"')||html.includes('class="area-list"');
  const hasLocalLandmarks=html.includes('id="destination-local-landmarks"');
  const sections=[];
@@ -284,7 +285,15 @@ export async function onRequest(context){
   if(globalSectionIndex>=0)html=html.slice(0,globalSectionIndex)+dormantHotelCta+localSections.join("")+html.slice(globalSectionIndex);
   else sections.push(dormantHotelCta,...localSections);
  }
- if(destination&&!hasGlobal&&destination.discovery_scope!=="local_cluster"){const section=await destinationDiscoveryHtml(lang,destination.id);if(section)sections.push(section);}
+ if(destination&&destination.type==="region"){
+  html=html.replace(/<section\b[^>]*\bid="(?:destination-discovery|west-bohemia-related)"[^>]*>[\s\S]*?<\/section>/gi,'');
+ }else if(destination&&destination.discovery_scope!=="local_cluster"&&!html.includes('id="west-bohemia-related"')){
+  const freshSection=await destinationDiscoveryHtml(lang,destination.id);
+  if(freshSection){
+   if(existingDiscovery)html=html.replace(existingDiscovery[0],freshSection);
+   else sections.push(freshSection);
+  }
+ }
  // Local-cluster pages must never inherit an SSR/global Nearest Eight section.
  if(destination&&destination.discovery_scope==="local_cluster")html=html.replace(/<section\b[^>]*\bid="destination-discovery"[^>]*>([\s\S]*?)<\/section>/g,(section,inner)=>inner.includes('class="destination-discovery-card"')?'':section);
  if(dormantDisclosure){html=html.replace(/<footer\b[^>]*>[\s\S]*?<\/footer>/i,footer=>footer.includes("affiliate-disclosure")?footer:footer.replace(/<\/footer>/i,dormantDisclosure+"</footer>"));if(!/<footer\b[^>]*>[\s\S]*?affiliate-disclosure[\s\S]*?<\/footer>/i.test(html))html=html.replace(/<\/main>/i,dormantDisclosure+"</main>");}
