@@ -1,5 +1,5 @@
 {
-  "registry_version": 2050,
+  "registry_version": 2051,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2027-01-01",
   "supported_languages": [
@@ -110152,6 +110152,74 @@
       "editorial_summary": "Lannion stands where the River Léguer opens towards the sea and was once a stronghold of the historic Trégor region. Its old centre holds narrow cobbled lanes and around thirty timber-framed houses, reminders of the merchants and craftspeople who shaped the town. Above the rooftops, the church of Brélévenez rises at the top of a granite staircase of 142 steps; its Romanesque origins reach back to the twelfth century. Saint-Jean-du-Baly and eighteenth-century townhouses add other layers to the streetscape. Lannion is now also a centre for telecommunications and technology, so medieval architecture and modern research share the same setting. Beyond the town, the Goas Lagorn valley leads through woodland paths towards the coast, where the river landscape opens to the sea.",
       "source_notes": "Official Côte de Granit Rose tourism sources describe Lannion's historic centre, timber-framed houses, the Brélévenez church and its 142-step staircase; Wikimedia Commons confirms author, dimensions and CC BY-SA 4.0.",
       "created_from": "SEO_SEQUENCE item 2738",
+      "created_by": "Europe Explorer editorial workflow"
+    },
+    {
+      "id": "fr-quimper",
+      "name": "Quimper",
+      "country_code": "FR",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/quimper",
+      "source_file": "seo-pages/places/france/quimper.js",
+      "coordinates": {
+        "lat": 47.996,
+        "lon": -4.1027
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Quimper",
+        "de": "Quimper",
+        "en": "Quimper",
+        "es": "Quimper",
+        "fr": "Quimper",
+        "it": "Quimper",
+        "nl": "Quimper"
+      },
+      "aliases": [
+        "Quimper",
+        "Quimper, France",
+        "Quimper, Finistère",
+        "Quimper, Bretagne"
+      ],
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Quimper_22_Cath%C3%A9drale.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Quimper_22_Cath%C3%A9drale.jpg",
+        "author": "Moreau.henri",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "width": 2736,
+        "height": 3648
+      },
+      "sources": [
+        "https://www.quimper-tourisme.bzh/en/cathedrale-saint-corentin/",
+        "https://www.quimper-tourisme.bzh/en/quimper-ville-dart-et-dhistoire/",
+        "https://www.quimper-tourisme.bzh/en/faience-de-quimper/",
+        "https://commons.wikimedia.org/wiki/File:Quimper_22_Cath%C3%A9drale.jpg"
+      ],
+      "official_sources": [
+        "https://www.quimper-tourisme.bzh/en/cathedrale-saint-corentin/",
+        "https://www.quimper-tourisme.bzh/en/quimper-ville-dart-et-dhistoire/",
+        "https://www.quimper-tourisme.bzh/en/faience-de-quimper/"
+      ],
+      "editorial_notes": "Map centre: Cathédrale Saint-Corentin, 47.99615, -4.10292, zoom 16. Hero photo: Wikimedia Commons, Moreau.henri, CC BY-SA 3.0. Regional guide: Bretagne.",
+      "editorial_summary": "Quimper stands where the Odet and Steïr rivers meet, with its historic heart gathered around Saint-Corentin Cathedral. Work on the present Gothic building began in 1239 on the foundations of an earlier Romanesque church; its twin towers received their slender spires only in the mid-nineteenth century. Beside the cathedral, the former bishops’ palace now houses the Breton Departmental Museum. Beyond the old walls, lanes pass timber-framed houses from the sixteenth and seventeenth centuries, market halls and squares along the Odet. Locmaria, on the left bank, is the town’s oldest Christian settlement, with a Romanesque church and a former priory. It was also here, in 1690, that Quimper’s celebrated earthenware tradition began, later recognised for its vivid hand-painted designs.",
+      "source_notes": "Quimper Cornouaille Tourist Office documents the cathedral's 1239 foundation, the medieval city and Locmaria; its faience history page dates the pottery tradition to 1690. Wikimedia Commons confirms author, dimensions and CC BY-SA 3.0.",
+      "created_from": "SEO_SEQUENCE item 2739",
       "created_by": "Europe Explorer editorial workflow"
     }
   ],

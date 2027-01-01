@@ -1,0 +1,467 @@
+{
+  "destination_id": "fr-quimper",
+  "locales": {
+    "cs": [
+      {
+        "id": "fr-lannion",
+        "name": "Lannion",
+        "route": "/places/france/lannion",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 95
+      },
+      {
+        "id": "fr-saint-brieuc",
+        "name": "Saint-Brieuc",
+        "route": "/places/france/saint-brieuc",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 115
+      },
+      {
+        "id": "fr-saint-nazaire",
+        "name": "Saint-Nazaire",
+        "route": "/places/france/saint-nazaire",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 163
+      },
+      {
+        "id": "fr-nantes",
+        "name": "Nantes",
+        "route": "/places/france/nantes",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 210
+      },
+      {
+        "id": "fr-les-sables-d-olonne",
+        "name": "Les Sables-d'Olonne",
+        "route": "/places/france/les-sables-d-olonne",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 241
+      },
+      {
+        "id": "fr-laval",
+        "name": "Laval",
+        "route": "/places/france/laval",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 248
+      },
+      {
+        "id": "fr-la-roche-sur-yon",
+        "name": "La Roche-sur-Yon",
+        "route": "/places/france/la-roche-sur-yon",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 250
+      },
+      {
+        "id": "fr-saint-lo",
+        "name": "Saint-Lô",
+        "route": "/places/france/saint-lo",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 254
+      }
+    ],
+    "de": [
+      {
+        "id": "fr-lannion",
+        "name": "Lannion",
+        "route": "/places/france/lannion",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 95
+      },
+      {
+        "id": "fr-saint-brieuc",
+        "name": "Saint-Brieuc",
+        "route": "/places/france/saint-brieuc",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 115
+      },
+      {
+        "id": "fr-saint-nazaire",
+        "name": "Saint-Nazaire",
+        "route": "/places/france/saint-nazaire",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 163
+      },
+      {
+        "id": "fr-nantes",
+        "name": "Nantes",
+        "route": "/places/france/nantes",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 210
+      },
+      {
+        "id": "fr-les-sables-d-olonne",
+        "name": "Les Sables-d'Olonne",
+        "route": "/places/france/les-sables-d-olonne",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 241
+      },
+      {
+        "id": "fr-laval",
+        "name": "Laval",
+        "route": "/places/france/laval",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 248
+      },
+      {
+        "id": "fr-la-roche-sur-yon",
+        "name": "La Roche-sur-Yon",
+        "route": "/places/france/la-roche-sur-yon",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 250
+      },
+      {
+        "id": "fr-saint-lo",
+        "name": "Saint-Lô",
+        "route": "/places/france/saint-lo",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 254
+      }
+    ],
+    "en": [
+      {
+        "id": "fr-lannion",
+        "name": "Lannion",
+        "route": "/places/france/lannion",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 95
+      },
+      {
+        "id": "fr-saint-brieuc",
+        "name": "Saint-Brieuc",
+        "route": "/places/france/saint-brieuc",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 115
+      },
+      {
+        "id": "fr-saint-nazaire",
+        "name": "Saint-Nazaire",
+        "route": "/places/france/saint-nazaire",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 163
+      },
+      {
+        "id": "fr-nantes",
+        "name": "Nantes",
+        "route": "/places/france/nantes",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 210
+      },
+      {
+        "id": "fr-les-sables-d-olonne",
+        "name": "Les Sables-d'Olonne",
+        "route": "/places/france/les-sables-d-olonne",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 241
+      },
+      {
+        "id": "fr-laval",
+        "name": "Laval",
+        "route": "/places/france/laval",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 248
+      },
+      {
+        "id": "fr-la-roche-sur-yon",
+        "name": "La Roche-sur-Yon",
+        "route": "/places/france/la-roche-sur-yon",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 250
+      },
+      {
+        "id": "fr-saint-lo",
+        "name": "Saint-Lô",
+        "route": "/places/france/saint-lo",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 254
+      }
+    ],
+    "es": [
+      {
+        "id": "fr-lannion",
+        "name": "Lannion",
+        "route": "/places/france/lannion",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 95
+      },
+      {
+        "id": "fr-saint-brieuc",
+        "name": "Saint-Brieuc",
+        "route": "/places/france/saint-brieuc",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 115
+      },
+      {
+        "id": "fr-saint-nazaire",
+        "name": "Saint-Nazaire",
+        "route": "/places/france/saint-nazaire",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 163
+      },
+      {
+        "id": "fr-nantes",
+        "name": "Nantes",
+        "route": "/places/france/nantes",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 210
+      },
+      {
+        "id": "fr-les-sables-d-olonne",
+        "name": "Les Sables-d'Olonne",
+        "route": "/places/france/les-sables-d-olonne",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 241
+      },
+      {
+        "id": "fr-laval",
+        "name": "Laval",
+        "route": "/places/france/laval",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 248
+      },
+      {
+        "id": "fr-la-roche-sur-yon",
+        "name": "La Roche-sur-Yon",
+        "route": "/places/france/la-roche-sur-yon",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 250
+      },
+      {
+        "id": "fr-saint-lo",
+        "name": "Saint-Lô",
+        "route": "/places/france/saint-lo",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 254
+      }
+    ],
+    "fr": [
+      {
+        "id": "fr-lannion",
+        "name": "Lannion",
+        "route": "/places/france/lannion",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 95
+      },
+      {
+        "id": "fr-saint-brieuc",
+        "name": "Saint-Brieuc",
+        "route": "/places/france/saint-brieuc",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 115
+      },
+      {
+        "id": "fr-saint-nazaire",
+        "name": "Saint-Nazaire",
+        "route": "/places/france/saint-nazaire",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 163
+      },
+      {
+        "id": "fr-nantes",
+        "name": "Nantes",
+        "route": "/places/france/nantes",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 210
+      },
+      {
+        "id": "fr-les-sables-d-olonne",
+        "name": "Les Sables-d'Olonne",
+        "route": "/places/france/les-sables-d-olonne",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 241
+      },
+      {
+        "id": "fr-laval",
+        "name": "Laval",
+        "route": "/places/france/laval",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 248
+      },
+      {
+        "id": "fr-la-roche-sur-yon",
+        "name": "La Roche-sur-Yon",
+        "route": "/places/france/la-roche-sur-yon",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 250
+      },
+      {
+        "id": "fr-saint-lo",
+        "name": "Saint-Lô",
+        "route": "/places/france/saint-lo",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 254
+      }
+    ],
+    "it": [
+      {
+        "id": "fr-lannion",
+        "name": "Lannion",
+        "route": "/places/france/lannion",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 95
+      },
+      {
+        "id": "fr-saint-brieuc",
+        "name": "Saint-Brieuc",
+        "route": "/places/france/saint-brieuc",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 115
+      },
+      {
+        "id": "fr-saint-nazaire",
+        "name": "Saint-Nazaire",
+        "route": "/places/france/saint-nazaire",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 163
+      },
+      {
+        "id": "fr-nantes",
+        "name": "Nantes",
+        "route": "/places/france/nantes",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 210
+      },
+      {
+        "id": "fr-les-sables-d-olonne",
+        "name": "Les Sables-d'Olonne",
+        "route": "/places/france/les-sables-d-olonne",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 241
+      },
+      {
+        "id": "fr-laval",
+        "name": "Laval",
+        "route": "/places/france/laval",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 248
+      },
+      {
+        "id": "fr-la-roche-sur-yon",
+        "name": "La Roche-sur-Yon",
+        "route": "/places/france/la-roche-sur-yon",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 250
+      },
+      {
+        "id": "fr-saint-lo",
+        "name": "Saint-Lô",
+        "route": "/places/france/saint-lo",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 254
+      }
+    ],
+    "nl": [
+      {
+        "id": "fr-lannion",
+        "name": "Lannion",
+        "route": "/places/france/lannion",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 95
+      },
+      {
+        "id": "fr-saint-brieuc",
+        "name": "Saint-Brieuc",
+        "route": "/places/france/saint-brieuc",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 115
+      },
+      {
+        "id": "fr-saint-nazaire",
+        "name": "Saint-Nazaire",
+        "route": "/places/france/saint-nazaire",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 163
+      },
+      {
+        "id": "fr-nantes",
+        "name": "Nantes",
+        "route": "/places/france/nantes",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 210
+      },
+      {
+        "id": "fr-les-sables-d-olonne",
+        "name": "Les Sables-d'Olonne",
+        "route": "/places/france/les-sables-d-olonne",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 241
+      },
+      {
+        "id": "fr-laval",
+        "name": "Laval",
+        "route": "/places/france/laval",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 248
+      },
+      {
+        "id": "fr-la-roche-sur-yon",
+        "name": "La Roche-sur-Yon",
+        "route": "/places/france/la-roche-sur-yon",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 250
+      },
+      {
+        "id": "fr-saint-lo",
+        "name": "Saint-Lô",
+        "route": "/places/france/saint-lo",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 254
+      }
+    ]
+  }
+}
