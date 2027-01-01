@@ -39,6 +39,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "fr-beauvais",
+      "name": "Beauvais",
+      "route": "/places/france/beauvais",
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.431917,
+        "lon": 2.081861
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Beauvais",
+        "de": "Beauvais",
+        "en": "Beauvais",
+        "es": "Beauvais",
+        "fr": "Beauvais",
+        "it": "Beauvais",
+        "nl": "Beauvais"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "fr-cergy",
       "name": "Cergy",
       "route": "/places/france/cergy",
