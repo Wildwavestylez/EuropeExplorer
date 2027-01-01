@@ -1,0 +1,64 @@
+{
+  "id": "fr-dijon",
+  "name": "Dijon",
+  "country_code": "FR",
+  "type": "city",
+  "record_status": "active",
+  "publication_status": "source_implemented",
+  "deployment_verified": false,
+  "indexing_status": "unknown",
+  "route": "/places/france/dijon",
+  "source_file": "seo-pages/places/france/dijon.js",
+  "coordinates": {
+    "lat": 47.322,
+    "lon": 5.0415
+  },
+  "parent_id": null,
+  "discovery_scope": "global",
+  "supported_languages": [
+    "cs",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "nl"
+  ],
+  "localized_names": {
+    "cs": "Dijon",
+    "de": "Dijon",
+    "en": "Dijon",
+    "es": "Dijon",
+    "fr": "Dijon",
+    "it": "Dijon",
+    "nl": "Dijon"
+  },
+  "aliases": [
+    "Dijon",
+    "Dijon, France",
+    "Dijon, Côte-d'Or",
+    "Dijon, Bourgogne-Franche-Comté"
+  ],
+  "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Palais_des_ducs_et_des_%C3%A9tats_de_Bourgogne_%C3%A0_Dijon.jpg?width=1600",
+    "filePage": "https://commons.wikimedia.org/wiki/File:Palais_des_ducs_et_des_%C3%A9tats_de_Bourgogne_%C3%A0_Dijon.jpg",
+    "author": "cdelaitre",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "width": 3024,
+    "height": 4032
+  },
+  "sources": [
+    "https://www.destinationdijon.com/en/stay/weve-tested-it-for-you/discover-dijon-the-highlights-in-one-tour/",
+    "https://www.dijon.fr/"
+  ],
+  "official_sources": [
+    "https://www.destinationdijon.com/en/stay/weve-tested-it-for-you/discover-dijon-the-highlights-in-one-tour/",
+    "https://www.dijon.fr/"
+  ],
+  "editorial_notes": "Dijon is a city in Bourgogne-Franche-Comté. This seven-language city landing page follows the approved Plzeň layout.",
+  "editorial_summary": "Dijon became the political centre of Burgundy under the Valois dukes. The Palace of the Dukes, rebuilt from 1365 under Philip the Bold, now houses the town hall and the Museum of Fine Arts, including the ducal tombs. Nearby, the Gothic church of Notre-Dame is known for a small carved owl on one of its buttresses; touching it has become a local custom. Dijon is also associated with mustard, pain d’épices and Burgundy wines. The nineteenth-century covered market reflects the region’s food culture. Today Dijon is a university hub and a gateway to the vineyards of the Côte de Nuits and Côte de Beaune.",
+  "source_notes": "Official local sources support the editorial history; Wikimedia Commons verifies the hero image author, dimensions and license.",
+  "created_from": "SEO_SEQUENCE item 2696",
+  "created_by": "Europe Explorer editorial workflow"
+}
