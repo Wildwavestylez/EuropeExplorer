@@ -16,7 +16,7 @@ const LANGS = {
     "support": "Tento regionální rozcestník představuje Centre-Val de Loire jako celek. Městské průvodce budou doplňovány podle produkční sekvence.",
     "cta": "Prozkoumat region",
     "discoveryHeading": "Města a místa Centre-Val de Loire",
-    "discoveryIntro": "Poznejte Bourges, Vierzon, Chartres, Dreux, Châteauroux, Issoudun, Tours, Joué-lès-Tours, Blois, Romorantin-Lanthenay a Orléans – katedrály, královské zámky, středověká města i příběh Johanky z Arku.",
+    "discoveryIntro": "Poznejte Bourges, Vierzon, Chartres, Dreux, Châteauroux, Issoudun, Tours, Joué-lès-Tours, Blois, Romorantin-Lanthenay, Orléans a Olivet – královské zámky, katedrály i mlýny na řece Loiret.",
     "back": "Zpět na Francii",
     "tag": "REGIONÁLNÍ PRŮVODCE",
     "cards": [
@@ -63,6 +63,10 @@ const LANGS = {
       [
         "Orléans",
         "/places/france/orleans"
+      ],
+      [
+        "Olivet",
+        "/places/france/olivet"
       ]
     ]
   },
@@ -76,7 +80,7 @@ const LANGS = {
     "support": "Dieser regionale Wegweiser stellt Centre-Val de Loire als Ganzes vor. Stadtführer werden gemäß der Produktionsreihenfolge ergänzt.",
     "cta": "Region entdecken",
     "discoveryHeading": "Städte und Orte in Centre-Val de Loire",
-    "discoveryIntro": "Entdecken Sie Bourges, Vierzon, Chartres, Dreux, Châteauroux, Issoudun, Tours, Joué-lès-Tours, Blois, Romorantin-Lanthenay und Orléans – Kathedralen, Königsschlösser, mittelalterliche Städte und Jeanne d’Arc.",
+    "discoveryIntro": "Entdecken Sie Bourges, Vierzon, Chartres, Dreux, Châteauroux, Issoudun, Tours, Joué-lès-Tours, Blois, Romorantin-Lanthenay, Orléans und Olivet – Königsschlösser, Kathedralen und Mühlen am Loiret.",
     "back": "Zurück nach Frankreich",
     "tag": "REGIONALER REISEFÜHRER",
     "cards": [
@@ -123,6 +127,10 @@ const LANGS = {
       [
         "Orléans",
         "/places/france/orleans"
+      ],
+      [
+        "Olivet",
+        "/places/france/olivet"
       ]
     ]
   },
@@ -136,7 +144,7 @@ const LANGS = {
     "support": "This regional hub presents Centre-Val de Loire as a whole. Individual city guides will be added in sequence as production progresses.",
     "cta": "Explore the region",
     "discoveryHeading": "Cities and places in Centre-Val de Loire",
-    "discoveryIntro": "Explore Bourges, Vierzon, Chartres, Dreux, Châteauroux, Issoudun, Tours, Joué-lès-Tours, Blois, Romorantin-Lanthenay and Orléans: cathedrals, royal châteaux, medieval towns and the story of Joan of Arc.",
+    "discoveryIntro": "Explore Bourges, Vierzon, Chartres, Dreux, Châteauroux, Issoudun, Tours, Joué-lès-Tours, Blois, Romorantin-Lanthenay, Orléans and Olivet, from royal châteaux and cathedrals to the mills of the Loiret.",
     "back": "Back to France",
     "tag": "REGIONAL GUIDE",
     "cards": [
@@ -183,6 +191,10 @@ const LANGS = {
       [
         "Orléans",
         "/places/france/orleans"
+      ],
+      [
+        "Olivet",
+        "/places/france/olivet"
       ]
     ]
   },
@@ -196,7 +208,7 @@ const LANGS = {
     "support": "Este directorio regional presenta Centre-Val de Loire en su conjunto. Las guías de ciudades se incorporarán según la secuencia de producción.",
     "cta": "Explorar la región",
     "discoveryHeading": "Ciudades y lugares de Centre-Val de Loire",
-    "discoveryIntro": "Descubre Bourges, Vierzon, Chartres, Dreux, Châteauroux, Issoudun, Tours, Joué-lès-Tours, Blois, Romorantin-Lanthenay y Orléans: catedrales, castillos reales, ciudades medievales y la historia de Juana de Arco.",
+    "discoveryIntro": "Descubre Bourges, Vierzon, Chartres, Dreux, Châteauroux, Issoudun, Tours, Joué-lès-Tours, Blois, Romorantin-Lanthenay, Orléans y Olivet: castillos reales, catedrales y molinos del Loiret.",
     "back": "Volver a Francia",
     "tag": "GUÍA REGIONAL",
     "cards": [
@@ -243,6 +255,10 @@ const LANGS = {
       [
         "Orléans",
         "/places/france/orleans"
+      ],
+      [
+        "Olivet",
+        "/places/france/olivet"
       ]
     ]
   },
@@ -256,7 +272,7 @@ const LANGS = {
     "support": "Ce guide régional présente le Centre-Val de Loire dans son ensemble. Les guides de villes seront ajoutés au fil de la séquence de production.",
     "cta": "Explorer la région",
     "discoveryHeading": "Villes et lieux du Centre-Val de Loire",
-    "discoveryIntro": "Découvrez Bourges, Vierzon, Chartres, Dreux, Châteauroux, Issoudun, Tours, Joué-lès-Tours, Blois, Romorantin-Lanthenay et Orléans : cathédrales, châteaux royaux, villes médiévales et histoire de Jeanne d’Arc.",
+    "discoveryIntro": "Découvrez Bourges, Vierzon, Chartres, Dreux, Châteauroux, Issoudun, Tours, Joué-lès-Tours, Blois, Romorantin-Lanthenay, Orléans et Olivet : châteaux royaux, cathédrales et moulins du Loiret.",
     "back": "Retour en France",
     "tag": "GUIDE RÉGIONAL",
     "cards": [
@@ -303,6 +319,10 @@ const LANGS = {
       [
         "Orléans",
         "/places/france/orleans"
+      ],
+      [
+        "Olivet",
+        "/places/france/olivet"
       ]
     ]
   },
@@ -316,7 +336,7 @@ const LANGS = {
     "support": "Questa guida regionale presenta il Centre-Val de Loire nel suo insieme. Le guide delle città saranno aggiunte seguendo la sequenza di produzione.",
     "cta": "Esplora la regione",
     "discoveryHeading": "Città e luoghi del Centre-Val de Loire",
-    "discoveryIntro": "Scopri Bourges, Vierzon, Chartres, Dreux, Châteauroux, Issoudun, Tours, Joué-lès-Tours, Blois, Romorantin-Lanthenay e Orléans: cattedrali, castelli reali, città medievali e la storia di Giovanna d’Arco.",
+    "discoveryIntro": "Scopri Bourges, Vierzon, Chartres, Dreux, Châteauroux, Issoudun, Tours, Joué-lès-Tours, Blois, Romorantin-Lanthenay, Orléans e Olivet: castelli reali, cattedrali e mulini sul Loiret.",
     "back": "Torna alla Francia",
     "tag": "GUIDA REGIONALE",
     "cards": [
@@ -363,6 +383,10 @@ const LANGS = {
       [
         "Orléans",
         "/places/france/orleans"
+      ],
+      [
+        "Olivet",
+        "/places/france/olivet"
       ]
     ]
   },
@@ -376,7 +400,7 @@ const LANGS = {
     "support": "Deze regionale hub presenteert Centre-Val de Loire als geheel. Afzonderlijke stadsgidsen worden volgens de productievolgorde toegevoegd.",
     "cta": "Ontdek de regio",
     "discoveryHeading": "Steden en plaatsen in Centre-Val de Loire",
-    "discoveryIntro": "Ontdek Bourges, Vierzon, Chartres, Dreux, Châteauroux, Issoudun, Tours, Joué-lès-Tours, Blois, Romorantin-Lanthenay en Orléans: kathedralen, koninklijke kastelen, middeleeuwse steden en het verhaal van Jeanne d’Arc.",
+    "discoveryIntro": "Ontdek Bourges, Vierzon, Chartres, Dreux, Châteauroux, Issoudun, Tours, Joué-lès-Tours, Blois, Romorantin-Lanthenay, Orléans en Olivet: koninklijke kastelen, kathedralen en molens aan de Loiret.",
     "back": "Terug naar Frankrijk",
     "tag": "REGIONALE GIDS",
     "cards": [
@@ -423,6 +447,10 @@ const LANGS = {
       [
         "Orléans",
         "/places/france/orleans"
+      ],
+      [
+        "Olivet",
+        "/places/france/olivet"
       ]
     ]
   }

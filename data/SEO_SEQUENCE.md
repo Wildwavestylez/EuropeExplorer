@@ -2749,7 +2749,7 @@ První společně potvrzené destinace v pořadí výroby:
 2720. Joué-lès-Tours — HOTOVO
 2721. Blois — HOTOVO
 2722. Romorantin-Lanthenay — HOTOVO
-2723. Orléans
+2723. Orléans — HOTOVO
 2724. Olivet
 
 2725. Pays de la Loire
