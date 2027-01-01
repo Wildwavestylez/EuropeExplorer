@@ -1,3 +1,4 @@
+// Photo attribution manually verified on Wikimedia Commons: Dguendel — CC BY 4.0.
 import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 
 const SITE='https://europe-explorer.org'
