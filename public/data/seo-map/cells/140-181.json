@@ -8,6 +8,35 @@
   },
   "destinations": [
     {
+      "id": "fr-boulogne-sur-mer",
+      "name": "Boulogne-sur-Mer",
+      "localized_names": {
+        "cs": "Boulogne-sur-Mer",
+        "de": "Boulogne-sur-Mer",
+        "en": "Boulogne-sur-Mer",
+        "es": "Boulogne-sur-Mer",
+        "fr": "Boulogne-sur-Mer",
+        "it": "Boulogne-sur-Mer",
+        "nl": "Boulogne-sur-Mer"
+      },
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.7258,
+        "lon": 1.6155
+      },
+      "route": "/places/france/boulogne-sur-mer",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
       "id": "fr-calais",
       "name": "Calais",
       "localized_names": {
