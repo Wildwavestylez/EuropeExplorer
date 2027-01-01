@@ -37,6 +37,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "fr-saint-malo",
+      "name": "Saint-Malo",
+      "route": "/places/france/saint-malo",
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.6493,
+        "lon": -2.0257
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Saint-Malo",
+        "de": "Saint-Malo",
+        "en": "Saint-Malo",
+        "es": "Saint-Malo",
+        "fr": "Saint-Malo",
+        "it": "Saint-Malo",
+        "nl": "Saint-Malo"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
