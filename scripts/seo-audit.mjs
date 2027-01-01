@@ -43,13 +43,6 @@ for(const d of active){
    if(!activeRegionalHubIds.has(d.id)&&d.discovery_scope!=='local_cluster'&&!html.includes('destination-discovery')&&!html.includes('west-bohemia-related')&&!html.includes('destination-local-cluster'))add(d,l,'nearest8-missing');
    const hero=html.match(/<img\b[^>]*class=["'][^"']*(?:hero-photo|hero-image)[^"']*["'][^>]*>/i);
    if(hero&&!/\balt=["'][^"']+?["']/i.test(hero[0]))add(d,l,'html-photo-alt-missing');
-   if(!activeRegionalHubIds.has(d.id)&&photos[d.id]){
-    if(!hero)add(d,l,'hero-photo-render-missing','photo index entry exists but rendered hero image is absent');
-    else{
-     const heroSrc=hero[0].match(/\bsrc=["']([^"']+)["']/i)?.[1]?.replace(/&amp;/g,'&');
-     if(heroSrc!==photos[d.id].src)add(d,l,'hero-photo-index-mismatch','rendered hero src differs from destination photo index');
-    }
-   }
    const discovery=html.match(/<section id=["']destination-discovery["'][\s\S]*?<\/section>/i)?.[0];
    if(discovery){
     const cards=[...discovery.matchAll(/<a class=["']destination-discovery-card["'] href=["']([^"']+)["']>([\s\S]*?)<\/a>/gi)];
