@@ -1,14 +1,14 @@
 {
-  "mode": "dry-run",
+  "mode": "apply",
   "batch": "Europe follow-up: 8 residual live photo URL failures",
   "countryCode": "ALL",
   "batchSize": 8,
   "batchOffset": 0,
   "expectedMissing": 0,
   "expectedDuplicatePhotos": 0,
-  "applyAfterReview": false,
+  "applyAfterReview": true,
   "scriptRevision": "country-generic-live-url-repair-json-page-aware",
-  "runNote": "Dry-run only. Full live photo health run 53078302561 found 8 residual failures after the 19-photo batch: 5 Germany (Contwig, Einbeck, Speyer, Trier, Zeulenroda-Triebes), Italy (Anzio), Slovakia (Brezno and Liptovský Mikuláš). Liptovský Mikuláš uses a shared renderer with page JSON as the source of truth; the previous script updated only an unused wrapper PHOTO object, so the old URL survived. The repair script now updates imported page JSON photo data as well as ordinary source modules. No apply until all 8 candidates pass.",
+  "runNote": "APPLY APPROVED after dry-run 53080709154: all 8/8 manual Commons candidates found, 0 uncertain, dimensions and allowed licenses verified. Includes 5 German pages (Contwig, Einbeck, Speyer, Trier, Zeulenroda-Triebes), Anzio, Brezno and the JSON-backed Liptovský Mikuláš correction. JSON-aware apply script updates page JSON for shared-renderer pages, then regenerates destination-photos.json. Commit on main only.",
   "reviewedRejectIds": [],
   "targetSnapshot": [
     {
@@ -79,5 +79,6 @@
       "matchNote": "High-resolution photo of Námestie Osloboditeľov in Liptovský Mikuláš; previously reviewed Commons file page, 4080×2296, CC BY 4.0. Update the shared-renderer page JSON as the source of truth.",
       "attribution": "Vojtasekd"
     }
-  }
+  },
+  "previousDryRunWorkflowRun": 53080709154
 }
