@@ -1,5 +1,5 @@
 {
-  "registry_version": 2037,
+  "registry_version": 2038,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2027-01-01",
   "supported_languages": [
@@ -109286,6 +109286,75 @@
       "editorial_summary": "Orléans stands on the northern bank of the Loire, where the river shaped trade and defence for centuries. Its identity is inseparable from Joan of Arc: in 1429 she helped bring the English siege to an end, a story remembered at Place du Martroi and the Maison de Jeanne d’Arc. Above the historic centre rises Sainte-Croix Cathedral. After damage during the Wars of Religion, its Gothic structure was rebuilt from the early seventeenth century. Stained-glass windows include scenes from Joan’s life and reflect the city’s long civic memory. Old streets lead towards the riverfront, historic town houses and museums. Orléans brings together the legacy of a decisive medieval episode with the everyday rhythm of a lively river city and a gateway to the Loire Valley.",
       "source_notes": "Official Loire Valley tourism source documents Joan of Arc and the city; Wikimedia Commons confirms Zairon, 4335x3342 and CC BY-SA 4.0.",
       "created_from": "SEO_SEQUENCE item 2723",
+      "created_by": "Europe Explorer editorial workflow"
+    },
+    {
+      "id": "fr-olivet",
+      "name": "Olivet",
+      "country_code": "FR",
+      "type": "city",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/olivet",
+      "source_file": "seo-pages/places/france/olivet.js",
+      "coordinates": {
+        "lat": 47.870694,
+        "lon": 1.876361
+      },
+      "parent_id": "fr-centre-val-de-loire",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Olivet",
+        "de": "Olivet",
+        "en": "Olivet",
+        "es": "Olivet",
+        "fr": "Olivet",
+        "it": "Olivet",
+        "nl": "Olivet"
+      },
+      "aliases": [
+        "Olivet",
+        "Olivet, France",
+        "Olivet, Loiret",
+        "Olivet, Centre-Val de Loire"
+      ],
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Olivet_-_moulin_des_B%C3%A9chets.jpg?width=1600",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Olivet_-_moulin_des_Béchets.jpg",
+        "author": "Fab5669",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 3264,
+        "height": 2448
+      },
+      "sources": [
+        "https://www.olivet.fr/fr/olivet-une-ville-a-la-campagne",
+        "https://www.olivet.fr/fr/histoire",
+        "https://www.olivet.fr/fr/contentpage/2201",
+        "https://www.olivet.fr/fr/tourisme",
+        "https://commons.wikimedia.org/wiki/File:Olivet_-_moulin_des_Béchets.jpg"
+      ],
+      "official_sources": [
+        "https://www.olivet.fr/fr/olivet-une-ville-a-la-campagne",
+        "https://www.olivet.fr/fr/histoire",
+        "https://www.olivet.fr/fr/contentpage/2201",
+        "https://www.olivet.fr/fr/tourisme"
+      ],
+      "editorial_notes": "Olivet is a city in Centre-Val de Loire. Seven-language landing page follows the approved Plzeň layout.",
+      "editorial_summary": "Olivet lies south of Orléans along the Loiret, a short river fed by an underground connection with the Loire. Once known as Saint-Martin-sur-Loiret, the town grew around mills, vineyards and orchards. Historic watermills remain along the banks, including the Moulin des Béchets, whose origins are thought to reach back to the fifteenth century. The river powered grain milling and small local trades, while nearby manor houses and châteaux reflect the landscape’s gradual shift towards a place of residence and leisure. During the nineteenth century, the Loiret became a popular setting for boating and riverside cafés. Today, paths follow the water past parks, old mills and leafy properties. Even as the Orléans metropolitan area has expanded, Olivet retains the calm character of a riverside town.",
+      "source_notes": "Official Olivet municipal history and heritage pages document the Loiret, Saint-Martin-sur-Loiret and the Moulin des Béchets; Wikimedia Commons confirms author Fab5669, 3264x2448 and CC BY-SA 4.0.",
+      "created_from": "SEO_SEQUENCE item 2724",
       "created_by": "Europe Explorer editorial workflow"
     }
   ],
