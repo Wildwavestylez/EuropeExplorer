@@ -68,6 +68,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "fr-valenciennes",
+      "name": "Valenciennes",
+      "route": "/places/france/valenciennes",
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.3579,
+        "lon": 3.5238
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Valenciennes",
+        "de": "Valenciennes",
+        "en": "Valenciennes",
+        "es": "Valenciennes",
+        "fr": "Valenciennes",
+        "it": "Valenciennes",
+        "nl": "Valenciennes"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
