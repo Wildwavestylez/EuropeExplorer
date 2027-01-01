@@ -22,10 +22,10 @@ const T={
     "lead": "Chalon-sur-Saône spojuje obchodní dějiny řeky Saôny s odkazem Nicéphora Niépce, jednoho z průkopníků fotografie.",
     "support": "Mapa se otevře v historickém centru; další body odpovídají aktuálnímu geografickému pokrytí Europe Exploreru.",
     "cta": "Prozkoumat Chalon-sur-Saône na mapě",
-    "storyTitle": "Chalon-sur-Saône vyrostlo na místě antického Cabillonum a díky poloze na Saôně se stalo důležitým obchodním a říčním přístavem. Středověké město si dodnes uchovalo katedrálu Saint-Vincent, jejíž stavba spojila románské základy s gotickými a pozdějšími prvky. Na náměstích a v ulicích starého centra se střídají hrázděné domy, měšťanské paláce a pozůstatky někdejšího opevnění. Nejznámější osobností města je Nicéphore Niépce, narozený v Chalon roku 1765. Jeho experimenty s heliografií vedly v roce 1826 k zachycení jednoho z prvních trvalých fotografických obrazů. Muzeum Nicéphore Niépce dnes sleduje vývoj fotografie od prvních pokusů až po digitální obraz. Nábřeží Saôny a most Saint-Laurent propojují historické jádro s ostrovem Saint-Laurent a připomínají, jak zásadní byla řeka pro život města.",
-    "story": "Nicéphore Niépce použil roku 1826 název heliografie pro svůj postup, kterým dokázal trvale zachytit obraz.",
+    "storyTitle": "Říční obchod a počátky fotografie",
+    "story": "Chalon-sur-Saône vyrostlo na místě antického Cabillonum a díky poloze na Saôně se stalo důležitým obchodním a říčním přístavem. Středověké město si dodnes uchovalo katedrálu Saint-Vincent, jejíž stavba spojila románské základy s gotickými a pozdějšími prvky. Na náměstích a v ulicích starého centra se střídají hrázděné domy, měšťanské paláce a pozůstatky někdejšího opevnění. Nejznámější osobností města je Nicéphore Niépce, narozený v Chalon roku 1765. Jeho experimenty s heliografií vedly v roce 1826 k zachycení jednoho z prvních trvalých fotografických obrazů. Muzeum Nicéphore Niépce dnes sleduje vývoj fotografie od prvních pokusů až po digitální obraz. Nábřeží Saôny a most Saint-Laurent propojují historické jádro s ostrovem Saint-Laurent a připomínají, jak zásadní byla řeka pro život města.",
     "factLabel": "Věděli jste?",
-    "fact": "Katedrála Saint-Vincent v historickém centru Chalon-sur-Saône",
+    "fact": "Nicéphore Niépce použil roku 1826 název heliografie pro svůj postup, kterým dokázal trvale zachytit obraz.",
     "photoCredit": "Photo: Cantepien · CC BY-SA 4.0",
     "back": {
       "cs": "Zpět do Bourgogne-Franche-Comté",
@@ -35,7 +35,8 @@ const T={
       "fr": "Retour en Bourgogne-Franche-Comté",
       "it": "Torna in Borgogna-Franca Contea",
       "nl": "Terug naar Bourgogne-Franche-Comté"
-    }
+    },
+    "imageAlt": "Katedrála Saint-Vincent v historickém centru Chalon-sur-Saône"
   },
   "de": {
     "locale": "de_DE",
@@ -47,10 +48,10 @@ const T={
     "lead": "Chalon-sur-Saône verbindet die Handelsgeschichte der Saône mit dem Erbe von Nicéphore Niépce, einem Pionier der Fotografie.",
     "support": "Die Karte öffnet sich in der historischen Innenstadt; weitere Punkte spiegeln die aktuelle geografische Abdeckung von Europe Explorer wider.",
     "cta": " Chalon-sur-Saône auf der Karte",
-    "storyTitle": "Chalon-sur-Saône entstand am Ort des antiken Cabillonum und wurde dank seiner Lage an der Saône zu einem wichtigen Handels- und Flusshafen. Die mittelalterliche Stadt bewahrt bis heute die Kathedrale Saint-Vincent, deren Bau romanische Grundlagen mit gotischen und späteren Elementen verbindet. In den Straßen und auf den Plätzen der Altstadt stehen Fachwerkhäuser, Bürgerpalais und Reste ehemaliger Befestigungen. Die bekannteste Persönlichkeit der Stadt ist Nicéphore Niépce, der 1765 in Chalon geboren wurde. Seine Experimente mit der Heliografie führten 1826 zu einem der ersten dauerhaft fixierten fotografischen Bilder. Das Musée Nicéphore Niépce zeichnet die Entwicklung der Fotografie von den frühen Versuchen bis zum digitalen Bild nach. Die Ufer der Saône und die Brücke Saint-Laurent verbinden die Altstadt mit der Île Saint-Laurent und zeigen, wie sehr der Fluss das Leben der Stadt geprägt hat.",
-    "story": "Nicéphore Niépce bezeichnete sein Verfahren zur dauerhaften Bildfixierung 1826 als Heliografie.",
+    "storyTitle": "Flusshandel und die Anfänge der Fotografie",
+    "story": "Chalon-sur-Saône entstand am Ort des antiken Cabillonum und wurde dank seiner Lage an der Saône zu einem wichtigen Handels- und Flusshafen. Die mittelalterliche Stadt bewahrt bis heute die Kathedrale Saint-Vincent, deren Bau romanische Grundlagen mit gotischen und späteren Elementen verbindet. In den Straßen und auf den Plätzen der Altstadt stehen Fachwerkhäuser, Bürgerpalais und Reste ehemaliger Befestigungen. Die bekannteste Persönlichkeit der Stadt ist Nicéphore Niépce, der 1765 in Chalon geboren wurde. Seine Experimente mit der Heliografie führten 1826 zu einem der ersten dauerhaft fixierten fotografischen Bilder. Das Musée Nicéphore Niépce zeichnet die Entwicklung der Fotografie von den frühen Versuchen bis zum digitalen Bild nach. Die Ufer der Saône und die Brücke Saint-Laurent verbinden die Altstadt mit der Île Saint-Laurent und zeigen, wie sehr der Fluss das Leben der Stadt geprägt hat.",
     "factLabel": "Schon gewusst?",
-    "fact": "Die Kathedrale Saint-Vincent in der Altstadt von Chalon-sur-Saône",
+    "fact": "Nicéphore Niépce bezeichnete sein Verfahren zur dauerhaften Bildfixierung 1826 als Heliografie.",
     "photoCredit": "Photo: Cantepien · CC BY-SA 4.0",
     "back": {
       "cs": "Zpět do Bourgogne-Franche-Comté",
@@ -60,7 +61,8 @@ const T={
       "fr": "Retour en Bourgogne-Franche-Comté",
       "it": "Torna in Borgogna-Franca Contea",
       "nl": "Terug naar Bourgogne-Franche-Comté"
-    }
+    },
+    "imageAlt": "Die Kathedrale Saint-Vincent in der Altstadt von Chalon-sur-Saône"
   },
   "en": {
     "locale": "en_GB",
@@ -72,10 +74,10 @@ const T={
     "lead": "Chalon-sur-Saône links the trading history of the Saône with the legacy of Nicéphore Niépce, one of the pioneers of photography.",
     "support": "The map opens in the historic centre; nearby points reflect Europe Explorer’s current geographic coverage.",
     "cta": "Explore Chalon-sur-Saône on the map",
-    "storyTitle": "Chalon-sur-Saône grew on the site of Roman Cabillonum and became an important trading town and river port thanks to its position on the Saône. The medieval centre still preserves Saint-Vincent Cathedral, whose architecture brings together Romanesque foundations, Gothic work and later additions. Timber-framed houses, merchants’ residences and traces of the old fortifications line the historic streets and squares. The town’s best-known figure is Nicéphore Niépce, born in Chalon in 1765. His experiments with heliography led in 1826 to one of the earliest photographic images fixed permanently. The Nicéphore Niépce Museum traces the history of photography from those first experiments to the digital image. The Saône quays and Saint-Laurent Bridge connect the old centre with Saint-Laurent Island, recalling how deeply the river shaped the town’s economy and daily life.",
-    "story": "In 1826 Nicéphore Niépce used the word heliography for his process of fixing an image permanently.",
+    "storyTitle": "River trade and the beginnings of photography",
+    "story": "Chalon-sur-Saône grew on the site of Roman Cabillonum and became an important trading town and river port thanks to its position on the Saône. The medieval centre still preserves Saint-Vincent Cathedral, whose architecture brings together Romanesque foundations, Gothic work and later additions. Timber-framed houses, merchants’ residences and traces of the old fortifications line the historic streets and squares. The town’s best-known figure is Nicéphore Niépce, born in Chalon in 1765. His experiments with heliography led in 1826 to one of the earliest photographic images fixed permanently. The Nicéphore Niépce Museum traces the history of photography from those first experiments to the digital image. The Saône quays and Saint-Laurent Bridge connect the old centre with Saint-Laurent Island, recalling how deeply the river shaped the town’s economy and daily life.",
     "factLabel": "Did you know?",
-    "fact": "Saint-Vincent Cathedral in the historic centre of Chalon-sur-Saône",
+    "fact": "In 1826 Nicéphore Niépce used the word heliography for his process of fixing an image permanently.",
     "photoCredit": "Photo: Cantepien · CC BY-SA 4.0",
     "back": {
       "cs": "Zpět do Bourgogne-Franche-Comté",
@@ -85,7 +87,8 @@ const T={
       "fr": "Retour en Bourgogne-Franche-Comté",
       "it": "Torna in Borgogna-Franca Contea",
       "nl": "Terug naar Bourgogne-Franche-Comté"
-    }
+    },
+    "imageAlt": "Saint-Vincent Cathedral in the historic centre of Chalon-sur-Saône"
   },
   "es": {
     "locale": "es_ES",
@@ -97,10 +100,10 @@ const T={
     "lead": "Chalon-sur-Saône une la historia comercial del Saona con el legado de Nicéphore Niépce, uno de los pioneros de la fotografía.",
     "support": "El mapa se abre en el centro histórico; los demás puntos reflejan la cobertura geográfica actual de Europe Explorer.",
     "cta": "Explorar Chalon-sur-Saône en el mapa",
-    "storyTitle": "Chalon-sur-Saône creció en el lugar de la antigua Cabillonum romana y, gracias a su posición junto al Saona, se convirtió en un importante centro comercial y puerto fluvial. El casco medieval conserva la catedral de Saint-Vincent, cuya arquitectura reúne bases románicas, elementos góticos y reformas posteriores. Las calles y plazas históricas muestran casas con entramado de madera, residencias burguesas y restos de las antiguas fortificaciones. La figura más conocida de la ciudad es Nicéphore Niépce, nacido en Chalon en 1765. Sus experimentos con la heliografía dieron lugar en 1826 a una de las primeras imágenes fotográficas fijadas de forma permanente. El Museo Nicéphore Niépce recorre la evolución de la fotografía desde aquellos primeros ensayos hasta la imagen digital. Los muelles del Saona y el puente Saint-Laurent enlazan el centro antiguo con la isla Saint-Laurent y recuerdan la importancia del río en la vida urbana.",
-    "story": "En 1826 Nicéphore Niépce llamó heliografía a su procedimiento para fijar una imagen de forma permanente.",
+    "storyTitle": "Comercio fluvial y orígenes de la fotografía",
+    "story": "Chalon-sur-Saône creció en el lugar de la antigua Cabillonum romana y, gracias a su posición junto al Saona, se convirtió en un importante centro comercial y puerto fluvial. El casco medieval conserva la catedral de Saint-Vincent, cuya arquitectura reúne bases románicas, elementos góticos y reformas posteriores. Las calles y plazas históricas muestran casas con entramado de madera, residencias burguesas y restos de las antiguas fortificaciones. La figura más conocida de la ciudad es Nicéphore Niépce, nacido en Chalon en 1765. Sus experimentos con la heliografía dieron lugar en 1826 a una de las primeras imágenes fotográficas fijadas de forma permanente. El Museo Nicéphore Niépce recorre la evolución de la fotografía desde aquellos primeros ensayos hasta la imagen digital. Los muelles del Saona y el puente Saint-Laurent enlazan el centro antiguo con la isla Saint-Laurent y recuerdan la importancia del río en la vida urbana.",
     "factLabel": "¿Sabías que…?",
-    "fact": "La catedral de Saint-Vincent en el centro histórico de Chalon-sur-Saône",
+    "fact": "En 1826 Nicéphore Niépce llamó heliografía a su procedimiento para fijar una imagen de forma permanente.",
     "photoCredit": "Photo: Cantepien · CC BY-SA 4.0",
     "back": {
       "cs": "Zpět do Bourgogne-Franche-Comté",
@@ -110,7 +113,8 @@ const T={
       "fr": "Retour en Bourgogne-Franche-Comté",
       "it": "Torna in Borgogna-Franca Contea",
       "nl": "Terug naar Bourgogne-Franche-Comté"
-    }
+    },
+    "imageAlt": "La catedral de Saint-Vincent en el centro histórico de Chalon-sur-Saône"
   },
   "fr": {
     "locale": "fr_FR",
@@ -122,10 +126,10 @@ const T={
     "lead": "Chalon-sur-Saône associe l’histoire commerciale de la Saône à l’héritage de Nicéphore Niépce, pionnier de la photographie.",
     "support": "La carte s’ouvre dans le centre historique ; les autres points reflètent la couverture géographique actuelle d’Europe Explorer.",
     "cta": "Explorer Chalon-sur-Saône sur la carte",
-    "storyTitle": "Chalon-sur-Saône s’est développée sur le site de l’antique Cabillonum et devient un port fluvial et une ville commerçante grâce à sa position sur la Saône. Le centre médiéval conserve la cathédrale Saint-Vincent, dont l’architecture associe des bases romanes, des éléments gothiques et des ajouts plus tardifs. Les rues et les places anciennes mêlent maisons à pans de bois, hôtels particuliers et traces des anciennes fortifications. La figure la plus célèbre de la ville est Nicéphore Niépce, né à Chalon en 1765. Ses recherches sur l’héliographie aboutissent en 1826 à l’une des premières images photographiques fixées durablement. Le musée Nicéphore Niépce retrace aujourd’hui l’histoire de la photographie, des premières expériences à l’image numérique. Les quais de Saône et le pont Saint-Laurent relient le centre ancien à l’île Saint-Laurent et rappellent le rôle essentiel du fleuve dans la vie de la cité.",
-    "story": "En 1826, Nicéphore Niépce emploie le terme héliographie pour désigner son procédé de fixation durable d’une image.",
+    "storyTitle": "Commerce fluvial et naissance de la photographie",
+    "story": "Chalon-sur-Saône s’est développée sur le site de l’antique Cabillonum et devient un port fluvial et une ville commerçante grâce à sa position sur la Saône. Le centre médiéval conserve la cathédrale Saint-Vincent, dont l’architecture associe des bases romanes, des éléments gothiques et des ajouts plus tardifs. Les rues et les places anciennes mêlent maisons à pans de bois, hôtels particuliers et traces des anciennes fortifications. La figure la plus célèbre de la ville est Nicéphore Niépce, né à Chalon en 1765. Ses recherches sur l’héliographie aboutissent en 1826 à l’une des premières images photographiques fixées durablement. Le musée Nicéphore Niépce retrace aujourd’hui l’histoire de la photographie, des premières expériences à l’image numérique. Les quais de Saône et le pont Saint-Laurent relient le centre ancien à l’île Saint-Laurent et rappellent le rôle essentiel du fleuve dans la vie de la cité.",
     "factLabel": "Le saviez-vous ?",
-    "fact": "La cathédrale Saint-Vincent dans le centre historique de Chalon-sur-Saône",
+    "fact": "En 1826, Nicéphore Niépce emploie le terme héliographie pour désigner son procédé de fixation durable d’une image.",
     "photoCredit": "Photo: Cantepien · CC BY-SA 4.0",
     "back": {
       "cs": "Zpět do Bourgogne-Franche-Comté",
@@ -135,7 +139,8 @@ const T={
       "fr": "Retour en Bourgogne-Franche-Comté",
       "it": "Torna in Borgogna-Franca Contea",
       "nl": "Terug naar Bourgogne-Franche-Comté"
-    }
+    },
+    "imageAlt": "La cathédrale Saint-Vincent dans le centre historique de Chalon-sur-Saône"
   },
   "it": {
     "locale": "it_IT",
@@ -147,10 +152,10 @@ const T={
     "lead": "Chalon-sur-Saône unisce la storia commerciale della Saona all’eredità di Nicéphore Niépce, pioniere della fotografia.",
     "support": "La mappa si apre nel centro storico; gli altri punti riflettono l’attuale copertura geografica di Europe Explorer.",
     "cta": "Esplora Chalon-sur-Saône sulla mappa",
-    "storyTitle": "Chalon-sur-Saône sorse sul sito dell’antica Cabillonum romana e, grazie alla posizione sulla Saona, divenne un importante centro commerciale e porto fluviale. Il centro medievale conserva la cattedrale di Saint-Vincent, la cui architettura unisce basi romaniche, elementi gotici e aggiunte successive. Le strade e le piazze storiche alternano case a graticcio, dimore borghesi e resti delle antiche fortificazioni. La figura più nota della città è Nicéphore Niépce, nato a Chalon nel 1765. I suoi esperimenti con l’eliografia portarono nel 1826 a una delle prime immagini fotografiche fissate in modo permanente. Il Museo Nicéphore Niépce ripercorre oggi la storia della fotografia dai primi esperimenti fino all’immagine digitale. Le banchine della Saona e il ponte Saint-Laurent collegano il centro storico all’isola Saint-Laurent e ricordano quanto il fiume abbia influenzato l’economia e la vita cittadina.",
-    "story": "Nel 1826 Nicéphore Niépce chiamò eliografia il suo procedimento per fissare un’immagine in modo permanente.",
+    "storyTitle": "Commercio fluviale e origini della fotografia",
+    "story": "Chalon-sur-Saône sorse sul sito dell’antica Cabillonum romana e, grazie alla posizione sulla Saona, divenne un importante centro commerciale e porto fluviale. Il centro medievale conserva la cattedrale di Saint-Vincent, la cui architettura unisce basi romaniche, elementi gotici e aggiunte successive. Le strade e le piazze storiche alternano case a graticcio, dimore borghesi e resti delle antiche fortificazioni. La figura più nota della città è Nicéphore Niépce, nato a Chalon nel 1765. I suoi esperimenti con l’eliografia portarono nel 1826 a una delle prime immagini fotografiche fissate in modo permanente. Il Museo Nicéphore Niépce ripercorre oggi la storia della fotografia dai primi esperimenti fino all’immagine digitale. Le banchine della Saona e il ponte Saint-Laurent collegano il centro storico all’isola Saint-Laurent e ricordano quanto il fiume abbia influenzato l’economia e la vita cittadina.",
     "factLabel": "Lo sapevi?",
-    "fact": "La cattedrale di Saint-Vincent nel centro storico di Chalon-sur-Saône",
+    "fact": "Nel 1826 Nicéphore Niépce chiamò eliografia il suo procedimento per fissare un’immagine in modo permanente.",
     "photoCredit": "Photo: Cantepien · CC BY-SA 4.0",
     "back": {
       "cs": "Zpět do Bourgogne-Franche-Comté",
@@ -160,7 +165,8 @@ const T={
       "fr": "Retour en Bourgogne-Franche-Comté",
       "it": "Torna in Borgogna-Franca Contea",
       "nl": "Terug naar Bourgogne-Franche-Comté"
-    }
+    },
+    "imageAlt": "La cattedrale di Saint-Vincent nel centro storico di Chalon-sur-Saône"
   },
   "nl": {
     "locale": "nl_NL",
@@ -172,10 +178,10 @@ const T={
     "lead": "Chalon-sur-Saône verbindt de handelsgeschiedenis van de Saône met het erfgoed van Nicéphore Niépce, een pionier van de fotografie.",
     "support": "De kaart opent in het historische centrum; andere punten weerspiegelen de huidige geografische dekking van Europe Explorer.",
     "cta": "Ontdek Chalon-sur-Saône op de kaart",
-    "storyTitle": "Chalon-sur-Saône ontstond op de plek van het Romeinse Cabillonum en groeide dankzij de ligging aan de Saône uit tot een belangrijke handelsstad en rivierhaven. In het middeleeuwse centrum staat nog altijd de kathedraal Saint-Vincent, met romaanse fundamenten, gotische onderdelen en latere toevoegingen. In de historische straten en pleinen staan vakwerkhuizen, burgerlijke herenhuizen en resten van de oude verdedigingswerken. De bekendste inwoner is Nicéphore Niépce, die in 1765 in Chalon werd geboren. Zijn experimenten met heliografie leidden in 1826 tot een van de eerste fotografische beelden die blijvend konden worden vastgelegd. Het Nicéphore Niépce Museum volgt de geschiedenis van de fotografie vanaf die eerste experimenten tot het digitale beeld. De kades van de Saône en de Saint-Laurentbrug verbinden het oude centrum met het eiland Saint-Laurent en tonen hoe sterk de rivier het stadsleven heeft gevormd.",
-    "story": "Nicéphore Niépce gebruikte in 1826 de naam heliografie voor zijn methode om een beeld blijvend vast te leggen.",
+    "storyTitle": "Rivierhandel en het begin van de fotografie",
+    "story": "Chalon-sur-Saône ontstond op de plek van het Romeinse Cabillonum en groeide dankzij de ligging aan de Saône uit tot een belangrijke handelsstad en rivierhaven. In het middeleeuwse centrum staat nog altijd de kathedraal Saint-Vincent, met romaanse fundamenten, gotische onderdelen en latere toevoegingen. In de historische straten en pleinen staan vakwerkhuizen, burgerlijke herenhuizen en resten van de oude verdedigingswerken. De bekendste inwoner is Nicéphore Niépce, die in 1765 in Chalon werd geboren. Zijn experimenten met heliografie leidden in 1826 tot een van de eerste fotografische beelden die blijvend konden worden vastgelegd. Het Nicéphore Niépce Museum volgt de geschiedenis van de fotografie vanaf die eerste experimenten tot het digitale beeld. De kades van de Saône en de Saint-Laurentbrug verbinden het oude centrum met het eiland Saint-Laurent en tonen hoe sterk de rivier het stadsleven heeft gevormd.",
     "factLabel": "Wist je dat?",
-    "fact": "De kathedraal Saint-Vincent in het historische centrum van Chalon-sur-Saône",
+    "fact": "Nicéphore Niépce gebruikte in 1826 de naam heliografie voor zijn methode om een beeld blijvend vast te leggen.",
     "photoCredit": "Photo: Cantepien · CC BY-SA 4.0",
     "back": {
       "cs": "Zpět do Bourgogne-Franche-Comté",
@@ -185,7 +191,8 @@ const T={
       "fr": "Retour en Bourgogne-Franche-Comté",
       "it": "Torna in Borgogna-Franca Contea",
       "nl": "Terug naar Bourgogne-Franche-Comté"
-    }
+    },
+    "imageAlt": "De kathedraal Saint-Vincent in het historische centrum van Chalon-sur-Saône"
   }
 }
 
