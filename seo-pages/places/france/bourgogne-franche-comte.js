@@ -338,8 +338,8 @@ export async function onRequestGet({ params }) {
     {
       '@context': 'https://schema.org',
       '@type': 'TouristDestination',
-      name: NAME,
-      alternateName: ['Grand Est', 'Alsace-Champagne-Ardenne-Lorraine'],
+      name: pageName,
+      alternateName: ['Burgundy', 'Franche-Comté', 'Burgundy-Franche-Comté'],
       containedInPlace: { '@type': 'Country', name: 'France' },
       description: t.description,
       url: canonical
@@ -349,7 +349,7 @@ export async function onRequestGet({ params }) {
       '@type': 'BreadcrumbList',
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: lang === 'cs' ? 'Francie' : ({de:'Frankreich',en:'France',es:'Francia',fr:'France',it:'Francia',nl:'Frankrijk'}[lang]), item: SITE + '/' + lang + '/places/france' },
-        { '@type': 'ListItem', position: 2, name: NAME, item: canonical }
+        { '@type': 'ListItem', position: 2, name: pageName, item: canonical }
       ]
     }
   ]
