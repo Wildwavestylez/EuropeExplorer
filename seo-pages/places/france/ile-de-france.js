@@ -8,7 +8,7 @@ const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 
 const LANGS = {
   "cs": {
-    "locale": "fr_FR",
+    "locale": "cs_CZ",
     "title": "Île-de-France – Paříž, Versailles a dějiny francouzské metropole | Europe Explorer",
     "description": "Poznejte Île-de-France: Paříž, Versailles, královské rezidence, historická města a kulturní krajinu kolem francouzské metropole.",
     "eyebrow": "FRANCIE · ÎLE-DE-FRANCE",
@@ -237,7 +237,7 @@ const LANGS = {
   },
   "es": {
     "locale": "fr_FR",
-    "title": "Isla de Francia – París, Versalles y la historia de la capital francesa | Europe Explorer",
+    "title": "Île-de-France – París, Versalles y la historia de la capital francesa | Europe Explorer",
     "description": "Descubra Isla de Francia a través de París, Versalles, residencias reales, ciudades históricas y el paisaje cultural de la capital francesa.",
     "eyebrow": "FRANCIA · ÎLE-DE-FRANCE",
     "kicker": "Residencias reales y la gran metrópoli del Sena",
