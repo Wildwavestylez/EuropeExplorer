@@ -1,5 +1,5 @@
 {
-  "registry_version": 2061,
+  "registry_version": 2062,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2027-01-01",
   "supported_languages": [
@@ -110906,6 +110906,74 @@
       "editorial_summary": "Tulle grew in the narrow valley of the Corrèze, where streets and houses climb the slopes above the river. The old town’s most striking landmark is Notre-Dame Cathedral, begun in 1103 on the site of an earlier monastery. In 1317 Tulle became the seat of a bishopric, giving the church a new status. Its original Romanesque plan changed over the centuries, and the tall bell tower remains one of the most recognisable in Limousin. The French Revolution brought a dramatic interruption: in 1793 the cathedral was desecrated and turned into a forge for the town’s arms manufactory. A later plan to demolish the building stone by stone was abandoned after local protest, although the choir and transept were lost. Tulle is also a town of skilled making.",
       "source_notes": "The City of Tulle documents the cathedral's 1103 foundation and the town's crafts; Cité de l'accordéon documents the arms manufactory; Wikimedia Commons confirms author Vassil and public-domain dedication.",
       "created_from": "SEO_SEQUENCE item 2750",
+      "created_by": "Europe Explorer editorial workflow"
+    },
+    {
+      "id": "fr-brive-la-gaillarde",
+      "name": "Brive-la-Gaillarde",
+      "country_code": "FR",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/brive-la-gaillarde",
+      "source_file": "seo-pages/places/france/brive-la-gaillarde.js",
+      "coordinates": {
+        "lat": 45.1587152,
+        "lon": 1.5331513
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Brive-la-Gaillarde",
+        "de": "Brive-la-Gaillarde",
+        "en": "Brive-la-Gaillarde",
+        "es": "Brive-la-Gaillarde",
+        "fr": "Brive-la-Gaillarde",
+        "it": "Brive-la-Gaillarde",
+        "nl": "Brive-la-Gaillarde"
+      },
+      "aliases": [
+        "Brive-la-Gaillarde",
+        "Brive-la-Gaillarde, France",
+        "Brive, Corrèze",
+        "Brive-la-Gaillarde, Nouvelle-Aquitaine"
+      ],
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/7/77/Brive-la-Gaillarde_-_Coll%C3%A9giale_Saint-Martin_-_02.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Brive-la-Gaillarde_-_Coll%C3%A9giale_Saint-Martin_-_02.jpg",
+        "author": "Benjamin Smith",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 6622,
+        "height": 4418
+      },
+      "sources": [
+        "https://www.brive.fr/patrimoine/collegiale-orgue/",
+        "https://www.brive-tourisme.com/fr/fiche/patrimoine-culturel/collegiale-saint-martin-brive-la-gaillarde_TFOPCUAQU019V5000ZA/",
+        "https://archives.brive.fr/evenements-marquants/",
+        "https://commons.wikimedia.org/wiki/File:Brive-la-Gaillarde_-_Coll%C3%A9giale_Saint-Martin_-_02.jpg"
+      ],
+      "official_sources": [
+        "https://www.brive.fr/patrimoine/collegiale-orgue/",
+        "https://www.brive-tourisme.com/fr/fiche/patrimoine-culturel/collegiale-saint-martin-brive-la-gaillarde_TFOPCUAQU019V5000ZA/",
+        "https://archives.brive.fr/evenements-marquants/"
+      ],
+      "editorial_notes": "Map centre: Collégiale Saint-Martin, 45.1587152, 1.5331513, zoom 16. Hero photo: Brive-la-Gaillarde - Collégiale Saint-Martin - 02.jpg, Benjamin Smith, CC BY-SA 4.0.",
+      "editorial_summary": "Brive-la-Gaillarde grew around an important crossing of the Corrèze. A settlement developed here from the fifth century around the shrine of Saint Martin, and the later town kept a street pattern in which the main routes converge on the collegiate church of Saint-Martin. Its Romanesque core took shape from the eleventh century on earlier foundations; excavations in 1986–1987 uncovered remains of an early Christian basilica beneath the crypt. The church changed over time, with Gothic work added to its Romanesque transept and a later Neo-Romanesque tower defining the skyline. Brive was a fortified town and during the Hundred Years’ War shifted between the authority of the French crown and the dukes of Aquitaine. The epithet “Gaillarde” appears in written records in the fourteenth century.",
+      "source_notes": "The City of Brive and Brive Tourism document the collegiate church, its crypt and urban history; Wikimedia Commons confirms author Benjamin Smith and CC BY-SA 4.0.",
+      "created_from": "SEO_SEQUENCE item 2751",
       "created_by": "Europe Explorer editorial workflow"
     }
   ],

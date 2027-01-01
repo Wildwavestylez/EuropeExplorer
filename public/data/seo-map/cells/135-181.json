@@ -8,6 +8,35 @@
   },
   "destinations": [
     {
+      "id": "fr-brive-la-gaillarde",
+      "name": "Brive-la-Gaillarde",
+      "localized_names": {
+        "cs": "Brive-la-Gaillarde",
+        "de": "Brive-la-Gaillarde",
+        "en": "Brive-la-Gaillarde",
+        "es": "Brive-la-Gaillarde",
+        "fr": "Brive-la-Gaillarde",
+        "it": "Brive-la-Gaillarde",
+        "nl": "Brive-la-Gaillarde"
+      },
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 45.1587152,
+        "lon": 1.5331513
+      },
+      "route": "/places/france/brive-la-gaillarde",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
       "id": "fr-tulle",
       "name": "Tulle",
       "localized_names": {
