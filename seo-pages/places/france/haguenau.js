@@ -34,7 +34,7 @@ const T={
     "locale": "de_DE",
     "region": "Grand Est",
     "country": "Frankreich",
-    "title": "Haguenau – kaiserliche Stadt und Tor zum großen Wald | Europe Explorer",
+    "title": "Hagenau – kaiserliche Stadt und Tor zum großen Wald | Europe Explorer",
     "description": "Entdecken Sie mittelalterliche Türme, das Historische Museum und den Haguenauer Forst.",
     "kicker": "Eine Stadt zwischen Reichsgeschichte und Waldlandschaft",
     "lead": "Haguenau im nördlichen Elsass verbindet das Erbe einer ehemaligen Reichsstadt mit einer lebendigen Innenstadt und einem großen Waldgebiet.",
@@ -44,7 +44,7 @@ const T={
     "story": "Haguenau entwickelte sich an einer wichtigen Verkehrsroute nahe der Moder und eines großen Waldgebiets. Im 12. Jahrhundert entstand hier eine Burg als Jagdsitz der Stauferkaiser. 1354 gehörte die Stadt zu den zehn Mitgliedern der elsässischen Décapole. An diese Stellung erinnern Türme und Tore, darunter der Tour des Pêcheurs und der Tour des Chevaliers. Das Musée Historique bewahrt archäologische Funde und Zeugnisse der Regionalgeschichte. Direkt hinter dem Stadtrand beginnt der Forêt d’Exception de Haguenau mit Wander- und Radwegen. So verbindet die Stadt mittelalterliches Erbe mit einer Landschaft, die bis heute ihre Identität prägt.",
     "factLabel": "Schon gewusst?",
     "fact": "Haguenau gehörte zu den zehn Städten der 1354 gegründeten elsässischen Décapole.",
-    "imageAlt": "Der mittelalterliche Tour des Pêcheurs in der Altstadt von Haguenau",
+    "imageAlt": "Der mittelalterliche Tour des Pêcheurs in der Altstadt von Hagenau",
     "photoCredit": "Photo: Ji-Elle · CC BY-SA 3.0",
     "back": "Zurück nach Grand Est"
   },
