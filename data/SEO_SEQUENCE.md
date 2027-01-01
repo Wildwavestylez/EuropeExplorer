@@ -2782,7 +2782,7 @@ První společně potvrzené destinace v pořadí výroby:
 2750. Tulle — HOTOVO
 2751. Brive-la-Gaillarde — HOTOVO
 2752. Guéret — HOTOVO
-2753. Aubusson
+2753. Aubusson — HOTOVO
 2754. Périgueux
 2755. Bergerac
 2756. Bordeaux
