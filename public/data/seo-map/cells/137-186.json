@@ -8,6 +8,35 @@
   },
   "destinations": [
     {
+      "id": "fr-belfort",
+      "name": "Belfort",
+      "localized_names": {
+        "cs": "Belfort",
+        "de": "Belfort",
+        "en": "Belfort",
+        "es": "Belfort",
+        "fr": "Belfort",
+        "it": "Belfort",
+        "nl": "Belfort"
+      },
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.6386,
+        "lon": 6.8628
+      },
+      "route": "/places/france/belfort",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
       "id": "fr-besancon",
       "name": "Besançon",
       "localized_names": {
@@ -26,6 +55,35 @@
         "lon": 6.0241
       },
       "route": "/places/france/besancon",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "fr-delle",
+      "name": "Delle",
+      "localized_names": {
+        "cs": "Delle",
+        "de": "Delle",
+        "en": "Delle",
+        "es": "Delle",
+        "fr": "Delle",
+        "it": "Delle",
+        "nl": "Delle"
+      },
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.5062,
+        "lon": 6.9984
+      },
+      "route": "/places/france/delle",
       "supported_languages": [
         "cs",
         "de",
