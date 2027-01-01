@@ -37,6 +37,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "fr-rochefort",
+      "name": "Rochefort",
+      "route": "/places/france/rochefort",
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 45.941482,
+        "lon": -0.955933
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Rochefort",
+        "de": "Rochefort",
+        "en": "Rochefort",
+        "es": "Rochefort",
+        "fr": "Rochefort",
+        "it": "Rochefort",
+        "nl": "Rochefort"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }

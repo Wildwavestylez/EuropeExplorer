@@ -1,5 +1,5 @@
 {
-  "registry_version": 2059,
+  "registry_version": 2060,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2027-01-01",
   "supported_languages": [
@@ -110770,6 +110770,74 @@
       "editorial_summary": "La Rochelle became an important Atlantic port during the Middle Ages, building its prosperity on the trade in salt and wine. Its municipal privileges and commercial links helped it preserve a remarkable degree of independence; by the twelfth century it was one of western France’s leading harbours. The entrance to the Old Port is guarded by the towers of Saint-Nicolas and de la Chaîne. A heavy chain once stretched between them to block ships from entering. Further along the waterfront stands the Tour de la Lanterne, whose present form took shape between the twelfth and fifteenth centuries. It served as a lighthouse and later as a prison. In the sixteenth century La Rochelle became one of France’s strongest Protestant centres.",
       "source_notes": "Nous La Rochelle documents the Old Port and the fortified towers; Wikimedia Commons confirms author Gilbert Bochenek and public-domain dedication.",
       "created_from": "SEO_SEQUENCE item 2748",
+      "created_by": "Europe Explorer editorial workflow"
+    },
+    {
+      "id": "fr-rochefort",
+      "name": "Rochefort",
+      "country_code": "FR",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/rochefort",
+      "source_file": "seo-pages/places/france/rochefort.js",
+      "coordinates": {
+        "lat": 45.941482,
+        "lon": -0.955933
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Rochefort",
+        "de": "Rochefort",
+        "en": "Rochefort",
+        "es": "Rochefort",
+        "fr": "Rochefort",
+        "it": "Rochefort",
+        "nl": "Rochefort"
+      },
+      "aliases": [
+        "Rochefort",
+        "Rochefort, France",
+        "Rochefort, Charente-Maritime",
+        "Rochefort-sur-Mer",
+        "Rochefort, Nouvelle-Aquitaine"
+      ],
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Forge.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Forge.jpg",
+        "author": "Berrucomons",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "width": 3456,
+        "height": 2304
+      },
+      "sources": [
+        "https://www.ville-rochefort.fr/histoire-de-rochefort",
+        "https://www.corderie-royale.com/english/welcome-to-the-corderie-royale/",
+        "https://www.rochefort-ocean.com/en/explore/naval-dockyard-of-rochefort-and-the-corderie-royale",
+        "https://commons.wikimedia.org/wiki/File:Forge.jpg"
+      ],
+      "official_sources": [
+        "https://www.ville-rochefort.fr/histoire-de-rochefort",
+        "https://www.corderie-royale.com/english/welcome-to-the-corderie-royale/"
+      ],
+      "editorial_notes": "Map centre: Corderie Royale, 45.941482, -0.955933, zoom 16. Hero photo: Forge.jpg, Berrucomons, CC BY-SA 3.0.",
+      "editorial_summary": "Rochefort was created as a planned royal port. When Louis XIV sought a sheltered site for a new naval arsenal, the position on the Charente offered a strategic answer: the river connected the inland region to the Atlantic, while nearby islands protected the approach from the sea. Work on the dockyard and its ordered grid of streets began in 1666. Its defining building became the Corderie Royale, the royal rope manufactory completed in 1669. At 374 metres long, it provided space to make the long cables required by the French sailing fleet. The arsenal expanded with warehouses, forges, foundries and dry docks, shaping the town for more than two centuries. Rope production ended in 1862 and the naval yard closed in 1927.",
+      "source_notes": "The City of Rochefort and Corderie Royale document the 1666 arsenal, rope manufactory and 374 m building; Wikimedia Commons confirms author Berrucomons and CC BY-SA 3.0.",
+      "created_from": "SEO_SEQUENCE item 2749",
       "created_by": "Europe Explorer editorial workflow"
     }
   ],
