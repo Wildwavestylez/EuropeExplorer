@@ -64,8 +64,9 @@ export async function onRequest(context) {
     && !request.headers.has('authorization')
     && !request.headers.has('cookie')
 
-  // Cache only anonymous, public, localized SEO HTML. The query string stays
-  // in the key so no query-dependent response can collide with another URL.
+  // Cache only anonymous, public, localized SEO HTML. Keep the original query
+  // string and include the Pages commit SHA so a new deployment cannot reuse
+  // an older HTML response (including a previous SPA fallback shell).
   let cache
   let cacheKey
   let cacheStatus = isPublicSeoGet ? 'BYPASS' : null
@@ -73,10 +74,13 @@ export async function onRequest(context) {
     try {
       cache = caches.default
       if (cache && typeof cache.match === 'function') {
-        cacheKey = new Request(url.href, { method: 'GET' })
+        const cacheUrl = new URL(url.href)
+        const deploymentVersion = String(context.env?.CF_PAGES_COMMIT_SHA || 'local')
+        cacheUrl.searchParams.set('__ee_html_cache', deploymentVersion)
+        cacheKey = new Request(cacheUrl.href, { method: 'GET' })
         const cached = await cache.match(cacheKey)
         if (cached) {
-          const cachedHtml = withHtmlBody(cached.body, cached, 'HIT')
+          const cachedHtml = withHtmlBody(cached.body, cached, 'HIT', true)
           return isPagesPreview ? withPreviewNoIndex(cachedHtml) : cachedHtml
         }
         cacheStatus = 'MISS'
