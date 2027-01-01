@@ -2681,7 +2681,7 @@ První společně potvrzené destinace v pořadí výroby:
 2656. Boulogne-sur-Mer — HOTOVO
 2657. Amiens — HOTOVO
 2658. Abbeville — HOTOVO
-2659. Beauvais
+2659. Beauvais — HOTOVO
 2660. Compiègne
 2661. Laon
 2662. Saint-Quentin
