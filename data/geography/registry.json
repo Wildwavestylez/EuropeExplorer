@@ -1,5 +1,5 @@
 {
-  "registry_version": 2056,
+  "registry_version": 2057,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2027-01-01",
   "supported_languages": [
@@ -110563,6 +110563,76 @@
       "editorial_summary": "Lorient began in the seventeenth century as a port for the French East India Company. Its name is linked to the ship Soleil d’Orient, which gave the new trading settlement on the River Scorff its identity. The harbour expanded through overseas commerce and shipbuilding before becoming an important French naval base. During the Second World War, the German navy built the vast Keroman submarine base here. Its three main concrete bunkers were constructed between 1941 and 1943, placing Lorient at the centre of the Battle of the Atlantic. Allied bombing in 1943 destroyed much of the city, while the bunkers survived. Lorient was rebuilt after the war, and the former military site has since become La Base, a maritime quarter with the submarine museum Flore and the Cité de la Voile Éric Tabarly.",
       "source_notes": "Lorient Bretagne Sud Tourism and the Morbihan heritage archives document the construction of Keroman from 1940, the three bunker blocks, wartime destruction and the site's later maritime conversion. Lorient Agglomération records the scale of the base and its role in the city's history. Wikimedia Commons confirms author, dimensions and CC BY 4.0.",
       "created_from": "SEO_SEQUENCE item 2744",
+      "created_by": "Europe Explorer editorial workflow"
+    },
+    {
+      "id": "fr-angouleme",
+      "name": "Angoulême",
+      "country_code": "FR",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/angouleme",
+      "source_file": "seo-pages/places/france/angouleme.js",
+      "coordinates": {
+        "lat": 45.64889,
+        "lon": 0.15167
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Angoulême",
+        "de": "Angoulême",
+        "en": "Angoulême",
+        "es": "Angoulême",
+        "fr": "Angoulême",
+        "it": "Angoulême",
+        "nl": "Angoulême"
+      },
+      "aliases": [
+        "Angoulême",
+        "Angouleme",
+        "Angoulême, France",
+        "Angoulême, Charente",
+        "Angoulême, Nouvelle-Aquitaine"
+      ],
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/3/31/Cath%C3%A9drale_Saint-Pierre_d%27Angoul%C3%AAme%2C_October_2023.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Cath%C3%A9drale_Saint-Pierre_d%27Angoul%C3%AAme,_October_2023.jpg",
+        "author": "Myriam Thyes",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 3900,
+        "height": 2900
+      },
+      "sources": [
+        "https://www.angouleme.fr/points-interets/cathedrale-st-pierre/",
+        "https://www.angouleme.fr/mes-loisirs/ville-de-limage/nos-partenaires-de-limage/cite-internationale-de-la-bande-dessinee/",
+        "https://www.angouleme.fr/mes-loisirs/ville-culturelle/les-festivals/festival-international-de-la-bande-dessinee/",
+        "https://www.angouleme.fr/agenda/visite-guidee-les-murs-peints/",
+        "https://commons.wikimedia.org/wiki/File:Cath%C3%A9drale_Saint-Pierre_d%27Angoul%C3%AAme,_October_2023.jpg"
+      ],
+      "official_sources": [
+        "https://www.angouleme.fr/points-interets/cathedrale-st-pierre/",
+        "https://www.angouleme.fr/mes-loisirs/ville-de-limage/nos-partenaires-de-limage/cite-internationale-de-la-bande-dessinee/",
+        "https://www.angouleme.fr/mes-loisirs/ville-culturelle/les-festivals/festival-international-de-la-bande-dessinee/"
+      ],
+      "editorial_notes": "Map centre: Cathédrale Saint-Pierre, 45.648890, 0.151670, zoom 16. Hero photo: Cathédrale Saint-Pierre d'Angoulême, October 2023.jpg, Myriam Thyes, CC BY-SA 4.0.",
+      "editorial_summary": "Angoulême rises on a rocky ridge above the Charente. Its old town retains the shape of a former fortified settlement, and paths along the ramparts overlook the river and lower town. The landmark is the Romanesque Cathedral of Saint Peter: construction began around 1100 and it was consecrated in 1128. A nineteenth-century restoration by architect Paul Abadie helped shape its present appearance. Angoulême is also a city of comics. It hosted an international festival from 1974, fostering a cultural scene that includes the Cité internationale de la bande dessinée, a museum and a trail of comic murals. In 2019 UNESCO added Angoulême to its Creative Cities Network for Literature. Its hilltop centre, Romanesque art and visual culture give the city its character.",
+      "source_notes": "The City of Angoulême documents the cathedral and its cultural institutions; the Cité describes its comics museum, archive and author residency. Wikimedia Commons confirms the cathedral photograph, author Myriam Thyes, dimensions and CC BY-SA 4.0 license.",
+      "created_from": "SEO_SEQUENCE item 2746",
       "created_by": "Europe Explorer editorial workflow"
     }
   ],

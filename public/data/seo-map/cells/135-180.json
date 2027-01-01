@@ -1,0 +1,40 @@
+{
+  "cell_id": "135-180",
+  "bounds": {
+    "minLat": 45,
+    "maxLat": 46,
+    "minLon": 0,
+    "maxLon": 1
+  },
+  "destinations": [
+    {
+      "id": "fr-angouleme",
+      "name": "Angoulême",
+      "localized_names": {
+        "cs": "Angoulême",
+        "de": "Angoulême",
+        "en": "Angoulême",
+        "es": "Angoulême",
+        "fr": "Angoulême",
+        "it": "Angoulême",
+        "nl": "Angoulême"
+      },
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 45.64889,
+        "lon": 0.15167
+      },
+      "route": "/places/france/angouleme",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    }
+  ]
+}
