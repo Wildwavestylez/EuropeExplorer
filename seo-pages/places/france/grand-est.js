@@ -41,6 +41,10 @@ const LANGS = {
         "/places/france/nancy"
       ],
       [
+        "Vandœuvre-lès-Nancy",
+        "/places/france/vandoeuvre-les-nancy"
+      ],
+      [
         "Saint-Dizier",
         "/places/france/saint-dizier"
       ]
@@ -79,6 +83,10 @@ const LANGS = {
       [
         "Nancy",
         "/places/france/nancy"
+      ],
+      [
+        "Vandœuvre-lès-Nancy",
+        "/places/france/vandoeuvre-les-nancy"
       ],
       [
         "Saint-Dizier",
@@ -121,6 +129,10 @@ const LANGS = {
         "/places/france/nancy"
       ],
       [
+        "Vandœuvre-lès-Nancy",
+        "/places/france/vandoeuvre-les-nancy"
+      ],
+      [
         "Saint-Dizier",
         "/places/france/saint-dizier"
       ]
@@ -159,6 +171,10 @@ const LANGS = {
       [
         "Nancy",
         "/places/france/nancy"
+      ],
+      [
+        "Vandœuvre-lès-Nancy",
+        "/places/france/vandoeuvre-les-nancy"
       ],
       [
         "Saint-Dizier",
@@ -201,6 +217,10 @@ const LANGS = {
         "/places/france/nancy"
       ],
       [
+        "Vandœuvre-lès-Nancy",
+        "/places/france/vandoeuvre-les-nancy"
+      ],
+      [
         "Saint-Dizier",
         "/places/france/saint-dizier"
       ]
@@ -241,6 +261,10 @@ const LANGS = {
         "/places/france/nancy"
       ],
       [
+        "Vandœuvre-lès-Nancy",
+        "/places/france/vandoeuvre-les-nancy"
+      ],
+      [
         "Saint-Dizier",
         "/places/france/saint-dizier"
       ]
@@ -279,6 +303,10 @@ const LANGS = {
       [
         "Nancy",
         "/places/france/nancy"
+      ],
+      [
+        "Vandœuvre-lès-Nancy",
+        "/places/france/vandoeuvre-les-nancy"
       ],
       [
         "Saint-Dizier",
