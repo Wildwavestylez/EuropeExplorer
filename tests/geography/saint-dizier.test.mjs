@@ -56,7 +56,10 @@ test('Grand Est remains a text-only regional hub while listing Saint-Dizier in a
   }
 })
 
-test('Saint-Dizier rejects unsupported locales', async () => {
+test('Saint-Dizier falls back to English for unsupported locales', async () => {
   const response = await onRequestGet({ params: { lang: 'pl' } })
-  assert.equal(response.status, 404)
+  assert.equal(response.status, 200)
+  const html = await response.text()
+  assert.ok(html.startsWith('<!doctype html>') && html.includes('<html lang="en">'))
+  assert.ok(html.includes('https://europe-explorer.org/en/places/france/saint-dizier'))
 })
