@@ -39,6 +39,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "fr-la-rochelle",
+      "name": "La Rochelle",
+      "route": "/places/france/la-rochelle",
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.1593,
+        "lon": -1.1521
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "La Rochelle",
+        "de": "La Rochelle",
+        "en": "La Rochelle",
+        "es": "La Rochelle",
+        "fr": "La Rochelle",
+        "it": "La Rochelle",
+        "nl": "La Rochelle"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "fr-les-sables-d-olonne",
       "name": "Les Sables-d'Olonne",
       "route": "/places/france/les-sables-d-olonne",
