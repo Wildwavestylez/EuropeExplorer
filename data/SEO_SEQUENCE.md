@@ -2741,7 +2741,7 @@ První společně potvrzené destinace v pořadí výroby:
 2712. Centre-Val de Loire — HOTOVO
 2713. Bourges — HOTOVO
 2714. Vierzon — HOTOVO
-2715. Chartres
+2715. Chartres — HOTOVO
 2716. Dreux
 2717. Châteauroux
 2718. Issoudun
