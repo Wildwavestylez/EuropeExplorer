@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
+// Regional hub photo checks cover every active regions.json source, including hubs absent from registry.destinations.
 const ROOT=process.cwd(), langs=['cs','de','en','es','fr','it','nl'];
 const registry=JSON.parse(fs.readFileSync(path.join(ROOT,'data/geography/registry.json'),'utf8'));
 const regions=JSON.parse(fs.readFileSync(path.join(ROOT,'data/geography/regions.json'),'utf8')).regions||[];
