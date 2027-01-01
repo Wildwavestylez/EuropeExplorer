@@ -1,0 +1,467 @@
+{
+  "destination_id": "fr-mont-de-marsan",
+  "locales": {
+    "cs": [
+      {
+        "id": "fr-bordeaux",
+        "name": "Bordeaux",
+        "route": "/places/france/bordeaux",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 106
+      },
+      {
+        "id": "fr-merignac",
+        "name": "Mérignac",
+        "route": "/places/france/merignac",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 106
+      },
+      {
+        "id": "fr-bergerac",
+        "name": "Bergerac",
+        "route": "/places/france/bergerac",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 132
+      },
+      {
+        "id": "fr-perigueux",
+        "name": "Périgueux",
+        "route": "/places/france/perigueux",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 173
+      },
+      {
+        "id": "fr-cognac",
+        "name": "Cognac",
+        "route": "/places/france/cognac",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 201
+      },
+      {
+        "id": "fr-angouleme",
+        "name": "Angoulême",
+        "route": "/places/france/angouleme",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 202
+      },
+      {
+        "id": "fr-brive-la-gaillarde",
+        "name": "Brive-la-Gaillarde",
+        "route": "/places/france/brive-la-gaillarde",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 214
+      },
+      {
+        "id": "fr-rochefort",
+        "name": "Rochefort",
+        "route": "/places/france/rochefort",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 231
+      }
+    ],
+    "de": [
+      {
+        "id": "fr-bordeaux",
+        "name": "Bordeaux",
+        "route": "/places/france/bordeaux",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 106
+      },
+      {
+        "id": "fr-merignac",
+        "name": "Mérignac",
+        "route": "/places/france/merignac",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 106
+      },
+      {
+        "id": "fr-bergerac",
+        "name": "Bergerac",
+        "route": "/places/france/bergerac",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 132
+      },
+      {
+        "id": "fr-perigueux",
+        "name": "Périgueux",
+        "route": "/places/france/perigueux",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 173
+      },
+      {
+        "id": "fr-cognac",
+        "name": "Cognac",
+        "route": "/places/france/cognac",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 201
+      },
+      {
+        "id": "fr-angouleme",
+        "name": "Angoulême",
+        "route": "/places/france/angouleme",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 202
+      },
+      {
+        "id": "fr-brive-la-gaillarde",
+        "name": "Brive-la-Gaillarde",
+        "route": "/places/france/brive-la-gaillarde",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 214
+      },
+      {
+        "id": "fr-rochefort",
+        "name": "Rochefort",
+        "route": "/places/france/rochefort",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 231
+      }
+    ],
+    "en": [
+      {
+        "id": "fr-bordeaux",
+        "name": "Bordeaux",
+        "route": "/places/france/bordeaux",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 106
+      },
+      {
+        "id": "fr-merignac",
+        "name": "Mérignac",
+        "route": "/places/france/merignac",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 106
+      },
+      {
+        "id": "fr-bergerac",
+        "name": "Bergerac",
+        "route": "/places/france/bergerac",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 132
+      },
+      {
+        "id": "fr-perigueux",
+        "name": "Périgueux",
+        "route": "/places/france/perigueux",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 173
+      },
+      {
+        "id": "fr-cognac",
+        "name": "Cognac",
+        "route": "/places/france/cognac",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 201
+      },
+      {
+        "id": "fr-angouleme",
+        "name": "Angoulême",
+        "route": "/places/france/angouleme",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 202
+      },
+      {
+        "id": "fr-brive-la-gaillarde",
+        "name": "Brive-la-Gaillarde",
+        "route": "/places/france/brive-la-gaillarde",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 214
+      },
+      {
+        "id": "fr-rochefort",
+        "name": "Rochefort",
+        "route": "/places/france/rochefort",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 231
+      }
+    ],
+    "es": [
+      {
+        "id": "fr-bordeaux",
+        "name": "Burdeos",
+        "route": "/places/france/bordeaux",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 106
+      },
+      {
+        "id": "fr-merignac",
+        "name": "Mérignac",
+        "route": "/places/france/merignac",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 106
+      },
+      {
+        "id": "fr-bergerac",
+        "name": "Bergerac",
+        "route": "/places/france/bergerac",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 132
+      },
+      {
+        "id": "fr-perigueux",
+        "name": "Périgueux",
+        "route": "/places/france/perigueux",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 173
+      },
+      {
+        "id": "fr-cognac",
+        "name": "Cognac",
+        "route": "/places/france/cognac",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 201
+      },
+      {
+        "id": "fr-angouleme",
+        "name": "Angoulême",
+        "route": "/places/france/angouleme",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 202
+      },
+      {
+        "id": "fr-brive-la-gaillarde",
+        "name": "Brive-la-Gaillarde",
+        "route": "/places/france/brive-la-gaillarde",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 214
+      },
+      {
+        "id": "fr-rochefort",
+        "name": "Rochefort",
+        "route": "/places/france/rochefort",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 231
+      }
+    ],
+    "fr": [
+      {
+        "id": "fr-bordeaux",
+        "name": "Bordeaux",
+        "route": "/places/france/bordeaux",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 106
+      },
+      {
+        "id": "fr-merignac",
+        "name": "Mérignac",
+        "route": "/places/france/merignac",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 106
+      },
+      {
+        "id": "fr-bergerac",
+        "name": "Bergerac",
+        "route": "/places/france/bergerac",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 132
+      },
+      {
+        "id": "fr-perigueux",
+        "name": "Périgueux",
+        "route": "/places/france/perigueux",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 173
+      },
+      {
+        "id": "fr-cognac",
+        "name": "Cognac",
+        "route": "/places/france/cognac",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 201
+      },
+      {
+        "id": "fr-angouleme",
+        "name": "Angoulême",
+        "route": "/places/france/angouleme",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 202
+      },
+      {
+        "id": "fr-brive-la-gaillarde",
+        "name": "Brive-la-Gaillarde",
+        "route": "/places/france/brive-la-gaillarde",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 214
+      },
+      {
+        "id": "fr-rochefort",
+        "name": "Rochefort",
+        "route": "/places/france/rochefort",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 231
+      }
+    ],
+    "it": [
+      {
+        "id": "fr-bordeaux",
+        "name": "Bordeaux",
+        "route": "/places/france/bordeaux",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 106
+      },
+      {
+        "id": "fr-merignac",
+        "name": "Mérignac",
+        "route": "/places/france/merignac",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 106
+      },
+      {
+        "id": "fr-bergerac",
+        "name": "Bergerac",
+        "route": "/places/france/bergerac",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 132
+      },
+      {
+        "id": "fr-perigueux",
+        "name": "Périgueux",
+        "route": "/places/france/perigueux",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 173
+      },
+      {
+        "id": "fr-cognac",
+        "name": "Cognac",
+        "route": "/places/france/cognac",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 201
+      },
+      {
+        "id": "fr-angouleme",
+        "name": "Angoulême",
+        "route": "/places/france/angouleme",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 202
+      },
+      {
+        "id": "fr-brive-la-gaillarde",
+        "name": "Brive-la-Gaillarde",
+        "route": "/places/france/brive-la-gaillarde",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 214
+      },
+      {
+        "id": "fr-rochefort",
+        "name": "Rochefort",
+        "route": "/places/france/rochefort",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 231
+      }
+    ],
+    "nl": [
+      {
+        "id": "fr-bordeaux",
+        "name": "Bordeaux",
+        "route": "/places/france/bordeaux",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 106
+      },
+      {
+        "id": "fr-merignac",
+        "name": "Mérignac",
+        "route": "/places/france/merignac",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 106
+      },
+      {
+        "id": "fr-bergerac",
+        "name": "Bergerac",
+        "route": "/places/france/bergerac",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 132
+      },
+      {
+        "id": "fr-perigueux",
+        "name": "Périgueux",
+        "route": "/places/france/perigueux",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 173
+      },
+      {
+        "id": "fr-cognac",
+        "name": "Cognac",
+        "route": "/places/france/cognac",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 201
+      },
+      {
+        "id": "fr-angouleme",
+        "name": "Angoulême",
+        "route": "/places/france/angouleme",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 202
+      },
+      {
+        "id": "fr-brive-la-gaillarde",
+        "name": "Brive-la-Gaillarde",
+        "route": "/places/france/brive-la-gaillarde",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 214
+      },
+      {
+        "id": "fr-rochefort",
+        "name": "Rochefort",
+        "route": "/places/france/rochefort",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 231
+      }
+    ]
+  }
+}

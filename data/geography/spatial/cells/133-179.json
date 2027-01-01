@@ -1,0 +1,42 @@
+{
+  "cell_id": "133-179",
+  "bounds": {
+    "minLat": 43,
+    "maxLat": 44,
+    "minLon": -1,
+    "maxLon": 0
+  },
+  "destinations": [
+    {
+      "id": "fr-mont-de-marsan",
+      "name": "Mont-de-Marsan",
+      "route": "/places/france/mont-de-marsan",
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 43.890966,
+        "lon": -0.502551
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Mont-de-Marsan",
+        "de": "Mont-de-Marsan",
+        "en": "Mont-de-Marsan",
+        "es": "Mont-de-Marsan",
+        "fr": "Mont-de-Marsan",
+        "it": "Mont-de-Marsan",
+        "nl": "Mont-de-Marsan"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}
