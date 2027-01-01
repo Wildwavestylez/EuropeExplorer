@@ -1,5 +1,5 @@
 {
-  "registry_version": 2075,
+  "registry_version": 2076,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2027-01-01",
   "supported_languages": [
@@ -111783,6 +111783,59 @@
       ],
       "editorial_notes": "Map centre: Donjon de Niort / Sèvre Niortaise, 46.324873, -0.465012, zoom 16. Hero photo: Wikimedia Commons File:Donjon de Niort HDR.jpg by Dominic Nelson, CC BY-SA 4.0; author and licence verified on Commons.",
       "editorial_summary": "Niort developed beside the navigable Sèvre Niortaise. Henry II Plantagenet began building a fortified castle there from the mid-twelfth century; its twin keep is the surviving centre of a much larger complex. In 1203 Niort became one of the first French communes administered by a mayor and received royal commercial privileges. River trade supported markets and links with England and Flanders. Medieval walls extended for about 2.6 kilometres. The present Halles, built from 1867 to 1871 in iron, glass and steel in Baltard style, continue the town’s trading tradition."
+    },
+    {
+      "id": "fr-bressuire",
+      "name": "Bressuire",
+      "country_code": "FR",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/bressuire",
+      "source_file": "seo-pages/places/france/bressuire.js",
+      "coordinates": {
+        "lat": 46.8417,
+        "lon": -0.4989
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bressuire",
+        "de": "Bressuire",
+        "en": "Bressuire",
+        "es": "Bressuire",
+        "fr": "Bressuire",
+        "it": "Bressuire",
+        "nl": "Bressuire"
+      },
+      "aliases": [
+        "Bressuire",
+        "Bressuire, France",
+        "Bressuire, Deux-Sèvres",
+        "Bressuire, Nouvelle-Aquitaine"
+      ],
+      "sources": [
+        "https://www.ville-bressuire.fr/histoire-de-bressuire/",
+        "https://www.cirkwi.com/en/point-interet/1632307-chateau-de-bressuire",
+        "https://commons.wikimedia.org/wiki/File:Chateau_de_Bressuire.jpg"
+      ],
+      "official_sources": [
+        "https://www.ville-bressuire.fr/histoire-de-bressuire/"
+      ],
+      "editorial_notes": "Map centre: Château de Bressuire, 46.841700, -0.498900, zoom 16. Hero photo: Wikimedia Commons File:Chateau de Bressuire.jpg by Hal Eksandr, CC BY-SA 3.0; author and licence verified on Commons.",
+      "editorial_summary": "Bressuire was first recorded in the early eleventh century around the church of Saint-Cyprien. A castle was built on a rocky spur in the twelfth and thirteenth centuries and became the main stronghold of the Viscounty of Thouars. Two defensive enclosures and more than thirty towers protected it; the outer circuit was about 700 metres long and had up to 38 towers. The town had a separate wall with five gates. In 1190 Thibault de Beaumont granted rights to townspeople. Bertrand du Guesclin's French forces recovered the castle in 1370. Clothmaking supported prosperity in the fifteenth century; the town was burned in March 1794 during the Vendée conflict."
     }
   ],
   "version": 1751

@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "fr-bressuire",
+      "name": "Bressuire",
+      "route": "/places/france/bressuire",
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.8417,
+        "lon": -0.4989
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bressuire",
+        "de": "Bressuire",
+        "en": "Bressuire",
+        "es": "Bressuire",
+        "fr": "Bressuire",
+        "it": "Bressuire",
+        "nl": "Bressuire"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "fr-niort",
       "name": "Niort",
       "route": "/places/france/niort",
