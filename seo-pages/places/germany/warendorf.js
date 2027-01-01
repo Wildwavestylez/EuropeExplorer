@@ -5,7 +5,7 @@ const SLUG='/places/germany/warendorf'
 const DESTINATION_ID='de-warendorf'
 const CENTER={lat:'51.9526',lon:'7.9878',zoom:'16'}
 const SUPPORTED=['cs','de','en','es','fr','it','nl']
-const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Warendorf-marktplatz.jpg',filePage:'https://commons.wikimedia.org/wiki/File:Warendorf-marktplatz.jpg',author:'Michael Sch.',license:'GFDL 1.2 or later',licenseUrl:'https://www.gnu.org/licenses/fdl-1.2.html'}
+const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/d/d1/Warendorf_Marktplatz_Westseite.JPG",filePage:"https://commons.wikimedia.org/wiki/File:Warendorf_Marktplatz_Westseite.JPG",author:"Ulamm  (  talk  )",license:"CC BY-SA 3.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/3.0"}
 const REGION_PATH='/places/germany/nordrhein-westfalen'
 const COUNTRY_PATH='/places/germany'
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))

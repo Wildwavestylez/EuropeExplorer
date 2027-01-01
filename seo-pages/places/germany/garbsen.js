@@ -1,5 +1,5 @@
 import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
-const SITE='https://europe-explorer.org', SLUG='/places/germany/garbsen', ID='de-garbsen', CENTER={lat:'52.4250',lon:'9.5980',zoom:'15'}, LANGS=['cs','de','en','es','fr','it','nl']; const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/8/8a/Schnee_-_2005.JPG",filePage:"https://commons.wikimedia.org/wiki/File:Schnee_-_2005.JPG",author:"Ingo Rickmann  Ricki",license:"CC BY-SA 3.0",licenseUrl:"http://creativecommons.org/licenses/by-sa/3.0/"}, REGION='/places/germany/niedersachsen', COUNTRY='/places/germany';
+const SITE='https://europe-explorer.org', SLUG='/places/germany/garbsen', ID='de-garbsen', CENTER={lat:'52.4250',lon:'9.5980',zoom:'15'}, LANGS=['cs','de','en','es','fr','it','nl']; const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/9/92/Rathaus_Garbsen_1.jpg",filePage:"https://commons.wikimedia.org/wiki/File:Rathaus_Garbsen_1.jpg",author:"Gerd Fahrenhorst",license:"CC BY 4.0",licenseUrl:"https://creativecommons.org/licenses/by/4.0"}, REGION='/places/germany/niedersachsen', COUNTRY='/places/germany';
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const mapUrl=l=> '/?view=map&country=DE&lang='+l+'&lat='+CENTER.lat+'&lon='+CENTER.lon+'&zoom='+CENTER.zoom;
 const T={

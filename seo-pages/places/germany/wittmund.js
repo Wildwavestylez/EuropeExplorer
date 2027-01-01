@@ -1,5 +1,6 @@
 import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 
+const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/2/2f/20260813.Marktplatz_in_Wittmund.-011.jpg",filePage:"https://commons.wikimedia.org/wiki/File:20260813.Marktplatz_in_Wittmund.-011.jpg",author:"Bybbisch94",license:"CC BY-SA 4.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/4.0"};
 const SITE='https://europe-explorer.org', SLUG='/places/germany/wittmund', DESTINATION_ID='de-wittmund'
 const CENTER={lat:'53.5753',lon:'7.7786',zoom:'16'}, SUPPORTED=['cs','de','en','es','fr','it','nl']
 const REGION_PATH='/places/germany/niedersachsen', COUNTRY_PATH='/places/germany'

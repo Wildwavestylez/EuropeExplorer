@@ -2,7 +2,7 @@ import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 
 const SITE='https://europe-explorer.org', SLUG='/places/germany/bad-belzig', DESTINATION_ID='de-bad-belzig'
 const CENTER={lat:'52.1369',lon:'12.5870',zoom:'16'}, SUPPORTED=['cs','de','en','es','fr','it','nl']
-const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Bad_Belzig_asv2022-07_img17_Burg_Eisenhardt.jpg?width=1800',filePage:'https://commons.wikimedia.org/wiki/File:Bad_Belzig_asv2022-07_img17_Burg_Eisenhardt.jpg',author:'A.Savin',license:'Free Art License',licenseUrl:'https://artlibre.org/licence/lal/en/'}
+const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/7/72/Burg_Eisenhardt-01.jpg",filePage:"https://commons.wikimedia.org/wiki/File:Burg_Eisenhardt-01.jpg",author:"Muck",license:"CC BY-SA 4.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/4.0"}
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
 function mapUrl(lang){return '/?view=map&country=DE&lang='+lang+'&lat='+CENTER.lat+'&lon='+CENTER.lon+'&zoom='+CENTER.zoom}
 const T={

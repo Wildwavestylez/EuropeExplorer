@@ -5,7 +5,7 @@ const SLUG='/places/germany/celle'
 const DESTINATION_ID='de-celle'
 const CENTER={lat:'52.6230',lon:'10.0805',zoom:'16'}
 const SUPPORTED=['cs','de','en','es','fr','it','nl']
-const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Schloss_Celle.jpg?width=1800',filePage:'https://commons.wikimedia.org/wiki/Category:Celle_Castle',author:'Wikimedia Commons contributors',license:'see file page',licenseUrl:'https://commons.wikimedia.org/wiki/Category:Celle_Castle'}
+const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/8/89/Celle%2C_das_Alte_Rathaus.JPG",filePage:"https://commons.wikimedia.org/wiki/File:Celle,_das_Alte_Rathaus.JPG",author:"Dguendel",license:"CC BY 4.0",licenseUrl:"https://creativecommons.org/licenses/by/4.0"}
 const REGION_PATH='/places/germany/niedersachsen'
 const COUNTRY_PATH='/places/germany'
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))

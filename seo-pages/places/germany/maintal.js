@@ -5,7 +5,7 @@ const SLUG='/places/germany/maintal'
 const DESTINATION_ID='de-maintal'
 const CENTER={lat:'50.1508',lon:'8.8331',zoom:'14'}
 const SUPPORTED=['cs','de','en','es','fr','it','nl']
-const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Maintal-Hochstadt_Historisches_Rathaus_20101028.jpg?width=1800',filePage:'https://commons.wikimedia.org/wiki/File:Maintal-Hochstadt_Historisches_Rathaus_20101028.jpg',author:'Rudolf Stricker',license:'Attribution only',licenseUrl:'https://commons.wikimedia.org/wiki/File:Maintal-Hochstadt_Historisches_Rathaus_20101028.jpg'}
+const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/d/d5/Frankfurter_Stra%C3%9Fe_18%2C_1%2C_D%C3%B6rnigheim%2C_Maintal%2C_Main-Kinzig-Kreis.jpg",filePage:"https://commons.wikimedia.org/wiki/File:Frankfurter_Straße_18,_1,_Dörnigheim,_Maintal,_Main-Kinzig-Kreis.jpg",author:"GeorgDerReisende",license:"CC BY-SA 4.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/4.0"}
 const REGION_PATH='/places/germany/hessen'
 const COUNTRY_PATH='/places/germany'
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))

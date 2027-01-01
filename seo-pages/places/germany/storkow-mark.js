@@ -1,7 +1,7 @@
 import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 const SITE='https://europe-explorer.org', SLUG='/places/germany/storkow-mark', DESTINATION_ID='de-storkow-mark'
 const CENTER={lat:'52.2544',lon:'13.9315',zoom:'16'}, SUPPORTED=['cs','de','en','es','fr','it','nl']
-const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/6/6c/Storkow_Kirche.jpg",filePage:"https://commons.wikimedia.org/wiki/File:Storkow_Kirche.jpg",author:"Storkow Kirche.jpg",license:"CC BY-SA 3.0",licenseUrl:"http://creativecommons.org/licenses/by-sa/3.0/"}
+const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/0/0a/Historische_Innenstadt_Storkow_%28Mark%29_01.jpg",filePage:"https://commons.wikimedia.org/wiki/File:Historische_Innenstadt_Storkow_(Mark)_01.jpg",author:"Lienhard Schulz",license:"CC BY-SA 3.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/3.0"}
 const REGION_PATH='/places/germany/brandenburg', COUNTRY_PATH='/places/germany'
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
 function mapUrl(lang){return '/?view=map&country=DE&lang='+lang+'&lat='+CENTER.lat+'&lon='+CENTER.lon+'&zoom='+CENTER.zoom}

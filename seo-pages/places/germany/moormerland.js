@@ -3,8 +3,8 @@ import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 const SITE='https://europe-explorer.org', SLUG='/places/germany/moormerland', DESTINATION_ID='de-moormerland'
 const CENTER={lat:'53.31972',lon:'7.42278',zoom:'14'}, SUPPORTED=['cs','de','en','es','fr','it','nl']
 const REGION_PATH='/places/germany/niedersachsen', COUNTRY_PATH='/places/germany'
-const IMAGE='https://commons.wikimedia.org/wiki/Special:FilePath/Einm%C3%BCndung_des_Ems-Seitenkanals_in_die_Ems_%282025%29.jpg'
-const PHOTO={src:IMAGE,filePage:'https://commons.wikimedia.org/wiki/File:Einm%C3%BCndung_des_Ems-Seitenkanals_in_die_Ems_%282025%29.jpg',author:'Joachim Kohler',license:'CC BY-SA 4.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/4.0/'}
+const IMAGE="https://upload.wikimedia.org/wikipedia/commons/e/e1/Rathaus_moormerland2.jpg"
+const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/e/e1/Rathaus_moormerland2.jpg",filePage:"https://commons.wikimedia.org/wiki/File:Rathaus_moormerland2.jpg",author:"Matthias Süßen",license:"CC BY 3.0",licenseUrl:"https://creativecommons.org/licenses/by/3.0"}
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
 function mapUrl(lang){return '/?view=map&country=DE&lang='+lang+'&lat='+CENTER.lat+'&lon='+CENTER.lon+'&zoom='+CENTER.zoom}
 const T={

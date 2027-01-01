@@ -5,7 +5,7 @@ const SLUG='/places/germany/geestland'
 const DESTINATION_ID='de-geestland'
 const CENTER={lat:'53.6285',lon:'8.8455',zoom:'15'}
 const SUPPORTED=['cs','de','en','es','fr','it','nl']
-const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/Geestland_Bad_Bederkesa_Burg_Bederkesa.jpg',filePage:'https://commons.wikimedia.org/wiki/File:Geestland_Bad_Bederkesa_Burg_Bederkesa.jpg',author:'Christian der Vierte',license:'CC BY-SA (see file page)',licenseUrl:'https://commons.wikimedia.org/wiki/File:Geestland_Bad_Bederkesa_Burg_Bederkesa.jpg'}
+const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/8/8d/Geestland_Bad_Bederkesa_Burg_Bederkesa.jpg",filePage:"https://commons.wikimedia.org/wiki/File:Geestland_Bad_Bederkesa_Burg_Bederkesa.jpg",author:"Christian der Vierte",license:"CC BY-SA 4.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/4.0"}
 const REGION_PATH='/places/germany/niedersachsen'
 const COUNTRY_PATH='/places/germany'
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
