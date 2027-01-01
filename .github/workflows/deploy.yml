@@ -233,8 +233,23 @@ jobs:
             npm run geography:photos:generate
           fi
 
+      - name: Detect stale SEO map export
+        id: seo_map_freshness
+        run: |
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs'
+          import path from 'node:path'
+          const registry = JSON.parse(fs.readFileSync('data/geography/registry.json', 'utf8'))
+          const manifest = JSON.parse(fs.readFileSync('public/data/seo-map/manifest.json', 'utf8'))
+          const active = registry.destinations.filter(item => item.record_status === 'active' && ['source_implemented', 'published'].includes(item.publication_status))
+          const missing = (manifest.cells || []).filter(cell => !fs.existsSync(path.join('public', cell.file.replace(/^\\/+/, ''))))
+          const stale = manifest.source_registry_version !== registry.registry_version || manifest.destination_count !== active.length || missing.length > 0
+          fs.appendFileSync(process.env.GITHUB_OUTPUT, 'stale=' + String(stale) + '\\n')
+          console.log('SEO map export freshness: ' + (stale ? 'STALE' : 'CURRENT') + '; registry version ' + registry.registry_version + ', manifest version ' + manifest.source_registry_version + ', missing shards ' + missing.length)
+          NODE
+
       - name: Update SEO map export
-        if: steps.plan.outputs.run_full_geography == 'true' || (steps.plan.outputs.run_spatial == 'true' && steps.sync.outputs.incremental != 'true') || steps.sync.outputs.incremental_destination_id != '' || steps.registration.outputs.pending_destination_ids != ''
+        if: steps.plan.outputs.run_full_geography == 'true' || (steps.plan.outputs.run_spatial == 'true' && steps.sync.outputs.incremental != 'true') || steps.sync.outputs.incremental_destination_id != '' || steps.registration.outputs.pending_destination_ids != '' || steps.seo_map_freshness.outputs.stale == 'true'
         run: |
           if [ -n "${{ steps.sync.outputs.incremental_destination_id }}" ]; then
             node scripts/geography/build-seo-map-export.mjs --add "${{ steps.sync.outputs.incremental_destination_id }}"
@@ -243,7 +258,7 @@ jobs:
           fi
 
       - name: Commit generated registry outputs before full audit
-        if: (steps.plan.outputs.run_full_geography == 'true' || steps.plan.outputs.registry_changed == 'true' || steps.registry_patch.outputs.registry_changed == 'true' || steps.sync.outputs.incremental_destination_id != '' || steps.registration.outputs.pending_destination_ids != '') && github.event_name != 'pull_request'
+        if: (steps.plan.outputs.run_full_geography == 'true' || steps.plan.outputs.registry_changed == 'true' || steps.registry_patch.outputs.registry_changed == 'true' || steps.sync.outputs.incremental_destination_id != '' || steps.registration.outputs.pending_destination_ids != '' || steps.seo_map_freshness.outputs.stale == 'true') && github.event_name != 'pull_request'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
