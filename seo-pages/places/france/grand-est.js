@@ -49,6 +49,10 @@ const LANGS = {
         "/places/france/bar-le-duc"
       ],
       [
+        "Verdun",
+        "/places/france/verdun"
+      ],
+      [
         "Saint-Dizier",
         "/places/france/saint-dizier"
       ]
@@ -95,6 +99,10 @@ const LANGS = {
       [
         "Bar-le-Duc",
         "/places/france/bar-le-duc"
+      ],
+      [
+        "Verdun",
+        "/places/france/verdun"
       ],
       [
         "Saint-Dizier",
@@ -145,6 +153,10 @@ const LANGS = {
         "/places/france/bar-le-duc"
       ],
       [
+        "Verdun",
+        "/places/france/verdun"
+      ],
+      [
         "Saint-Dizier",
         "/places/france/saint-dizier"
       ]
@@ -191,6 +203,10 @@ const LANGS = {
       [
         "Bar-le-Duc",
         "/places/france/bar-le-duc"
+      ],
+      [
+        "Verdun",
+        "/places/france/verdun"
       ],
       [
         "Saint-Dizier",
@@ -241,6 +257,10 @@ const LANGS = {
         "/places/france/bar-le-duc"
       ],
       [
+        "Verdun",
+        "/places/france/verdun"
+      ],
+      [
         "Saint-Dizier",
         "/places/france/saint-dizier"
       ]
@@ -289,6 +309,10 @@ const LANGS = {
         "/places/france/bar-le-duc"
       ],
       [
+        "Verdun",
+        "/places/france/verdun"
+      ],
+      [
         "Saint-Dizier",
         "/places/france/saint-dizier"
       ]
@@ -335,6 +359,10 @@ const LANGS = {
       [
         "Bar-le-Duc",
         "/places/france/bar-le-duc"
+      ],
+      [
+        "Verdun",
+        "/places/france/verdun"
       ],
       [
         "Saint-Dizier",
