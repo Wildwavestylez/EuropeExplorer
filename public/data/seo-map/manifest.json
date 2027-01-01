@@ -10,10 +10,10 @@
     "nl"
   ],
   "source": "data/geography/registry.json",
-  "source_registry_version": 2012,
+  "source_registry_version": 2014,
   "cell_size_degrees": 1,
-  "destination_count": 1520,
-  "cell_count": 186,
+  "destination_count": 1522,
+  "cell_count": 187,
   "cells": [
     {
       "id": "125-194",
@@ -1613,6 +1613,26 @@
         "maxLat": 48,
         "minLon": 5,
         "maxLon": 6
+      }
+    },
+    {
+      "id": "137-186",
+      "file": "/data/seo-map/cells/137-186.json",
+      "destination_count": 2,
+      "locale_counts": {
+        "cs": 2,
+        "de": 2,
+        "en": 2,
+        "es": 2,
+        "fr": 2,
+        "it": 2,
+        "nl": 2
+      },
+      "bounds": {
+        "minLat": 47,
+        "maxLat": 48,
+        "minLon": 6,
+        "maxLon": 7
       }
     },
     {

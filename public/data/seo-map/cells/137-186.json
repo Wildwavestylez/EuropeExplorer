@@ -1,0 +1,69 @@
+{
+  "cell_id": "137-186",
+  "bounds": {
+    "minLat": 47,
+    "maxLat": 48,
+    "minLon": 6,
+    "maxLon": 7
+  },
+  "destinations": [
+    {
+      "id": "fr-besancon",
+      "name": "Besançon",
+      "localized_names": {
+        "cs": "Besançon",
+        "de": "Besançon",
+        "en": "Besançon",
+        "es": "Besançon",
+        "fr": "Besançon",
+        "it": "Besançon",
+        "nl": "Besançon"
+      },
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.2378,
+        "lon": 6.0241
+      },
+      "route": "/places/france/besancon",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
+      "id": "fr-montbeliard",
+      "name": "Montbéliard",
+      "localized_names": {
+        "cs": "Montbéliard",
+        "de": "Montbéliard",
+        "en": "Montbéliard",
+        "es": "Montbéliard",
+        "fr": "Montbéliard",
+        "it": "Montbéliard",
+        "nl": "Montbéliard"
+      },
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.5096,
+        "lon": 6.7985
+      },
+      "route": "/places/france/montbeliard",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    }
+  ]
+}
