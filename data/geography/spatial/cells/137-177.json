@@ -37,6 +37,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "fr-vannes",
+      "name": "Vannes",
+      "route": "/places/france/vannes",
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.657778,
+        "lon": -2.756944
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Vannes",
+        "de": "Vannes",
+        "en": "Vannes",
+        "es": "Vannes",
+        "fr": "Vannes",
+        "it": "Vannes",
+        "nl": "Vannes"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
