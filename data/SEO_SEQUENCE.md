@@ -2655,7 +2655,7 @@ První společně potvrzené destinace v pořadí výroby:
 2631. Ston – historické městečko na Pelješaci se slavnými hradbami, solnými pláněmi a gastronomií — HOTOVO
 2632. Makarska – samostatný turistický přehled Makarské riviéry, pláží, promenády, přístavu a horského zázemí Biokovo — HOTOVO
 
-2633. Francie
+2633. Francie — HOTOVO
 2634. Île-de-France
 2635. Paris
 2636. Melun
@@ -3599,4 +3599,3 @@ První společně potvrzené destinace v pořadí výroby:
 3505. Downpatrick
 3506. Larne
 3507. Cookstown
-
