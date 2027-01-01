@@ -2717,12 +2717,12 @@ První společně potvrzené destinace v pořadí výroby:
 2690. Haguenau — HOTOVO
 2691. Colmar — HOTOVO
 2692. Mulhouse — HOTOVO
-2693. Épinal
-2694. Saint-Dié-des-Vosges
+2693. Épinal — HOTOVO
+2694. Saint-Dié-des-Vosges — HOTOVO
 
-2695. Bourgogne-Franche-Comté
-2696. Dijon
-2697. Beaune
+2695. Bourgogne-Franche-Comté — HOTOVO
+2696. Dijon — HOTOVO
+2697. Beaune — HOTOVO
 2698. Besançon
 2699. Montbéliard
 2700. Lons-le-Saunier
