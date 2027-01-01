@@ -1,0 +1,42 @@
+{
+  "cell_id": "138-179",
+  "bounds": {
+    "minLat": 48,
+    "maxLat": 49,
+    "minLon": -1,
+    "maxLon": 0
+  },
+  "destinations": [
+    {
+      "id": "fr-flers",
+      "name": "Flers",
+      "route": "/places/france/flers",
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.7373,
+        "lon": -0.5748
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Flers",
+        "de": "Flers",
+        "en": "Flers",
+        "es": "Flers",
+        "fr": "Flers",
+        "it": "Flers",
+        "nl": "Flers"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}

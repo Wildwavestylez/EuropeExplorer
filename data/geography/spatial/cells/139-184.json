@@ -1,0 +1,73 @@
+{
+  "cell_id": "139-184",
+  "bounds": {
+    "minLat": 49,
+    "maxLat": 50,
+    "minLon": 4,
+    "maxLon": 5
+  },
+  "destinations": [
+    {
+      "id": "fr-charleville-mezieres",
+      "name": "Charleville-Mézières",
+      "route": "/places/france/charleville-mezieres",
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.7715,
+        "lon": 4.7165
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Charleville-Mézières",
+        "de": "Charleville-Mézières",
+        "en": "Charleville-Mézières",
+        "es": "Charleville-Mézières",
+        "fr": "Charleville-Mézières",
+        "it": "Charleville-Mézières",
+        "nl": "Charleville-Mézières"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "fr-sedan",
+      "name": "Sedan",
+      "route": "/places/france/sedan",
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.7019,
+        "lon": 4.9494
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Sedan",
+        "de": "Sedan",
+        "en": "Sedan",
+        "es": "Sedan",
+        "fr": "Sedan",
+        "it": "Sedan",
+        "nl": "Sedan"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}

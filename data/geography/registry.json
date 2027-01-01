@@ -1,5 +1,5 @@
 {
-  "registry_version": 1989,
+  "registry_version": 1993,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2027-01-01",
   "supported_languages": [
@@ -106151,6 +106151,274 @@
       "editorial_summary": "Vernon je historické město na Seině se symbolem Vieux Moulin, kolegiátním kostelem Notre-Dame a blízkostí Giverny.",
       "source_notes": "City history and heritage facts are based on the official tourism and heritage sources listed; Wikimedia Commons image metadata and licence are recorded.",
       "created_from": "SEO_SEQUENCE item 2671",
+      "created_by": "Europe Explorer editorial workflow"
+    },
+    {
+      "id": "fr-charleville-mezieres",
+      "name": "Charleville-Mézières",
+      "country_code": "FR",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/charleville-mezieres",
+      "source_file": "seo-pages/places/france/charleville-mezieres.js",
+      "coordinates": {
+        "lat": 49.7715,
+        "lon": 4.7165
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Charleville-Mézières",
+        "de": "Charleville-Mézières",
+        "en": "Charleville-Mézières",
+        "es": "Charleville-Mézières",
+        "fr": "Charleville-Mézières",
+        "it": "Charleville-Mézières",
+        "nl": "Charleville-Mézières"
+      },
+      "aliases": [
+        "Charleville-Mézières",
+        "Charleville Mezieres",
+        "Charleville-Mézières, Ardennes"
+      ],
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Charleville-M%C3%A9zi%C3%A8res-FR-08-la_Place_Ducale_en_avril-02.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Charleville-M%C3%A9zi%C3%A8res-FR-08-la_Place_Ducale_en_avril-02.jpg",
+        "author": "François GOGLINS",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 4032,
+        "height": 3024
+      },
+      "sources": [
+        "https://www.charleville-mezieres.fr/",
+        "https://www.ardennes.com/",
+        "https://www.charleville-mezieres.fr/decouvrir/arthur-rimbaud",
+        "https://commons.wikimedia.org/wiki/File:Charleville-M%C3%A9zi%C3%A8res-FR-08-la_Place_Ducale_en_avril-02.jpg"
+      ],
+      "official_sources": [
+        "https://www.charleville-mezieres.fr/",
+        "https://www.ardennes.com/",
+        "https://www.charleville-mezieres.fr/decouvrir/arthur-rimbaud"
+      ],
+      "editorial_notes": "Map centre: Place Ducale, 08000 Charleville-Mézières, 49.7715, 4.7165, zoom 16. Hero photo: Wikimedia Commons, author François GOGLINS, CC BY-SA 4.0. Regional guide: Grand Est.",
+      "editorial_summary": "Charleville-Mézières spojuje renesanční urbanismus Place Ducale, středověké Mézières, baziliku Notre-Dame d’Espérance a odkaz Arthura Rimbauda.",
+      "source_notes": "City history and heritage facts are based on the official city, tourism and heritage sources listed; Wikimedia Commons image metadata and licence are recorded.",
+      "created_from": "SEO_SEQUENCE item 2675",
+      "created_by": "Europe Explorer editorial workflow"
+    },
+    {
+      "id": "fr-flers",
+      "name": "Flers",
+      "country_code": "FR",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/flers",
+      "source_file": "seo-pages/places/france/flers.js",
+      "coordinates": {
+        "lat": 48.7373,
+        "lon": -0.5748
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Flers",
+        "de": "Flers",
+        "en": "Flers",
+        "es": "Flers",
+        "fr": "Flers",
+        "it": "Flers",
+        "nl": "Flers"
+      },
+      "aliases": [
+        "Flers",
+        "Flers, Orne",
+        "Flers, France"
+      ],
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/2/20/Chateau-Flers-1.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Chateau-Flers-1.jpg",
+        "author": "Jrdesmonts",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "width": 2592,
+        "height": 1944
+      },
+      "sources": [
+        "https://www.flers-agglo.fr/",
+        "https://www.flers.fr/",
+        "https://www.normandie-tourisme.fr/les-incontournables/flers/",
+        "https://commons.wikimedia.org/wiki/File:Chateau-Flers-1.jpg"
+      ],
+      "official_sources": [
+        "https://www.flers-agglo.fr/",
+        "https://www.flers.fr/",
+        "https://www.normandie-tourisme.fr/les-incontournables/flers/"
+      ],
+      "editorial_notes": "Map centre: Château de Flers, Place du Général de Gaulle, 48.7373, -0.5748, zoom 16. Hero photo: Wikimedia Commons, author Jrdesmonts, CC BY-SA 3.0. Regional guide: Normandy.",
+      "editorial_summary": "Flers propojuje středověký zámek s městským muzeem, kostel Saint-Germain, poválečnou obnovu a krajinu normandského bocage.",
+      "source_notes": "City history and heritage facts are based on the official city, tourism and heritage sources listed; Wikimedia Commons image metadata and licence are recorded.",
+      "created_from": "SEO_SEQUENCE item 2673",
+      "created_by": "Europe Explorer editorial workflow"
+    },
+    {
+      "id": "fr-sedan",
+      "name": "Sedan",
+      "country_code": "FR",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/sedan",
+      "source_file": "seo-pages/places/france/sedan.js",
+      "coordinates": {
+        "lat": 49.7019,
+        "lon": 4.9494
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Sedan",
+        "de": "Sedan",
+        "en": "Sedan",
+        "es": "Sedan",
+        "fr": "Sedan",
+        "it": "Sedan",
+        "nl": "Sedan"
+      },
+      "aliases": [
+        "Sedan",
+        "Sedan, Ardennes",
+        "Sedan, France"
+      ],
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/0/05/Sedan-_Chateau_Fort.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Sedan-_Chateau_Fort.jpg",
+        "author": "Wikaly17",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "width": 2592,
+        "height": 1728
+      },
+      "sources": [
+        "https://www.chateau-fort-sedan.fr/",
+        "https://www.sedan.fr/",
+        "https://www.ardennes.com/",
+        "https://commons.wikimedia.org/wiki/File:Sedan-_Chateau_Fort.jpg"
+      ],
+      "official_sources": [
+        "https://www.chateau-fort-sedan.fr/",
+        "https://www.sedan.fr/",
+        "https://www.ardennes.com/"
+      ],
+      "editorial_notes": "Map centre: Château fort de Sedan, Cour du Château, 49.7019, 4.9494, zoom 16. Hero photo: Wikimedia Commons, author Wikaly17, CC BY-SA 3.0. Regional guide: Grand Est.",
+      "editorial_summary": "Sedan je známý mohutným středověkým hradem, dlouhou textilní tradicí a strategickou polohou v údolí Mázy.",
+      "source_notes": "City history and heritage facts are based on the official city, tourism and heritage sources listed; Wikimedia Commons image metadata and licence are recorded.",
+      "created_from": "SEO_SEQUENCE item 2676",
+      "created_by": "Europe Explorer editorial workflow"
+    },
+    {
+      "id": "fr-troyes",
+      "name": "Troyes",
+      "country_code": "FR",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/troyes",
+      "source_file": "seo-pages/places/france/troyes.js",
+      "coordinates": {
+        "lat": 48.2973,
+        "lon": 4.0744
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Troyes",
+        "de": "Troyes",
+        "en": "Troyes",
+        "es": "Troyes",
+        "fr": "Troyes",
+        "it": "Troyes",
+        "nl": "Troyes"
+      },
+      "aliases": [
+        "Troyes",
+        "Troyes, Aube",
+        "Troyes, France"
+      ],
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Troyes_La_Maison_du_Boulanger.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Troyes_La_Maison_du_Boulanger.jpg",
+        "author": "Javelefran",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "width": 2592,
+        "height": 3456
+      },
+      "sources": [
+        "https://www.troyes.fr/",
+        "https://www.troyeslachampagne.com/",
+        "https://www.troyes.fr/decouvrir-troyes/",
+        "https://commons.wikimedia.org/wiki/File:Troyes_La_Maison_du_Boulanger.jpg"
+      ],
+      "official_sources": [
+        "https://www.troyes.fr/",
+        "https://www.troyeslachampagne.com/",
+        "https://www.troyes.fr/decouvrir-troyes/"
+      ],
+      "editorial_notes": "Map centre: Place Alexandre Israël, 10000 Troyes, 48.2973, 4.0744, zoom 16. Hero photo: Wikimedia Commons, author Javelefran, CC BY-SA 3.0. Regional guide: Grand Est.",
+      "editorial_summary": "Troyes je historickým centrem Champagne s hrázděnými domy, gotickými kostely, vitrážemi a tradicí středověkých trhů.",
+      "source_notes": "City history and heritage facts are based on the official city, tourism and heritage sources listed; Wikimedia Commons image metadata and licence are recorded.",
+      "created_from": "SEO_SEQUENCE item 2677",
       "created_by": "Europe Explorer editorial workflow"
     }
   ],

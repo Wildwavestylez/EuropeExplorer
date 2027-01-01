@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "generation_mode": "full_spatial_index_bootstrap",
-  "source_registry_version": 1989,
+  "source_registry_version": 1993,
   "cell_size_degrees": 1,
-  "destination_count": 1439,
-  "cell_count": 177,
+  "destination_count": 1443,
+  "cell_count": 180,
   "cells": [
     {
       "id": "125-194",
@@ -2257,6 +2257,31 @@
       "radius_km": 67.196147
     },
     {
+      "id": "138-179",
+      "file": "data/geography/spatial/cells/138-179.json",
+      "destination_count": 1,
+      "locale_counts": {
+        "cs": 1,
+        "de": 1,
+        "en": 1,
+        "es": 1,
+        "fr": 1,
+        "it": 1,
+        "nl": 1
+      },
+      "bounds": {
+        "minLat": 48,
+        "maxLat": 49,
+        "minLon": -1,
+        "maxLon": 0
+      },
+      "center": {
+        "lat": 48.5,
+        "lon": -0.5
+      },
+      "radius_km": 66.795381
+    },
+    {
       "id": "138-180",
       "file": "data/geography/spatial/cells/138-180.json",
       "destination_count": 1,
@@ -2303,6 +2328,31 @@
       "center": {
         "lat": 48.5,
         "lon": 2.5
+      },
+      "radius_km": 66.795381
+    },
+    {
+      "id": "138-184",
+      "file": "data/geography/spatial/cells/138-184.json",
+      "destination_count": 1,
+      "locale_counts": {
+        "cs": 1,
+        "de": 1,
+        "en": 1,
+        "es": 1,
+        "fr": 1,
+        "it": 1,
+        "nl": 1
+      },
+      "bounds": {
+        "minLat": 48,
+        "maxLat": 49,
+        "minLon": 4,
+        "maxLon": 5
+      },
+      "center": {
+        "lat": 48.5,
+        "lon": 4.5
       },
       "radius_km": 66.795381
     },
@@ -2853,6 +2903,31 @@
       "center": {
         "lat": 49.5,
         "lon": 3.5
+      },
+      "radius_km": 66.393802
+    },
+    {
+      "id": "139-184",
+      "file": "data/geography/spatial/cells/139-184.json",
+      "destination_count": 2,
+      "locale_counts": {
+        "cs": 2,
+        "de": 2,
+        "en": 2,
+        "es": 2,
+        "fr": 2,
+        "it": 2,
+        "nl": 2
+      },
+      "bounds": {
+        "minLat": 49,
+        "maxLat": 50,
+        "minLon": 4,
+        "maxLon": 5
+      },
+      "center": {
+        "lat": 49.5,
+        "lon": 4.5
       },
       "radius_km": 66.393802
     },
