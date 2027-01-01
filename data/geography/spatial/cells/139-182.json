@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "fr-amiens",
+      "name": "Amiens",
+      "route": "/places/france/amiens",
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.8946,
+        "lon": 2.3018
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Amiens",
+        "de": "Amiens",
+        "en": "Amiens",
+        "es": "Amiens",
+        "fr": "Amiens",
+        "it": "Amiens",
+        "nl": "Amiens"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "fr-cergy",
       "name": "Cergy",
       "route": "/places/france/cergy",
