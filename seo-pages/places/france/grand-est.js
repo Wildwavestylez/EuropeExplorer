@@ -5,7 +5,7 @@ const SLUG = '/places/france/grand-est'
 const NAME = 'Grand Est'
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 
-const LANGS = const LANGS = {
+const LANGS = {
   "cs": {
     "locale": "cs_CZ",
     "title": "Grand Est – Alsasko, Champagne a Lotrinsko | Europe Explorer",

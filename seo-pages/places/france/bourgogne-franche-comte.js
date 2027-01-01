@@ -5,7 +5,7 @@ const SLUG = '/places/france/bourgogne-franche-comte'
 const NAME = 'Bourgogne-Franche-Comté'
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 
-const LANGS = const LANGS = {
+const LANGS = {
   "cs": {
     "locale": "cs_CZ",
     "title": "Burgundsko-Franche-Comté – vinice, Jura a historická města | Europe Explorer",
