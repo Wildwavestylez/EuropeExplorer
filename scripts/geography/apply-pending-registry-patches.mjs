@@ -5,15 +5,16 @@ import { fileURLToPath } from 'node:url'
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..')
 const PATCH_DIR = path.join(ROOT, 'data/geography/pending-registry-patches')
 const REGISTRY_FILE = path.join(ROOT, 'data/geography/registry.json')
+const PATCH_FILES = ['hr-central-dalmatia.json', 'fr-chaumont.json']
 
 if (!fs.existsSync(PATCH_DIR)) {
   console.log('No pending registry patches.')
   process.exit(0)
 }
 
-const patchFiles = fs.readdirSync(PATCH_DIR).filter(name => name.endsWith('.json')).sort()
+const patchFiles = PATCH_FILES.filter(name => fs.existsSync(path.join(PATCH_DIR, name)))
 if (!patchFiles.length) {
-  console.log('No pending registry patches.')
+  console.log('No targeted pending registry patches.')
   process.exit(0)
 }
 
@@ -66,5 +67,5 @@ if (changed) {
   fs.writeFileSync(REGISTRY_FILE, JSON.stringify(registry, null, 2) + '\n')
   console.log('Updated registry version to ' + registry.registry_version)
 } else {
-  console.log('Pending registry patches were already applied; registry unchanged.')
+  console.log('Targeted pending registry patches were already applied; registry unchanged.')
 }
