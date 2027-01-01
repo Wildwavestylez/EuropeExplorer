@@ -2661,7 +2661,7 @@ První společně potvrzené destinace v pořadí výroby:
 2636. Melun — HOTOVO
 2637. Meaux — HOTOVO
 2638. Versailles — HOTOVO
-2639. Saint-Germain-en-Laye
+2639. Saint-Germain-en-Laye — HOTOVO
 2640. Évry-Courcouronnes
 2641. Massy
 2642. Nanterre
