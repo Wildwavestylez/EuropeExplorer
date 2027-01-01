@@ -1,5 +1,5 @@
 {
-  "mode": "apply",
+  "mode": "dry-run",
   "batch": "Germany batch 4 — final 17 audit findings, all previously reviewed/rejected",
   "countryCode": "IT",
   "batchSize": 11,
@@ -8,7 +8,7 @@
   "expectedDuplicatePhotos": 0,
   "applyAfterReview": false,
   "scriptRevision": "country-generic",
-  "runNote": "Apply all 11 manually reviewed Italian Commons candidates from dry-run run 53065312532. All passed Commons API checks for destination match, allowed license, author, dimensions, direct upload URL and duplicate check. Preserve attribution and license in PHOTO metadata.",
+  "runNote": "Venafro candidate replaced after apply-stage strict validation rejected the CC0 metadata URL. New candidate is the Santissima Annunziata facade under CC BY-SA 4.0. Rerun dry-run for all 11 Italian targets; no apply until all 11 strict metadata records pass.",
   "reviewedRejectIds": [
     "it-sarre",
     "it-pordenone",
@@ -56,7 +56,7 @@
     "it-forli",
     "it-fara-in-sabina"
   ],
-  "previousDryRunWorkflowRun": 53065312532,
+  "previousDryRunWorkflowRun": null,
   "manualCandidates": {
     "it-giulianova": {
       "fileTitle": "File:Duomo di San Flaviano-Giulianova.jpg",
@@ -75,8 +75,8 @@
       "matchNote": "Former Cineteatro Beniamino Gigli, a named cultural landmark in Porto Sant'Elpidio."
     },
     "it-venafro": {
-      "fileTitle": "File:VenafroAssuntaFianco.jpg",
-      "matchNote": "Side view of the Concattedrale di Santa Maria Assunta in Venafro."
+      "fileTitle": "File:Venafro, chiesa della Santissima Annunziata - Facciata.jpg",
+      "matchNote": "Facade of the historic Santissima Annunziata church in Venafro; exact city and landmark, CC BY-SA 4.0."
     },
     "it-firenze": {
       "fileTitle": "File:Ponte Vecchio in Florence.jpg",
