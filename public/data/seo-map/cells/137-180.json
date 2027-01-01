@@ -1,0 +1,40 @@
+{
+  "cell_id": "137-180",
+  "bounds": {
+    "minLat": 47,
+    "maxLat": 48,
+    "minLon": 0,
+    "maxLon": 1
+  },
+  "destinations": [
+    {
+      "id": "fr-tours",
+      "name": "Tours",
+      "localized_names": {
+        "cs": "Tours",
+        "de": "Tours",
+        "en": "Tours",
+        "es": "Tours",
+        "fr": "Tours",
+        "it": "Tours",
+        "nl": "Tours"
+      },
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.3942,
+        "lon": 0.6848
+      },
+      "route": "/places/france/tours",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    }
+  ]
+}
