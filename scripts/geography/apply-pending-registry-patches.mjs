@@ -14,7 +14,7 @@ if (!fs.existsSync(PATCH_DIR)) {
 
 const patchFiles = PATCH_FILES.filter(name => fs.existsSync(path.join(PATCH_DIR, name)))
 if (!patchFiles.length) {
-  if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, 'registry_changed=false\\n')
+  if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, 'registry_changed=false\n')
   console.log('No targeted pending registry patches.')
   process.exit(0)
 }
@@ -67,8 +67,8 @@ if (changed) {
   registry.updated_at = new Date().toISOString().slice(0, 10)
   fs.writeFileSync(REGISTRY_FILE, JSON.stringify(registry, null, 2) + '\n')
   console.log('Updated registry version to ' + registry.registry_version)
-  if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, 'registry_changed=true\\n')
+  if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, 'registry_changed=true\n')
 } else {
   console.log('Targeted pending registry patches were already applied; registry unchanged.')
-  if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, 'registry_changed=false\\n')
+  if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, 'registry_changed=false\n')
 }
