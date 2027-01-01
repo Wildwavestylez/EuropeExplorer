@@ -1,5 +1,5 @@
 {
-  "registry_version": 1003,
+  "registry_version": 1004,
   "purpose": "Curated registry of regional hub pages for Europe Explorer. Separate from destination pages and the interactive map dataset. Membership is explicit and may overlap.",
   "updated_at": "2027-01-01",
   "supported_languages": [
@@ -5745,6 +5745,48 @@
       ],
       "editorial_notes": "Regionální rozcestník administrativního regionu vzniklého 1. ledna 2016 sloučením Nord-Pas-de-Calais a Picardie. Bez fotografie, mapového bodu, mapového CTA a Nearest 8; samostatné městské průvodce jsou propojeny redakčními odkazy.",
       "created_from": "SEO_SEQUENCE item 2650; regional administrative hub"
+    },
+    {
+      "id": "fr-normandie",
+      "name": "Normandie",
+      "country_codes": [
+        "FR"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/normandie",
+      "source_file": "seo-pages/places/france/normandie.js",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Normandie",
+        "de": "Normandie",
+        "en": "Normandy",
+        "es": "Normandía",
+        "fr": "Normandie",
+        "it": "Normandia",
+        "nl": "Normandië"
+      },
+      "aliases": [
+        "Normandie",
+        "Normandy",
+        "Normandia",
+        "Normandië"
+      ],
+      "editorial_notes": "Administrativní regionální rozcestník Normandie. Bez fotografie, mapového bodu, mapového CTA, map_scope a Nearest 8; samostatné městské průvodce jsou propojeny redakčními odkazy.",
+      "created_from": "SEO_SEQUENCE item 2663"
     }
   ]
 }

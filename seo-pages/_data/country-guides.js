@@ -999,7 +999,8 @@ export const COUNTRY_GUIDES = {
           "fr": "Les plages du Débarquement, Rouen, les abbayes et l’estuaire de la Seine.",
           "it": "Le spiagge dello sbarco, Rouen, abbazie ed estuario della Senna.",
           "nl": "De D-daykust, Rouen, abdijen en de monding van de Seine."
-        }
+        },
+        "route": "/places/france/normandie"
       },
       {
         "names": {
