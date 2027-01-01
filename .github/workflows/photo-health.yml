@@ -1,0 +1,26 @@
+name: Live photo health
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/geography/check-photo-urls.mjs'
+      - 'data/geography/destination-photos.json'
+      - '.github/workflows/photo-health.yml'
+  schedule:
+    - cron: '41 5 * * 1'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Install dependencies
+        run: npm ci
+      - name: Check every indexed Wikimedia photo URL
+        run: npm run geography:photos:live-check
