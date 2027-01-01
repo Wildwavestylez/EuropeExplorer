@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "fr-chalons-en-champagne",
+      "name": "Châlons-en-Champagne",
+      "route": "/places/france/chalons-en-champagne",
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.957626,
+        "lon": 4.363601
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Châlons-en-Champagne",
+        "de": "Châlons-en-Champagne",
+        "en": "Châlons-en-Champagne",
+        "es": "Châlons-en-Champagne",
+        "fr": "Châlons-en-Champagne",
+        "it": "Châlons-en-Champagne",
+        "nl": "Châlons-en-Champagne"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "fr-troyes",
       "name": "Troyes",
       "route": "/places/france/troyes",
