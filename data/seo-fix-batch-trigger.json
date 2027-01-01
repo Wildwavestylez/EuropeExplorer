@@ -1,5 +1,5 @@
 {
-  "mode": "dry-run",
+  "mode": "apply",
   "batch": "Germany batch 4 — final 17 audit findings, all previously reviewed/rejected",
   "countryCode": "IT",
   "batchSize": 11,
@@ -8,7 +8,7 @@
   "expectedDuplicatePhotos": 0,
   "applyAfterReview": false,
   "scriptRevision": "country-generic",
-  "runNote": "Manual Italian Commons batch: 11 exact local landmarks. Dry-run only; independently validate each Commons file's subject, author, allowed CC license, original dimensions, direct upload URL and duplicate status. Do not apply any uncertain candidate.",
+  "runNote": "Apply all 11 manually reviewed Italian Commons candidates from dry-run run 53065312532. All passed Commons API checks for destination match, allowed license, author, dimensions, direct upload URL and duplicate check. Preserve attribution and license in PHOTO metadata.",
   "reviewedRejectIds": [
     "it-sarre",
     "it-pordenone",
@@ -56,7 +56,7 @@
     "it-forli",
     "it-fara-in-sabina"
   ],
-  "previousDryRunWorkflowRun": null,
+  "previousDryRunWorkflowRun": 53065312532,
   "manualCandidates": {
     "it-giulianova": {
       "fileTitle": "File:Duomo di San Flaviano-Giulianova.jpg",
