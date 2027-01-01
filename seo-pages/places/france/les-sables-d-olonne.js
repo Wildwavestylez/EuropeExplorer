@@ -27,7 +27,7 @@ const T={
     "fact": "Tour d'Arundel chrání vstup do přístavu přes šest století a původně byla součástí opevnění Château Saint-Clair.",
     "imageAlt": "Tour d’Arundel u vstupu do přístavu Les Sables-d'Olonne",
     "back": "Zpět do regionu",
-    "story": "Les Sables-d'Olonne vyrůstalo z rybářských a námořnických čtvrtí na pobřeží Atlantiku. Historický přístav, dlouhá písečná Grande Plage a promenáda Remblai utvářely město jako přímořské letovisko už od 19. století. Remblai vznikal postupně jako ochrana proti moři a navátému písku, později se proměnil v oblíbenou pobřežní promenádu lemovanou vilami a kavárnami. U vstupu do přístavu stojí Tour d'Arundel, věž hradu Saint-Clair z 15. století, která se později změnila v maják. Město je dnes neoddělitelně spojeno se závodem Vendée Globe, jehož start přitahuje jachtaře z celého světa. Námořní tradici doplňují mokřady Olonne a divoké pobřeží."
+    "story": "Les Sables-d'Olonne vyrůstalo z rybářských a námořnických čtvrtí na pobřeží Atlantiku. Historický přístav, dlouhá písečná Grande Plage a promenáda Remblai utvářely město jako přímořské letovisko už od 19. století. Remblai vznikal postupně jako ochrana proti moři a navátému písku, později se proměnil v oblíbenou pobřežní promenádu lemovanou vilami a kavárnami. U vstupu do přístavu stojí Tour d'Arundel, věž hradu Saint-Clair z 15. století, která se později změnila v maják. Město je dnes neoddělitelně spojeno se závodem Vendée Globe, jehož start přitahuje jachtaře z celého světa. Námořní tradici doplňují mokřady Olonne a divoké pobřeží. Přístav a pláž tak zůstávají součástí každodenního života."
   },
   "de": {
     "locale": "de_DE",

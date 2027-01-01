@@ -27,7 +27,7 @@ const T={
     "fact": "Napoleon I. rozhodl o založení nového města 25. května 1804 a určil je za správní centrum Vendée.",
     "imageAlt": "Place Napoléon s jezdeckou sochou a kostelem Saint-Louis",
     "back": "Zpět do regionu",
-    "story": "La Roche-sur-Yon získala dnešní podobu z rozhodnutí Napoleona I., který 25. května 1804 určil město za nové správní centrum Vendée. Půdorys vznikl jako pravidelná pravoúhlá síť ulic, jejímž středem je Place Napoléon. Náměstí dnes spojuje neoklasicistní architekturu s vodními nádržemi, zelení a mechanickými zvířaty vytvořenými Françoisem Delarozièrem ze souboru La Machine. Návštěvníci mohou pomocí pák rozpohybovat například hrocha či krokodýla a proměnit veřejný prostor v interaktivní scénu. Kolem náměstí stojí kostel Saint-Louis a správní budovy, které připomínají císařský původ města. Jeho mladší historie se prolíná s krajinou údolí řeky Yon a venkovskými cestami Vendée."
+    "story": "La Roche-sur-Yon získala dnešní podobu z rozhodnutí Napoleona I., který 25. května 1804 určil město za nové správní centrum Vendée. Půdorys vznikl jako pravidelná pravoúhlá síť ulic, jejímž středem je Place Napoléon. Náměstí dnes spojuje neoklasicistní architekturu s vodními nádržemi, zelení a mechanickými zvířaty vytvořenými Françoisem Delarozièrem ze souboru La Machine. Návštěvníci mohou pomocí pák rozpohybovat například hrocha či krokodýla a proměnit veřejný prostor v interaktivní scénu. Kolem náměstí stojí kostel Saint-Louis a správní budovy, které připomínají císařský původ města. Jeho mladší historie se prolíná s krajinou údolí řeky Yon a venkovskými cestami Vendée. Její měřítko je nejlépe čitelné právě z tohoto náměstí."
   },
   "de": {
     "locale": "de_DE",

@@ -27,7 +27,7 @@ const T={
     "fact": "Katedrála Saint-Étienne patří mezi vzácné opevněné katedrály v Bretani.",
     "imageAlt": "Západní průčelí opevněné katedrály Saint-Étienne v Saint-Brieuc",
     "back": "Zpět do regionu",
-    "story": "Saint-Brieuc se rozvíjelo kolem katedrály Saint-Étienne na vyvýšenině nad údolím řeky Gouët. Její mohutné věže a opevněný vzhled připomínají období, kdy církevní stavby musely plnit také obrannou úlohu. Katedrála patří mezi vzácné opevněné katedrály v Bretani a její západní průčelí je jednou z dominant historického centra. Město nese jméno svatého Brieuca, mnicha spojovaného s raně středověkou křesťanskou tradicí Armoriky. Staré ulice vedou k náměstím a domům, které vyprávějí o někdejším obchodním a správním významu sídla. Nedaleko se otevírá záliv Saint-Brieuc, chráněná přírodní oblast známá přílivovými pláněmi, ptactvem a proměnlivou pobřežní krajinou."
+    "story": "Saint-Brieuc se rozvíjelo kolem katedrály Saint-Étienne na vyvýšenině nad údolím řeky Gouët. Její mohutné věže a opevněný vzhled připomínají období, kdy církevní stavby musely plnit také obrannou úlohu. Katedrála patří mezi vzácné opevněné katedrály v Bretani a její západní průčelí je jednou z dominant historického centra. Město nese jméno svatého Brieuca, mnicha spojovaného s raně středověkou křesťanskou tradicí Armoriky. Staré ulice vedou k náměstím a domům, které vyprávějí o někdejším obchodním a správním významu sídla. Nedaleko se otevírá záliv Saint-Brieuc, chráněná přírodní oblast známá přílivovými pláněmi, ptactvem a proměnlivou pobřežní krajinou. Odtud je patrné, jak blízko má město k moři."
   },
   "de": {
     "locale": "de_DE",

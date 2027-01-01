@@ -27,7 +27,7 @@ const T={
     "fact": "Jindřich IV. založil v La Flèche roku 1604 královskou kolej; vojenským Prytanée se stala roku 1808.",
     "imageAlt": "Zámek des Carmes a historické centrum La Flèche",
     "back": "Zpět do regionu",
-    "story": "La Flèche leží v údolí řeky Loir, kde se po staletí potkávaly obchodní cesty a život říčního přístavu. Château des Carmes stojí na místě staršího hradu, který kontroloval plavbu a přechod přes řeku; jeho dnešní podoba připomíná proměny města od středověkého opevnění k městské správě. Nejvýraznější stopu však zanechal královský kolejní areál, který nechal Jindřich IV. založit roku 1604. Pod vedením jezuitů se stal významným centrem vzdělávání a roku 1808 jej Napoleon přeměnil na vojenské Prytanée. Studoval zde také René Descartes. V centru se zachovalo divadlo Halle-au-Blé a domy připomínající někdejší obchodní význam města. Okolní údolí Loir doplňují mokřady a chráněná příroda."
+    "story": "La Flèche leží v údolí řeky Loir, kde se po staletí potkávaly obchodní cesty a život říčního přístavu. Château des Carmes stojí na místě staršího hradu, který kontroloval plavbu a přechod přes řeku; jeho dnešní podoba připomíná proměny města od středověkého opevnění k městské správě. Nejvýraznější stopu však zanechal královský kolejní areál, který nechal Jindřich IV. založit roku 1604. Pod vedením jezuitů se stal významným centrem vzdělávání a roku 1808 jej Napoleon přeměnil na vojenské Prytanée. Studoval zde také René Descartes. V centru se zachovalo divadlo Halle-au-Blé a domy připomínající někdejší obchodní význam města. Okolní údolí Loir doplňují mokřady a chráněná příroda. Řeka Loir zůstává přirozenou osou zdejší krajiny."
   },
   "de": {
     "locale": "de_DE",
