@@ -8,7 +8,7 @@
   "expectedDuplicatePhotos": 0,
   "applyAfterReview": false,
   "scriptRevision": "country-generic",
-  "runNote": "Manual Commons file-page review for the 17 German city/locality targets. Use only these newly selected files (not the earlier rejected candidates); Commons API must independently validate author, allowed CC license, direct upload URL and minimum dimensions. Dry-run only; no application until the report is reviewed.",
+  "runNote": "Manual Commons file-page review for the 17 German city/locality targets. Use only these newly selected files (not the earlier rejected candidates); Commons API must independently validate author, allowed CC license, direct upload URL and minimum dimensions. Dry-run only; no application until the report is reviewed. Registry metadata for all active hubs will also be cleared during apply; audit now checks source, JSON-backed page data, photo index and legacy registry field.",
   "reviewedRejectIds": [
     "it-sarre",
     "it-pordenone",
