@@ -884,6 +884,8 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
 
   { file: 'france/quimper.js', slug: '/places/france/quimper', name: 'Quimper', lat: '47.996', lon: '-4.1027', mapLat: '47.99615', mapLon: '-4.10292', entityType: 'City', storyMinLength: 700, storyMaxLength: 800, photoPolicy: 'required' },
 
+  { file: 'france/brest.js', slug: '/places/france/brest', name: 'Brest', lat: '48.3905', lon: '-4.4861', mapLat: '48.381256', mapLon: '-4.494708', entityType: 'City', storyMinLength: 700, storyMaxLength: 800, photoPolicy: 'required' },
+
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City', photoPolicy = 'required', storyMinLength, storyMaxLength }) {

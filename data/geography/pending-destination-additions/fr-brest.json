@@ -1,0 +1,68 @@
+{
+  "id": "fr-brest",
+  "name": "Brest",
+  "country_code": "FR",
+  "type": "city",
+  "significance_tier": "tier_2",
+  "record_status": "active",
+  "publication_status": "source_implemented",
+  "deployment_verified": false,
+  "indexing_status": "unknown",
+  "route": "/places/france/brest",
+  "source_file": "seo-pages/places/france/brest.js",
+  "coordinates": {
+    "lat": 48.3905,
+    "lon": -4.4861
+  },
+  "parent_id": null,
+  "discovery_scope": "global",
+  "supported_languages": [
+    "cs",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "nl"
+  ],
+  "localized_names": {
+    "cs": "Brest",
+    "de": "Brest",
+    "en": "Brest",
+    "es": "Brest",
+    "fr": "Brest",
+    "it": "Brest",
+    "nl": "Brest"
+  },
+  "aliases": [
+    "Brest",
+    "Brest, France",
+    "Brest, Finistère",
+    "Brest, Bretagne"
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Brest_-_ch%C3%A2teau%2C_pr%C3%A9fecture_maritime.jpg",
+    "filePage": "https://commons.wikimedia.org/wiki/File:Brest_-_ch%C3%A2teau,_pr%C3%A9fecture_maritime.jpg",
+    "author": "Fab5669",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "width": 3264,
+    "height": 2448
+  },
+  "sources": [
+    "https://musee.brest.fr/musee-national-de-la-marine-chateau-de-brest",
+    "https://www.musee-marine.fr/ressources/editions-du-musee/souvenir-de-visite-chateau-de-brest.html",
+    "https://sites-vauban.org/en/resources/vauban-site/brest",
+    "https://commons.wikimedia.org/wiki/File:Brest_-_ch%C3%A2teau,_pr%C3%A9fecture_maritime.jpg"
+  ],
+  "official_sources": [
+    "https://musee.brest.fr/musee-national-de-la-marine-chateau-de-brest",
+    "https://www.musee-marine.fr/ressources/editions-du-musee/souvenir-de-visite-chateau-de-brest.html",
+    "https://sites-vauban.org/en/resources/vauban-site/brest"
+  ],
+  "editorial_notes": "Map centre: Château de Brest, 48.381256, -4.494708, zoom 16. Hero photo: Wikimedia Commons, Fab5669, CC BY-SA 4.0. Regional guide: Bretagne.",
+  "editorial_summary": "Brest grew around the deep natural harbour of the Rade de Brest, where the River Penfeld reaches the sea. A castle stands on the rocky spur above the river mouth, its fortifications building on a Roman stronghold dating from the third century. During the Middle Ages, Breton dukes, the English and the French crown all contested this strategic site. From the seventeenth century Brest became one of France’s principal naval bases, and Vauban strengthened both the harbour defences and the town’s fortifications. The castle survived the bombing of the Second World War almost intact, while much of the city was destroyed and rebuilt after 1945. Today the fortress houses the National Maritime Museum; across the Penfeld, the former Ateliers des Capucins workshops have become a major cultural space.",
+  "source_notes": "The Brest Maritime Museum and National Navy Museum describe the castle's Roman origins, its survival during the Second World War and its maritime collections; the Vauban Network documents the historic port defences. Wikimedia Commons confirms author, dimensions and CC BY-SA 4.0.",
+  "created_from": "SEO_SEQUENCE item 2740",
+  "created_by": "Europe Explorer editorial workflow"
+}

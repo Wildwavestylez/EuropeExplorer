@@ -30,6 +30,10 @@ const LANGS = {
       [
         "Quimper",
         "/places/france/quimper"
+      ],
+      [
+        "Brest",
+        "/places/france/brest"
       ]
     ]
   },
@@ -57,6 +61,10 @@ const LANGS = {
       [
         "Quimper",
         "/places/france/quimper"
+      ],
+      [
+        "Brest",
+        "/places/france/brest"
       ]
     ]
   },
@@ -84,6 +92,10 @@ const LANGS = {
       [
         "Quimper",
         "/places/france/quimper"
+      ],
+      [
+        "Brest",
+        "/places/france/brest"
       ]
     ]
   },
@@ -111,6 +123,10 @@ const LANGS = {
       [
         "Quimper",
         "/places/france/quimper"
+      ],
+      [
+        "Brest",
+        "/places/france/brest"
       ]
     ]
   },
@@ -138,6 +154,10 @@ const LANGS = {
       [
         "Quimper",
         "/places/france/quimper"
+      ],
+      [
+        "Brest",
+        "/places/france/brest"
       ]
     ]
   },
@@ -165,6 +185,10 @@ const LANGS = {
       [
         "Quimper",
         "/places/france/quimper"
+      ],
+      [
+        "Brest",
+        "/places/france/brest"
       ]
     ]
   },
@@ -192,6 +216,10 @@ const LANGS = {
       [
         "Quimper",
         "/places/france/quimper"
+      ],
+      [
+        "Brest",
+        "/places/france/brest"
       ]
     ]
   }
