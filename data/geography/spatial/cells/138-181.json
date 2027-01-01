@@ -1,0 +1,42 @@
+{
+  "cell_id": "138-181",
+  "bounds": {
+    "minLat": 48,
+    "maxLat": 49,
+    "minLon": 1,
+    "maxLon": 2
+  },
+  "destinations": [
+    {
+      "id": "fr-chartres",
+      "name": "Chartres",
+      "route": "/places/france/chartres",
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.4473,
+        "lon": 1.489
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Chartres",
+        "de": "Chartres",
+        "en": "Chartres",
+        "es": "Chartres",
+        "fr": "Chartres",
+        "it": "Chartres",
+        "nl": "Chartres"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}
