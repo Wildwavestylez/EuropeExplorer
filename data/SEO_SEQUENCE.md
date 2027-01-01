@@ -2784,7 +2784,7 @@ První společně potvrzené destinace v pořadí výroby:
 2752. Guéret — HOTOVO
 2753. Aubusson — HOTOVO
 2754. Périgueux — HOTOVO
-2755. Bergerac
+2755. Bergerac — HOTOVO
 2756. Bordeaux
 2757. Mérignac
 2758. Mont-de-Marsan
