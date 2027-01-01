@@ -37,6 +37,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "fr-issoudun",
+      "name": "Issoudun",
+      "route": "/places/france/issoudun",
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.9479,
+        "lon": 1.9898
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Issoudun",
+        "de": "Issoudun",
+        "en": "Issoudun",
+        "es": "Issoudun",
+        "fr": "Issoudun",
+        "it": "Issoudun",
+        "nl": "Issoudun"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
