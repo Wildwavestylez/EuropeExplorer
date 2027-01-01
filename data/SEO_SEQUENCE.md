@@ -2696,12 +2696,12 @@ První společně potvrzené destinace v pořadí výroby:
 2670. Évreux — HOTOVO
 2671. Vernon — HOTOVO
 2672. Alençon — HOTOVO
-2673. Flers
+2673. Flers — HOTOVO
 
-2674. Grand Est
-2675. Charleville-Mézières
-2676. Sedan
-2677. Troyes
+2674. Grand Est — HOTOVO
+2675. Charleville-Mézières — HOTOVO
+2676. Sedan — HOTOVO
+2677. Troyes — HOTOVO
 2678. Romilly-sur-Seine
 2679. Châlons-en-Champagne
 2680. Reims
