@@ -1003,6 +1003,11 @@ export const COUNTRY_GUIDES = {
         "route": "/places/france/normandie"
       },
       {
+        "names": {"cs":"Grand Est","de":"Grand Est","en":"Grand Est","es":"Gran Este","fr":"Grand Est","it":"Grand Est","nl":"Grand Est"},
+        "descriptions": {"cs":"Alsasko, Champagne, Lotrinsko, historická města a vinice na východě Francie.","de":"Elsass, Champagne, Lothringen, historische Städte und Weinberge im Osten Frankreichs.","en":"Alsace, Champagne, Lorraine, historic cities and vineyards in eastern France.","es":"Alsacia, Champaña, Lorena, ciudades históricas y viñedos del este de Francia.","fr":"Alsace, Champagne, Lorraine, villes historiques et vignobles de l’est de la France.","it":"Alsazia, Champagne, Lorena, città storiche e vigneti della Francia orientale.","nl":"Elzas, Champagne, Lotharingen, historische steden en wijngaarden in Oost-Frankrijk."},
+        "route": "/places/france/grand-est"
+      },
+      {
         "names": {
           "cs": "Grand Est",
           "de": "Grand Est",

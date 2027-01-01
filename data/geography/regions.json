@@ -1,7 +1,7 @@
 {
-  "registry_version": 1004,
+  "registry_version": 1005,
   "purpose": "Curated registry of regional hub pages for Europe Explorer. Separate from destination pages and the interactive map dataset. Membership is explicit and may overlap.",
-  "updated_at": "2027-01-01",
+  "updated_at": "2027-01-01T08:58:21.265Z",
   "supported_languages": [
     "cs",
     "de",
@@ -5787,6 +5787,46 @@
       ],
       "editorial_notes": "Administrativní regionální rozcestník Normandie. Bez fotografie, mapového bodu, mapového CTA, map_scope a Nearest 8; samostatné městské průvodce jsou propojeny redakčními odkazy.",
       "created_from": "SEO_SEQUENCE item 2663"
+    },
+    {
+      "id": "fr-grand-est",
+      "name": "Grand Est",
+      "country_codes": [
+        "FR"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/grand-est",
+      "source_file": "seo-pages/places/france/grand-est.js",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Grand Est",
+        "de": "Grand Est",
+        "en": "Grand Est",
+        "es": "Gran Este",
+        "fr": "Grand Est",
+        "it": "Grand Est",
+        "nl": "Grand Est"
+      },
+      "aliases": [
+        "Grand Est",
+        "Alsace-Champagne-Ardenne-Lorraine"
+      ],
+      "editorial_notes": "Regionální rozcestník administrativního regionu vzniklého roku 2016 sloučením Alsaska, Champagne-Ardenne a Lotrinska. Bez fotografie, mapového bodu, mapového CTA a seznamu blízkých cílů; samostatné městské průvodce jsou propojeny redakčními odkazy.",
+      "created_from": "SEO_SEQUENCE item 2674"
     }
   ]
 }
