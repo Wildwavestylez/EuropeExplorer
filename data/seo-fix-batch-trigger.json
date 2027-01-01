@@ -1,14 +1,14 @@
 {
-  "mode": "dry-run",
+  "mode": "apply",
   "batch": "Germany live photo URL 404 repair — all 39 active destinations",
   "countryCode": "DE",
   "batchSize": 39,
   "batchOffset": 0,
   "expectedMissing": 39,
   "expectedDuplicatePhotos": 0,
-  "applyAfterReview": false,
+  "applyAfterReview": true,
   "scriptRevision": "country-generic-live-url-repair",
-  "runNote": "Repair the 39 active German photo-index entries confirmed HTTP 404 by live URL health run 53071887351. Existing Commons file pages are refreshed to current imageinfo URLs; only reviewed exact-place replacement candidates are used where old file pages were missing or mismatched. All candidates must pass existing strict license, author, dimensions and duplicate guards.",
+  "runNote": "Apply the reviewed 39/39 German live photo URL repairs from dry-run 53076437347. Dry-run confirmed 39 found, 0 uncertain, 0 duplicate photos, 0 mismatch; exact target snapshot and candidate titles remain unchanged.",
   "reviewedRejectIds": [],
   "targetSnapshot": [
     {
@@ -325,5 +325,6 @@
       "fileTitle": "File:Bremen Marktplatz.jpg",
       "matchNote": "Bremen's historic market square with the town hall."
     }
-  }
+  },
+  "previousDryRunWorkflowRun": 53076437347
 }
