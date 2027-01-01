@@ -2739,7 +2739,7 @@ První společně potvrzené destinace v pořadí výroby:
 2711. Delle — HOTOVO
 
 2712. Centre-Val de Loire — HOTOVO
-2713. Bourges
+2713. Bourges — HOTOVO
 2714. Vierzon
 2715. Chartres
 2716. Dreux
