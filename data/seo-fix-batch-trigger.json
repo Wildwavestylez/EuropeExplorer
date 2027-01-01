@@ -1,16 +1,15 @@
 {
   "mode": "dry-run",
-  "batch": "Europe-wide live photo URL 404 repair — 19/19 verified candidates",
+  "batch": "Idle after successful Europe-wide live photo URL repair",
   "countryCode": "ALL",
-  "batchSize": 19,
+  "batchSize": 1,
   "batchOffset": 0,
-  "expectedMissing": 19,
+  "expectedMissing": 0,
   "expectedDuplicatePhotos": 0,
   "applyAfterReview": false,
-  "scriptRevision": "country-generic-live-url-repair-global",
-  "runNote": "Previous Europe-wide 19-photo batch completed successfully in commit 588f0ca8. This trigger is reset to dry-run only; no automatic apply is authorized. Use a fresh live-photo audit and a new reviewed artifact before any future apply.",
+  "scriptRevision": "country-generic-live-url-repair-global-complete",
+  "runNote": "The 19-target global repair was successfully applied in workflow 53077940545, commit 588f0ca8f. This empty dry-run snapshot is intentionally idle and prevents accidental reapplication of the completed batch.",
   "reviewedRejectIds": [],
   "targetSnapshot": [],
-  "manualCandidates": {},
-  "previousDryRunWorkflowRun": null
+  "manualCandidates": {}
 }
