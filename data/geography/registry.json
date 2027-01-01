@@ -1,5 +1,5 @@
 {
-  "registry_version": 2040,
+  "registry_version": 2041,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2027-01-01",
   "supported_languages": [
@@ -109490,6 +109490,73 @@
       "editorial_summary": "Saint-Nazaire grew from a small seafaring settlement into a port that reshaped the mouth of the Loire. In 1838 it was designated as Nantes’s outer harbour, and the first wet dock was completed in 1856. From the 1860s, the town became a major Atlantic passenger port and a centre for building ocean liners. The Penhoët shipyards produced celebrated vessels and remain central to the city’s industrial identity. During the Second World War, German forces built a vast submarine base here, while Allied bombing devastated the surrounding town. By the end of the war, about 85 per cent of Saint-Nazaire had been destroyed. The concrete base survived and was gradually integrated into the waterfront as a cultural venue, including the Escal’Atlantic museum.",
       "source_notes": "Official Saint-Nazaire tourism sources document the port’s transatlantic development, submarine base, 1945 liberation and reconstruction; Commons confirms KenSwe72, 4080x3072 and CC BY-SA 3.0.",
       "created_from": "SEO_SEQUENCE item 2727",
+      "created_by": "Europe Explorer editorial workflow"
+    },
+    {
+      "id": "fr-angers",
+      "name": "Angers",
+      "country_code": "FR",
+      "type": "city",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/angers",
+      "source_file": "seo-pages/places/france/angers.js",
+      "coordinates": {
+        "lat": 47.469956,
+        "lon": -0.558131
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Angers",
+        "de": "Angers",
+        "en": "Angers",
+        "es": "Angers",
+        "fr": "Angers",
+        "it": "Angers",
+        "nl": "Angers"
+      },
+      "aliases": [
+        "Angers",
+        "Angers, France",
+        "Angers, Maine-et-Loire",
+        "Angers, Pays de la Loire"
+      ],
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Ch%C3%A2teau_d%27Angers.jpg?width=1600",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Château_d'Angers.jpg",
+        "author": "Mechtraveller",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 4032,
+        "height": 2268
+      },
+      "sources": [
+        "https://www.destination-angers.com/en/tourism/best-things-to-see-do/wander-around-castles/",
+        "https://www.destination-angers.com/en/tourism/best-things-to-see-do/wander-around-castles/visit-chateau-angers/a-brief-history-of-chateau-dangers/",
+        "https://www.destination-angers.com/en/tourism/plan-your-stay-in-angers-accommodation-activities-restaurants/things-to-do-in-angers/main-places-visit/apocalypse-tapestry-angers-en-1617124/",
+        "https://commons.wikimedia.org/wiki/File:Château_d'Angers.jpg"
+      ],
+      "official_sources": [
+        "https://www.destination-angers.com/en/tourism/best-things-to-see-do/wander-around-castles/",
+        "https://www.destination-angers.com/en/tourism/best-things-to-see-do/wander-around-castles/visit-chateau-angers/a-brief-history-of-chateau-dangers/",
+        "https://www.destination-angers.com/en/tourism/plan-your-stay-in-angers-accommodation-activities-restaurants/things-to-do-in-angers/main-places-visit/apocalypse-tapestry-angers-en-1617124/"
+      ],
+      "editorial_notes": "Angers is a historic city of Anjou in Pays de la Loire. The seven-language landing page follows the approved Plzeň layout.",
+      "editorial_summary": "Angers grew on a rocky spur above the Maine, a site occupied since prehistoric times and later developed as a Roman settlement. Known in antiquity as Juliomagus, the city still preserves traces of its early defences. Its defining landmark is the castle built in the thirteenth century under Blanche of Castile. Seventeen massive towers and a long, dark curtain wall made the fortress a powerful statement of royal authority in Anjou. Yet inside the stronghold is a very different treasure: the Apocalypse Tapestry, commissioned around 1375 by Louis I, Duke of Anjou. The surviving work measures about 103 metres and unfolds the visions of the Book of Revelation across a sequence of detailed woven scenes.",
+      "source_notes": "Destination Angers documents the thirteenth-century fortress, its seventeen towers, the Apocalypse Tapestry commissioned around 1375 and its dimensions; Wikimedia Commons confirms Mechtraveller, 4032x2268 and CC BY-SA 4.0.",
+      "created_from": "SEO_SEQUENCE item 2728",
       "created_by": "Europe Explorer editorial workflow"
     }
   ],
