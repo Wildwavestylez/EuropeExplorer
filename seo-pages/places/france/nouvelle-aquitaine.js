@@ -15,7 +15,7 @@ const LANGS = {
     "hook": "Nová Akvitánie je rozlehlý jihozápad Francie, kde se atlantské pobřeží s dunami a borovými lesy potkává s vinicemi, říčními údolími a horskou krajinou. Současný region vznikl v roce 2016 sloučením Akvitánie, Limousinu a Poitou-Charentes a zahrnuje dvanáct departementů. Bordeaux a jeho vinařské zázemí představují jednu tvář oblasti, zatímco La Rochelle, Baskicko, Dordogne a Limousin ukazují její mimořádnou geografickou i kulturní rozmanitost.",
     "support": "Tento regionální rozcestník propojuje městské průvodce Nové Akvitánie. Jde o textový přehled regionu, nikoli samostatnou mapovou destinaci; nemá fotografii, mapový bod ani mapové CTA.",
     "discoveryHeading": "Města a místa Nové Akvitánie",
-    "discoveryIntro": "Po Bergeracu pokračujte do Bordeaux, přístavu Měsíce s neoklasicistním nábřežím a římskými kořeny; nedaleký Mérignac nabízí jinou tvář metropolitní oblasti.",
+    "discoveryIntro": "Po Bordeaux pokračujte do Mérignacu, kde zámek Bourran a jeho park připomínají někdejší vinařskou krajinu na okraji metropole.",
     "back": "Zpět na Francii",
     "tag": "REGIONÁLNÍ PRŮVODCE",
     "cards": [
@@ -62,6 +62,10 @@ const LANGS = {
       [
         "Bordeaux",
         "/places/france/bordeaux"
+      ],
+      [
+        "Mérignac",
+        "/places/france/merignac"
       ]
     ]
   },
@@ -74,7 +78,7 @@ const LANGS = {
     "hook": "Nouvelle-Aquitaine umfasst den weiten Südwesten Frankreichs: Atlantikstrände und Pinienwälder treffen auf Weinlandschaften, Flusstäler und Gebirgsräume. Die heutige Region entstand 2016 aus dem Zusammenschluss von Aquitanien, Limousin und Poitou-Charentes und umfasst zwölf Départements. Bordeaux und seine Weinregion zeigen nur eine Seite; La Rochelle, das Baskenland, die Dordogne und das Limousin machen die landschaftliche und kulturelle Vielfalt deutlich.",
     "support": "Dieser regionale Wegweiser verbindet die Stadtführer von Nouvelle-Aquitaine. Er ist eine reine Textübersicht und kein eigenes Kartenziel: ohne Foto, Kartenpunkt oder Karten-CTA.",
     "discoveryHeading": "Städte und Orte in Nouvelle-Aquitaine",
-    "discoveryIntro": "Von Bergerac führt der Weg weiter nach Bordeaux, dem Mondhafen mit neoklassizistischer Uferfront und römischen Wurzeln; das nahe Mérignac zeigt eine andere Seite der Metropole.",
+    "discoveryIntro": "Nach Bordeaux führt der Weg weiter nach Mérignac, wo Château Bourran und sein Park an die frühere Weinbaulandschaft am Rand der Metropole erinnern.",
     "back": "Zurück nach Frankreich",
     "tag": "REGIONALER REISEFÜHRER",
     "cards": [
@@ -121,6 +125,10 @@ const LANGS = {
       [
         "Bordeaux",
         "/places/france/bordeaux"
+      ],
+      [
+        "Mérignac",
+        "/places/france/merignac"
       ]
     ]
   },
@@ -133,7 +141,7 @@ const LANGS = {
     "hook": "Nouvelle-Aquitaine spans a vast sweep of south-western France, where Atlantic dunes and pine forests meet vineyards, river valleys and mountain landscapes. The present region was created in 2016 by merging Aquitaine, Limousin and Poitou-Charentes, bringing together twelve departments. Bordeaux and its vineyards are only one part of the picture: La Rochelle, the Basque Country, the Dordogne and Limousin reveal a remarkable range of landscapes and local identities.",
     "support": "This regional guide connects the city pages of Nouvelle-Aquitaine. It is a text-only overview, not a standalone map destination: it has no photograph, map point or map CTA.",
     "discoveryHeading": "Cities and places in Nouvelle-Aquitaine",
-    "discoveryIntro": "From Bergerac, continue to Bordeaux, the Port of the Moon with its neoclassical riverfront and Roman roots; nearby Mérignac reveals another side of the metropolitan area.",
+    "discoveryIntro": "After Bordeaux, continue to Mérignac, where Château Bourran and its park recall the former vineyard landscape on the edge of the metropolis.",
     "back": "Back to France",
     "tag": "REGIONAL GUIDE",
     "cards": [
@@ -180,6 +188,10 @@ const LANGS = {
       [
         "Bordeaux",
         "/places/france/bordeaux"
+      ],
+      [
+        "Mérignac",
+        "/places/france/merignac"
       ]
     ]
   },
@@ -192,7 +204,7 @@ const LANGS = {
     "hook": "Nueva Aquitania abarca una extensa parte del suroeste de Francia, donde las dunas y los pinares atlánticos se encuentran con viñedos, valles fluviales y paisajes montañosos. La región actual nació en 2016 al unir Aquitania, Lemosín y Poitou-Charentes, y reúne doce departamentos. Burdeos y sus viñedos son solo una de sus facetas: La Rochelle, el País Vasco, Dordoña y Lemosín muestran su gran diversidad geográfica y cultural.",
     "support": "Esta guía regional conecta las páginas de las ciudades de Nueva Aquitania. Es un directorio exclusivamente textual, no un destino cartográfico: no tiene fotografía, punto de mapa ni CTA de mapa.",
     "discoveryHeading": "Ciudades y lugares de Nueva Aquitania",
-    "discoveryIntro": "Desde Bergerac, continúa hacia Burdeos, el Puerto de la Luna con su frente neoclásico y sus raíces romanas; la cercana Mérignac muestra otra cara del área metropolitana.",
+    "discoveryIntro": "Después de Burdeos, continúa hacia Mérignac, donde el castillo de Bourran y su parque recuerdan el antiguo paisaje de viñedos en el borde de la metrópoli.",
     "back": "Volver a Francia",
     "tag": "GUÍA REGIONAL",
     "cards": [
@@ -239,6 +251,10 @@ const LANGS = {
       [
         "Bordeaux",
         "/places/france/bordeaux"
+      ],
+      [
+        "Mérignac",
+        "/places/france/merignac"
       ]
     ]
   },
@@ -251,7 +267,7 @@ const LANGS = {
     "hook": "La Nouvelle-Aquitaine couvre une vaste partie du Sud-Ouest français, où les dunes et les forêts de pins du littoral atlantique côtoient vignobles, vallées fluviales et paysages de montagne. La région actuelle est née en 2016 de la fusion de l’Aquitaine, du Limousin et de Poitou-Charentes ; elle rassemble douze départements. Bordeaux et son vignoble n’en sont qu’un visage : La Rochelle, le Pays basque, la Dordogne et le Limousin témoignent d’une grande diversité de paysages et d’identités locales.",
     "support": "Ce guide régional relie les pages consacrées aux villes de Nouvelle-Aquitaine. Il s’agit d’un répertoire textuel, pas d’une destination cartographique : sans photo, point de carte ni CTA vers la carte.",
     "discoveryHeading": "Villes et lieux de Nouvelle-Aquitaine",
-    "discoveryIntro": "Depuis Bergerac, poursuivez vers Bordeaux, Port de la Lune aux quais néoclassiques et aux racines romaines ; Mérignac, toute proche, révèle une autre facette de la métropole.",
+    "discoveryIntro": "Après Bordeaux, découvrez Mérignac, où le château de Bourran et son parc rappellent l’ancien paysage viticole aux portes de la métropole.",
     "back": "Retour à la France",
     "tag": "GUIDE RÉGIONAL",
     "cards": [
@@ -298,6 +314,10 @@ const LANGS = {
       [
         "Bordeaux",
         "/places/france/bordeaux"
+      ],
+      [
+        "Mérignac",
+        "/places/france/merignac"
       ]
     ]
   },
@@ -310,7 +330,7 @@ const LANGS = {
     "hook": "La Nuova Aquitania comprende una vasta parte della Francia sud-occidentale, dove dune e pinete atlantiche incontrano vigneti, valli fluviali e paesaggi montani. La regione attuale è nata nel 2016 dall’unione di Aquitania, Limosino e Poitou-Charentes e riunisce dodici dipartimenti. Bordeaux e i suoi vigneti sono solo un volto del territorio: La Rochelle, i Paesi Baschi, la Dordogna e il Limosino ne mostrano la notevole varietà geografica e culturale.",
     "support": "Questa guida regionale collega le pagine dedicate alle città della Nuova Aquitania. È un repertorio solo testuale, non una destinazione cartografica: senza fotografia, punto sulla mappa o CTA cartografica.",
     "discoveryHeading": "Città e luoghi della Nuova Aquitania",
-    "discoveryIntro": "Da Bergerac si prosegue verso Bordeaux, Port de la Lune con il suo lungofiume neoclassico e le radici romane; la vicina Mérignac mostra un altro volto della metropoli.",
+    "discoveryIntro": "Dopo Bordeaux, si prosegue verso Mérignac, dove Château Bourran e il suo parco ricordano l’antico paesaggio viticolo ai margini della metropoli.",
     "back": "Torna alla Francia",
     "tag": "GUIDA REGIONALE",
     "cards": [
@@ -357,6 +377,10 @@ const LANGS = {
       [
         "Bordeaux",
         "/places/france/bordeaux"
+      ],
+      [
+        "Mérignac",
+        "/places/france/merignac"
       ]
     ]
   },
@@ -369,7 +393,7 @@ const LANGS = {
     "hook": "Nouvelle-Aquitaine beslaat een uitgestrekt deel van Zuidwest-Frankrijk, waar Atlantische duinen en dennenbossen samenkomen met wijngaarden, rivierdalen en berglandschappen. De huidige regio ontstond in 2016 uit de samenvoeging van Aquitaine, Limousin en Poitou-Charentes en telt twaalf departementen. Bordeaux en zijn wijnstreek vormen slechts één gezicht: La Rochelle, Baskenland, de Dordogne en Limousin tonen de grote landschappelijke en culturele verscheidenheid.",
     "support": "Deze regionale gids verbindt de stadspagina’s van Nouvelle-Aquitaine. Het is een tekstoverzicht en geen zelfstandige kaartbestemming: zonder foto, kaartpunt of kaart-CTA.",
     "discoveryHeading": "Steden en plaatsen in Nouvelle-Aquitaine",
-    "discoveryIntro": "Vanuit Bergerac gaat de ontdekking verder naar Bordeaux, de Maanshaven met haar neoklassieke kades en Romeinse wortels; het nabije Mérignac toont een andere kant van de metropool.",
+    "discoveryIntro": "Na Bordeaux gaat de ontdekking verder naar Mérignac, waar Château Bourran en het park herinneren aan het vroegere wijnlandschap aan de rand van de metropool.",
     "back": "Terug naar Frankrijk",
     "tag": "REGIONALE GIDS",
     "cards": [
@@ -416,6 +440,10 @@ const LANGS = {
       [
         "Bordeaux",
         "/places/france/bordeaux"
+      ],
+      [
+        "Mérignac",
+        "/places/france/merignac"
       ]
     ]
   }
