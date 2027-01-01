@@ -130,6 +130,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "fr-strasbourg",
+      "name": "Strasbourg",
+      "route": "/places/france/strasbourg",
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.5819,
+        "lon": 7.75
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Strasbourg",
+        "de": "Straßburg",
+        "en": "Strasbourg",
+        "es": "Estrasburgo",
+        "fr": "Strasbourg",
+        "it": "Strasburgo",
+        "nl": "Straatsburg"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
