@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "fr-joue-les-tours",
+      "name": "Joué-lès-Tours",
+      "route": "/places/france/joue-les-tours",
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.3511,
+        "lon": 0.6615
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Joué-lès-Tours",
+        "de": "Joué-lès-Tours",
+        "en": "Joué-lès-Tours",
+        "es": "Joué-lès-Tours",
+        "fr": "Joué-lès-Tours",
+        "it": "Joué-lès-Tours",
+        "nl": "Joué-lès-Tours"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "fr-tours",
       "name": "Tours",
       "route": "/places/france/tours",
