@@ -22,10 +22,10 @@ const T={
     "lead": "Héricourt leží mezi Belfortem a Montbéliardem; jeho příběh spojuje středověké opevnění, náboženské dějiny a textilní průmysl.",
     "support": "Mapa se otevře v historickém centru; další body odpovídají aktuálnímu geografickému pokrytí Europe Exploreru.",
     "cta": "Prozkoumat Héricourt na mapě",
-    "storyTitle": "Héricourt je písemně doloženo roku 1173, kdy listina poprvé zmiňuje město i jeho hrad. Středověká pevnost stála na vyvýšenině nad severní částí města a byla obklopena hradbami, věžemi a vodním příkopem. V 18. století byla z větší části rozebrána; zachovala se mohutná věž, která je dnes nejvýraznější připomínkou hradu. Město sdílelo dějiny knížectví Montbéliard a dlouho si uchovalo protestantskou tradici; k Francii bylo připojeno roku 1748. V 19. století se Héricourt proměnilo v průmyslové centrum díky textilní výrobě a pevnost Mont-Vaudois připomíná vojenské dějiny regionu po roce 1870. Zcela jinou kapitolu vypráví muzeum Minal, postavené z odkazu manželů Minal a otevřené roku 1923 pro jejich uměleckou sbírku. Jeho fasáda z cihel a světlého kamene je v regionu neobvyklá.",
-    "story": "Muzeum Minal bylo postaveno přímo jako muzeum a veřejnosti se otevřelo 26. srpna 1923.",
+    "storyTitle": "Hrad, knížectví a průmyslová proměna",
+    "story": "Héricourt je písemně doloženo roku 1173, kdy listina poprvé zmiňuje město i jeho hrad. Středověká pevnost stála na vyvýšenině nad severní částí města a byla obklopena hradbami, věžemi a vodním příkopem. V 18. století byla z větší části rozebrána; zachovala se mohutná věž, která je dnes nejvýraznější připomínkou hradu. Město sdílelo dějiny knížectví Montbéliard a dlouho si uchovalo protestantskou tradici; k Francii bylo připojeno roku 1748. V 19. století se Héricourt proměnilo v průmyslové centrum díky textilní výrobě a pevnost Mont-Vaudois připomíná vojenské dějiny regionu po roce 1870. Zcela jinou kapitolu vypráví muzeum Minal, postavené z odkazu manželů Minal a otevřené roku 1923 pro jejich uměleckou sbírku. Jeho fasáda z cihel a světlého kamene je v regionu neobvyklá.",
     "factLabel": "Věděli jste?",
-    "fact": "Radnice v Héricourtu s věžičkou nad střechou",
+    "fact": "Muzeum Minal bylo postaveno přímo jako muzeum a veřejnosti se otevřelo 26. srpna 1923.",
     "photoCredit": "Photo: A.BourgeoisP · CC BY-SA 4.0",
     "back": {
       "cs": "Zpět do Bourgogne-Franche-Comté",
@@ -35,7 +35,8 @@ const T={
       "fr": "Retour en Bourgogne-Franche-Comté",
       "it": "Torna in Borgogna-Franca Contea",
       "nl": "Terug naar Bourgogne-Franche-Comté"
-    }
+    },
+    "imageAlt": "Radnice v Héricourtu s věžičkou nad střechou"
   },
   "de": {
     "locale": "de_DE",
@@ -47,10 +48,10 @@ const T={
     "lead": "Héricourt liegt zwischen Belfort und Montbéliard; seine Geschichte verbindet mittelalterliche Befestigungen, Religionsgeschichte und Textilindustrie.",
     "support": "Die Karte öffnet sich in der historischen Innenstadt; weitere Punkte spiegeln die aktuelle geografische Abdeckung von Europe Explorer wider.",
     "cta": " Héricourt auf der Karte",
-    "storyTitle": "Héricourt ist seit 1173 urkundlich belegt, als eine Urkunde erstmals die Stadt und ihre Burg erwähnt. Die mittelalterliche Festung stand auf einer Anhöhe im Norden und war von Mauern, Türmen und einem wassergefüllten Graben umgeben. Im 18. Jahrhundert wurde sie größtenteils abgetragen; erhalten blieb der mächtige Turm, der bis heute an die Burg erinnert. Die Stadt teilte lange die Geschichte des Fürstentums Montbéliard und bewahrte eine protestantische Tradition; 1748 kam sie zu Frankreich. Im 19. Jahrhundert entwickelte sich Héricourt dank der Textilproduktion zu einem bedeutenden Industriestandort. Das Fort du Mont-Vaudois erzählt von der Militärgeschichte der Region nach 1870. Eine andere Geschichte bewahrt das Musée Minal: Es wurde aus dem Vermächtnis der Eheleute Minal eigens als Museum errichtet und 1923 für ihre Kunstsammlung eröffnet. Seine Fassade aus Ziegel und hellem Stein ist in der Region ungewöhnlich.",
-    "story": "Das Musée Minal wurde eigens als Museum gebaut und am 26. August 1923 eröffnet.",
+    "storyTitle": "Burg, Fürstentum und Industriewandel",
+    "story": "Héricourt ist seit 1173 urkundlich belegt, als eine Urkunde erstmals die Stadt und ihre Burg erwähnt. Die mittelalterliche Festung stand auf einer Anhöhe im Norden und war von Mauern, Türmen und einem wassergefüllten Graben umgeben. Im 18. Jahrhundert wurde sie größtenteils abgetragen; erhalten blieb der mächtige Turm, der bis heute an die Burg erinnert. Die Stadt teilte lange die Geschichte des Fürstentums Montbéliard und bewahrte eine protestantische Tradition; 1748 kam sie zu Frankreich. Im 19. Jahrhundert entwickelte sich Héricourt dank der Textilproduktion zu einem bedeutenden Industriestandort. Das Fort du Mont-Vaudois erzählt von der Militärgeschichte der Region nach 1870. Eine andere Geschichte bewahrt das Musée Minal: Es wurde aus dem Vermächtnis der Eheleute Minal eigens als Museum errichtet und 1923 für ihre Kunstsammlung eröffnet. Seine Fassade aus Ziegel und hellem Stein ist in der Region ungewöhnlich.",
     "factLabel": "Schon gewusst?",
-    "fact": "Das Rathaus von Héricourt mit seinem kleinen Dachreiter",
+    "fact": "Das Musée Minal wurde eigens als Museum gebaut und am 26. August 1923 eröffnet.",
     "photoCredit": "Photo: A.BourgeoisP · CC BY-SA 4.0",
     "back": {
       "cs": "Zpět do Bourgogne-Franche-Comté",
@@ -60,7 +61,8 @@ const T={
       "fr": "Retour en Bourgogne-Franche-Comté",
       "it": "Torna in Borgogna-Franca Contea",
       "nl": "Terug naar Bourgogne-Franche-Comté"
-    }
+    },
+    "imageAlt": "Das Rathaus von Héricourt mit seinem kleinen Dachreiter"
   },
   "en": {
     "locale": "en_GB",
@@ -72,10 +74,10 @@ const T={
     "lead": "Héricourt lies between Belfort and Montbéliard, where medieval fortifications, religious history and textile industry meet.",
     "support": "The map opens in the historic centre; nearby points reflect Europe Explorer’s current geographic coverage.",
     "cta": "Explore Héricourt on the map",
-    "storyTitle": "Héricourt is documented from 1173, when a charter first mentions both the settlement and its castle. The medieval fortress stood on higher ground north of the town, protected by walls, towers and a water-filled moat. Most of it was dismantled in the eighteenth century, leaving the massive tower that remains the clearest reminder of the castle. Héricourt shared the history of the principality of Montbéliard and long retained a Protestant tradition; it became part of France in 1748. During the nineteenth century textile manufacturing turned the town into an important industrial centre, while Fort du Mont-Vaudois recalls the region’s military history after 1870. A very different chapter is told by the Minal Museum, built specifically to house the art collection bequeathed to the town by the Minal couple and opened in 1923. Its unusual brick-and-stone façade stands out in the local architecture.",
-    "story": "The Minal Museum was purpose-built and opened to the public on 26 August 1923.",
+    "storyTitle": "A castle, a principality and industry",
+    "story": "Héricourt is documented from 1173, when a charter first mentions both the settlement and its castle. The medieval fortress stood on higher ground north of the town, protected by walls, towers and a water-filled moat. Most of it was dismantled in the eighteenth century, leaving the massive tower that remains the clearest reminder of the castle. Héricourt shared the history of the principality of Montbéliard and long retained a Protestant tradition; it became part of France in 1748. During the nineteenth century textile manufacturing turned the town into an important industrial centre, while Fort du Mont-Vaudois recalls the region’s military history after 1870. A very different chapter is told by the Minal Museum, built specifically to house the art collection bequeathed to the town by the Minal couple and opened in 1923. Its unusual brick-and-stone façade stands out in the local architecture.",
     "factLabel": "Did you know?",
-    "fact": "Héricourt town hall with its small rooftop turret",
+    "fact": "The Minal Museum was purpose-built and opened to the public on 26 August 1923.",
     "photoCredit": "Photo: A.BourgeoisP · CC BY-SA 4.0",
     "back": {
       "cs": "Zpět do Bourgogne-Franche-Comté",
@@ -85,7 +87,8 @@ const T={
       "fr": "Retour en Bourgogne-Franche-Comté",
       "it": "Torna in Borgogna-Franca Contea",
       "nl": "Terug naar Bourgogne-Franche-Comté"
-    }
+    },
+    "imageAlt": "Héricourt town hall with its small rooftop turret"
   },
   "es": {
     "locale": "es_ES",
@@ -97,10 +100,10 @@ const T={
     "lead": "Héricourt se encuentra entre Belfort y Montbéliard, donde se cruzan las fortificaciones medievales, la historia religiosa y la industria textil.",
     "support": "El mapa se abre en el centro histórico; los demás puntos reflejan la cobertura geográfica actual de Europe Explorer.",
     "cta": "Explorar Héricourt en el mapa",
-    "storyTitle": "Héricourt aparece en los documentos en 1173, cuando una carta menciona por primera vez la localidad y su castillo. La fortaleza medieval se alzaba en una altura al norte de la ciudad y estaba protegida por murallas, torres y un foso con agua. En el siglo XVIII fue desmontada en gran parte; solo quedó la gran torre, hoy el testimonio más visible del castillo. La ciudad compartió la historia del principado de Montbéliard y conservó durante mucho tiempo una tradición protestante; pasó a Francia en 1748. En el siglo XIX, la industria textil convirtió Héricourt en un importante centro industrial, mientras que el fuerte de Mont-Vaudois recuerda la historia militar de la región después de 1870. Otra historia se conserva en el Museo Minal, construido expresamente para albergar la colección artística legada a la ciudad por el matrimonio Minal e inaugurado en 1923. Su fachada de ladrillo y piedra destaca en la arquitectura local.",
-    "story": "El Museo Minal fue construido expresamente como museo y abrió al público el 26 de agosto de 1923.",
+    "storyTitle": "Castillo, principado e industria",
+    "story": "Héricourt aparece en los documentos en 1173, cuando una carta menciona por primera vez la localidad y su castillo. La fortaleza medieval se alzaba en una altura al norte de la ciudad y estaba protegida por murallas, torres y un foso con agua. En el siglo XVIII fue desmontada en gran parte; solo quedó la gran torre, hoy el testimonio más visible del castillo. La ciudad compartió la historia del principado de Montbéliard y conservó durante mucho tiempo una tradición protestante; pasó a Francia en 1748. En el siglo XIX, la industria textil convirtió Héricourt en un importante centro industrial, mientras que el fuerte de Mont-Vaudois recuerda la historia militar de la región después de 1870. Otra historia se conserva en el Museo Minal, construido expresamente para albergar la colección artística legada a la ciudad por el matrimonio Minal e inaugurado en 1923. Su fachada de ladrillo y piedra destaca en la arquitectura local.",
     "factLabel": "¿Sabías que…?",
-    "fact": "El ayuntamiento de Héricourt con su pequeño torreón en el tejado",
+    "fact": "El Museo Minal fue construido expresamente como museo y abrió al público el 26 de agosto de 1923.",
     "photoCredit": "Photo: A.BourgeoisP · CC BY-SA 4.0",
     "back": {
       "cs": "Zpět do Bourgogne-Franche-Comté",
@@ -110,7 +113,8 @@ const T={
       "fr": "Retour en Bourgogne-Franche-Comté",
       "it": "Torna in Borgogna-Franca Contea",
       "nl": "Terug naar Bourgogne-Franche-Comté"
-    }
+    },
+    "imageAlt": "El ayuntamiento de Héricourt con su pequeño torreón en el tejado"
   },
   "fr": {
     "locale": "fr_FR",
@@ -122,10 +126,10 @@ const T={
     "lead": "Héricourt se situe entre Belfort et Montbéliard, au croisement des fortifications médiévales, de l’histoire religieuse et de l’industrie textile.",
     "support": "La carte s’ouvre dans le centre historique ; les autres points reflètent la couverture géographique actuelle d’Europe Explorer.",
     "cta": "Explorer Héricourt sur la carte",
-    "storyTitle": "Héricourt est mentionnée dès 1173, lorsqu’une charte cite pour la première fois la ville et son château. La forteresse médiévale occupait une hauteur au nord du bourg et était protégée par des remparts, des tours et un fossé alimenté en eau. Démantelée en grande partie au XVIIIe siècle, elle a laissé une grosse tour qui demeure le témoin le plus visible du château. Héricourt partage longtemps l’histoire de la principauté de Montbéliard et conserve une tradition protestante ; la ville devient française en 1748. Au XIXe siècle, l’industrie textile en fait un centre industriel important, tandis que le fort du Mont-Vaudois rappelle l’histoire militaire du territoire après 1870. Une autre page se découvre au musée Minal, construit spécialement pour accueillir la collection léguée à la ville par les époux Minal et inauguré en 1923. Sa façade de brique et de pierre est singulière dans la région.",
-    "story": "Le musée Minal, conçu dès l’origine pour cet usage, ouvre au public le 26 août 1923.",
+    "storyTitle": "Château, principauté et industrie",
+    "story": "Héricourt est mentionnée dès 1173, lorsqu’une charte cite pour la première fois la ville et son château. La forteresse médiévale occupait une hauteur au nord du bourg et était protégée par des remparts, des tours et un fossé alimenté en eau. Démantelée en grande partie au XVIIIe siècle, elle a laissé une grosse tour qui demeure le témoin le plus visible du château. Héricourt partage longtemps l’histoire de la principauté de Montbéliard et conserve une tradition protestante ; la ville devient française en 1748. Au XIXe siècle, l’industrie textile en fait un centre industriel important, tandis que le fort du Mont-Vaudois rappelle l’histoire militaire du territoire après 1870. Une autre page se découvre au musée Minal, construit spécialement pour accueillir la collection léguée à la ville par les époux Minal et inauguré en 1923. Sa façade de brique et de pierre est singulière dans la région.",
     "factLabel": "Le saviez-vous ?",
-    "fact": "L’hôtel de ville d’Héricourt et son petit clocheton",
+    "fact": "Le musée Minal, conçu dès l’origine pour cet usage, ouvre au public le 26 août 1923.",
     "photoCredit": "Photo: A.BourgeoisP · CC BY-SA 4.0",
     "back": {
       "cs": "Zpět do Bourgogne-Franche-Comté",
@@ -135,7 +139,8 @@ const T={
       "fr": "Retour en Bourgogne-Franche-Comté",
       "it": "Torna in Borgogna-Franca Contea",
       "nl": "Terug naar Bourgogne-Franche-Comté"
-    }
+    },
+    "imageAlt": "L’hôtel de ville d’Héricourt et son petit clocheton"
   },
   "it": {
     "locale": "it_IT",
@@ -147,10 +152,10 @@ const T={
     "lead": "Héricourt si trova tra Belfort e Montbéliard, dove si incontrano fortificazioni medievali, storia religiosa e industria tessile.",
     "support": "La mappa si apre nel centro storico; gli altri punti riflettono l’attuale copertura geografica di Europe Explorer.",
     "cta": "Esplora Héricourt sulla mappa",
-    "storyTitle": "Héricourt è documentata dal 1173, quando una carta menziona per la prima volta la città e il suo castello. La fortezza medievale sorgeva su un’altura a nord dell’abitato, protetta da mura, torri e un fossato alimentato da una sorgente. Nel XVIII secolo fu in gran parte smantellata; rimase la grande torre, oggi la testimonianza più evidente del castello. La città condivise a lungo la storia del principato di Montbéliard e mantenne una tradizione protestante; divenne francese nel 1748. Nel XIX secolo l’industria tessile trasformò Héricourt in un importante centro industriale, mentre il forte del Mont-Vaudois ricorda la storia militare della regione dopo il 1870. Un capitolo diverso è raccontato dal Museo Minal, costruito appositamente per ospitare la collezione d’arte donata alla città dai coniugi Minal e aperto nel 1923. La facciata in mattoni e pietra è insolita nel paesaggio locale.",
-    "story": "Il Museo Minal fu progettato fin dall’inizio come museo e aprì al pubblico il 26 agosto 1923.",
+    "storyTitle": "Castello, principato e industria",
+    "story": "Héricourt è documentata dal 1173, quando una carta menziona per la prima volta la città e il suo castello. La fortezza medievale sorgeva su un’altura a nord dell’abitato, protetta da mura, torri e un fossato alimentato da una sorgente. Nel XVIII secolo fu in gran parte smantellata; rimase la grande torre, oggi la testimonianza più evidente del castello. La città condivise a lungo la storia del principato di Montbéliard e mantenne una tradizione protestante; divenne francese nel 1748. Nel XIX secolo l’industria tessile trasformò Héricourt in un importante centro industriale, mentre il forte del Mont-Vaudois ricorda la storia militare della regione dopo il 1870. Un capitolo diverso è raccontato dal Museo Minal, costruito appositamente per ospitare la collezione d’arte donata alla città dai coniugi Minal e aperto nel 1923. La facciata in mattoni e pietra è insolita nel paesaggio locale.",
     "factLabel": "Lo sapevi?",
-    "fact": "Il municipio di Héricourt con il piccolo campanile sul tetto",
+    "fact": "Il Museo Minal fu progettato fin dall’inizio come museo e aprì al pubblico il 26 agosto 1923.",
     "photoCredit": "Photo: A.BourgeoisP · CC BY-SA 4.0",
     "back": {
       "cs": "Zpět do Bourgogne-Franche-Comté",
@@ -160,7 +165,8 @@ const T={
       "fr": "Retour en Bourgogne-Franche-Comté",
       "it": "Torna in Borgogna-Franca Contea",
       "nl": "Terug naar Bourgogne-Franche-Comté"
-    }
+    },
+    "imageAlt": "Il municipio di Héricourt con il piccolo campanile sul tetto"
   },
   "nl": {
     "locale": "nl_NL",
@@ -172,10 +178,10 @@ const T={
     "lead": "Héricourt ligt tussen Belfort en Montbéliard, waar middeleeuwse verdedigingswerken, religieuze geschiedenis en textielindustrie samenkomen.",
     "support": "De kaart opent in het historische centrum; andere punten weerspiegelen de huidige geografische dekking van Europe Explorer.",
     "cta": "Ontdek Héricourt op de kaart",
-    "storyTitle": "Héricourt wordt al in 1173 genoemd, wanneer een oorkonde voor het eerst de stad en haar kasteel vermeldt. De middeleeuwse vesting stond op hoger terrein ten noorden van de stad en werd beschermd door muren, torens en een met bronwater gevulde gracht. In de achttiende eeuw werd het grootste deel afgebroken; alleen de grote toren bleef over als duidelijkste herinnering aan het kasteel. Héricourt deelde lange tijd de geschiedenis van het vorstendom Montbéliard en behield een protestantse traditie; in 1748 werd de stad Frans. In de negentiende eeuw maakte de textielindustrie Héricourt tot een belangrijk industrieel centrum. Fort du Mont-Vaudois herinnert aan de militaire geschiedenis van de streek na 1870. Een ander hoofdstuk vertelt het Minalmuseum, dat speciaal werd gebouwd voor de kunstcollectie die het echtpaar Minal aan de stad naliet en in 1923 werd geopend. De gevel van baksteen en natuursteen is bijzonder in de regio.",
-    "story": "Het Minalmuseum werd speciaal als museum ontworpen en op 26 augustus 1923 voor het publiek geopend.",
+    "storyTitle": "Kasteel, vorstendom en industrie",
+    "story": "Héricourt wordt al in 1173 genoemd, wanneer een oorkonde voor het eerst de stad en haar kasteel vermeldt. De middeleeuwse vesting stond op hoger terrein ten noorden van de stad en werd beschermd door muren, torens en een met bronwater gevulde gracht. In de achttiende eeuw werd het grootste deel afgebroken; alleen de grote toren bleef over als duidelijkste herinnering aan het kasteel. Héricourt deelde lange tijd de geschiedenis van het vorstendom Montbéliard en behield een protestantse traditie; in 1748 werd de stad Frans. In de negentiende eeuw maakte de textielindustrie Héricourt tot een belangrijk industrieel centrum. Fort du Mont-Vaudois herinnert aan de militaire geschiedenis van de streek na 1870. Een ander hoofdstuk vertelt het Minalmuseum, dat speciaal werd gebouwd voor de kunstcollectie die het echtpaar Minal aan de stad naliet en in 1923 werd geopend. De gevel van baksteen en natuursteen is bijzonder in de regio.",
     "factLabel": "Wist je dat?",
-    "fact": "Het stadhuis van Héricourt met de kleine dakruiter",
+    "fact": "Het Minalmuseum werd speciaal als museum ontworpen en op 26 augustus 1923 voor het publiek geopend.",
     "photoCredit": "Photo: A.BourgeoisP · CC BY-SA 4.0",
     "back": {
       "cs": "Zpět do Bourgogne-Franche-Comté",
@@ -185,7 +191,8 @@ const T={
       "fr": "Retour en Bourgogne-Franche-Comté",
       "it": "Torna in Borgogna-Franca Contea",
       "nl": "Terug naar Bourgogne-Franche-Comté"
-    }
+    },
+    "imageAlt": "Het stadhuis van Héricourt met de kleine dakruiter"
   }
 }
 
