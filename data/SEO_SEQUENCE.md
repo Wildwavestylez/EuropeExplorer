@@ -2769,8 +2769,8 @@ První společně potvrzené destinace v pořadí výroby:
 2738. Lannion — HOTOVO
 2739. Quimper — HOTOVO
 2740. Brest — HOTOVO
-2741. Rennes
-2742. Saint-Malo
+2741. Rennes — HOTOVO
+2742. Saint-Malo — HOTOVO
 2743. Vannes
 2744. Lorient
 
