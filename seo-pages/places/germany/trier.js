@@ -1,4 +1,4 @@
-// Force incremental static HTML refresh after the verified Wikimedia photo-index update d1a8a7e4.
+// Force incremental static HTML refresh after localized H1/title corrections a12b403a.
 import relations from '../../../data/geography/relations/de-trier.json' with { type: 'json' }
 const SITE='https://europe-explorer.org'
 const SLUG='/places/germany/trier'
