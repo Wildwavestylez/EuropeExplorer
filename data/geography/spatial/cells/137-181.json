@@ -1,0 +1,73 @@
+{
+  "cell_id": "137-181",
+  "bounds": {
+    "minLat": 47,
+    "maxLat": 48,
+    "minLon": 1,
+    "maxLon": 2
+  },
+  "destinations": [
+    {
+      "id": "fr-blois",
+      "name": "Blois",
+      "route": "/places/france/blois",
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.5861,
+        "lon": 1.3359
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Blois",
+        "de": "Blois",
+        "en": "Blois",
+        "es": "Blois",
+        "fr": "Blois",
+        "it": "Blois",
+        "nl": "Blois"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "fr-romorantin-lanthenay",
+      "name": "Romorantin-Lanthenay",
+      "route": "/places/france/romorantin-lanthenay",
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.3585,
+        "lon": 1.748
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Romorantin-Lanthenay",
+        "de": "Romorantin-Lanthenay",
+        "en": "Romorantin-Lanthenay",
+        "es": "Romorantin-Lanthenay",
+        "fr": "Romorantin-Lanthenay",
+        "it": "Romorantin-Lanthenay",
+        "nl": "Romorantin-Lanthenay"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}
