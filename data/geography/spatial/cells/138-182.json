@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "fr-evry-courcouronnes",
+      "name": "Évry-Courcouronnes",
+      "route": "/places/france/evry-courcouronnes",
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.62491,
+        "lon": 2.43027
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Évry-Courcouronnes",
+        "de": "Évry-Courcouronnes",
+        "en": "Évry-Courcouronnes",
+        "es": "Évry-Courcouronnes",
+        "fr": "Évry-Courcouronnes",
+        "it": "Évry-Courcouronnes",
+        "nl": "Évry-Courcouronnes"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "fr-meaux",
       "name": "Meaux",
       "route": "/places/france/meaux",

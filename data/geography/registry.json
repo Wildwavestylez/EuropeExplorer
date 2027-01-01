@@ -1,5 +1,5 @@
 {
-  "registry_version": 1958,
+  "registry_version": 1959,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2027-01-01",
   "supported_languages": [
@@ -104040,6 +104040,75 @@
       "editorial_summary": "Saint-Germain-en-Laye, královská rezidence západně od Paříže, spojuje renesanční zámek, archeologické muzeum a Velkou terasu nad údolím Seiny.",
       "source_notes": "City history: castle foundation around 1122 under Louis VI, expansion under Louis IX, Renaissance reconstruction from 1539 under Francis I, Louis XIV's birth and court departure for Versailles in 1682; Le Nôtre terrace 1668–1675; museum established in 1862 by Napoleon III.",
       "created_from": "seo_sequence_2639",
+      "created_by": "Europe Explorer editorial workflow"
+    },
+    {
+      "id": "fr-evry-courcouronnes",
+      "name": "Évry-Courcouronnes",
+      "country_code": "FR",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/evry-courcouronnes",
+      "source_file": "seo-pages/places/france/evry-courcouronnes.js",
+      "coordinates": {
+        "lat": 48.62491,
+        "lon": 2.43027
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Évry-Courcouronnes",
+        "de": "Évry-Courcouronnes",
+        "en": "Évry-Courcouronnes",
+        "es": "Évry-Courcouronnes",
+        "fr": "Évry-Courcouronnes",
+        "it": "Évry-Courcouronnes",
+        "nl": "Évry-Courcouronnes"
+      },
+      "aliases": [
+        "Evry-Courcouronnes",
+        "Évry",
+        "Courcouronnes"
+      ],
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Entr%C3%A9e_de_l%27all%C3%A9e_Alexandre_Dumas_en_D%C3%A9cembre%2C_Parc_du_Coquibus%2C_%C3%89vry-Courcouronnes.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Entr%C3%A9e_de_l%27all%C3%A9e_Alexandre_Dumas_en_D%C3%A9cembre,_Parc_du_Coquibus,_%C3%89vry-Courcouronnes.jpg",
+        "author": "Samulus.i.n",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 4302,
+        "height": 2860
+      },
+      "sources": [
+        "https://evrycourcouronnes.fr/wp-content/uploads/2021/09/EC_Mag11.pdf#page=30",
+        "https://evrycourcouronnes.fr/app/uploads/2024/08/charte_commune_nouvelle_2018.pdf#page=2",
+        "https://evrycourcouronnes.fr/app/uploads/2024/11/DP_Action-Coeur-de-Ville_Evry-Courcouronnes_mars24_bd_ok.pdf#page=5",
+        "https://evrycourcouronnes.fr/wp-content/uploads/2021/09/Ec_Mag04.pdf#page=12",
+        "https://commons.wikimedia.org/wiki/File:Entr%C3%A9e_de_l%27all%C3%A9e_Alexandre_Dumas_en_D%C3%A9cembre,_Parc_du_Coquibus,_%C3%89vry-Courcouronnes.jpg"
+      ],
+      "official_sources": [
+        "https://evrycourcouronnes.fr/wp-content/uploads/2021/09/EC_Mag11.pdf#page=30",
+        "https://evrycourcouronnes.fr/app/uploads/2024/08/charte_commune_nouvelle_2018.pdf#page=2",
+        "https://evrycourcouronnes.fr/app/uploads/2024/11/DP_Action-Coeur-de-Ville_Evry-Courcouronnes_mars24_bd_ok.pdf#page=5",
+        "https://evrycourcouronnes.fr/wp-content/uploads/2021/09/Ec_Mag04.pdf#page=12"
+      ],
+      "editorial_notes": "Map centre: Place des Droits de l’Homme et du Citoyen, 48.62491, 2.43027, zoom 16. Hero photo: Parc du Coquibus avenue, Samulus.i.n, CC BY-SA 4.0, Wikimedia Commons; original 4302×2860. Parent Île-de-France. France postal-code layer not yet available.",
+      "editorial_summary": "Évry-Courcouronnes vzniklo jako nové město kolem Paříže a v roce 2019 spojilo dvě obce. Jeho moderní urbanismus připomínají vyvýšené pěší trasy a občanské centrum s katedrálou od Maria Botty.",
+      "source_notes": "City magazine: Évry selected as prefecture in 1965, construction began 1968 and prefecture inaugurated 1971. 1990s Place des Droits de l’Homme et du Citoyen civic centre includes town hall, chamber of commerce and Mario Botta cathedral (1995). Évry and Courcouronnes merged 1 January 2019.",
+      "created_from": "seo_sequence_2640",
       "created_by": "Europe Explorer editorial workflow"
     }
   ],
