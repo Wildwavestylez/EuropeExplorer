@@ -551,6 +551,7 @@ export function selectTestPlan(changedFiles, { globalRegistryChanged = true, loc
     runSpatialTests,
     runLocal,
     runFullGeography,
+    registryChanged: changedFiles.includes('data/geography/registry.json') || changedFiles.includes('data/geography/regions.json'),
     runBuild: runBuild || hasApplicationChange,
     skipApplicationChecks: !hasNonDocumentationChange,
     staticSeoTargetIds: [...staticSeoTargetIds].sort(),
@@ -632,7 +633,7 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
     }
   }
   const plan = selectTestPlan(changed, { globalRegistryChanged, localRegistryChanged, changedContractRoutes })
-  plan.registryChanged = changed.includes('data/geography/registry.json')
+  plan.registryChanged = changed.includes('data/geography/registry.json') || changed.includes('data/geography/regions.json')
   plan.pendingRegistrationChanged = changed.some(file => file.startsWith('data/geography/pending-destination-additions/') && file.endsWith('.json'))
   if (outputFlag === '--github-output' && outputPath) writeGithubOutput(outputPath, plan)
   console.log(JSON.stringify({ changed, ...plan }, null, 2))
