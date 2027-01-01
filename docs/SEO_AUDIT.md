@@ -2,15 +2,16 @@
 
 ## Regional hub isolation
 
-Active regional hubs checked: 91 | Map points found: 0 | Own Nearest 8 shards found: 0 | Incoming Nearest 8 references found: 0
+Active regional hubs checked: 93 | Map points found: 0 | Own Nearest 8 shards found: 0 | Incoming Nearest 8 references found: 0
 
-Generated: 2026-12-31 | Registry active published/source_implemented pages: 1498 | Expected locale pages: 10486
+Generated: 2027-01-01 | Registry active published/source_implemented pages: 1498 | Expected locale pages: 10486
 
 ## Findings by type
 
 | Type | Count |
 |---|---:|
-| photo-missing-registry | 32 |
+| photo-missing-registry | 30 |
+| regional-photo-present | 1 |
 
 ## Findings by country / area
 
@@ -27,7 +28,7 @@ Generated: 2026-12-31 | Registry active published/source_implemented pages: 1498
 | IT/it-molise | 1 |
 | IT/it-toscana | 1 |
 | IT/it-valle-daosta | 1 |
-| IT/— | 6 |
+| IT/— | 5 |
 | SK/Trenčianský kraj | 2 |
 
 ## Page-level findings
@@ -91,12 +92,11 @@ Generated: 2026-12-31 | Registry active published/source_implemented pages: 1498
 
 ### IT/—
 
-- **it-friuli-venezia-giulia — Friuli-Venezia Giulia** [*] photo-missing-registry
 - **it-codroipo — Codroipo** [*] photo-missing-registry
 - **it-pordenone — Pordenone** [*] photo-missing-registry
 - **it-forli — Forlì** [*] photo-missing-registry
 - **it-fara-in-sabina — Fara in Sabina** [*] photo-missing-registry
-- **it-campania — Campania** [*] photo-missing-registry
+- **it-sardegna — Sardegna** [*] regional-photo-present — Regional hub must not have a hero photo or reusable photo-index entry
 
 ### SK/Trenčianský kraj
 
