@@ -2760,12 +2760,12 @@ První společně potvrzené destinace v pořadí výroby:
 2730. Laval — HOTOVO
 2731. Château-Gontier-sur-Mayenne — HOTOVO
 2732. Le Mans — HOTOVO
-2733. La Flèche
-2734. La Roche-sur-Yon
-2735. Les Sables-d'Olonne
+2733. La Flèche — HOTOVO
+2734. La Roche-sur-Yon — HOTOVO
+2735. Les Sables-d'Olonne — HOTOVO
 
-2736. Bretagne
-2737. Saint-Brieuc
+2736. Bretagne — HOTOVO
+2737. Saint-Brieuc — HOTOVO
 2738. Lannion
 2739. Quimper
 2740. Brest
