@@ -65,7 +65,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git restore docs/SEO_AUDIT.md
-          git add seo-pages/places/${{ steps.mode.outputs.country_slug }} data/geography/destination-photos.json artifacts/seo-fix-batch-${{ steps.mode.outputs.country_code }}-report.json
+          git add seo-pages/places/${{ steps.mode.outputs.country_slug }} data/geography/destination-photos.json data/geography/registry.json artifacts/seo-fix-batch-${{ steps.mode.outputs.country_code }}-report.json
           if git diff --cached --quiet; then echo "No verified photo changes to commit."; exit 0; fi
           git commit -m "seo: apply verified ${{ steps.mode.outputs.country_code }} photo batch"
           git status --short
