@@ -1,4 +1,5 @@
 name: SEO photo repair batch (country)
+# Apply commits also remove legacy photos from every active regional hub source and registry record.
 on:
   push:
     branches: [main]
