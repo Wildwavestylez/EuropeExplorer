@@ -30,7 +30,8 @@
     "sitemap:generate": "node scripts/generate-sitemap.mjs",
     "sitemap:check": "node scripts/generate-sitemap.mjs --check",
     "static-seo:check": "node scripts/geography/check-static-seo.mjs",
-    "geography:registration:check": "node scripts/geography/validate-completed-pages.mjs"
+    "geography:registration:check": "node scripts/geography/validate-completed-pages.mjs",
+    "geography:photos:live-check": "node scripts/geography/check-photo-urls.mjs"
   },
   "dependencies": {
     "leaflet": "^1.9.4",
