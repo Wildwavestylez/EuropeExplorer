@@ -1,0 +1,67 @@
+{
+  "id": "fr-le-havre",
+  "name": "Le Havre",
+  "country_code": "FR",
+  "type": "city",
+  "significance_tier": "tier_2",
+  "record_status": "active",
+  "publication_status": "source_implemented",
+  "deployment_verified": false,
+  "indexing_status": "unknown",
+  "route": "/places/france/le-havre",
+  "source_file": "seo-pages/places/france/le-havre.js",
+  "coordinates": {
+    "lat": 49.4944,
+    "lon": 0.1079
+  },
+  "parent_id": null,
+  "discovery_scope": "global",
+  "supported_languages": [
+    "cs",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "nl"
+  ],
+  "localized_names": {
+    "cs": "Le Havre",
+    "de": "Le Havre",
+    "en": "Le Havre",
+    "es": "Le Havre",
+    "fr": "Le Havre",
+    "it": "Le Havre",
+    "nl": "Le Havre"
+  },
+  "aliases": [
+    "Le Havre",
+    "Le Havre, Seine-Maritime",
+    "Le Havre, France"
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/4/46/LeHavre.jpg",
+    "filePage": "https://commons.wikimedia.org/wiki/File:LeHavre.jpg",
+    "author": "Erik Levilly / Ville du Havre",
+    "license": "CC BY 1.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/1.0/",
+    "width": 1777,
+    "height": 1192
+  },
+  "sources": [
+    "https://whc.unesco.org/en/list/1181",
+    "https://www.lehavre.fr/",
+    "https://www.normandie-tourisme.fr/les-incontournables/le-havre/",
+    "https://commons.wikimedia.org/wiki/File:LeHavre.jpg"
+  ],
+  "official_sources": [
+    "https://whc.unesco.org/en/list/1181",
+    "https://www.lehavre.fr/",
+    "https://www.normandie-tourisme.fr/les-incontournables/le-havre/"
+  ],
+  "editorial_notes": "Map centre: Hôtel de Ville, Place de l’Hôtel de Ville, 49.4944, 0.1079, zoom 16. Hero photo: Wikimedia Commons, author Erik Levilly / Ville du Havre, CC BY 1.0. Regional guide: Normandie. France postal-code layer not yet available.",
+  "editorial_summary": "Le Havre spojuje přístav založený roku 1517, poválečnou obnovu Augusta Perreta zapsanou UNESCO a výraznou věž kostela Saint-Joseph.",
+  "source_notes": "City history and heritage facts are based on the official tourism and heritage sources listed; image metadata and licence are from the linked Wikimedia Commons file.",
+  "created_from": "SEO_SEQUENCE item 2665",
+  "created_by": "Europe Explorer editorial workflow"
+}

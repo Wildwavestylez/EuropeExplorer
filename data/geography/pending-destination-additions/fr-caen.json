@@ -1,0 +1,69 @@
+{
+  "id": "fr-caen",
+  "name": "Caen",
+  "country_code": "FR",
+  "type": "city",
+  "significance_tier": "tier_2",
+  "record_status": "active",
+  "publication_status": "source_implemented",
+  "deployment_verified": false,
+  "indexing_status": "unknown",
+  "route": "/places/france/caen",
+  "source_file": "seo-pages/places/france/caen.js",
+  "coordinates": {
+    "lat": 49.1829,
+    "lon": -0.3707
+  },
+  "parent_id": null,
+  "discovery_scope": "global",
+  "supported_languages": [
+    "cs",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "nl"
+  ],
+  "localized_names": {
+    "cs": "Caen",
+    "de": "Caen",
+    "en": "Caen",
+    "es": "Caen",
+    "fr": "Caen",
+    "it": "Caen",
+    "nl": "Caen"
+  },
+  "aliases": [
+    "Caen",
+    "Caen, Calvados",
+    "Caen, France"
+  ],
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/73/Caen_Ch%C3%A2teau_de_Caen_Blick_auf_die_Abbaye_aux_Hommes.jpg",
+    "filePage": "https://commons.wikimedia.org/wiki/File:Caen_Ch%C3%A2teau_de_Caen_Blick_auf_die_Abbaye_aux_Hommes.jpg",
+    "author": "Zairon",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "width": 4584,
+    "height": 3199
+  },
+  "sources": [
+    "https://caen.fr/visiter-labbaye-aux-hommes",
+    "https://musee-de-normandie.caen.fr/le-chateau-de-caen",
+    "https://caen.fr/annuaire-equipement/abbaye-aux-dames",
+    "https://en.normandie-tourisme.fr/unmissable-sites/caen/",
+    "https://commons.wikimedia.org/wiki/File:Caen_Ch%C3%A2teau_de_Caen_Blick_auf_die_Abbaye_aux_Hommes.jpg"
+  ],
+  "official_sources": [
+    "https://caen.fr/visiter-labbaye-aux-hommes",
+    "https://musee-de-normandie.caen.fr/le-chateau-de-caen",
+    "https://caen.fr/annuaire-equipement/abbaye-aux-dames",
+    "https://en.normandie-tourisme.fr/unmissable-sites/caen/"
+  ],
+  "editorial_notes": "Map centre: Château de Caen, Rue des Fossés Saint-Julien, 49.1829, -0.3707, zoom 16. Hero photo: Wikimedia Commons, author Zairon, CC BY-SA 4.0. Regional guide: Normandie. France postal-code layer not yet available.",
+  "editorial_summary": "Caen je městem Viléma Dobyvatele, hradu z 11. století, opatství Abbaye-aux-Hommes a Abbaye-aux-Dames i poválečné obnovy.",
+  "source_notes": "City history and heritage facts are based on the official tourism and heritage sources listed; image metadata and licence are from the linked Wikimedia Commons file.",
+  "created_from": "SEO_SEQUENCE item 2666",
+  "created_by": "Europe Explorer editorial workflow"
+}
