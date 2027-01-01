@@ -5884,7 +5884,11 @@
         "fr-vesoul",
         "fr-hericourt",
         "fr-macon",
-        "fr-chalon-sur-saone"
+        "fr-chalon-sur-saone",
+        "fr-auxerre",
+        "fr-sens",
+        "fr-belfort",
+        "fr-delle"
       ],
       "child_region_ids": [],
       "supported_languages": [
@@ -5913,6 +5917,47 @@
       ],
       "editorial_notes": "Administrative region created by the 2016 merger of Burgundy and Franche-Comté. Text-only regional hub: no hero photo, no map point, no map CTA and no Nearest 8 relations. City guides are linked as editorial cards.",
       "created_from": "SEO_SEQUENCE item 2695"
+    },
+    {
+      "id": "fr-centre-val-de-loire",
+      "name": "Centre-Val de Loire",
+      "country_codes": [
+        "FR"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/centre-val-de-loire",
+      "source_file": "seo-pages/places/france/centre-val-de-loire.js",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Centre-Val de Loire",
+        "de": "Centre-Val de Loire",
+        "en": "Centre-Val de Loire",
+        "es": "Centro-Valle del Loira",
+        "fr": "Centre-Val de Loire",
+        "it": "Centro-Valle della Loira",
+        "nl": "Centre-Val de Loire"
+      },
+      "aliases": [
+        "Centre-Val de Loire",
+        "Centre",
+        "Loire Valley"
+      ],
+      "editorial_notes": "Administrative region of central France. Text-only regional hub: no hero photo, no map point, no map CTA and no Nearest 8 relations. City guides will be added in sequence.",
+      "created_from": "SEO_SEQUENCE item 2712"
     }
   ]
 }

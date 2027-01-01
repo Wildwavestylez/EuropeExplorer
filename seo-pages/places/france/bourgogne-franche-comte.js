@@ -67,6 +67,22 @@ const LANGS = {
       [
         "Chalon-sur-Saône",
         "/places/france/chalon-sur-saone"
+      ],
+      [
+        "Auxerre",
+        "/places/france/auxerre"
+      ],
+      [
+        "Sens",
+        "/places/france/sens"
+      ],
+      [
+        "Belfort",
+        "/places/france/belfort"
+      ],
+      [
+        "Delle",
+        "/places/france/delle"
       ]
     ]
   },
@@ -131,6 +147,22 @@ const LANGS = {
       [
         "Chalon-sur-Saône",
         "/places/france/chalon-sur-saone"
+      ],
+      [
+        "Auxerre",
+        "/places/france/auxerre"
+      ],
+      [
+        "Sens",
+        "/places/france/sens"
+      ],
+      [
+        "Belfort",
+        "/places/france/belfort"
+      ],
+      [
+        "Delle",
+        "/places/france/delle"
       ]
     ]
   },
@@ -195,6 +227,22 @@ const LANGS = {
       [
         "Chalon-sur-Saône",
         "/places/france/chalon-sur-saone"
+      ],
+      [
+        "Auxerre",
+        "/places/france/auxerre"
+      ],
+      [
+        "Sens",
+        "/places/france/sens"
+      ],
+      [
+        "Belfort",
+        "/places/france/belfort"
+      ],
+      [
+        "Delle",
+        "/places/france/delle"
       ]
     ]
   },
@@ -259,6 +307,22 @@ const LANGS = {
       [
         "Chalon-sur-Saône",
         "/places/france/chalon-sur-saone"
+      ],
+      [
+        "Auxerre",
+        "/places/france/auxerre"
+      ],
+      [
+        "Sens",
+        "/places/france/sens"
+      ],
+      [
+        "Belfort",
+        "/places/france/belfort"
+      ],
+      [
+        "Delle",
+        "/places/france/delle"
       ]
     ]
   },
@@ -323,6 +387,22 @@ const LANGS = {
       [
         "Chalon-sur-Saône",
         "/places/france/chalon-sur-saone"
+      ],
+      [
+        "Auxerre",
+        "/places/france/auxerre"
+      ],
+      [
+        "Sens",
+        "/places/france/sens"
+      ],
+      [
+        "Belfort",
+        "/places/france/belfort"
+      ],
+      [
+        "Delle",
+        "/places/france/delle"
       ]
     ]
   },
@@ -387,6 +467,22 @@ const LANGS = {
       [
         "Chalon-sur-Saône",
         "/places/france/chalon-sur-saone"
+      ],
+      [
+        "Auxerre",
+        "/places/france/auxerre"
+      ],
+      [
+        "Sens",
+        "/places/france/sens"
+      ],
+      [
+        "Belfort",
+        "/places/france/belfort"
+      ],
+      [
+        "Delle",
+        "/places/france/delle"
       ]
     ]
   },
@@ -451,6 +547,22 @@ const LANGS = {
       [
         "Chalon-sur-Saône",
         "/places/france/chalon-sur-saone"
+      ],
+      [
+        "Auxerre",
+        "/places/france/auxerre"
+      ],
+      [
+        "Sens",
+        "/places/france/sens"
+      ],
+      [
+        "Belfort",
+        "/places/france/belfort"
+      ],
+      [
+        "Delle",
+        "/places/france/delle"
       ]
     ]
   }
