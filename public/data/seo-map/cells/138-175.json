@@ -1,0 +1,40 @@
+{
+  "cell_id": "138-175",
+  "bounds": {
+    "minLat": 48,
+    "maxLat": 49,
+    "minLon": -5,
+    "maxLon": -4
+  },
+  "destinations": [
+    {
+      "id": "fr-brest",
+      "name": "Brest",
+      "localized_names": {
+        "cs": "Brest",
+        "de": "Brest",
+        "en": "Brest",
+        "es": "Brest",
+        "fr": "Brest",
+        "it": "Brest",
+        "nl": "Brest"
+      },
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.3905,
+        "lon": -4.4861
+      },
+      "route": "/places/france/brest",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    }
+  ]
+}
