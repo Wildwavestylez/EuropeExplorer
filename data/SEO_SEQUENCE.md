@@ -2793,7 +2793,7 @@ První společně potvrzené destinace v pořadí výroby:
 2761. Villeneuve-sur-Lot — HOTOVO
 2762. Pau — HOTOVO
 2763. Bayonne — HOTOVO
-2764. Niort
+2764. Niort — HOTOVO
 2765. Bressuire
 2766. Poitiers
 2767. Châtellerault
