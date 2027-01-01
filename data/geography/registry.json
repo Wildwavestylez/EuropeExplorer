@@ -1,5 +1,5 @@
 {
-  "registry_version": 2036,
+  "registry_version": 2037,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2027-01-01",
   "supported_languages": [
@@ -109221,6 +109221,71 @@
       "editorial_summary": "Romorantin-Lanthenay is the historic heart of Sologne, a landscape of forests, ponds and wetlands. The first written record dates from the late twelfth century; in 1196 the town received a charter of liberties, and fortifications rose on the right bank of the Sauldre. At the end of the fifteenth century, Jean d’Angoulême commissioned a new castle. Only parts of a tower and the riverside Prison Tower survive from that residence. In the nineteenth and twentieth centuries, the Normant textile works made Romorantin an industrial town, leaving a legacy in its former factory district and the mansion of the family that owned the business. From the 1970s, Matra Automobile added a new chapter to this technical history. Its museum displays around seventy vehicles, from racing cars to experimental prototypes. The Musée de Sologne occupies historic watermills on the Sauldre and explores local nature, rural life and the region’s economy. Romorantin brings together medieval origins, industrial innovation and the landscapes of Sologne.",
       "source_notes": "Official municipal, tourism and museum sources; Wikimedia Commons author, file and license metadata checked.",
       "created_from": "SEO_SEQUENCE item 2722",
+      "created_by": "Europe Explorer editorial workflow"
+    },
+    {
+      "id": "fr-orleans",
+      "name": "Orléans",
+      "country_code": "FR",
+      "type": "city",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/orleans",
+      "source_file": "seo-pages/places/france/orleans.js",
+      "coordinates": {
+        "lat": 47.9025,
+        "lon": 1.9062
+      },
+      "parent_id": "fr-centre-val-de-loire",
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Orléans",
+        "de": "Orléans",
+        "en": "Orléans",
+        "es": "Orléans",
+        "fr": "Orléans",
+        "it": "Orléans",
+        "nl": "Orléans"
+      },
+      "aliases": [
+        "Orléans",
+        "Orleans, France",
+        "Orléans, Loiret",
+        "Orléans, Centre-Val de Loire"
+      ],
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Orl%C3%A9ans_Cath%C3%A9drale_Sainte-Croix_Fassade_10.jpg?width=1600",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Orléans_Cathédrale_Sainte-Croix_Fassade_10.jpg",
+        "author": "Zairon",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 4335,
+        "height": 3342
+      },
+      "sources": [
+        "https://www.loirevalley-france.co.uk/discover/strolling-around-our-cities-and-villages/orleans-the-river-city/",
+        "https://www.orleans-metropole.fr/",
+        "https://commons.wikimedia.org/wiki/File:Orléans_Cathédrale_Sainte-Croix_Fassade_10.jpg"
+      ],
+      "official_sources": [
+        "https://www.loirevalley-france.co.uk/discover/strolling-around-our-cities-and-villages/orleans-the-river-city/",
+        "https://www.orleans-metropole.fr/"
+      ],
+      "editorial_notes": "Orléans is a city in Centre-Val de Loire. Seven-language landing page follows the approved Plzeň layout.",
+      "editorial_summary": "Orléans stands on the northern bank of the Loire, where the river shaped trade and defence for centuries. Its identity is inseparable from Joan of Arc: in 1429 she helped bring the English siege to an end, a story remembered at Place du Martroi and the Maison de Jeanne d’Arc. Above the historic centre rises Sainte-Croix Cathedral. After damage during the Wars of Religion, its Gothic structure was rebuilt from the early seventeenth century. Stained-glass windows include scenes from Joan’s life and reflect the city’s long civic memory. Old streets lead towards the riverfront, historic town houses and museums. Orléans brings together the legacy of a decisive medieval episode with the everyday rhythm of a lively river city and a gateway to the Loire Valley.",
+      "source_notes": "Official Loire Valley tourism source documents Joan of Arc and the city; Wikimedia Commons confirms Zairon, 4335x3342 and CC BY-SA 4.0.",
+      "created_from": "SEO_SEQUENCE item 2723",
       "created_by": "Europe Explorer editorial workflow"
     }
   ],

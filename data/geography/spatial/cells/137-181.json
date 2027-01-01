@@ -39,6 +39,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "fr-orleans",
+      "name": "Orléans",
+      "route": "/places/france/orleans",
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.9025,
+        "lon": 1.9062
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Orléans",
+        "de": "Orléans",
+        "en": "Orléans",
+        "es": "Orléans",
+        "fr": "Orléans",
+        "it": "Orléans",
+        "nl": "Orléans"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "fr-romorantin-lanthenay",
       "name": "Romorantin-Lanthenay",
       "route": "/places/france/romorantin-lanthenay",
