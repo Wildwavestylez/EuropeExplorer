@@ -1,0 +1,42 @@
+{
+  "cell_id": "133-178",
+  "bounds": {
+    "minLat": 43,
+    "maxLat": 44,
+    "minLon": -2,
+    "maxLon": -1
+  },
+  "destinations": [
+    {
+      "id": "fr-dax",
+      "name": "Dax",
+      "route": "/places/france/dax",
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 43.7108,
+        "lon": -1.0528
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Dax",
+        "de": "Dax",
+        "en": "Dax",
+        "es": "Dax",
+        "fr": "Dax",
+        "it": "Dax",
+        "nl": "Dax"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}
