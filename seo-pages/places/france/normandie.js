@@ -7,8 +7,6 @@ const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 
 const LANGS = {
   "cs": {
-{
-  "cs": {
     "locale": "cs_CZ",
     "title": "Normandie – Rouen, pobřeží a dědictví vévodů | Europe Explorer",
     "description": "Objevte Normandii: Rouen, Caen, přístavy, gotická opatství, pobřeží vylodění a krajinu mezi Seinou a Lamanšským průlivem.",
@@ -232,7 +230,9 @@ const LANGS = {
       ]
     ]
   }
-}scapeHtml(value = '') {
+}
+
+function escapeHtml(value = '') {
   return String(value).replace(/[&<>"']/g, char => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[char])
 }
 
@@ -255,7 +255,7 @@ export async function onRequestGet({ params }) {
       '@context': 'https://schema.org',
       '@type': 'TouristDestination',
       name: NAME,
-      alternateName: ['Hauts-de-France', 'Nord-Pas-de-Calais-Picardie', 'Alta Francia'],
+      alternateName: ['Normandie', 'Normandy', 'Normandía'],
       containedInPlace: { '@type': 'Country', name: 'France' },
       description: t.description,
       url: canonical
