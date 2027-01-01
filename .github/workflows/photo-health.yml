@@ -1,5 +1,5 @@
 name: Live photo health
-# Post-apply verification for the complete Wikimedia URL set after the verified global repair batch.
+# Final post-apply verification for the complete Wikimedia URL set after the 8-item repair batch.
 on:
   push:
     branches: [main]

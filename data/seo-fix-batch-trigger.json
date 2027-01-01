@@ -1,84 +1,16 @@
 {
-  "mode": "apply",
-  "batch": "Europe follow-up: 8 residual live photo URL failures",
+  "mode": "dry-run",
+  "batch": "Post-apply verification only",
   "countryCode": "ALL",
   "batchSize": 8,
   "batchOffset": 0,
   "expectedMissing": 0,
   "expectedDuplicatePhotos": 0,
-  "applyAfterReview": true,
+  "applyAfterReview": false,
   "scriptRevision": "country-generic-live-url-repair-json-page-aware",
-  "runNote": "APPLY APPROVED after dry-run 53080709154: all 8/8 manual Commons candidates found, 0 uncertain, dimensions and allowed licenses verified. Includes 5 German pages (Contwig, Einbeck, Speyer, Trier, Zeulenroda-Triebes), Anzio, Brezno and the JSON-backed Liptovský Mikuláš correction. JSON-aware apply script updates page JSON for shared-renderer pages, then regenerates destination-photos.json. Commit on main only.",
+  "runNote": "The 8-item batch was applied successfully in commit d1a8a7e46582e2a3c6353dc62392080c803e238c (8 found, 0 uncertain, 8 applied). Keep this trigger in dry-run mode; no further photo replacement is authorized by this trigger.",
   "reviewedRejectIds": [],
-  "targetSnapshot": [
-    {
-      "id": "de-contwig",
-      "type": "photo-url-broken"
-    },
-    {
-      "id": "de-einbeck",
-      "type": "photo-url-broken"
-    },
-    {
-      "id": "de-speyer",
-      "type": "photo-url-broken"
-    },
-    {
-      "id": "de-trier",
-      "type": "photo-url-broken"
-    },
-    {
-      "id": "de-zeulenroda-triebes",
-      "type": "photo-url-broken"
-    },
-    {
-      "id": "it-anzio",
-      "type": "photo-url-broken"
-    },
-    {
-      "id": "sk-brezno",
-      "type": "photo-url-broken"
-    },
-    {
-      "id": "sk-liptovsky-mikulas",
-      "type": "photo-url-broken"
-    }
-  ],
-  "manualCandidates": {
-    "de-contwig": {
-      "fileTitle": "File:Contwig Ansicht.JPG",
-      "matchNote": "Commons category identifies this as a wide town view of Contwig, Südwestpfalz; exact place-name match and 3165×2144 original."
-    },
-    "de-einbeck": {
-      "fileTitle": "File:Einbeck, Marktplatz 13, 15, 17 20171106 -001.jpg",
-      "matchNote": "The file page identifies the historic Marktplatz buildings 13, 15 and 17 in Einbeck; exact city-centre match."
-    },
-    "de-speyer": {
-      "fileTitle": "File:20140706Speyrer_Dom.jpg",
-      "matchNote": "Existing destination-specific file page for Speyer Cathedral, the defining UNESCO-listed city landmark; regenerate the current original URL."
-    },
-    "de-trier": {
-      "fileTitle": "File:Porta Nigra Trier 01.jpg",
-      "matchNote": "The file page identifies the Porta Nigra in Trier; exact city landmark and CC BY-SA 4.0."
-    },
-    "de-zeulenroda-triebes": {
-      "fileTitle": "File:Rathaus Zeulenroda.JPG",
-      "matchNote": "Existing file page for the Rathaus of Zeulenroda; use the current original URL instead of the failing 1280px thumbnail."
-    },
-    "it-anzio": {
-      "fileTitle": "File:Anzio - casino 1160096.JPG",
-      "matchNote": "The file description explicitly identifies the Anzio Casino known as Il Paradiso del mare, designed by Cesare Bazzani; exact landmark cited in the destination editorial notes."
-    },
-    "sk-brezno": {
-      "fileTitle": "File:Brezno - Štefánikovo nám. č. 13.JPG",
-      "matchNote": "Historic burgher house at Štefánikovo Square in Brezno; Commons file page identifies the town and main-square location, original 3583×2436, CC BY-SA 4.0.",
-      "attribution": "Patrik Kunec"
-    },
-    "sk-liptovsky-mikulas": {
-      "fileTitle": "File:Liptovský Mikuláš, Náměstí Osvoboditelů (květen 2024).jpg",
-      "matchNote": "High-resolution photo of Námestie Osloboditeľov in Liptovský Mikuláš; previously reviewed Commons file page, 4080×2296, CC BY 4.0. Update the shared-renderer page JSON as the source of truth.",
-      "attribution": "Vojtasekd"
-    }
-  },
+  "targetSnapshot": [],
+  "manualCandidates": {},
   "previousDryRunWorkflowRun": 53080709154
 }
