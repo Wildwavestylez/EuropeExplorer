@@ -2780,7 +2780,7 @@ První společně potvrzené destinace v pořadí výroby:
 2748. La Rochelle — HOTOVO
 2749. Rochefort — HOTOVO
 2750. Tulle — HOTOVO
-2751. Brive-la-Gaillarde
+2751. Brive-la-Gaillarde — HOTOVO
 2752. Guéret
 2753. Aubusson
 2754. Périgueux
