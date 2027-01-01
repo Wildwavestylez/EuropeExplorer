@@ -5,7 +5,7 @@ const SLUG='/places/france/cergy'
 const DESTINATION_ID='fr-cergy'
 const CENTER={"lat":"49.03572","lon":"2.06208","zoom":"16"}
 const SUPPORTED=["cs","de","en","es","fr","it","nl"]
-const PHOTO = {"src":"https://upload.wikimedia.org/wikipedia/commons/6/65/Axe_majeur_de_Cergy_P1090788.JPG","filePage":"https://commons.wikimedia.org/wiki/File:Axe_majeur_de_Cergy_P1090788.JPG","author":"Pline","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0/","width":3000,"height":4000}
+const PHOTO = {"src":"https://upload.wikimedia.org/wikipedia/commons/b/b3/Place_des_Colonnes_Hubert_Renaud%2C_Cergy_05.jpg","filePage":"https://commons.wikimedia.org/wiki/File:Place_des_Colonnes_Hubert_Renaud,_Cergy_05.jpg","author":"Sniper Zeta","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","width":3855,"height":2569}
 const REGION_PATH='/places/france/ile-de-france'
 const COUNTRY_PATH='/places/france'
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
