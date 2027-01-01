@@ -2733,12 +2733,12 @@ První společně potvrzené destinace v pořadí výroby:
 2705. Héricourt — HOTOVO
 2706. Mâcon — HOTOVO
 2707. Chalon-sur-Saône — HOTOVO
-2708. Auxerre
-2709. Sens
-2710. Belfort
-2711. Delle
+2708. Auxerre — HOTOVO
+2709. Sens — HOTOVO
+2710. Belfort — HOTOVO
+2711. Delle — HOTOVO
 
-2712. Centre-Val de Loire
+2712. Centre-Val de Loire — HOTOVO
 2713. Bourges
 2714. Vierzon
 2715. Chartres
