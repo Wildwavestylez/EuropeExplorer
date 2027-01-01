@@ -1,0 +1,42 @@
+{
+  "cell_id": "138-183",
+  "bounds": {
+    "minLat": 48,
+    "maxLat": 49,
+    "minLon": 3,
+    "maxLon": 4
+  },
+  "destinations": [
+    {
+      "id": "fr-romilly-sur-seine",
+      "name": "Romilly-sur-Seine",
+      "route": "/places/france/romilly-sur-seine",
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.51967621,
+        "lon": 3.72448325
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Romilly-sur-Seine",
+        "de": "Romilly-sur-Seine",
+        "en": "Romilly-sur-Seine",
+        "es": "Romilly-sur-Seine",
+        "fr": "Romilly-sur-Seine",
+        "it": "Romilly-sur-Seine",
+        "nl": "Romilly-sur-Seine"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}
