@@ -8,7 +8,7 @@
   "expectedDuplicatePhotos": 0,
   "applyAfterReview": false,
   "scriptRevision": "country-generic-live-url-repair-global-complete",
-  "runNote": "Dry-run only. Pre-apply live photo health run 53077064642 found 26 residual broken URLs after the earlier German batch. The 19 non-DE targets were repaired in 588f0ca8. This follow-up covers 7 additional residual URLs: 5 Germany (Contwig, Einbeck, Speyer, Trier, Zeulenroda-Triebes), Italy (Anzio), Slovakia (Brezno). First dry-run found 6/7; Brezno's old file page was not found, so this rerun uses the verified high-resolution Štefánikovo Square file. No apply is authorized until all 7 pass.",
+  "runNote": "Dry-run only. Pre-apply live photo health run 53077064642 found 26 residual broken URLs after the earlier German batch. The 19 non-DE targets were repaired in 588f0ca8. This follow-up covers 7 additional residual URLs: 5 Germany (Contwig, Einbeck, Speyer, Trier, Zeulenroda-Triebes), Italy (Anzio), Slovakia (Brezno). First dry-run found 6/7; Brezno's old file page was not found, so this rerun uses the verified high-resolution Štefánikovo Square file. No apply is authorized until all 7 pass. Brezno attribution is normalized to the photographer's name, Patrik Kunec, rather than the Commons talk-page wrapper text.",
   "reviewedRejectIds": [],
   "targetSnapshot": [
     {
@@ -67,7 +67,8 @@
     },
     "sk-brezno": {
       "fileTitle": "File:Brezno - Štefánikovo nám. č. 13.JPG",
-      "matchNote": "Historic burgher house at Štefánikovo Square in Brezno; Commons file page identifies the town and main-square location, original 3583×2436, CC BY-SA 4.0."
+      "matchNote": "Historic burgher house at Štefánikovo Square in Brezno; Commons file page identifies the town and main-square location, original 3583×2436, CC BY-SA 4.0.",
+      "attribution": "Patrik Kunec"
     }
   }
 }
