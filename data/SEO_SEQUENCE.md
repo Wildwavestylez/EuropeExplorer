@@ -2710,7 +2710,7 @@ První společně potvrzené destinace v pořadí výroby:
 2683. Nancy — HOTOVO
 2684. Vandœuvre-lès-Nancy — HOTOVO
 2685. Bar-le-Duc — HOTOVO
-2686. Verdun
+2686. Verdun — HOTOVO
 2687. Metz
 2688. Thionville
 2689. Strasbourg

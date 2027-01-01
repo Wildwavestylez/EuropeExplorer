@@ -53,6 +53,10 @@ const LANGS = {
         "/places/france/verdun"
       ],
       [
+        "Metz",
+        "/places/france/metz"
+      ],
+      [
         "Saint-Dizier",
         "/places/france/saint-dizier"
       ]
@@ -103,6 +107,10 @@ const LANGS = {
       [
         "Verdun",
         "/places/france/verdun"
+      ],
+      [
+        "Metz",
+        "/places/france/metz"
       ],
       [
         "Saint-Dizier",
@@ -157,6 +165,10 @@ const LANGS = {
         "/places/france/verdun"
       ],
       [
+        "Metz",
+        "/places/france/metz"
+      ],
+      [
         "Saint-Dizier",
         "/places/france/saint-dizier"
       ]
@@ -207,6 +219,10 @@ const LANGS = {
       [
         "Verdun",
         "/places/france/verdun"
+      ],
+      [
+        "Metz",
+        "/places/france/metz"
       ],
       [
         "Saint-Dizier",
@@ -261,6 +277,10 @@ const LANGS = {
         "/places/france/verdun"
       ],
       [
+        "Metz",
+        "/places/france/metz"
+      ],
+      [
         "Saint-Dizier",
         "/places/france/saint-dizier"
       ]
@@ -313,6 +333,10 @@ const LANGS = {
         "/places/france/verdun"
       ],
       [
+        "Metz",
+        "/places/france/metz"
+      ],
+      [
         "Saint-Dizier",
         "/places/france/saint-dizier"
       ]
@@ -363,6 +387,10 @@ const LANGS = {
       [
         "Verdun",
         "/places/france/verdun"
+      ],
+      [
+        "Metz",
+        "/places/france/metz"
       ],
       [
         "Saint-Dizier",

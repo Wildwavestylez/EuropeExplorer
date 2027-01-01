@@ -876,6 +876,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'france/vandoeuvre-les-nancy.js', slug: '/places/france/vandoeuvre-les-nancy', name: 'Vandœuvre-lès-Nancy', lat: '48.6682486', lon: '6.1737704', mapLat: '48.6682486', mapLon: '6.1737704', entityType: 'City', storyMinLength: 700, storyMaxLength: 800, photoPolicy: 'required' },
   { file: 'france/bar-le-duc.js', slug: '/places/france/bar-le-duc', name: 'Bar-le-Duc', lat: '48.7686748', lon: '5.1592559', mapLat: '48.7686748', mapLon: '5.1592559', entityType: 'City', storyMinLength: 700, storyMaxLength: 800, photoPolicy: 'required' },
   { file: 'france/verdun.js', slug: '/places/france/verdun', name: 'Verdun', lat: '49.159425', lon: '5.382011', mapLat: '49.159425', mapLon: '5.382011', entityType: 'City', storyMinLength: 700, storyMaxLength: 800, photoPolicy: 'required' },
+  { file: 'france/metz.js', slug: '/places/france/metz', name: 'Metz', lat: '49.1203', lon: '6.1756', mapLat: '49.1203', mapLon: '6.1756', entityType: 'City', storyMinLength: 700, storyMaxLength: 800, photoPolicy: 'required' },
   { file: 'france/saint-dizier.js', slug: '/places/france/saint-dizier', name: 'Saint-Dizier', lat: '48.635469', lon: '4.951647', mapLat: '48.635469', mapLon: '4.951647', entityType: 'City', storyMinLength: 700, storyMaxLength: 800, photoPolicy: 'required' },
   { file: 'france/reims.js', slug: '/places/france/reims', name: 'Reims', lat: '49.2536', lon: '4.0339', mapLat: '49.2536', mapLon: '4.0339', entityType: 'City', storyMinLength: 700, storyMaxLength: 800, photoPolicy: 'required' },
 ])
