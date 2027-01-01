@@ -2713,7 +2713,7 @@ První společně potvrzené destinace v pořadí výroby:
 2686. Verdun — HOTOVO
 2687. Metz — HOTOVO
 2688. Thionville — HOTOVO
-2689. Strasbourg
+2689. Strasbourg — HOTOVO
 2690. Haguenau
 2691. Colmar
 2692. Mulhouse
