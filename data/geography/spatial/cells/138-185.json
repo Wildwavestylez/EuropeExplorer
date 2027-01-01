@@ -1,0 +1,42 @@
+{
+  "cell_id": "138-185",
+  "bounds": {
+    "minLat": 48,
+    "maxLat": 49,
+    "minLon": 5,
+    "maxLon": 6
+  },
+  "destinations": [
+    {
+      "id": "fr-chaumont",
+      "name": "Chaumont",
+      "route": "/places/france/chaumont",
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.111,
+        "lon": 5.133
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Chaumont",
+        "de": "Chaumont",
+        "en": "Chaumont",
+        "es": "Chaumont",
+        "fr": "Chaumont",
+        "it": "Chaumont",
+        "nl": "Chaumont"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}
