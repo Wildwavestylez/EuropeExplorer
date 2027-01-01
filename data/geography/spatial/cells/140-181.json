@@ -1,0 +1,42 @@
+{
+  "cell_id": "140-181",
+  "bounds": {
+    "minLat": 50,
+    "maxLat": 51,
+    "minLon": 1,
+    "maxLon": 2
+  },
+  "destinations": [
+    {
+      "id": "fr-calais",
+      "name": "Calais",
+      "route": "/places/france/calais",
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.9513,
+        "lon": 1.8587
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Calais",
+        "de": "Calais",
+        "en": "Calais",
+        "es": "Calais",
+        "fr": "Calais",
+        "it": "Calais",
+        "nl": "Calais"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}
