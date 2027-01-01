@@ -11,7 +11,7 @@ const COUNTRY_PATH='/places/france'
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
 function mapUrl(lang){return '/?view=map&lang='+lang+'&lat='+CENTER.lat+'&lon='+CENTER.lon+'&zoom='+CENTER.zoom}
 const ALIASES=["Lons-le-Saunier","Lons-le-Saunier, France","Lons-le-Saunier, Jura","Lons-le-Saunier, Bourgogne-Franche-Comté"]
-const T=const T={
+const T={
   "cs": {
     "locale": "cs_CZ",
     "region": "Bourgogne-Franche-Comté",
