@@ -1,330 +1,169 @@
 {
-  "mode": "apply",
-  "batch": "Germany live photo URL 404 repair — all 39 active destinations",
-  "countryCode": "DE",
-  "batchSize": 39,
+  "mode": "dry-run",
+  "batch": "Europe-wide live photo URL 404 repair — remaining 19 active destinations",
+  "countryCode": "ALL",
+  "batchSize": 19,
   "batchOffset": 0,
-  "expectedMissing": 39,
+  "expectedMissing": 19,
   "expectedDuplicatePhotos": 0,
-  "applyAfterReview": true,
-  "scriptRevision": "country-generic-live-url-repair",
-  "runNote": "Apply the reviewed 39/39 German live photo URL repairs from dry-run 53076437347. Dry-run confirmed 39 found, 0 uncertain, 0 duplicate photos, 0 mismatch; exact target snapshot and candidate titles remain unchanged.",
+  "applyAfterReview": false,
+  "scriptRevision": "country-generic-live-url-repair-global",
+  "runNote": "Repair the 19 active non-German destination photo URLs still returning HTTP 404 after the Germany batch. Includes Austria, Switzerland, Italy, Slovenia, Croatia and Slovakia. Exact Commons candidates are manually selected; all must pass the existing strict license, author, dimensions and duplicate guards.",
   "reviewedRejectIds": [],
   "targetSnapshot": [
     {
-      "id": "de-bad-bevensen",
+      "id": "at-feldkirch",
       "type": "photo-url-broken"
     },
     {
-      "id": "de-bad-doberan",
+      "id": "at-landeck",
       "type": "photo-url-broken"
     },
     {
-      "id": "de-bad-duerkheim",
+      "id": "ch-aarau",
       "type": "photo-url-broken"
     },
     {
-      "id": "de-bad-kreuznach",
+      "id": "ch-chur",
       "type": "photo-url-broken"
     },
     {
-      "id": "de-birkenfeld",
+      "id": "ch-liestal",
       "type": "photo-url-broken"
     },
     {
-      "id": "de-braunschweig",
+      "id": "ch-matterhorn",
       "type": "photo-url-broken"
     },
     {
-      "id": "de-buchen-odenwald",
+      "id": "ch-zermatt",
       "type": "photo-url-broken"
     },
     {
-      "id": "de-cochem",
+      "id": "sk-liptovsky-mikulas",
       "type": "photo-url-broken"
     },
     {
-      "id": "de-eberswalde",
+      "id": "it-cossato",
       "type": "photo-url-broken"
     },
     {
-      "id": "de-frankfurt-oder",
+      "id": "it-padova",
       "type": "photo-url-broken"
     },
     {
-      "id": "de-gera",
+      "id": "it-fiorenzuola-d-arda",
       "type": "photo-url-broken"
     },
     {
-      "id": "de-goslar",
+      "id": "it-quarrata",
       "type": "photo-url-broken"
     },
     {
-      "id": "de-halberstadt",
+      "id": "it-agrigento",
       "type": "photo-url-broken"
     },
     {
-      "id": "de-halle-saale",
+      "id": "it-alghero",
       "type": "photo-url-broken"
     },
     {
-      "id": "de-heilbronn",
+      "id": "si-ravne-na-koroskem",
       "type": "photo-url-broken"
     },
     {
-      "id": "de-hohr-grenzhausen",
+      "id": "hr-zapresic",
       "type": "photo-url-broken"
     },
     {
-      "id": "de-homberg-efze",
+      "id": "hr-sisak",
       "type": "photo-url-broken"
     },
     {
-      "id": "de-ilmenau",
+      "id": "hr-osijek",
       "type": "photo-url-broken"
     },
     {
-      "id": "de-metzingen",
-      "type": "photo-url-broken"
-    },
-    {
-      "id": "de-mosbach",
-      "type": "photo-url-broken"
-    },
-    {
-      "id": "de-northeim",
-      "type": "photo-url-broken"
-    },
-    {
-      "id": "de-oranienburg",
-      "type": "photo-url-broken"
-    },
-    {
-      "id": "de-peine",
-      "type": "photo-url-broken"
-    },
-    {
-      "id": "de-perleberg",
-      "type": "photo-url-broken"
-    },
-    {
-      "id": "de-rodalben",
-      "type": "photo-url-broken"
-    },
-    {
-      "id": "de-schmalkalden",
-      "type": "photo-url-broken"
-    },
-    {
-      "id": "de-schmoelln",
-      "type": "photo-url-broken"
-    },
-    {
-      "id": "de-schwabisch-gmuend",
-      "type": "photo-url-broken"
-    },
-    {
-      "id": "de-stendal",
-      "type": "photo-url-broken"
-    },
-    {
-      "id": "de-strausberg",
-      "type": "photo-url-broken"
-    },
-    {
-      "id": "de-teltow",
-      "type": "photo-url-broken"
-    },
-    {
-      "id": "de-tuttlingen",
-      "type": "photo-url-broken"
-    },
-    {
-      "id": "de-waiblingen",
-      "type": "photo-url-broken"
-    },
-    {
-      "id": "de-waren-mueritz",
-      "type": "photo-url-broken"
-    },
-    {
-      "id": "de-weimar",
-      "type": "photo-url-broken"
-    },
-    {
-      "id": "de-wilhelmshaven",
-      "type": "photo-url-broken"
-    },
-    {
-      "id": "de-wittstock-dosse",
-      "type": "photo-url-broken"
-    },
-    {
-      "id": "de-worms",
-      "type": "photo-url-broken"
-    },
-    {
-      "id": "de-bremen",
+      "id": "hr-medulin",
       "type": "photo-url-broken"
     }
   ],
   "manualCandidates": {
-    "de-bad-bevensen": {
-      "fileTitle": "File:Allee in Bad Bevensen.JPG",
-      "matchNote": "Tree-lined avenue in Bad Bevensen's spa park."
+    "at-feldkirch": {
+      "fileTitle": "File:Schattenburg in Feldkirch.jpg",
+      "matchNote": "Existing destination-specific Commons image for Feldkirch; refresh its current file URL because the indexed image URL returned HTTP 404."
     },
-    "de-bad-doberan": {
-      "fileTitle": "File:00 3523 Doberan Minster - Bad Doberan.jpg",
-      "matchNote": "Existing destination-specific Commons image for Bad Doberan; refresh the current file URL because its indexed image URL returned HTTP 404."
+    "at-landeck": {
+      "fileTitle": "File:Landeck-02-Schloss-2006-gje.jpg",
+      "matchNote": "Schloss Landeck, the historic castle above Landeck in Tyrol."
     },
-    "de-bad-duerkheim": {
-      "fileTitle": "File:Bad Dürkheim.jpg",
-      "matchNote": "Existing destination-specific Commons image for Bad Dürkheim; refresh the current file URL because its indexed image URL returned HTTP 404."
+    "ch-aarau": {
+      "fileTitle": "File:Aarau.jpg",
+      "matchNote": "Existing destination-specific Commons image for Aarau; refresh its current file URL because the indexed image URL returned HTTP 404."
     },
-    "de-bad-kreuznach": {
-      "fileTitle": "File:Brueckenhaeuser Kreuznach 1.jpg",
-      "matchNote": "Existing destination-specific Commons image for Bad Kreuznach; refresh the current file URL because its indexed image URL returned HTTP 404."
+    "ch-chur": {
+      "fileTitle": "File:Chur Hof.jpg",
+      "matchNote": "Existing destination-specific Commons image for Chur; refresh its current file URL because the indexed image URL returned HTTP 404."
     },
-    "de-birkenfeld": {
-      "fileTitle": "File:Birkenfeld-nahe-vom-burgberg.jpg",
-      "matchNote": "Existing destination-specific Commons image for Birkenfeld; refresh the current file URL because its indexed image URL returned HTTP 404."
+    "ch-liestal": {
+      "fileTitle": "File:Rathaus Liestal.jpg",
+      "matchNote": "The historic town hall in Liestal's old town."
     },
-    "de-braunschweig": {
-      "fileTitle": "File:Braunschweiger Rathaus, vom Burgplatz aus.jpg",
-      "matchNote": "Historic town hall on Burgplatz in Braunschweig."
+    "ch-matterhorn": {
+      "fileTitle": "File:Matterhorn from Domhütte - 2.jpg",
+      "matchNote": "Existing destination-specific Commons image for Matterhorn; refresh its current file URL because the indexed image URL returned HTTP 404."
     },
-    "de-buchen-odenwald": {
-      "fileTitle": "File:Buchen (Odenwald) Stadtturm 2685.JPG",
-      "matchNote": "Existing destination-specific Commons image for Buchen (Odenwald); refresh the current file URL because its indexed image URL returned HTTP 404."
+    "ch-zermatt": {
+      "fileTitle": "File:Matterhorn, Zermatt.jpg",
+      "matchNote": "Existing destination-specific Commons image for Zermatt; refresh its current file URL because the indexed image URL returned HTTP 404."
     },
-    "de-cochem": {
-      "fileTitle": "File:Cochem.Reichsburg.jpg",
-      "matchNote": "Reichsburg Cochem above the Moselle town."
+    "sk-liptovsky-mikulas": {
+      "fileTitle": "File:Liptovský Mikuláš, Náměstí Osvoboditelů (květen 2024).jpg",
+      "matchNote": "Existing destination-specific Commons image for Liptovský Mikuláš; refresh its current file URL because the indexed image URL returned HTTP 404."
     },
-    "de-eberswalde": {
-      "fileTitle": "File:Wunderlich-haus-eröffnung.jpg",
-      "matchNote": "Paul-Wunderlich-Haus in Eberswalde; Commons file metadata confirms CC BY-SA 3.0."
+    "it-cossato": {
+      "fileTitle": "File:Chiesa cossato.jpg",
+      "matchNote": "The church in Cossato, Piedmont."
     },
-    "de-frankfurt-oder": {
-      "fileTitle": "File:Stadtbrücke Frankfurt (Oder).jpg",
-      "matchNote": "High-resolution 4,000 × 3,000 image of the city bridge over the Oder in Frankfurt (Oder); Commons metadata confirms CC BY-SA 4.0."
+    "it-padova": {
+      "fileTitle": "File:Prato della valle padua.jpg",
+      "matchNote": "Prato della Valle, the monumental square in Padua."
     },
-    "de-gera": {
-      "fileTitle": "File:Gera Mark 1 Rathaus.jpg",
-      "matchNote": "Town hall at the market square in Gera."
+    "it-fiorenzuola-d-arda": {
+      "fileTitle": "File:Chiesa di San Fiorenzo (Fiorenzuola d'Arda) - facciata e campanile 2022-07-18.jpg",
+      "matchNote": "The façade and bell tower of the Collegiate Church of San Fiorenzo in Fiorenzuola d'Arda."
     },
-    "de-goslar": {
-      "fileTitle": "File:Goslar, die Kaiserpfalz.jpg",
-      "matchNote": "Existing destination-specific Commons image for Goslar; refresh the current file URL because its indexed image URL returned HTTP 404."
+    "it-quarrata": {
+      "fileTitle": "File:Villa la magia, giardino 12 veduta su quarrata.JPG",
+      "matchNote": "Existing destination-specific Commons image for Quarrata; refresh its current file URL because the indexed image URL returned HTTP 404."
     },
-    "de-halberstadt": {
-      "fileTitle": "File:Halberstadt.png",
-      "matchNote": "Existing destination-specific Commons image for Halberstadt; refresh the current file URL because its indexed image URL returned HTTP 404."
+    "it-agrigento": {
+      "fileTitle": "File:Agrigento, Tempio della Concordia (2).jpg",
+      "matchNote": "The Temple of Concordia in Agrigento's Valley of the Temples."
     },
-    "de-halle-saale": {
-      "fileTitle": "File:Halle (Saale), Marktplatz, Marktkirche von Westen 20170718 005.jpg",
-      "matchNote": "Marktkirche on the Hallmarkt in Halle (Saale); Commons file metadata confirms CC BY-SA 4.0."
+    "it-alghero": {
+      "fileTitle": "File:Alghero Centro Storico Panorama.jpg",
+      "matchNote": "Panorama of Alghero's historic centre in Sardinia."
     },
-    "de-heilbronn": {
-      "fileTitle": "File:Heilbronn-stadtsilhouette.JPG",
-      "matchNote": "High-resolution 2,048 × 1,536 city skyline of Heilbronn with St Kilian's Church and Hafenmarkt tower; Commons metadata confirms CC BY-SA 3.0."
+    "si-ravne-na-koroskem": {
+      "fileTitle": "File:Ravne na Koroskem, castle.jpg",
+      "matchNote": "The castle in Ravne na Koroškem, Slovenia."
     },
-    "de-hohr-grenzhausen": {
-      "fileTitle": "File:HoehrGrenzhausenGrenzhausenKeramikmuseum2.jpg",
-      "matchNote": "Existing destination-specific Commons image for Höhr-Grenzhausen; refresh the current file URL because its indexed image URL returned HTTP 404."
+    "hr-zapresic": {
+      "fileTitle": "File:NOVI DVORI Zaprešić 2013 (26).jpg",
+      "matchNote": "The Novi Dvori estate in Zaprešić, Croatia."
     },
-    "de-homberg-efze": {
-      "fileTitle": "File:Homberg (efze).jpg",
-      "matchNote": "High-resolution 5,312 × 2,988 photo of the historic half-timbered townscape in Homberg (Efze); Commons metadata confirms CC BY-SA 4.0."
+    "hr-sisak": {
+      "fileTitle": "File:Sisak Fortress.jpg",
+      "matchNote": "Existing destination-specific Commons image for Sisak; refresh its current file URL because the indexed image URL returned HTTP 404."
     },
-    "de-ilmenau": {
-      "fileTitle": "File:Ilmenau, Kickelhahn, am Goethehäuschen.jpg",
-      "matchNote": "Existing destination-specific Commons image for Ilmenau; refresh the current file URL because its indexed image URL returned HTTP 404."
+    "hr-osijek": {
+      "fileTitle": "File:Osijek (tvrđa).JPG",
+      "matchNote": "The historic Tvrđa fortress district in Osijek."
     },
-    "de-metzingen": {
-      "fileTitle": "File:Metzingen, Kelternplatz (01).jpg",
-      "matchNote": "Historic Kelternplatz in Metzingen."
-    },
-    "de-mosbach": {
-      "fileTitle": "File:201203071345 Mosbach.jpg",
-      "matchNote": "Existing destination-specific Commons image for Mosbach; refresh the current file URL because its indexed image URL returned HTTP 404."
-    },
-    "de-northeim": {
-      "fileTitle": "File:Half-timbered building Northeim.JPG",
-      "matchNote": "Existing destination-specific Commons image for Northeim; refresh the current file URL because its indexed image URL returned HTTP 404."
-    },
-    "de-oranienburg": {
-      "fileTitle": "File:Oranienburg Castle.jpg",
-      "matchNote": "Oranienburg Palace and its historic grounds."
-    },
-    "de-peine": {
-      "fileTitle": "File:Peine Altes Rathaus 2010.jpg",
-      "matchNote": "Existing destination-specific Commons image for Peine; refresh the current file URL because its indexed image URL returned HTTP 404."
-    },
-    "de-perleberg": {
-      "fileTitle": "File:Rathaus Perleberg Ostseite 2011.jpg",
-      "matchNote": "Existing destination-specific Commons image for Perleberg; refresh the current file URL because its indexed image URL returned HTTP 404."
-    },
-    "de-rodalben": {
-      "fileTitle": "File:Rodalben-Bruderfelsen-06-2017-gje.jpg",
-      "matchNote": "Existing destination-specific Commons image for Rodalben; refresh the current file URL because its indexed image URL returned HTTP 404."
-    },
-    "de-schmalkalden": {
-      "fileTitle": "File:M017F004 Schloss Wilhelmsburg und Kirche St. Georg in Schmalkalden.jpg",
-      "matchNote": "Schloss Wilhelmsburg and St. George's Church in Schmalkalden."
-    },
-    "de-schmoelln": {
-      "fileTitle": "File:Schmölln Markt.JPG",
-      "matchNote": "Market square in Schmölln."
-    },
-    "de-schwabisch-gmuend": {
-      "fileTitle": "File:Heilig Kreuz Münster in Schwäbisch Gmünd.JPG",
-      "matchNote": "Existing destination-specific Commons image for Schwäbisch Gmünd; refresh the current file URL because its indexed image URL returned HTTP 404."
-    },
-    "de-stendal": {
-      "fileTitle": "File:Marienkirche Stendal.jpg",
-      "matchNote": "St. Mary's Church in Stendal."
-    },
-    "de-strausberg": {
-      "fileTitle": "File:Strausberg Strausseefähre.JPG",
-      "matchNote": "Existing destination-specific Commons image for Strausberg; refresh the current file URL because its indexed image URL returned HTTP 404."
-    },
-    "de-teltow": {
-      "fileTitle": "File:\"Rath Haus\", Altes Rathaus in Teltow (2026).jpg",
-      "matchNote": "Existing destination-specific Commons image for Teltow; refresh the current file URL because its indexed image URL returned HTTP 404."
-    },
-    "de-tuttlingen": {
-      "fileTitle": "File:Landappbw 964923 1818 Burgruine Honberg Tuttlingen.jpg",
-      "matchNote": "Ruins of Honberg Castle above Tuttlingen."
-    },
-    "de-waiblingen": {
-      "fileTitle": "File:Hochwachturm Waiblingen.jpg",
-      "matchNote": "Hochwachtturm in Waiblingen's old town."
-    },
-    "de-waren-mueritz": {
-      "fileTitle": "File:Waren (Müritz) (September 2024) 1.jpg",
-      "matchNote": "Existing destination-specific Commons image for Waren (Müritz); refresh the current file URL because its indexed image URL returned HTTP 404."
-    },
-    "de-weimar": {
-      "fileTitle": "File:Rathaus Weimar, frontal view from Marktplatz.jpg",
-      "matchNote": "Town hall on the market square in Weimar."
-    },
-    "de-wilhelmshaven": {
-      "fileTitle": "File:J38 568 Wilhelmshaven, Südstrand.jpg",
-      "matchNote": "The Südstrand waterfront in Wilhelmshaven."
-    },
-    "de-wittstock-dosse": {
-      "fileTitle": "File:20030703260DR Wittstock (Dosse) Alte Bischofsburg.jpg",
-      "matchNote": "The Alte Bischofsburg in Wittstock/Dosse."
-    },
-    "de-worms": {
-      "fileTitle": "File:Wormser Dom.jpg",
-      "matchNote": "Existing destination-specific Commons image for Worms; refresh the current file URL because its indexed image URL returned HTTP 404."
-    },
-    "de-bremen": {
-      "fileTitle": "File:Bremen Marktplatz.jpg",
-      "matchNote": "Bremen's historic market square with the town hall."
+    "hr-medulin": {
+      "fileTitle": "File:Medulin Pomer Panorama.jpg",
+      "matchNote": "The Pomer bay area near Medulin on the Istrian coast."
     }
-  },
-  "previousDryRunWorkflowRun": 53076437347
+  }
 }
