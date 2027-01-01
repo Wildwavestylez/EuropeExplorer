@@ -46,7 +46,7 @@ for(const d of active){
    if(!activeRegionalHubIds.has(d.id)&&photos[d.id]){
     if(!hero)add(d,l,'hero-photo-render-missing','photo index entry exists but rendered hero image is absent');
     else{
-     const heroSrc=hero.match(/\bsrc=["']([^"']+)["']/i)?.[1]?.replace(/&amp;/g,'&');
+     const heroSrc=hero[0].match(/\bsrc=["']([^"']+)["']/i)?.[1]?.replace(/&amp;/g,'&');
      if(heroSrc!==photos[d.id].src)add(d,l,'hero-photo-index-mismatch','rendered hero src differs from destination photo index');
     }
    }
