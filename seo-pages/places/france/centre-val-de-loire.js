@@ -16,10 +16,15 @@ const LANGS = {
     "support": "Tento regionální rozcestník představuje Centre-Val de Loire jako celek. Městské průvodce budou doplňovány podle produkční sekvence.",
     "cta": "Prozkoumat region",
     "discoveryHeading": "Města a místa Centre-Val de Loire",
-    "discoveryIntro": "Regionální přehled bude postupně rozšiřován o samostatné městské průvodce.",
+    "discoveryIntro": "Poznejte Bourges, město gotické katedrály a paláce Jacquese Cœura.",
     "back": "Zpět na Francii",
     "tag": "REGIONÁLNÍ PRŮVODCE",
-    "cards": []
+    "cards": [
+      [
+        "Bourges",
+        "/places/france/bourges"
+      ]
+    ]
   },
   "de": {
     "locale": "de_DE",
@@ -31,10 +36,15 @@ const LANGS = {
     "support": "Dieser regionale Wegweiser stellt Centre-Val de Loire als Ganzes vor. Stadtführer werden gemäß der Produktionsreihenfolge ergänzt.",
     "cta": "Region entdecken",
     "discoveryHeading": "Städte und Orte in Centre-Val de Loire",
-    "discoveryIntro": "Die regionale Übersicht wird schrittweise um eigene Stadtführer erweitert.",
+    "discoveryIntro": "Entdecken Sie Bourges mit seiner gotischen Kathedrale und dem Palast von Jacques Cœur.",
     "back": "Zurück nach Frankreich",
     "tag": "REGIONALER REISEFÜHRER",
-    "cards": []
+    "cards": [
+      [
+        "Bourges",
+        "/places/france/bourges"
+      ]
+    ]
   },
   "en": {
     "locale": "en_GB",
@@ -46,10 +56,15 @@ const LANGS = {
     "support": "This regional hub presents Centre-Val de Loire as a whole. Individual city guides will be added in sequence as production progresses.",
     "cta": "Explore the region",
     "discoveryHeading": "Cities and places in Centre-Val de Loire",
-    "discoveryIntro": "This regional overview will be expanded gradually with dedicated city guides.",
+    "discoveryIntro": "Explore Bourges, a city of Gothic architecture and the palace of Jacques Cœur.",
     "back": "Back to France",
     "tag": "REGIONAL GUIDE",
-    "cards": []
+    "cards": [
+      [
+        "Bourges",
+        "/places/france/bourges"
+      ]
+    ]
   },
   "es": {
     "locale": "es_ES",
@@ -61,10 +76,15 @@ const LANGS = {
     "support": "Este directorio regional presenta Centre-Val de Loire en su conjunto. Las guías de ciudades se incorporarán según la secuencia de producción.",
     "cta": "Explorar la región",
     "discoveryHeading": "Ciudades y lugares de Centre-Val de Loire",
-    "discoveryIntro": "Esta visión regional se ampliará gradualmente con guías específicas de ciudades.",
+    "discoveryIntro": "Descubre Bourges, la ciudad de la catedral gótica y el palacio de Jacques Cœur.",
     "back": "Volver a Francia",
     "tag": "GUÍA REGIONAL",
-    "cards": []
+    "cards": [
+      [
+        "Bourges",
+        "/places/france/bourges"
+      ]
+    ]
   },
   "fr": {
     "locale": "fr_FR",
@@ -76,10 +96,15 @@ const LANGS = {
     "support": "Ce guide régional présente le Centre-Val de Loire dans son ensemble. Les guides de villes seront ajoutés au fil de la séquence de production.",
     "cta": "Explorer la région",
     "discoveryHeading": "Villes et lieux du Centre-Val de Loire",
-    "discoveryIntro": "Cette présentation régionale sera progressivement complétée par des guides consacrés aux villes.",
+    "discoveryIntro": "Découvrez Bourges, sa cathédrale gothique et le palais de Jacques Cœur.",
     "back": "Retour en France",
     "tag": "GUIDE RÉGIONAL",
-    "cards": []
+    "cards": [
+      [
+        "Bourges",
+        "/places/france/bourges"
+      ]
+    ]
   },
   "it": {
     "locale": "it_IT",
@@ -91,10 +116,15 @@ const LANGS = {
     "support": "Questa guida regionale presenta il Centre-Val de Loire nel suo insieme. Le guide delle città saranno aggiunte seguendo la sequenza di produzione.",
     "cta": "Esplora la regione",
     "discoveryHeading": "Città e luoghi del Centre-Val de Loire",
-    "discoveryIntro": "Questa panoramica regionale sarà ampliata gradualmente con guide dedicate alle città.",
+    "discoveryIntro": "Scopri Bourges, la città della cattedrale gotica e del palazzo di Jacques Cœur.",
     "back": "Torna alla Francia",
     "tag": "GUIDA REGIONALE",
-    "cards": []
+    "cards": [
+      [
+        "Bourges",
+        "/places/france/bourges"
+      ]
+    ]
   },
   "nl": {
     "locale": "nl_NL",
@@ -106,10 +136,15 @@ const LANGS = {
     "support": "Deze regionale hub presenteert Centre-Val de Loire als geheel. Afzonderlijke stadsgidsen worden volgens de productievolgorde toegevoegd.",
     "cta": "Ontdek de regio",
     "discoveryHeading": "Steden en plaatsen in Centre-Val de Loire",
-    "discoveryIntro": "Dit regionale overzicht wordt geleidelijk uitgebreid met afzonderlijke stadsgidsen.",
+    "discoveryIntro": "Ontdek Bourges, de stad van de gotische kathedraal en het paleis van Jacques Cœur.",
     "back": "Terug naar Frankrijk",
     "tag": "REGIONALE GIDS",
-    "cards": []
+    "cards": [
+      [
+        "Bourges",
+        "/places/france/bourges"
+      ]
+    ]
   }
 }
 
