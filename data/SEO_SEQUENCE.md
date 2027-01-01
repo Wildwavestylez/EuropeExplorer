@@ -2792,7 +2792,7 @@ První společně potvrzené destinace v pořadí výroby:
 2760. Agen — HOTOVO
 2761. Villeneuve-sur-Lot — HOTOVO
 2762. Pau — HOTOVO
-2763. Bayonne
+2763. Bayonne — HOTOVO
 2764. Niort
 2765. Bressuire
 2766. Poitiers
