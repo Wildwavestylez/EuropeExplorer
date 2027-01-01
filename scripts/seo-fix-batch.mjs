@@ -137,7 +137,7 @@ async function main(){
   if(currentSlice.length!==reviewed.items.length||currentSlice.map(key).sort().join('\\n')!==reviewed.items.map(key).sort().join('\\n'))throw Error('Reviewed dry-run report does not match the current offset/size target snapshot. Run a fresh dry-run.');
   for(const item of reviewed.items||[]){const d=registry.destinations.find(x=>x.id===item.id);if(!d||d.country_code!==countryCode||d.source_file!==item.sourceFile||!allTargets.some(t=>t.id===item.id&&t.type===item.type))throw Error('Reviewed dry-run item no longer matches current '+countryName+' audit/registry: '+item.id);}
   report.items=reviewed.items;report.auditCounts=reviewed.auditCounts;report.summary={...reviewed.summary,applied:0};report.mode='apply';report.manualReviewRejectedIds=[...reviewedRejectIds];
-  for(const item of report.items){if(reviewedRejectIds.has(item.id)&&item.photo){item.photo=null;item.uncertain='manual-review-rejected-non-destination-subject';report.summary.found=Math.max(0,report.summary.found-1);report.summary.uncertain++;}}
+  for(const item of report.items){if(reviewedRejectIds.has(item.id)&&item.photo&&!item.manualReviewApproved){item.photo=null;item.uncertain='manual-review-rejected-non-destination-subject';report.summary.found=Math.max(0,report.summary.found-1);report.summary.uncertain++;}}
   const out=JSON.parse(fs.readFileSync(INDEX,'utf8'));out.photos=out.photos||{};
   for(const item of report.items.filter(x=>x.photo)){
    const d=registry.destinations.find(x=>x.id===item.id),file=path.join(ROOT,d.source_file),p=item.photo;
@@ -152,9 +152,14 @@ async function main(){
   return;
 }
 const used=new Set(Object.values(index.photos||{}).map(x=>x.src));
- for(const t of targets){const d=registry.destinations.find(x=>x.id===t.id);let r=null;try{for(const lang of ['de','cs','en']){r=await pageImage(d,lang);if(r?.photo)break;await new Promise(ok=>setTimeout(ok,150));}if(!r?.photo)r=await geoSearch(d);}catch(e){r={uncertain:'api-error:'+e.message};}
-  if(r?.photo&&reviewedRejectIds.has(t.id))r={uncertain:'manual-review-rejected-non-destination-subject'};if(r?.photo){const dup=index.photos?.[t.duplicateOf]?.src;if(dup&&r.photo.src===dup)r={uncertain:'image-is-duplicate-of-'+t.duplicateOf};else if(used.has(r.photo.src))r={uncertain:'image-already-used-by-another-destination'};}
-  const item={...t,sourceFile:d.source_file,coordinates:d.coordinates,photo:r?.photo||null,source:r?.source||null,fileTitle:r?.title||null,dimensions:r?.dimensions||null,uncertain:r?.uncertain||r?.issues?.join(';')||null,details:r?.candidateTitles||r?.nearbyTitles||r?.pageTitle||null};if(item.photo){report.summary.found++;used.add(item.photo.src);}else report.summary.uncertain++;report.items.push(item);await new Promise(ok=>setTimeout(ok,250));
+ for(const t of targets){const d=registry.destinations.find(x=>x.id===t.id);let r=null;const manual=trigger.manualCandidates?.[t.id];try{
+   if(manual?.fileTitle){
+    if(!manual.matchNote||!manual.matchNote.trim())r={uncertain:'manual-match-note-required'};
+    else{r=await commonsInfo(manual.fileTitle,d,'manual-commons',false);if(r?.photo){r.manualReviewApproved=true;r.manualMatchNote=manual.matchNote;}}
+   }else{for(const lang of ['de','cs','en']){r=await pageImage(d,lang);if(r?.photo)break;await new Promise(ok=>setTimeout(ok,150));}if(!r?.photo)r=await geoSearch(d);}
+  }catch(e){r={uncertain:'api-error:'+e.message};}
+  if(r?.photo&&reviewedRejectIds.has(t.id)&&!manual?.fileTitle)r={uncertain:'manual-review-rejected-non-destination-subject'};if(r?.photo){const dup=index.photos?.[t.duplicateOf]?.src;if(dup&&r.photo.src===dup)r={uncertain:'image-is-duplicate-of-'+t.duplicateOf};else if(used.has(r.photo.src))r={uncertain:'image-already-used-by-another-destination'};}
+  const item={...t,sourceFile:d.source_file,coordinates:d.coordinates,photo:r?.photo||null,source:r?.source||null,fileTitle:r?.title||null,dimensions:r?.dimensions||null,manualReviewApproved:Boolean(r?.manualReviewApproved),manualMatchNote:r?.manualMatchNote||null,uncertain:r?.uncertain||r?.issues?.join(';')||null,details:r?.candidateTitles||r?.nearbyTitles||r?.pageTitle||null};if(item.photo){report.summary.found++;used.add(item.photo.src);}else report.summary.uncertain++;report.items.push(item);await new Promise(ok=>setTimeout(ok,250));
  }
  fs.mkdirSync(path.dirname(REPORT),{recursive:true});fs.writeFileSync(REPORT,JSON.stringify(report,null,2)+'\n');
  console.log(countryName+' photo batch summary:',JSON.stringify(report.summary));console.log('Audit count check:',JSON.stringify(report.auditCounts));console.log('Verified candidates:');for(const i of report.items.filter(x=>x.photo))console.log('- '+i.id+' | '+i.name+' | '+i.source+' | '+i.fileTitle+' | '+i.photo.license+' | '+i.photo.author);console.log('Uncertain candidates:');for(const i of report.items.filter(x=>x.uncertain))console.log('- '+i.id+' | '+i.name+' | '+i.type+' | '+i.uncertain+(i.details?' | '+JSON.stringify(i.details):''));
