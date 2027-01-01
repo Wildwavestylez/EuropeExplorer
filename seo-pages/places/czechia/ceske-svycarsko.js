@@ -14,13 +14,6 @@ const CENTER = { lat: 50.85865, lon: 14.348877, zoom: 10 }
 const DESTINATION = { lat: 50.85865, lon: 14.348877 }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 
-const PHOTO = {
-  src: 'https://commons.wikimedia.org/wiki/Special:FilePath/Mariina%20sk%C3%A1la%204772.jpg?width=1600',
-  filePage: 'https://commons.wikimedia.org/wiki/File:Mariina_sk%C3%A1la_4772.jpg',
-  author: 'Matěj Baťha',
-  license: 'CC BY-SA 3.0',
-  licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0/'
-}
 
 const STORY = {
   cs: {
@@ -207,8 +200,8 @@ export async function onRequestGet({ params }) {
 <title>${escapeHtml(t.title)}</title><meta name="description" content="${escapeHtml(t.description)}">
 <link rel="canonical" href="${canonical}"><link rel="alternate" hreflang="x-default" href="${SITE}/en${SLUG}">${alternates}
 <meta name="robots" content="index,follow,max-image-preview:large">
-<meta property="og:type" content="website"><meta property="og:site_name" content="Europe Explorer"><meta property="og:locale" content="${t.locale}"><meta property="og:title" content="${escapeHtml(t.title)}"><meta property="og:description" content="${escapeHtml(t.description)}"><meta property="og:url" content="${canonical}"><meta property="og:image" content="${PHOTO.src}">
-<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="${PHOTO.src}">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Europe Explorer"><meta property="og:locale" content="${t.locale}"><meta property="og:title" content="${escapeHtml(t.title)}"><meta property="og:description" content="${escapeHtml(t.description)}"><meta property="og:url" content="${canonical}">
+<meta name="twitter:card" content="summary">
 <script type="application/ld+json">${JSON.stringify(jsonLd).replace(/</g, '\\u003c')}</script>
 <style>
 @import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
@@ -222,7 +215,7 @@ export async function onRequestGet({ params }) {
 <nav class="eyebrow" aria-label="Breadcrumb"><a href="/${lang}/places/czechia">${escapeHtml(COUNTRY[lang])}</a><span aria-hidden="true">›</span><a href="/${lang}${PARENT.route}">${escapeHtml(PARENT.name[lang])}</a><span aria-hidden="true">›</span><span aria-current="page">${escapeHtml(NAME)}</span></nav>
 <div class="kicker">${escapeHtml(t.kicker)}</div><h1>${escapeHtml(NAME)}</h1><p class="hook">${escapeHtml(t.hook)}</p><p class="map-support">${escapeHtml(t.support)}</p><div class="hero-action"><a class="cta" href="${mapUrl(lang)}">${escapeHtml(t.cta)} <span aria-hidden="true">↗</span></a></div>
 </div></section>
-<figure class="hero-photo"><img src="${PHOTO.src}" width="1600" height="1108" alt="${escapeHtml(t.imageAlt)}" loading="eager" decoding="async"><figcaption><a href="${PHOTO.filePage}">© ${escapeHtml(PHOTO.author)} / Wikimedia Commons</a> · <a href="${PHOTO.licenseUrl}">${PHOTO.license}</a></figcaption></figure>
+
 <section class="story"><p class="story-label">${escapeHtml(t.tag)}</p><h2>${escapeHtml(story.title)}</h2><p>${escapeHtml(story.text)}</p></section>
 <aside class="fact"><strong>${escapeHtml(t.factLabel)}</strong>${escapeHtml(t.fact)}</aside>
 ${discovery}

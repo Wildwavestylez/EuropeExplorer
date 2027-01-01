@@ -1,5 +1,6 @@
 import { destinationDiscoveryHtml } from '../../_lib/destination-discovery.js'
 
+const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/d/de/Witzenhausen_Altstadt_vom_Diebesturm_ds_wv_04_2010.jpg",filePage:"https://commons.wikimedia.org/wiki/File:Witzenhausen_Altstadt_vom_Diebesturm_ds_wv_04_2010.jpg",author:"Dirk Schmidt  (Celsius auf Wikivoyage)",license:"CC BY-SA 3.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/3.0"};
 const SITE='https://europe-explorer.org',SLUG='/places/germany/witzenhausen',ID='de-witzenhausen'
 const CENTER={lat:'51.3419',lon:'9.8554',zoom:'16'},LANGS=['cs','de','en','es','fr','it','nl']
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))

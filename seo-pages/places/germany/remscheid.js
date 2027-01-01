@@ -5,7 +5,7 @@ const SLUG='/places/germany/remscheid'
 const DESTINATION_ID='de-remscheid'
 const CENTER={lat:'51.179',lon:'7.189',zoom:'15'}
 const SUPPORTED=['cs','de','en','es','fr','it','nl']
-const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/9/95/Remscheid.jpg",filePage:"https://commons.wikimedia.org/wiki/File:Remscheid.jpg",author:"Johannes1024",license:"CC BY-SA 3.0",licenseUrl:"http://creativecommons.org/licenses/by-sa/3.0/"}
+const PHOTO={src:"https://upload.wikimedia.org/wikipedia/commons/8/85/Remscheid_Panorama.jpg",filePage:"https://commons.wikimedia.org/wiki/File:Remscheid_Panorama.jpg",author:"Johannes1024",license:"CC BY 3.0",licenseUrl:"https://creativecommons.org/licenses/by/3.0"}
 const REGION_PATH='/places/germany/nordrhein-westfalen'
 const COUNTRY_PATH='/places/germany'
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))

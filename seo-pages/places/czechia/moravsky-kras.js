@@ -7,13 +7,6 @@ const COUNTRY = {
   cs: 'Česká republika', de: 'Tschechien', en: 'Czechia', es: 'Chequia',
   fr: 'Tchéquie', it: 'Cechia', nl: 'Tsjechië'
 }
-const PHOTO = {
-  src: 'https://commons.wikimedia.org/wiki/Special:Redirect/file/Morkras1001.jpg',
-  filePage: 'https://commons.wikimedia.org/wiki/File:Morkras1001.jpg',
-  author: 'Pixelfix',
-  license: 'CC BY 3.0',
-  licenseUrl: 'https://creativecommons.org/licenses/by/3.0/'
-}
 const LANGS = {
   cs: {
     locale: 'cs_CZ',
@@ -158,8 +151,8 @@ export async function onRequestGet({ params }) {
 <title>${escapeHtml(t.title)}</title><meta name="description" content="${escapeHtml(t.description)}">
 <link rel="canonical" href="${canonical}"><link rel="alternate" hreflang="x-default" href="${SITE}/en${SLUG}">${alternates}
 <meta name="robots" content="index,follow,max-image-preview:large">
-<meta property="og:type" content="website"><meta property="og:site_name" content="Europe Explorer"><meta property="og:locale" content="${t.locale}"><meta property="og:title" content="${escapeHtml(t.title)}"><meta property="og:description" content="${escapeHtml(t.description)}"><meta property="og:url" content="${canonical}"><meta property="og:image" content="${PHOTO.src}">
-<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${escapeHtml(t.title)}"><meta name="twitter:description" content="${escapeHtml(t.description)}"><meta name="twitter:image" content="${PHOTO.src}">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Europe Explorer"><meta property="og:locale" content="${t.locale}"><meta property="og:title" content="${escapeHtml(t.title)}"><meta property="og:description" content="${escapeHtml(t.description)}"><meta property="og:url" content="${canonical}">
+<meta name="twitter:card" content="summary"><meta name="twitter:title" content="${escapeHtml(t.title)}"><meta name="twitter:description" content="${escapeHtml(t.description)}">
 <script type="application/ld+json">${JSON.stringify(jsonLd).replace(/</g, '\\u003c')}</script>
 <style>
 @import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
@@ -173,7 +166,7 @@ export async function onRequestGet({ params }) {
 <nav class="eyebrow" aria-label="Breadcrumb"><a href="/${lang}/places/czechia">${escapeHtml(COUNTRY[lang])}</a><span aria-hidden="true">›</span><span aria-current="page">Moravský kras</span></nav>
 <div class="kicker">${escapeHtml(t.kicker)}</div><h1>${escapeHtml(NAME)}</h1><p class="hook">${escapeHtml(t.hook)}</p><p class="hook map-support">${escapeHtml(t.support)}</p><div class="hero-action"><a class="cta" href="${mapUrl(lang)}">${escapeHtml(t.cta)} <span aria-hidden="true">↗</span></a></div>
 </div></section>
-<figure class="hero-photo"><img src="${PHOTO.src}" width="3500" height="2333" alt="${escapeHtml(t.imageAlt)}" loading="eager" decoding="async"><figcaption><a href="${PHOTO.filePage}">© ${PHOTO.author} / Wikimedia Commons</a> · <a href="${PHOTO.licenseUrl}">${PHOTO.license}</a></figcaption></figure>
+
 <section class="story"><p class="story-label">${escapeHtml(t.tag)}</p><h2>${escapeHtml(t.storyTitle)}</h2><p>${escapeHtml(t.story)}</p></section>
 </main>
 <footer class="foot"><span>EUROPE EXPLORER · BUILT FOR THE CURIOUS</span><a href="/${lang}/places/czechia">${escapeHtml(t.back)} ↗</a></footer>

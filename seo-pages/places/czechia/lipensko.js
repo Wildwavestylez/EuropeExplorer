@@ -7,13 +7,6 @@ const COUNTRY = { cs: 'Česká republika', de: 'Tschechien', en: 'Czechia', es: 
 const CENTER = { lat: 48.7379680987, lon: 14.1105410671, zoom: 9 }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 
-const PHOTO = {
-  src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Vodn%C3%AD_n%C3%A1dr%C5%BE_Lipno_01.jpg/1280px-Vodn%C3%AD_n%C3%A1dr%C5%BE_Lipno_01.jpg',
-  filePage: 'https://commons.wikimedia.org/wiki/File:Vodní_nádrž_Lipno_01.jpg',
-  author: 'JirkaSv',
-  license: 'CC BY-SA 4.0',
-  licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/'
-}
 const STORY = {
   cs: {
     title: 'Přehrada, která změnila horní Vltavu',
@@ -436,7 +429,7 @@ export async function onRequestGet({ params }) {
 <nav class="eyebrow" aria-label="Breadcrumb"><a href="/${lang}/places/czechia">${escapeHtml(COUNTRY[lang])}</a><span aria-hidden="true">›</span><a href="/${lang}${PARENT.route}">${escapeHtml(PARENT.name[lang])}</a><span aria-hidden="true">›</span><span aria-current="page">Lipensko</span></nav>
 <div class="kicker">${escapeHtml(t.kicker)}</div><h1>${escapeHtml(NAME)}</h1><p class="hook">${escapeHtml(t.hook)}</p><p class="hook map-support">${escapeHtml(t.support)}</p><div class="hero-action"><a class="cta" href="${mapUrl(lang)}">${escapeHtml(t.cta)} <span aria-hidden="true">↗</span></a></div>
 </div></section>
-<figure class="hero-photo"><img src="${PHOTO.src}" width="1280" height="960" alt="${escapeHtml(lang === 'cs' ? 'Lipenská přehrada u Lipna nad Vltavou' : lang === 'de' ? 'Der Lipno-Stausee bei Lipno nad Vltavou' : lang === 'en' ? 'Lipno Reservoir near Lipno nad Vltavou' : lang === 'es' ? 'Embalse de Lipno cerca de Lipno nad Vltavou' : lang === 'fr' ? 'Le lac de retenue de Lipno près de Lipno nad Vltavou' : lang === 'it' ? 'Il bacino di Lipno vicino a Lipno nad Vltavou' : 'Het Lipnomeer bij Lipno nad Vltavou')}" loading="eager" decoding="async"><figcaption><a href="${PHOTO.filePage}">© JirkaSv / Wikimedia Commons</a> · <a href="${PHOTO.licenseUrl}">${PHOTO.license}</a></figcaption></figure>
+
 <section class="story"><p class="story-label">${escapeHtml(t.tag)}</p><h2>${escapeHtml(story.title)}</h2><p>${escapeHtml(story.text)}</p></section>
 </main>
 <footer class="foot"><span>EUROPE EXPLORER · BUILT FOR THE CURIOUS</span><a href="/${lang}/places/czechia">${escapeHtml(t.back)} ↗</a></footer>

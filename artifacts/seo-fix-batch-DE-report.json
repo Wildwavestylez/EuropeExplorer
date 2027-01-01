@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2027-01-01T00:34:41.071Z",
+  "generatedAt": "2027-01-01T00:48:45.782Z",
   "mode": "apply",
-  "scope": "Germany photo audit in bounded 15-target slices; current audit-derived target scope",
+  "scope": "Germany photo audit in bounded 3-target slices; current audit-derived target scope",
   "criteria": {
     "wikiPageimagePriority": [
       "de",
@@ -31,75 +31,19 @@
     ]
   },
   "auditCounts": {
-    "missing": 17,
+    "missing": 3,
     "duplicatePhoto": 0,
     "mismatch": false
   },
   "batch": {
     "offset": 0,
-    "size": 15,
-    "total": 17,
-    "hasNext": true
+    "size": 3,
+    "total": 3,
+    "hasNext": false
   },
   "targetSnapshot": [
     {
-      "id": "de-kz-gedenkstaette-dachau",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "de-maintal",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "de-geestland",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "de-alfeld-leine",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "de-bad-belzig",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "de-celle",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "de-garbsen",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "de-moormerland",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "de-nienburg-weser",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "de-nordhausen",
-      "type": "photo-missing-registry"
-    },
-    {
       "id": "de-remscheid",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "de-storkow-mark",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "de-warendorf",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "de-witten",
-      "type": "photo-missing-registry"
-    },
-    {
-      "id": "de-wittmund",
       "type": "photo-missing-registry"
     },
     {
@@ -112,302 +56,12 @@
     }
   ],
   "summary": {
-    "targets": 15,
-    "found": 14,
-    "uncertain": 1,
-    "applied": 14
+    "targets": 3,
+    "found": 3,
+    "uncertain": 0,
+    "applied": 3
   },
   "items": [
-    {
-      "id": "de-kz-gedenkstaette-dachau",
-      "name": "KZ-Gedenkstätte Dachau",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "de-dachau",
-      "sourceFile": "seo-pages/places/germany/kz-gedenkstaette-dachau.js",
-      "coordinates": {
-        "lat": 48.2678,
-        "lon": 11.4677
-      },
-      "photo": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/8/8a/KZ_Gedenkst%C3%A4tte_Dachau_-_Zaun%2BLampen.JPG",
-        "filePage": "https://commons.wikimedia.org/wiki/File:KZ_Gedenkstätte_Dachau_-_Zaun+Lampen.JPG",
-        "author": "Guido Radig",
-        "license": "CC BY 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
-      },
-      "source": "manual-commons",
-      "fileTitle": "File:KZ Gedenkstätte Dachau - Zaun+Lampen.JPG",
-      "dimensions": {
-        "width": 3008,
-        "height": 2000
-      },
-      "manualReviewApproved": true,
-      "manualMatchNote": "Photograph of the fence and lamps at the Dachau Concentration Camp Memorial Site; exact memorial location.",
-      "uncertain": null,
-      "details": null
-    },
-    {
-      "id": "de-maintal",
-      "name": "Maintal",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "de-hessen",
-      "sourceFile": "seo-pages/places/germany/maintal.js",
-      "coordinates": {
-        "lat": 50.1508,
-        "lon": 8.8331
-      },
-      "photo": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Frankfurter_Stra%C3%9Fe_18%2C_1%2C_D%C3%B6rnigheim%2C_Maintal%2C_Main-Kinzig-Kreis.jpg",
-        "filePage": "https://commons.wikimedia.org/wiki/File:Frankfurter_Straße_18,_1,_Dörnigheim,_Maintal,_Main-Kinzig-Kreis.jpg",
-        "author": "GeorgDerReisende",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-      },
-      "source": "manual-commons",
-      "fileTitle": "File:Frankfurter Straße 18, 1, Dörnigheim, Maintal, Main-Kinzig-Kreis.jpg",
-      "dimensions": {
-        "width": 3456,
-        "height": 2592
-      },
-      "manualReviewApproved": true,
-      "manualMatchNote": "Historic building at Frankfurter Straße 18 in Dörnigheim, a district of Maintal; exact municipality and district.",
-      "uncertain": null,
-      "details": null
-    },
-    {
-      "id": "de-geestland",
-      "name": "Geestland",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "de-niedersachsen",
-      "sourceFile": "seo-pages/places/germany/geestland.js",
-      "coordinates": {
-        "lat": 53.6285,
-        "lon": 8.8455
-      },
-      "photo": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Geestland_Bad_Bederkesa_Burg_Bederkesa.jpg",
-        "filePage": "https://commons.wikimedia.org/wiki/File:Geestland_Bad_Bederkesa_Burg_Bederkesa.jpg",
-        "author": "Christian der Vierte",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-      },
-      "source": "manual-commons",
-      "fileTitle": "File:Geestland Bad Bederkesa Burg Bederkesa.jpg",
-      "dimensions": {
-        "width": 2048,
-        "height": 1536
-      },
-      "manualReviewApproved": true,
-      "manualMatchNote": "Burg Bederkesa in Bad Bederkesa, a locality within the city of Geestland.",
-      "uncertain": null,
-      "details": null
-    },
-    {
-      "id": "de-alfeld-leine",
-      "name": "Alfeld (Leine)",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/alfeld-leine.js",
-      "coordinates": {
-        "lat": 51.9857,
-        "lon": 9.8194
-      },
-      "photo": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/1/15/Fagus-Werk_Alfeld_01.jpg",
-        "filePage": "https://commons.wikimedia.org/wiki/File:Fagus-Werk_Alfeld_01.jpg",
-        "author": "Clemensfranz",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-      },
-      "source": "manual-commons",
-      "fileTitle": "File:Fagus-Werk Alfeld 01.jpg",
-      "dimensions": {
-        "width": 6016,
-        "height": 4000
-      },
-      "manualReviewApproved": true,
-      "manualMatchNote": "Fagus Factory, the UNESCO-listed industrial landmark in Alfeld (Leine).",
-      "uncertain": null,
-      "details": null
-    },
-    {
-      "id": "de-bad-belzig",
-      "name": "Bad Belzig",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/bad-belzig.js",
-      "coordinates": {
-        "lat": 52.1369,
-        "lon": 12.587
-      },
-      "photo": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/7/72/Burg_Eisenhardt-01.jpg",
-        "filePage": "https://commons.wikimedia.org/wiki/File:Burg_Eisenhardt-01.jpg",
-        "author": "Muck",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-      },
-      "source": "manual-commons",
-      "fileTitle": "File:Burg Eisenhardt-01.jpg",
-      "dimensions": {
-        "width": 4320,
-        "height": 3240
-      },
-      "manualReviewApproved": true,
-      "manualMatchNote": "Burg Eisenhardt, the historic castle directly in Bad Belzig.",
-      "uncertain": null,
-      "details": null
-    },
-    {
-      "id": "de-celle",
-      "name": "Celle",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/celle.js",
-      "coordinates": {
-        "lat": 52.623,
-        "lon": 10.0805
-      },
-      "photo": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/8/89/Celle%2C_das_Alte_Rathaus.JPG",
-        "filePage": "https://commons.wikimedia.org/wiki/File:Celle,_das_Alte_Rathaus.JPG",
-        "author": "Dguendel",
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
-      },
-      "source": "manual-commons",
-      "fileTitle": "File:Celle, das Alte Rathaus.JPG",
-      "dimensions": {
-        "width": 3876,
-        "height": 2842
-      },
-      "manualReviewApproved": true,
-      "manualMatchNote": "The Old Town Hall in Celle's historic city centre.",
-      "uncertain": null,
-      "details": null
-    },
-    {
-      "id": "de-garbsen",
-      "name": "Garbsen",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/garbsen.js",
-      "coordinates": {
-        "lat": 52.425,
-        "lon": 9.598
-      },
-      "photo": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/9/92/Rathaus_Garbsen_1.jpg",
-        "filePage": "https://commons.wikimedia.org/wiki/File:Rathaus_Garbsen_1.jpg",
-        "author": "Gerd Fahrenhorst",
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
-      },
-      "source": "manual-commons",
-      "fileTitle": "File:Rathaus Garbsen 1.jpg",
-      "dimensions": {
-        "width": 4618,
-        "height": 3464
-      },
-      "manualReviewApproved": true,
-      "manualMatchNote": "Garbsen town hall (Rathaus), a civic landmark in the city.",
-      "uncertain": null,
-      "details": null
-    },
-    {
-      "id": "de-moormerland",
-      "name": "Moormerland",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/moormerland.js",
-      "coordinates": {
-        "lat": 53.31972,
-        "lon": 7.42278
-      },
-      "photo": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Rathaus_moormerland2.jpg",
-        "filePage": "https://commons.wikimedia.org/wiki/File:Rathaus_moormerland2.jpg",
-        "author": "Matthias Süßen",
-        "license": "CC BY 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
-      },
-      "source": "manual-commons",
-      "fileTitle": "File:Rathaus moormerland2.jpg",
-      "dimensions": {
-        "width": 2614,
-        "height": 2054
-      },
-      "manualReviewApproved": true,
-      "manualMatchNote": "Moormerland municipal town hall in Warsingsfehn; named for the municipality.",
-      "uncertain": null,
-      "details": null
-    },
-    {
-      "id": "de-nienburg-weser",
-      "name": "Nienburg/Weser",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/nienburg-weser.js",
-      "coordinates": {
-        "lat": 52.6384,
-        "lon": 9.2058
-      },
-      "photo": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Das_Rathaus_%28Nienburg_an_der_Weser%29_02.jpg",
-        "filePage": "https://commons.wikimedia.org/wiki/File:Das_Rathaus_(Nienburg_an_der_Weser)_02.jpg",
-        "author": "Anastasiya Lvova",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-      },
-      "source": "manual-commons",
-      "fileTitle": "File:Das Rathaus (Nienburg an der Weser) 02.jpg",
-      "dimensions": {
-        "width": 3072,
-        "height": 2897
-      },
-      "manualReviewApproved": true,
-      "manualMatchNote": "Town hall of Nienburg an der Weser in the historic centre.",
-      "uncertain": null,
-      "details": null
-    },
-    {
-      "id": "de-nordhausen",
-      "name": "Nordhausen",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/nordhausen.js",
-      "coordinates": {
-        "lat": 51.5018,
-        "lon": 10.7956
-      },
-      "photo": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Nordhausen_-_inner_city_by_Vincent_Eisfeld.jpg",
-        "filePage": "https://commons.wikimedia.org/wiki/File:Nordhausen_-_inner_city_by_Vincent_Eisfeld.jpg",
-        "author": "Vincent Eisfeld / nordhausen-wiki.de",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-      },
-      "source": "manual-commons",
-      "fileTitle": "File:Nordhausen - inner city by Vincent Eisfeld.jpg",
-      "dimensions": {
-        "width": 5472,
-        "height": 3648
-      },
-      "manualReviewApproved": true,
-      "manualMatchNote": "Panoramic view from Petri Tower over Nordhausen's inner city, including the cathedral and town hall; preserve the photographer's specified attribution string.",
-      "uncertain": null,
-      "details": null
-    },
     {
       "id": "de-remscheid",
       "name": "Remscheid",
@@ -419,128 +73,79 @@
         "lat": 51.179,
         "lon": 7.189
       },
-      "photo": null,
-      "source": null,
-      "fileTitle": null,
-      "dimensions": null,
-      "manualReviewApproved": false,
-      "manualMatchNote": null,
-      "uncertain": "license-not-allowed:CC BY-SA 3.0 de",
-      "details": null
-    },
-    {
-      "id": "de-storkow-mark",
-      "name": "Storkow (Mark)",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/storkow-mark.js",
-      "coordinates": {
-        "lat": 52.2544,
-        "lon": 13.9315
-      },
       "photo": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Historische_Innenstadt_Storkow_%28Mark%29_01.jpg",
-        "filePage": "https://commons.wikimedia.org/wiki/File:Historische_Innenstadt_Storkow_(Mark)_01.jpg",
-        "author": "Lienhard Schulz",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+        "src": "https://upload.wikimedia.org/wikipedia/commons/8/85/Remscheid_Panorama.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Remscheid_Panorama.jpg",
+        "author": "Johannes1024",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
       },
       "source": "manual-commons",
-      "fileTitle": "File:Historische Innenstadt Storkow (Mark) 01.jpg",
+      "fileTitle": "File:Remscheid Panorama.jpg",
       "dimensions": {
-        "width": 3398,
-        "height": 1823
+        "width": 7082,
+        "height": 2857
       },
       "manualReviewApproved": true,
-      "manualMatchNote": "Historic town centre of Storkow (Mark), the exact municipality.",
+      "manualMatchNote": "Panoramic city view of Remscheid; a clearly identified city panorama, replacing the rejected CC BY-SA 3.0 DE bridge photo.",
       "uncertain": null,
       "details": null
     },
     {
-      "id": "de-warendorf",
-      "name": "Warendorf",
+      "id": "de-witzenhausen",
+      "name": "Witzenhausen",
       "type": "photo-missing-registry",
       "duplicateOf": null,
       "area": "—",
-      "sourceFile": "seo-pages/places/germany/warendorf.js",
+      "sourceFile": "seo-pages/places/germany/witzenhausen.js",
       "coordinates": {
-        "lat": 51.9526,
-        "lon": 7.9878
+        "lat": 51.3419,
+        "lon": 9.8554
       },
       "photo": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Warendorf_Marktplatz_Westseite.JPG",
-        "filePage": "https://commons.wikimedia.org/wiki/File:Warendorf_Marktplatz_Westseite.JPG",
-        "author": "Ulamm  (  talk  )",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/d/de/Witzenhausen_Altstadt_vom_Diebesturm_ds_wv_04_2010.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Witzenhausen_Altstadt_vom_Diebesturm_ds_wv_04_2010.jpg",
+        "author": "Dirk Schmidt  (Celsius auf Wikivoyage)",
         "license": "CC BY-SA 3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
       },
       "source": "manual-commons",
-      "fileTitle": "File:Warendorf Marktplatz Westseite.JPG",
+      "fileTitle": "File:Witzenhausen Altstadt vom Diebesturm ds wv 04 2010.jpg",
       "dimensions": {
-        "width": 3000,
-        "height": 4000
+        "width": 3100,
+        "height": 800
       },
       "manualReviewApproved": true,
-      "manualMatchNote": "West side of Warendorf's historic market square; exact old-town location.",
+      "manualMatchNote": "View from the Diebesturm over Witzenhausen's historic town centre; Commons description explicitly identifies Witzenhausen.",
       "uncertain": null,
       "details": null
     },
     {
-      "id": "de-witten",
-      "name": "Witten",
+      "id": "de-elmshorn",
+      "name": "Elmshorn",
       "type": "photo-missing-registry",
       "duplicateOf": null,
       "area": "—",
-      "sourceFile": "seo-pages/places/germany/witten.js",
+      "sourceFile": "seo-pages/places/germany/elmshorn.js",
       "coordinates": {
-        "lat": 51.4291,
-        "lon": 7.3143
+        "lat": 53.7537,
+        "lon": 9.6538
       },
       "photo": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/5/55/NRW%2C_Witten_-_Hohenstein_01.jpg",
-        "filePage": "https://commons.wikimedia.org/wiki/File:NRW,_Witten_-_Hohenstein_01.jpg",
-        "author": "Островский Александр, Киев",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
-      },
-      "source": "manual-commons",
-      "fileTitle": "File:NRW, Witten - Hohenstein 01.jpg",
-      "dimensions": {
-        "width": 3264,
-        "height": 2448
-      },
-      "manualReviewApproved": true,
-      "manualMatchNote": "Hohenstein viewpoint and park area in Witten; a named local landmark.",
-      "uncertain": null,
-      "details": null
-    },
-    {
-      "id": "de-wittmund",
-      "name": "Wittmund",
-      "type": "photo-missing-registry",
-      "duplicateOf": null,
-      "area": "—",
-      "sourceFile": "seo-pages/places/germany/wittmund.js",
-      "coordinates": {
-        "lat": 53.5753,
-        "lon": 7.7786
-      },
-      "photo": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/2/2f/20260813.Marktplatz_in_Wittmund.-011.jpg",
-        "filePage": "https://commons.wikimedia.org/wiki/File:20260813.Marktplatz_in_Wittmund.-011.jpg",
-        "author": "Bybbisch94",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/2/23/Elmshorn_Gaswerk_Wasserturm-01.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Elmshorn_Gaswerk_Wasserturm-01.jpg",
+        "author": "Radler59  (  talk  )",
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
       },
       "source": "manual-commons",
-      "fileTitle": "File:20260813.Marktplatz in Wittmund.-011.jpg",
+      "fileTitle": "File:Elmshorn Gaswerk Wasserturm-01.jpg",
       "dimensions": {
-        "width": 8160,
-        "height": 4592
+        "width": 3957,
+        "height": 5935
       },
       "manualReviewApproved": true,
-      "manualMatchNote": "Marktplatz in Wittmund, the town's central square.",
+      "manualMatchNote": "Historic gasworks water tower in Elmshorn, a named local landmark.",
       "uncertain": null,
       "details": null
     }
