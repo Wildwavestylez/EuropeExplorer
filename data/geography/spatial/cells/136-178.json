@@ -1,0 +1,73 @@
+{
+  "cell_id": "136-178",
+  "bounds": {
+    "minLat": 46,
+    "maxLat": 47,
+    "minLon": -2,
+    "maxLon": -1
+  },
+  "destinations": [
+    {
+      "id": "fr-la-roche-sur-yon",
+      "name": "La Roche-sur-Yon",
+      "route": "/places/france/la-roche-sur-yon",
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.6706,
+        "lon": -1.4267
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "La Roche-sur-Yon",
+        "de": "La Roche-sur-Yon",
+        "en": "La Roche-sur-Yon",
+        "es": "La Roche-sur-Yon",
+        "fr": "La Roche-sur-Yon",
+        "it": "La Roche-sur-Yon",
+        "nl": "La Roche-sur-Yon"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "fr-les-sables-d-olonne",
+      "name": "Les Sables-d'Olonne",
+      "route": "/places/france/les-sables-d-olonne",
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.493843,
+        "lon": -1.794312
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Les Sables-d'Olonne",
+        "de": "Les Sables-d'Olonne",
+        "en": "Les Sables-d'Olonne",
+        "es": "Les Sables-d'Olonne",
+        "fr": "Les Sables-d'Olonne",
+        "it": "Les Sables-d'Olonne",
+        "nl": "Les Sables-d'Olonne"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}

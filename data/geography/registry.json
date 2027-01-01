@@ -1,5 +1,5 @@
 {
-  "registry_version": 2045,
+  "registry_version": 2049,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2027-01-01",
   "supported_languages": [
@@ -109827,6 +109827,265 @@
       "editorial_summary": "Le Mans grew beside the Sarthe, and its old town still forms an unusually coherent historic quarter. The Cité Plantagenêt is enclosed by remains of a Gallo-Roman wall built in the late third and early fourth centuries. Its bands of red brick and pale stone are decorated with intricate geometric patterns. Inside the walls, cobbled lanes wind between half-timbered houses and Renaissance mansions. Above them rises Saint-Julien Cathedral, where a Romanesque nave meets a Gothic choir and medieval stained glass fills the interior with colour. The city is closely linked with the Plantagenet dynasty: in 1128 Geoffrey of Anjou married Matilda here, and their son Henry, later Henry II of England, was born in Le Mans in 1133.",
       "source_notes": "Tourism sources document the Cité Plantagenêt, its Gallo-Roman wall, Saint-Julien Cathedral and Plantagenet history; Commons confirms Selbymay, 4416×2925 and CC BY-SA 3.0 for the cathedral photograph.",
       "created_from": "SEO_SEQUENCE item 2732",
+      "created_by": "Europe Explorer editorial workflow"
+    },
+    {
+      "id": "fr-la-fleche",
+      "name": "La Flèche",
+      "country_code": "FR",
+      "type": "city",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/la-fleche",
+      "source_file": "seo-pages/places/france/la-fleche.js",
+      "coordinates": {
+        "lat": 47.69661,
+        "lon": -0.07506
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "La Flèche",
+        "de": "La Flèche",
+        "en": "La Flèche",
+        "es": "La Flèche",
+        "fr": "La Flèche",
+        "it": "La Flèche",
+        "nl": "La Flèche"
+      },
+      "aliases": [
+        "La Flèche",
+        "La Flèche, France",
+        "La Flèche, Pays de la Loire"
+      ],
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/5/5b/La_Fl%C3%A8che_-_ch%C3%A2teau_des_Carmes.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:La_Fl%C3%A8che_-_ch%C3%A2teau_des_Carmes.jpg",
+        "author": "Fab5669",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "width": 5472,
+        "height": 3648
+      },
+      "sources": [
+        "https://www.ville-lafleche.fr/loisirs/tourisme/patrimoine/",
+        "https://www.ville-lafleche.fr/la-ville/lhistoire/",
+        "https://www.memoiredeshommes.defense.gouv.fr/musees-collections-et-mecenat/mecenat/le-prytanee-national-militaire-la-fleche",
+        "https://commons.wikimedia.org/wiki/File:La_Fl%C3%A8che_-_ch%C3%A2teau_des_Carmes.jpg"
+      ],
+      "official_sources": [
+        "https://www.ville-lafleche.fr/loisirs/tourisme/patrimoine/",
+        "https://www.ville-lafleche.fr/la-ville/lhistoire/"
+      ],
+      "editorial_notes": "Seven-language destination page follows Plzeň structural and visual reference.",
+      "editorial_summary": "La Flèche lies in the Loir valley, where trade routes and the life of a river port met over many centuries. The Château des Carmes occupies the site of an earlier fortress that controlled passage along the river; the present building reflects the town’s shift from medieval stronghold to civic centre. Its most influential legacy is the royal college founded by Henry IV in 1604. Under the Jesuits it became a major centre of learning, and in 1808 Napoleon converted it into the military Prytanée. René Descartes was among its pupils. In the town centre, the Halle-au-Blé theatre and historic houses recall the former trading town. Beyond the streets, the Loir valley adds wetlands and protected landscapes to La Flèche’s story.",
+      "source_notes": "City history checked against official city/tourism sources; Wikimedia Commons author, file, dimensions and license verified.",
+      "created_from": "SEO_SEQUENCE item 2733",
+      "created_by": "Europe Explorer editorial workflow"
+    },
+    {
+      "id": "fr-la-roche-sur-yon",
+      "name": "La Roche-sur-Yon",
+      "country_code": "FR",
+      "type": "city",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/la-roche-sur-yon",
+      "source_file": "seo-pages/places/france/la-roche-sur-yon.js",
+      "coordinates": {
+        "lat": 46.6706,
+        "lon": -1.4267
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "La Roche-sur-Yon",
+        "de": "La Roche-sur-Yon",
+        "en": "La Roche-sur-Yon",
+        "es": "La Roche-sur-Yon",
+        "fr": "La Roche-sur-Yon",
+        "it": "La Roche-sur-Yon",
+        "nl": "La Roche-sur-Yon"
+      },
+      "aliases": [
+        "La Roche-sur-Yon",
+        "La Roche-sur-Yon, France",
+        "La Roche-sur-Yon, Pays de la Loire"
+      ],
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Place_Napol%C3%A9on%2C_La_Roche_sur_Yon.JPG",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Place_Napol%C3%A9on,_La_Roche_sur_Yon.JPG",
+        "author": "Nicolas Bégaud",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 4000,
+        "height": 3000
+      },
+      "sources": [
+        "https://www.destination-larochesuryon.fr/en/the-rock-on-yon/",
+        "https://www.destination-larochesuryon.fr/en/cultural-heritage/Napoleon-Square/",
+        "https://www.destination-larochesuryon.fr/en/the-rock-on-yon/the-animals-of-square-2/",
+        "https://commons.wikimedia.org/wiki/File:Place_Napol%C3%A9on,_La_Roche_sur_Yon.JPG"
+      ],
+      "official_sources": [
+        "https://www.destination-larochesuryon.fr/en/the-rock-on-yon/",
+        "https://www.destination-larochesuryon.fr/en/cultural-heritage/Napoleon-Square/"
+      ],
+      "editorial_notes": "Seven-language destination page follows Plzeň structural and visual reference.",
+      "editorial_summary": "La Roche-sur-Yon took its present form by order of Napoleon I, who designated it as the new administrative centre of the Vendée on 25 May 1804. Its plan was laid out as a regular grid of straight streets, centred on Place Napoléon. Today the square combines neoclassical civic architecture with pools, planting and mechanical animals created by François Delarozière of the company La Machine. Visitors can operate levers to set creatures such as a hippopotamus or crocodile in motion, turning the public space into an interactive stage. Saint-Louis church and the surrounding public buildings recall the town’s imperial origins. Beyond the planned centre, the valley of the Yon and rural paths of the Vendée give the city a softer landscape setting.",
+      "source_notes": "City history checked against official city/tourism sources; Wikimedia Commons author, file, dimensions and license verified.",
+      "created_from": "SEO_SEQUENCE item 2734",
+      "created_by": "Europe Explorer editorial workflow"
+    },
+    {
+      "id": "fr-les-sables-d-olonne",
+      "name": "Les Sables-d'Olonne",
+      "country_code": "FR",
+      "type": "city",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/les-sables-d-olonne",
+      "source_file": "seo-pages/places/france/les-sables-d-olonne.js",
+      "coordinates": {
+        "lat": 46.493843,
+        "lon": -1.794312
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Les Sables-d'Olonne",
+        "de": "Les Sables-d'Olonne",
+        "en": "Les Sables-d'Olonne",
+        "es": "Les Sables-d'Olonne",
+        "fr": "Les Sables-d'Olonne",
+        "it": "Les Sables-d'Olonne",
+        "nl": "Les Sables-d'Olonne"
+      },
+      "aliases": [
+        "Les Sables-d'Olonne",
+        "Les Sables-d'Olonne, France",
+        "Les Sables-d'Olonne, Pays de la Loire"
+      ],
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Les_Sables_d%27Olonne-Tour_d%27Arundel.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Les_Sables_d%27Olonne-Tour_d%27Arundel.jpg",
+        "author": "Wattewyl",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "width": 2400,
+        "height": 3200
+      },
+      "sources": [
+        "https://www.vendeeglobe.org/index.php/en/les-sables-dolonne",
+        "https://www.lessablesdolonne.fr/plages/le-remblai-pcupdl049v508wz3/",
+        "https://www.lessablesdolonne.fr/plages/la-tour-darundel-le-chateau-saint-clair-pcupdl085v50h3j8/",
+        "https://commons.wikimedia.org/wiki/File:Les_Sables_d%27Olonne-Tour_d%27Arundel.jpg"
+      ],
+      "official_sources": [
+        "https://www.vendeeglobe.org/index.php/en/les-sables-dolonne",
+        "https://www.lessablesdolonne.fr/plages/le-remblai-pcupdl049v508wz3/"
+      ],
+      "editorial_notes": "Seven-language destination page follows Plzeň structural and visual reference.",
+      "editorial_summary": "Les Sables-d’Olonne grew from fishing and seafaring quarters along the Atlantic. Its historic harbour, the long sandy Grande Plage and the Remblai promenade shaped the town as a seaside resort from the nineteenth century onwards. The Remblai was first developed to protect the settlement from the sea and drifting sand, then became a waterfront promenade lined with villas and cafés. At the harbour entrance stands the Tour d’Arundel, a fifteenth-century tower of Château Saint-Clair later converted into a lighthouse. The town is now inseparable from the Vendée Globe, the solo round-the-world yacht race whose start draws sailors and visitors from across the globe. The marshes of Olonne and wilder stretches of coast add a natural dimension to its maritime identity.",
+      "source_notes": "City history checked against official city/tourism sources; Wikimedia Commons author, file, dimensions and license verified.",
+      "created_from": "SEO_SEQUENCE item 2735",
+      "created_by": "Europe Explorer editorial workflow"
+    },
+    {
+      "id": "fr-saint-brieuc",
+      "name": "Saint-Brieuc",
+      "country_code": "FR",
+      "type": "city",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/saint-brieuc",
+      "source_file": "seo-pages/places/france/saint-brieuc.js",
+      "coordinates": {
+        "lat": 48.51417,
+        "lon": -2.76417
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Saint-Brieuc",
+        "de": "Saint-Brieuc",
+        "en": "Saint-Brieuc",
+        "es": "Saint-Brieuc",
+        "fr": "Saint-Brieuc",
+        "it": "Saint-Brieuc",
+        "nl": "Saint-Brieuc"
+      },
+      "aliases": [
+        "Saint-Brieuc",
+        "Saint-Brieuc, France",
+        "Saint-Brieuc, Bretagne"
+      ],
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Saint-Brieuc_%2822%29_Cath%C3%A9drale_01.JPG",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Saint-Brieuc_(22)_Cath%C3%A9drale_01.JPG",
+        "author": "GO69",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "width": 2976,
+        "height": 3968
+      },
+      "sources": [
+        "https://www.saint-brieuc.bzh/au-quotidien/annuaire-des-equipements/cathedrale-saint-etienne",
+        "https://www.bretagne.bzh/vivre/notre-adn/portrait/",
+        "https://commons.wikimedia.org/wiki/File:Saint-Brieuc_(22)_Cath%C3%A9drale_01.JPG"
+      ],
+      "official_sources": [
+        "https://www.saint-brieuc.bzh/au-quotidien/annuaire-des-equipements/cathedrale-saint-etienne",
+        "https://www.bretagne.bzh/vivre/notre-adn/portrait/"
+      ],
+      "editorial_notes": "Seven-language destination page follows Plzeň structural and visual reference.",
+      "editorial_summary": "Saint-Brieuc grew around Saint-Étienne Cathedral on high ground above the valley of the Gouët. Its massive towers and defensive appearance recall a period when religious buildings also had to serve as places of refuge. The cathedral is one of Brittany’s rare fortified churches of this scale, and its western façade remains a defining feature of the historic centre. The town takes its name from Saint Brieuc, a monk associated with the early medieval Christian traditions of Armorica. Old streets lead towards squares and houses that reflect the settlement’s former commercial and administrative role. Nearby, the Bay of Saint-Brieuc opens into a protected natural area known for broad tidal flats, birdlife and changing coastal scenery.",
+      "source_notes": "City history checked against official city/tourism sources; Wikimedia Commons author, file, dimensions and license verified.",
+      "created_from": "SEO_SEQUENCE item 2737",
       "created_by": "Europe Explorer editorial workflow"
     }
   ],

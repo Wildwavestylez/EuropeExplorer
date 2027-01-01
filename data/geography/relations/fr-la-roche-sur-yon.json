@@ -1,0 +1,467 @@
+{
+  "destination_id": "fr-la-roche-sur-yon",
+  "locales": {
+    "cs": [
+      {
+        "id": "fr-les-sables-d-olonne",
+        "name": "Les Sables-d'Olonne",
+        "route": "/places/france/les-sables-d-olonne",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "fr-cholet",
+        "name": "Cholet",
+        "route": "/places/france/cholet",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 60
+      },
+      {
+        "id": "fr-nantes",
+        "name": "Nantes",
+        "route": "/places/france/nantes",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 61
+      },
+      {
+        "id": "fr-saint-nazaire",
+        "name": "Saint-Nazaire",
+        "route": "/places/france/saint-nazaire",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 89
+      },
+      {
+        "id": "fr-angers",
+        "name": "Angers",
+        "route": "/places/france/angers",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 111
+      },
+      {
+        "id": "fr-chateau-gontier-sur-mayenne",
+        "name": "Château-Gontier-sur-Mayenne",
+        "route": "/places/france/chateau-gontier-sur-mayenne",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 140
+      },
+      {
+        "id": "fr-la-fleche",
+        "name": "La Flèche",
+        "route": "/places/france/la-fleche",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 153
+      },
+      {
+        "id": "fr-laval",
+        "name": "Laval",
+        "route": "/places/france/laval",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 163
+      }
+    ],
+    "de": [
+      {
+        "id": "fr-les-sables-d-olonne",
+        "name": "Les Sables-d'Olonne",
+        "route": "/places/france/les-sables-d-olonne",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "fr-cholet",
+        "name": "Cholet",
+        "route": "/places/france/cholet",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 60
+      },
+      {
+        "id": "fr-nantes",
+        "name": "Nantes",
+        "route": "/places/france/nantes",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 61
+      },
+      {
+        "id": "fr-saint-nazaire",
+        "name": "Saint-Nazaire",
+        "route": "/places/france/saint-nazaire",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 89
+      },
+      {
+        "id": "fr-angers",
+        "name": "Angers",
+        "route": "/places/france/angers",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 111
+      },
+      {
+        "id": "fr-chateau-gontier-sur-mayenne",
+        "name": "Château-Gontier-sur-Mayenne",
+        "route": "/places/france/chateau-gontier-sur-mayenne",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 140
+      },
+      {
+        "id": "fr-la-fleche",
+        "name": "La Flèche",
+        "route": "/places/france/la-fleche",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 153
+      },
+      {
+        "id": "fr-laval",
+        "name": "Laval",
+        "route": "/places/france/laval",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 163
+      }
+    ],
+    "en": [
+      {
+        "id": "fr-les-sables-d-olonne",
+        "name": "Les Sables-d'Olonne",
+        "route": "/places/france/les-sables-d-olonne",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "fr-cholet",
+        "name": "Cholet",
+        "route": "/places/france/cholet",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 60
+      },
+      {
+        "id": "fr-nantes",
+        "name": "Nantes",
+        "route": "/places/france/nantes",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 61
+      },
+      {
+        "id": "fr-saint-nazaire",
+        "name": "Saint-Nazaire",
+        "route": "/places/france/saint-nazaire",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 89
+      },
+      {
+        "id": "fr-angers",
+        "name": "Angers",
+        "route": "/places/france/angers",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 111
+      },
+      {
+        "id": "fr-chateau-gontier-sur-mayenne",
+        "name": "Château-Gontier-sur-Mayenne",
+        "route": "/places/france/chateau-gontier-sur-mayenne",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 140
+      },
+      {
+        "id": "fr-la-fleche",
+        "name": "La Flèche",
+        "route": "/places/france/la-fleche",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 153
+      },
+      {
+        "id": "fr-laval",
+        "name": "Laval",
+        "route": "/places/france/laval",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 163
+      }
+    ],
+    "es": [
+      {
+        "id": "fr-les-sables-d-olonne",
+        "name": "Les Sables-d'Olonne",
+        "route": "/places/france/les-sables-d-olonne",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "fr-cholet",
+        "name": "Cholet",
+        "route": "/places/france/cholet",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 60
+      },
+      {
+        "id": "fr-nantes",
+        "name": "Nantes",
+        "route": "/places/france/nantes",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 61
+      },
+      {
+        "id": "fr-saint-nazaire",
+        "name": "Saint-Nazaire",
+        "route": "/places/france/saint-nazaire",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 89
+      },
+      {
+        "id": "fr-angers",
+        "name": "Angers",
+        "route": "/places/france/angers",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 111
+      },
+      {
+        "id": "fr-chateau-gontier-sur-mayenne",
+        "name": "Château-Gontier-sur-Mayenne",
+        "route": "/places/france/chateau-gontier-sur-mayenne",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 140
+      },
+      {
+        "id": "fr-la-fleche",
+        "name": "La Flèche",
+        "route": "/places/france/la-fleche",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 153
+      },
+      {
+        "id": "fr-laval",
+        "name": "Laval",
+        "route": "/places/france/laval",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 163
+      }
+    ],
+    "fr": [
+      {
+        "id": "fr-les-sables-d-olonne",
+        "name": "Les Sables-d'Olonne",
+        "route": "/places/france/les-sables-d-olonne",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "fr-cholet",
+        "name": "Cholet",
+        "route": "/places/france/cholet",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 60
+      },
+      {
+        "id": "fr-nantes",
+        "name": "Nantes",
+        "route": "/places/france/nantes",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 61
+      },
+      {
+        "id": "fr-saint-nazaire",
+        "name": "Saint-Nazaire",
+        "route": "/places/france/saint-nazaire",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 89
+      },
+      {
+        "id": "fr-angers",
+        "name": "Angers",
+        "route": "/places/france/angers",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 111
+      },
+      {
+        "id": "fr-chateau-gontier-sur-mayenne",
+        "name": "Château-Gontier-sur-Mayenne",
+        "route": "/places/france/chateau-gontier-sur-mayenne",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 140
+      },
+      {
+        "id": "fr-la-fleche",
+        "name": "La Flèche",
+        "route": "/places/france/la-fleche",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 153
+      },
+      {
+        "id": "fr-laval",
+        "name": "Laval",
+        "route": "/places/france/laval",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 163
+      }
+    ],
+    "it": [
+      {
+        "id": "fr-les-sables-d-olonne",
+        "name": "Les Sables-d'Olonne",
+        "route": "/places/france/les-sables-d-olonne",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "fr-cholet",
+        "name": "Cholet",
+        "route": "/places/france/cholet",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 60
+      },
+      {
+        "id": "fr-nantes",
+        "name": "Nantes",
+        "route": "/places/france/nantes",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 61
+      },
+      {
+        "id": "fr-saint-nazaire",
+        "name": "Saint-Nazaire",
+        "route": "/places/france/saint-nazaire",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 89
+      },
+      {
+        "id": "fr-angers",
+        "name": "Angers",
+        "route": "/places/france/angers",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 111
+      },
+      {
+        "id": "fr-chateau-gontier-sur-mayenne",
+        "name": "Château-Gontier-sur-Mayenne",
+        "route": "/places/france/chateau-gontier-sur-mayenne",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 140
+      },
+      {
+        "id": "fr-la-fleche",
+        "name": "La Flèche",
+        "route": "/places/france/la-fleche",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 153
+      },
+      {
+        "id": "fr-laval",
+        "name": "Laval",
+        "route": "/places/france/laval",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 163
+      }
+    ],
+    "nl": [
+      {
+        "id": "fr-les-sables-d-olonne",
+        "name": "Les Sables-d'Olonne",
+        "route": "/places/france/les-sables-d-olonne",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "fr-cholet",
+        "name": "Cholet",
+        "route": "/places/france/cholet",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 60
+      },
+      {
+        "id": "fr-nantes",
+        "name": "Nantes",
+        "route": "/places/france/nantes",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 61
+      },
+      {
+        "id": "fr-saint-nazaire",
+        "name": "Saint-Nazaire",
+        "route": "/places/france/saint-nazaire",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 89
+      },
+      {
+        "id": "fr-angers",
+        "name": "Angers",
+        "route": "/places/france/angers",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 111
+      },
+      {
+        "id": "fr-chateau-gontier-sur-mayenne",
+        "name": "Château-Gontier-sur-Mayenne",
+        "route": "/places/france/chateau-gontier-sur-mayenne",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 140
+      },
+      {
+        "id": "fr-la-fleche",
+        "name": "La Flèche",
+        "route": "/places/france/la-fleche",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 153
+      },
+      {
+        "id": "fr-laval",
+        "name": "Laval",
+        "route": "/places/france/laval",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 163
+      }
+    ]
+  }
+}
