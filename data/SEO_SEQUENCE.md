@@ -2706,7 +2706,7 @@ První společně potvrzené destinace v pořadí výroby:
 2679. Châlons-en-Champagne — HOTOVO
 2680. Reims — HOTOVO
 2681. Chaumont — HOTOVO
-2682. Saint-Dizier
+2682. Saint-Dizier — HOTOVO
 2683. Nancy
 2684. Vandœuvre-lès-Nancy
 2685. Bar-le-Duc

@@ -37,6 +37,10 @@ const LANGS = {
         "/places/france/chaumont"
       ],
       [
+        "Nancy",
+        "/places/france/nancy"
+      ],
+      [
         "Saint-Dizier",
         "/places/france/saint-dizier"
       ]
@@ -71,6 +75,10 @@ const LANGS = {
       [
         "Chaumont",
         "/places/france/chaumont"
+      ],
+      [
+        "Nancy",
+        "/places/france/nancy"
       ],
       [
         "Saint-Dizier",
@@ -109,6 +117,10 @@ const LANGS = {
         "/places/france/chaumont"
       ],
       [
+        "Nancy",
+        "/places/france/nancy"
+      ],
+      [
         "Saint-Dizier",
         "/places/france/saint-dizier"
       ]
@@ -143,6 +155,10 @@ const LANGS = {
       [
         "Chaumont",
         "/places/france/chaumont"
+      ],
+      [
+        "Nancy",
+        "/places/france/nancy"
       ],
       [
         "Saint-Dizier",
@@ -181,6 +197,10 @@ const LANGS = {
         "/places/france/chaumont"
       ],
       [
+        "Nancy",
+        "/places/france/nancy"
+      ],
+      [
         "Saint-Dizier",
         "/places/france/saint-dizier"
       ]
@@ -217,6 +237,10 @@ const LANGS = {
         "/places/france/chaumont"
       ],
       [
+        "Nancy",
+        "/places/france/nancy"
+      ],
+      [
         "Saint-Dizier",
         "/places/france/saint-dizier"
       ]
@@ -251,6 +275,10 @@ const LANGS = {
       [
         "Chaumont",
         "/places/france/chaumont"
+      ],
+      [
+        "Nancy",
+        "/places/france/nancy"
       ],
       [
         "Saint-Dizier",
