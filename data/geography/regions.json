@@ -6070,6 +6070,49 @@
       ],
       "editorial_notes": "Text-only regional hub: no photo, map point, map CTA or Nearest 8. Four-department administrative region in north-western France.",
       "created_from": "SEO_SEQUENCE item 2736"
+    },
+    {
+      "id": "fr-nouvelle-aquitaine",
+      "name": "Nouvelle-Aquitaine",
+      "country_codes": [
+        "FR"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/nouvelle-aquitaine",
+      "source_file": "seo-pages/places/france/nouvelle-aquitaine.js",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Nová Akvitánie",
+        "de": "Nouvelle-Aquitaine",
+        "en": "Nouvelle-Aquitaine",
+        "es": "Nueva Aquitania",
+        "fr": "Nouvelle-Aquitaine",
+        "it": "Nuova Aquitania",
+        "nl": "Nouvelle-Aquitaine"
+      },
+      "aliases": [
+        "Nouvelle-Aquitaine",
+        "New Aquitaine",
+        "Nová Akvitánie",
+        "Nueva Aquitania",
+        "Nuova Aquitania"
+      ],
+      "editorial_notes": "Text-only regional hub: no photo, map point, map CTA or Nearest 8. Administrative region in south-western France, created in 2016 from Aquitaine, Limousin and Poitou-Charentes; twelve departments.",
+      "created_from": "SEO_SEQUENCE item 2745"
     }
   ]
 }
