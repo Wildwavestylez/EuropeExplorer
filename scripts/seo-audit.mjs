@@ -44,7 +44,11 @@ for(const d of active){
  }
  if(!d.route||!d.source_file)add(d,'*','registry-route-source-missing');
  if(!d.supported_languages||langs.some(l=>!d.supported_languages.includes(l)))add(d,'*','registry-languages-incomplete');
- const photo=photos[d.id];if(!photo)add(d,'*','photo-missing-registry');
+ const photo=photos[d.id];
+ const sourceHasPhoto=/\bconst\s+PHOTO\s*=/.test(src)||/\bPHOTO\.(?:src|filePage|author|license)\b/.test(src)||/<img\b[^>]*(?:hero-photo|photo-wrap|class=["'][^"']*\bphoto\b)/i.test(src);
+ if(activeRegionalHubIds.has(d.id)){
+  if(photo||sourceHasPhoto)add(d,'*','regional-photo-present','Regional hub must not have a hero photo or reusable photo-index entry');
+ }else if(!photo)add(d,'*','photo-missing-registry');
  else{if(!photo.src)add(d,'*','photo-url-missing');if(photo.src){if(photoOwners.has(photo.src))add(d,'*','duplicate-photo',photoOwners.get(photo.src));else photoOwners.set(photo.src,d.id)}}
 }
 
