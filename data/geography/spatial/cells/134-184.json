@@ -1,0 +1,42 @@
+{
+  "cell_id": "134-184",
+  "bounds": {
+    "minLat": 44,
+    "maxLat": 45,
+    "minLon": 4,
+    "maxLon": 5
+  },
+  "destinations": [
+    {
+      "id": "fr-privas",
+      "name": "Privas",
+      "route": "/places/france/privas",
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 44.73521,
+        "lon": 4.5991
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Privas",
+        "de": "Privas",
+        "en": "Privas",
+        "es": "Privas",
+        "fr": "Privas",
+        "it": "Privas",
+        "nl": "Privas"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}

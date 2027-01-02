@@ -1,5 +1,5 @@
 {
-  "registry_version": 2084,
+  "registry_version": 2085,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2027-01-02",
   "supported_languages": [
@@ -112299,6 +112299,63 @@
       ],
       "editorial_notes": "Map centre: Château des ducs de Bourbon / Esplanade Louis II de Bourbon, 46.34006, 2.60355, zoom 16. Coordinates from the French Ministry of Culture's Base Mérimée PA00093166. Hero photo: Wikimedia Commons File:Château montluçon.JPG by Regissierra, released into the public domain worldwide; 1600 × 1200 px.",
       "editorial_summary": "Montluçon's old town grew around the castle of the Dukes of Bourbon, built on a rocky spur above the Cher. The castle's construction was completed in the fifteenth century under Louis II and his sons. Medieval ramparts with forty towers and four gates once protected the town. Half-timbered houses from the fifteenth and sixteenth centuries, Saint-Pierre and Notre-Dame churches, and Jardin Wilson remain in the historic centre. The castle later served as a courthouse, theatre, café and barracks and is now a cultural venue with exhibitions."
+    },
+    {
+      "id": "fr-privas",
+      "name": "Privas",
+      "country_code": "FR",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/privas",
+      "source_file": "seo-pages/places/france/privas.js",
+      "coordinates": {
+        "lat": 44.73521,
+        "lon": 4.5991
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Privas",
+        "de": "Privas",
+        "en": "Privas",
+        "es": "Privas",
+        "fr": "Privas",
+        "it": "Privas",
+        "nl": "Privas"
+      },
+      "aliases": [
+        "Privas",
+        "Privas, France",
+        "Privas, Ardèche",
+        "Privas, Auvergne-Rhône-Alpes"
+      ],
+      "sources": [
+        "https://privas.fr/decouvrir-bouger/histoire-et-patrimoine/historique",
+        "https://www.privas.fr/decouvrir-bouger/histoire-et-patrimoine/patrimoine-naturel",
+        "https://www.coeur-ardeche.fr/en/itineraire/sentier-du-montoulon-135441/",
+        "https://www.insee.fr/fr/metadonnees/geographie/commune/07186-privas",
+        "https://commons.wikimedia.org/wiki/File:Privas_%28Ard%C3%A8che%2C_Fr%29_mairie.JPG"
+      ],
+      "official_sources": [
+        "https://privas.fr/decouvrir-bouger/histoire-et-patrimoine/historique",
+        "https://www.privas.fr/decouvrir-bouger/histoire-et-patrimoine/patrimoine-naturel",
+        "https://www.coeur-ardeche.fr/en/itineraire/sentier-du-montoulon-135441/"
+      ],
+      "editorial_notes": "Map centre: Place de la République / Hôtel de Ville, 44.73521, 4.59910, zoom 16. Coordinates from Wikimedia Commons geolocation of the town hall. Hero photo: Wikimedia Commons File:Privas (Ardèche, Fr) mairie.JPG by Havang(nl), CC0 1.0; 3000 × 4000 px.",
+      "editorial_summary": "Privas developed around Saint-Thomas church and the present Place de la République. A thirteenth-century castle once watched over the Ouvèze valley. The Reformation gained strong support in the town, making it a major Huguenot centre of the Vivarais. Royal troops later besieged Privas and destroyed the castle and parts of the settlement. Montoulon, a volcanic cone above the rooftops, is a landmark tied to the town's Huguenot memory and offers views over the valley. After the French Revolution, Privas became the administrative centre of the Ardèche department."
     }
   ],
   "version": 1751
