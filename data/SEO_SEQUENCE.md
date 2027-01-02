@@ -2846,7 +2846,7 @@ První společně potvrzené destinace v pořadí výroby:
 2812. Perpignan — HOTOVO
 2813. Canet-en-Roussillon — HOTOVO
 2814. Tarbes — HOTOVO
-2815. Lourdes
+2815. Lourdes — HOTOVO
 2816. Rodez
 2817. Millau
 2818. Montauban
