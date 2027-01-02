@@ -2844,7 +2844,7 @@ První společně potvrzené destinace v pořadí výroby:
 2810. Mende — HOTOVO
 2811. Marvejols — HOTOVO
 2812. Perpignan — HOTOVO
-2813. Canet-en-Roussillon
+2813. Canet-en-Roussillon — HOTOVO
 2814. Tarbes
 2815. Lourdes
 2816. Rodez
