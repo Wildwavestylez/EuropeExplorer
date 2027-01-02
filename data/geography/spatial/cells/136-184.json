@@ -68,6 +68,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "fr-roanne",
+      "name": "Roanne",
+      "route": "/places/france/roanne",
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.0362,
+        "lon": 4.0683
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Roanne",
+        "de": "Roanne",
+        "en": "Roanne",
+        "es": "Roanne",
+        "fr": "Roanne",
+        "it": "Roanne",
+        "nl": "Roanne"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
