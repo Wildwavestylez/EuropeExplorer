@@ -902,6 +902,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'france/yssingeaux.js', slug: '/places/france/yssingeaux', name: 'Yssingeaux', lat: '45.1422', lon: '4.1236', mapLat: '45.1422', mapLon: '4.1236', entityType: 'City', storyMinLength: 700, storyMaxLength: 800, photoPolicy: 'required' },
   { file: 'france/clermont-ferrand.js', slug: '/places/france/clermont-ferrand', name: 'Clermont-Ferrand', lat: '45.7772', lon: '3.0870', mapLat: '45.7772', mapLon: '3.0870', entityType: 'City', storyMinLength: 700, storyMaxLength: 800, photoPolicy: 'required' },
 
+  { file: 'france/canet-en-roussillon.js', slug: '/places/france/canet-en-roussillon', name: 'Canet-en-Roussillon', lat: '42.7057751', lon: '3.0088109', mapLat: '42.7057751', mapLon: '3.0088109', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City', photoPolicy = 'required', storyMinLength, storyMaxLength }) {

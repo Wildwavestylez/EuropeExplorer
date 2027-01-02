@@ -114,7 +114,8 @@ const LANGS = {
       [
         "Saint-Gaudens",
         "/places/france/saint-gaudens"
-      ]
+      ],
+      [ "Canet-en-Roussillon", "/places/france/canet-en-roussillon" ]
     ]
   },
   "de": {
@@ -225,7 +226,8 @@ const LANGS = {
       [
         "Saint-Gaudens",
         "/places/france/saint-gaudens"
-      ]
+      ],
+      [ "Canet-en-Roussillon", "/places/france/canet-en-roussillon" ]
     ]
   },
   "en": {
@@ -336,7 +338,8 @@ const LANGS = {
       [
         "Saint-Gaudens",
         "/places/france/saint-gaudens"
-      ]
+      ],
+      [ "Canet-en-Roussillon", "/places/france/canet-en-roussillon" ]
     ]
   },
   "es": {
@@ -447,7 +450,8 @@ const LANGS = {
       [
         "Saint-Gaudens",
         "/places/france/saint-gaudens"
-      ]
+      ],
+      [ "Canet-en-Roussillon", "/places/france/canet-en-roussillon" ]
     ]
   },
   "fr": {
@@ -558,7 +562,8 @@ const LANGS = {
       [
         "Saint-Gaudens",
         "/places/france/saint-gaudens"
-      ]
+      ],
+      [ "Canet-en-Roussillon", "/places/france/canet-en-roussillon" ]
     ]
   },
   "it": {
@@ -669,7 +674,8 @@ const LANGS = {
       [
         "Saint-Gaudens",
         "/places/france/saint-gaudens"
-      ]
+      ],
+      [ "Canet-en-Roussillon", "/places/france/canet-en-roussillon" ]
     ]
   },
   "nl": {
@@ -780,7 +786,8 @@ const LANGS = {
       [
         "Saint-Gaudens",
         "/places/france/saint-gaudens"
-      ]
+      ],
+      [ "Canet-en-Roussillon", "/places/france/canet-en-roussillon" ]
     ]
   }
 }
