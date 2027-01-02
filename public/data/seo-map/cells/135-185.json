@@ -8,6 +8,35 @@
   },
   "destinations": [
     {
+      "id": "fr-aix-les-bains",
+      "name": "Aix-les-Bains",
+      "localized_names": {
+        "cs": "Aix-les-Bains",
+        "de": "Aix-les-Bains",
+        "en": "Aix-les-Bains",
+        "es": "Aix-les-Bains",
+        "fr": "Aix-les-Bains",
+        "it": "Aix-les-Bains",
+        "nl": "Aix-les-Bains"
+      },
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 45.68861,
+        "lon": 5.91472
+      },
+      "route": "/places/france/aix-les-bains",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
       "id": "fr-chambery",
       "name": "Chambéry",
       "localized_names": {
