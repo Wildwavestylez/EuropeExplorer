@@ -2823,7 +2823,7 @@ První společně potvrzené destinace v pořadí výroby:
 2790. Villeurbanne — HOTOVO
 2791. Chambéry — HOTOVO
 2792. Aix-les-Bains — HOTOVO
-2793. Annecy
+2793. Annecy — HOTOVO
 2794. Thonon-les-Bains
 
 2795. Occitanie
