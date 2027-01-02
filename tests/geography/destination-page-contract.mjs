@@ -11,6 +11,7 @@ export const SUPPORTED_DESTINATION_LOCALES = Object.freeze(['cs', 'de', 'en', 'e
 export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'france/cahors.js', slug: '/places/france/cahors', name: 'Cahors', lat: '44.4471', lon: '1.4405', mapLat: '44.4471', mapLon: '1.4405', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'france/figeac.js', slug: '/places/france/figeac', name: 'Figeac', lat: '44.608611', lon: '2.031667', mapLat: '44.608611', mapLon: '2.031667', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
+  { file: 'france/mende.js', slug: '/places/france/mende', name: 'Mende', lat: '44.52063', lon: '3.4966', mapLat: '44.52063', mapLon: '3.4966', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'france/carcassonne.js', slug: '/places/france/carcassonne', name: 'Carcassonne', lat: '43.2130', lon: '2.3491', mapLat: '43.2130', mapLon: '2.3491', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'france/pamiers.js', slug: '/places/france/pamiers', name: 'Pamiers', lat: '43.114083', lon: '1.608833', mapLat: '43.114083', mapLon: '1.608833', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'france/foix.js', slug: '/places/france/foix', name: 'Foix', lat: '42.965747', lon: '1.605181', mapLat: '42.965747', mapLon: '1.605181', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
