@@ -1,0 +1,40 @@
+{
+  "cell_id": "132-182",
+  "bounds": {
+    "minLat": 42,
+    "maxLat": 43,
+    "minLon": 2,
+    "maxLon": 3
+  },
+  "destinations": [
+    {
+      "id": "fr-perpignan",
+      "name": "Perpignan",
+      "localized_names": {
+        "cs": "Perpignan",
+        "de": "Perpignan",
+        "en": "Perpignan",
+        "es": "Perpiñán",
+        "fr": "Perpignan",
+        "it": "Perpignano",
+        "nl": "Perpignan"
+      },
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 42.6986,
+        "lon": 2.8956
+      },
+      "route": "/places/france/perpignan",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    }
+  ]
+}

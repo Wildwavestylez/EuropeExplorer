@@ -1,5 +1,5 @@
 {
-  "registry_version": 2125,
+  "registry_version": 2126,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2027-01-02",
   "supported_languages": [
@@ -114351,6 +114351,62 @@
         "https://www.cc-gevaudan.fr/blog/communes/marvejols/"
       ],
       "editorial_notes": "Marvejols in the Colagne valley below Truc du Midi. Royal town and administrative centre of Gévaudan from 1307 under Philip IV. Protestant during the Wars of Religion; the town was besieged and devastated in 1586, then rebuilt under Henry IV from 1601. The three historic gates Soubeyran, Chanelles and Théron frame the old centre with the collegiate church Notre-Dame-de-la-Carce. Wool manufacturing shaped later local industry; a statue recalls the Bête du Gévaudan. No hero photo added because no candidate image had a confirmed usage licence."
+    },
+    {
+      "id": "fr-perpignan",
+      "name": "Perpignan",
+      "country_code": "FR",
+      "type": "city",
+      "significance_tier": "B",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/perpignan",
+      "source_file": "seo-pages/places/france/perpignan.js",
+      "coordinates": {
+        "lat": 42.6986,
+        "lon": 2.8956
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Perpignan",
+        "de": "Perpignan",
+        "en": "Perpignan",
+        "es": "Perpiñán",
+        "fr": "Perpignan",
+        "it": "Perpignano",
+        "nl": "Perpignan"
+      },
+      "aliases": [
+        "Perpignan",
+        "Perpinyà",
+        "Perpiñán",
+        "Perpignan, Pyrénées-Orientales",
+        "Perpignan, Occitanie",
+        "Perpignan, France"
+      ],
+      "sources": [
+        "https://www.perpignan.fr/culture-patrimoine/patrimoine/monuments/le-castillet",
+        "https://www.visit-occitanie.com/en/fiche/poi/perpignan-perpignan_TFOPOILAR0660000222/",
+        "https://www.tourisme-pyreneesorientales.com/en/destination-en/perpignan-en/",
+        "https://commons.wikimedia.org/wiki/File:Palace_of_the_kings_of_Majorca.jpg"
+      ],
+      "official_sources": [
+        "https://www.perpignan.fr/culture-patrimoine/patrimoine/monuments/le-castillet",
+        "https://www.visit-occitanie.com/en/fiche/poi/perpignan-perpignan_TFOPOILAR0660000222/"
+      ],
+      "editorial_notes": "Perpignan, Pyrénées-Orientales, Occitanie. Catalan city on the Roussillon plain between Pyrenees and Mediterranean. From 1276–1344 it served as mainland capital of the Kingdom of Majorca; James II began building the royal palace in 1274 on Puig del Rei. The Castillet, built in the 14th century and later enlarged, guarded a fortified town entrance and became an emblem. Saint-Jean-Baptiste Cathedral and the Campo Santo funerary cloister form the Gothic heritage core. Hero photo: Palace of the Kings of Majorca by Fernandopascullo, CC BY-SA 4.0."
     }
   ],
   "version": 1751
