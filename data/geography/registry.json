@@ -1,5 +1,5 @@
 {
-  "registry_version": 2096,
+  "registry_version": 2097,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2027-01-02",
   "supported_languages": [
@@ -113000,6 +113000,61 @@
       ],
       "editorial_notes": "Map centre: historic centre of Yssingeaux, 45.1422, 4.1236, zoom 16. Hero photo: Wikimedia Commons File:Yssingeaux (50126166922).jpg, author Jeanne Menjoulet, CC BY, 4608 × 3072 px.",
       "editorial_summary": "Yssingeaux developed as a market and administrative town on the Velay plateau, between the Loire valley and the uplands of Mézenc. Its historic core gathers around Place Foch, where traditional houses, shops and civic buildings shape a compact townscape. Saint-Pierre Church reflects the settlement’s long religious history, while the surrounding streets retain the close scale of a regional market centre. Its position made Yssingeaux a natural meeting place for farmers and craftspeople from nearby villages. The Haute-Loire landscape alternates between high pastures, forests and volcanic forms; on clear days, views open towards the Mézenc massif. The town’s present identity is also linked to the École Nationale Supérieure de Pâtisserie, which carries forward French pastry traditions and brings students and professionals to the area."
+    },
+    {
+      "id": "fr-clermont-ferrand",
+      "name": "Clermont-Ferrand",
+      "country_code": "FR",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/clermont-ferrand",
+      "source_file": "seo-pages/places/france/clermont-ferrand.js",
+      "coordinates": {
+        "lat": 45.7772,
+        "lon": 3.087
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Clermont-Ferrand",
+        "de": "Clermont-Ferrand",
+        "en": "Clermont-Ferrand",
+        "es": "Clermont-Ferrand",
+        "fr": "Clermont-Ferrand",
+        "it": "Clermont-Ferrand",
+        "nl": "Clermont-Ferrand"
+      },
+      "aliases": [
+        "Clermont-Ferrand",
+        "Clermont-Ferrand, France",
+        "Clermont-Ferrand, Puy-de-Dôme",
+        "Clermont-Ferrand, Auvergne-Rhône-Alpes"
+      ],
+      "sources": [
+        "https://www.insee.fr/fr/metadonnees/geographie/commune/63113-clermont-ferrand",
+        "https://commons.wikimedia.org/wiki/File:Clermont-Ferrand%20Cathedral.jpg",
+        "https://www.clermontauvergnevolcans.com/en/",
+        "https://www.puydedome-tourisme.com/en/not-to-be-missed/heritage/clermont-ferrand-cathedral/"
+      ],
+      "official_sources": [
+        "https://www.clermontauvergnevolcans.com/en/",
+        "https://www.puydedome-tourisme.com/en/not-to-be-missed/heritage/clermont-ferrand-cathedral/"
+      ],
+      "editorial_notes": "Map centre: historic centre of Clermont-Ferrand, 45.7772, 3.087, zoom 16. Hero photo: Wikimedia Commons File:Clermont-Ferrand Cathedral.jpg, author Ernesto, CC BY-SA 2.0, 3888 × 2592 px.",
+      "editorial_summary": "Clermont-Ferrand emerged from the union of two historic towns: Clermont grew around its bishopric, while Montferrand was founded in the Middle Ages as a separate comital town. Their distinct street patterns still shape the Auvergne capital. The most striking landmark in the centre is Notre-Dame-de-l’Assomption Cathedral, whose construction began in the thirteenth century and continued into the nineteenth. Its dark appearance comes from trachyte, a volcanic stone quarried in the surrounding region. Nearby, Place de Jaude forms the city’s main square, framed by monumental statues and shopping streets. Old Montferrand preserves Renaissance townhouses and a medieval street plan. Modern industry is represented by Michelin, founded in Clermont in 1889. Beyond the city rises the Chaîne des Puys, a volcanic range recognised as a UNESCO World Heritage Site."
     }
   ],
   "version": 1751

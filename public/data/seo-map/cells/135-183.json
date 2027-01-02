@@ -8,6 +8,35 @@
   },
   "destinations": [
     {
+      "id": "fr-clermont-ferrand",
+      "name": "Clermont-Ferrand",
+      "localized_names": {
+        "cs": "Clermont-Ferrand",
+        "de": "Clermont-Ferrand",
+        "en": "Clermont-Ferrand",
+        "es": "Clermont-Ferrand",
+        "fr": "Clermont-Ferrand",
+        "it": "Clermont-Ferrand",
+        "nl": "Clermont-Ferrand"
+      },
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 45.7772,
+        "lon": 3.087
+      },
+      "route": "/places/france/clermont-ferrand",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
       "id": "fr-le-puy-en-velay",
       "name": "Le Puy-en-Velay",
       "localized_names": {
