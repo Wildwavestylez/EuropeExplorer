@@ -8,6 +8,35 @@
   },
   "destinations": [
     {
+      "id": "fr-beziers",
+      "name": "Béziers",
+      "localized_names": {
+        "cs": "Béziers",
+        "de": "Béziers",
+        "en": "Béziers",
+        "es": "Béziers",
+        "fr": "Béziers",
+        "it": "Béziers",
+        "nl": "Béziers"
+      },
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 43.34139,
+        "lon": 3.21
+      },
+      "route": "/places/france/beziers",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
       "id": "fr-montpellier",
       "name": "Montpellier",
       "localized_names": {

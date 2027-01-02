@@ -1,5 +1,5 @@
 {
-  "registry_version": 2115,
+  "registry_version": 2116,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2027-01-02",
   "supported_languages": [
@@ -114071,6 +114071,64 @@
         "https://www.montpellier.fr/territoire/les-communes/montpellier/quartier-centre"
       ],
       "editorial_notes": "Montpellier, Hérault, Occitanie. First emerged c.980, trade routes Mediterranean/interior. Medicine teaching authorized 1180, school charter 1220, University formally founded 1289. Écusson medieval core, Cathedral Saint-Pierre former bishopric. Jardin des Plantes founded 1593 by Pierre Richer de Belleval at Henry IV commission, first royal botanical garden in France. Place de la Comédie civic centre, Opéra Comédie current theatre opened 1888. Hero Place de la Comédie à Montpellier.jpg by Pierre-Félix Vautrin, CC0 1.0, 3000×4000. Map centre Place de la Comédie 43.609190,3.881520 zoom 16."
+    },
+    {
+      "id": "fr-beziers",
+      "name": "Béziers",
+      "country_code": "FR",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/beziers",
+      "source_file": "seo-pages/places/france/beziers.js",
+      "coordinates": {
+        "lat": 43.34139,
+        "lon": 3.21
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Béziers",
+        "de": "Béziers",
+        "en": "Béziers",
+        "es": "Béziers",
+        "fr": "Béziers",
+        "it": "Béziers",
+        "nl": "Béziers"
+      },
+      "aliases": [
+        "Béziers",
+        "Beziers",
+        "Béziers, Hérault",
+        "Béziers, Occitanie",
+        "Béziers, France"
+      ],
+      "sources": [
+        "https://www.culture.gouv.fr/mc/content/download/374305/file/20250521_brochure_VPAH_Occitanie.pdf",
+        "https://www.grandsitecanaldumidi.fr/en/un-patrimoine/des-villes-et-villages-authentiques/beziers/",
+        "https://www.ville-beziers.fr/a-decouvrir/patrimoine/cathedrale-saint-nazaire",
+        "https://www.beziers-mediterranee.uk/things-to-see-and-do/the-9-locks-of-fonseranes/history-and-development-of-the-9-locks-at-fonseranes/",
+        "https://commons.wikimedia.org/wiki/File:Cath%C3%A9drale_Saint-Nazaire_B%C3%A9ziers.JPG"
+      ],
+      "official_sources": [
+        "https://www.culture.gouv.fr/mc/content/download/374305/file/20250521_brochure_VPAH_Occitanie.pdf",
+        "https://www.grandsitecanaldumidi.fr/en/un-patrimoine/des-villes-et-villages-authentiques/beziers/",
+        "https://www.ville-beziers.fr/a-decouvrir/patrimoine/cathedrale-saint-nazaire",
+        "https://www.beziers-mediterranee.uk/things-to-see-and-do/the-9-locks-of-fonseranes/history-and-development-of-the-9-locks-at-fonseranes/"
+      ],
+      "editorial_notes": "Béziers, Hérault, Occitanie. Greek colony c.625 BC; Roman Baeterra founded 36 BC on Via Domitia. Saint-Nazaire Cathedral over Orb and Pont Vieux; Romanesque predecessor destroyed 1209 during Albigensian Crusade, current church retains Romanesque/Gothic layers. Pierre-Paul Riquet born Béziers, designed Canal du Midi. Fonseranes lock staircase built 1678-1680, eight chambers/nine gates, height difference 21.18m. 19th c wine boom shaped Allées Paul Riquet. Hero image Cathédrale Saint-Nazaire Béziers.JPG by Vpe, public domain dedication, 1967×1510. Map centre cathedral at 43.341390,3.210000 zoom16."
     }
   ],
   "version": 1751
