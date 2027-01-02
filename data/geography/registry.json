@@ -1,5 +1,5 @@
 {
-  "registry_version": 2119,
+  "registry_version": 2120,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2027-01-02",
   "supported_languages": [
@@ -114186,6 +114186,64 @@
         "https://www.cahorsvalleedulot.com/"
       ],
       "editorial_notes": "City landing page for Cahors. Hero: Pont Valentré. Research: Roman Divona Cadurcorum, medieval Caorsini merchants, Cathedral Saint-Étienne and Pont Valentré. Hero photograph authored by Jacquym, CC BY-SA 4.0."
+    },
+    {
+      "id": "fr-figeac",
+      "name": "Figeac",
+      "country_code": "FR",
+      "type": "city",
+      "significance_tier": "B",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/figeac",
+      "source_file": "seo-pages/places/france/figeac.js",
+      "coordinates": {
+        "lat": 44.608611,
+        "lon": 2.031667
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Figeac",
+        "de": "Figeac",
+        "en": "Figeac",
+        "es": "Figeac",
+        "fr": "Figeac",
+        "it": "Figeac",
+        "nl": "Figeac"
+      },
+      "aliases": [
+        "Figeac",
+        "Figeac, Lot",
+        "Figeac, Occitanie",
+        "Figeac, France"
+      ],
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Place_des_ecritures_Figeac.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Place_des_ecritures_Figeac.jpg",
+        "author": "Bautsch",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:Place_des_ecritures_Figeac.jpg#Licensing",
+        "width": 2048,
+        "height": 1536
+      },
+      "sources": [
+        "https://ville-figeac.fr/decouvrir-le-musee-champollion",
+        "https://ville-figeac.fr/tourisme",
+        "https://ville-figeac.fr/la-place-des-ecritures"
+      ],
+      "editorial_notes": "Figeac city page. Focus on the medieval Célé valley trading town, Jean-François Champollion's 1790 birthplace, the Musée Champollion and Joseph Kosuth's Place des Écritures. Photo: Bautsch, released worldwide into the public domain by its author; Commons file page records the license."
     }
   ],
   "version": 1751

@@ -37,6 +37,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "fr-figeac",
+      "name": "Figeac",
+      "route": "/places/france/figeac",
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 44.608611,
+        "lon": 2.031667
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Figeac",
+        "de": "Figeac",
+        "en": "Figeac",
+        "es": "Figeac",
+        "fr": "Figeac",
+        "it": "Figeac",
+        "nl": "Figeac"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
