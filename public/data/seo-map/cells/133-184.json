@@ -1,0 +1,40 @@
+{
+  "cell_id": "133-184",
+  "bounds": {
+    "minLat": 43,
+    "maxLat": 44,
+    "minLon": 4,
+    "maxLon": 5
+  },
+  "destinations": [
+    {
+      "id": "fr-nimes",
+      "name": "Nîmes",
+      "localized_names": {
+        "cs": "Nîmes",
+        "de": "Nîmes",
+        "en": "Nîmes",
+        "es": "Nîmes",
+        "fr": "Nîmes",
+        "it": "Nîmes",
+        "nl": "Nîmes"
+      },
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 43.8377,
+        "lon": 4.3601
+      },
+      "route": "/places/france/nimes",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    }
+  ]
+}
