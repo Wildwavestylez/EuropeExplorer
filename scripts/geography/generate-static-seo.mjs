@@ -10,6 +10,7 @@ const activeRegionalHubIds = new Set(regionRegistry.regions.filter(region => reg
 import { resolveStaticSeoTargets, normalizeRegionalGuideLinks, getRegionRenderSignatureData, getBreadcrumbRenderSignatureData, getChangedRegionMembershipIds, getChangedBreadcrumbDestinationIds, LOCALES } from './static-seo-targets.mjs'
 import { getStaticSeoCacheBaseline } from './static-seo-cache-baseline.mjs'
 
+// CACHE BASELINE REPAIR v3 (2027-01-02): Perpignan was newly registered while the restored incremental cache has no locale HTML for fr-perpignan. This shared-signature bump forces one complete baseline render; missing-baseline refusal stays strict.
 // CACHE BASELINE REPAIR v2 (2027-01-02): bump the shared render signature to force one complete baseline rebuild after the cache audit found 7 missing unaffected locale HTML entries.
 // CACHE BASELINE REPAIR: this shared generator change intentionally disables incremental mode once,
 // because the restored cache still misses 14 unaffected locale HTML entries (including earlier region pages). CI must render and
