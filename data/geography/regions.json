@@ -1,7 +1,7 @@
 {
   "registry_version": 1016,
   "purpose": "Curated registry of regional hub pages for Europe Explorer. Separate from destination pages and the interactive map dataset. Membership is explicit and may overlap.",
-  "updated_at": "2027-01-01",
+  "updated_at": "2027-01-02",
   "supported_languages": [
     "cs",
     "de",
@@ -6126,6 +6126,65 @@
       ],
       "editorial_notes": "Text-only regional hub: no photo, map point, map CTA or Nearest 8. Administrative region in south-western France, created in 2016 from Aquitaine, Limousin and Poitou-Charentes; twelve departments. The page is an editorial directory only.",
       "created_from": "SEO_SEQUENCE item 2745"
+    },
+    {
+      "id": "fr-auvergne-rhone-alpes",
+      "name": "Auvergne-Rhône-Alpes",
+      "country_codes": [
+        "FR"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/auvergne-rhone-alpes",
+      "source_file": "seo-pages/places/france/auvergne-rhone-alpes.js",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Auvergne-Rhône-Alpes",
+        "de": "Auvergne-Rhône-Alpes",
+        "en": "Auvergne-Rhône-Alpes",
+        "es": "Auvernia-Ródano-Alpes",
+        "fr": "Auvergne-Rhône-Alpes",
+        "it": "Alvernia-Rodano-Alpi",
+        "nl": "Auvergne-Rhône-Alpes"
+      },
+      "aliases": [
+        "Auvergne-Rhône-Alpes",
+        "Auvergne Rhône Alpes",
+        "Auvergne",
+        "Rhône-Alpes",
+        "Auvernia-Ródano-Alpes",
+        "Alvernia-Rodano-Alpi"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "FR"
+        ]
+      },
+      "sources": [
+        "https://www.insee.fr/fr/metadonnees/geographie/region/84-auvergne-rhone-alpes",
+        "https://www.inauvergnerhonealpes.com/en/the-auvergne-rhone-alpes-region/",
+        "https://www.auvergne-rhone-alpes.developpement-durable.gouv.fr/IMG/pdf/201705-portraitregionalcommente_web.pdf",
+        "https://whc.unesco.org/en/list/1434/"
+      ],
+      "official_sources": [
+        "https://www.insee.fr/fr/metadonnees/geographie/region/84-auvergne-rhone-alpes",
+        "https://www.inauvergnerhonealpes.com/en/the-auvergne-rhone-alpes-region/"
+      ],
+      "editorial_notes": "Text-only regional hub: no photo, no map point, no map CTA and no Nearest 8. Administrative region created on 1 January 2016 by the merger of Auvergne and Rhône-Alpes; it comprises twelve departments and Lyon is the chef-lieu (INSEE). Its geography spans the volcanic uplands of the Massif Central, the Alps and Jura, and the Saône and Rhône valleys. The Chaîne des Puys–Limagne fault tectonic arena is UNESCO-listed. The regional guide is an editorial directory, not a map destination.",
+      "created_from": "SEO_SEQUENCE item 2770"
     }
   ]
 }
