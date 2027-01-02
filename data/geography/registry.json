@@ -1,5 +1,5 @@
 {
-  "registry_version": 2102,
+  "registry_version": 2103,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2027-01-02",
   "supported_languages": [
@@ -113340,6 +113340,60 @@
       ],
       "editorial_notes": "Map centre: Hôtel de Ville / Place Maurice-Mollard, 45.688610, 5.914720, zoom 16. Hero photo: Wikimedia Commons File:Hôtel de ville d'Aix-les-Bains (été 2017).jpg, author Mathis73 B. (Mathis Brancquart), CC BY-SA 4.0, 4502 × 3372 px.",
       "editorial_summary": "Aix-les-Bains grew around the warm springs on the eastern shore of Lake Bourget. Baths and a settlement known as Aquae existed here in Roman times; the Arch of Campanus and remains associated with a temple to Diana recall that ancient period. After centuries as a small walled town, modern spa life was revived when King Victor Amadeus III ordered a new royal bathhouse in 1777. In the nineteenth century, the railway and the growing reputation of the mineral waters brought an international society to the town. Belle Époque hotels, villas and promenades appeared, attracting guests such as Queen Victoria and Empress Elisabeth, known as Sisi. The historic baths, the town hall housed in a former castle and the Grand Cercle casino preserve the memory of that era."
+    },
+    {
+      "id": "fr-annecy",
+      "name": "Annecy",
+      "country_code": "FR",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/annecy",
+      "source_file": "seo-pages/places/france/annecy.js",
+      "coordinates": {
+        "lat": 45.89864,
+        "lon": 6.127541
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Annecy",
+        "de": "Annecy",
+        "en": "Annecy",
+        "es": "Annecy",
+        "fr": "Annecy",
+        "it": "Annecy",
+        "nl": "Annecy"
+      },
+      "aliases": [
+        "Annecy",
+        "Annecy, France",
+        "Annecy, Haute-Savoie",
+        "Annecy, Auvergne-Rhône-Alpes"
+      ],
+      "sources": [
+        "https://en.lac-annecy.com/must-sees/the-old-town-of-annecy/",
+        "https://www.tourisme-haute-savoie.com/en/the-main-cities-of-haute-savoie/annecy/annecy-old-town-what-to-see-from-the-palais-de-lisle-to-the-pont-des-amours/",
+        "https://www.annecy.fr/"
+      ],
+      "official_sources": [
+        "https://en.lac-annecy.com/must-sees/the-old-town-of-annecy/",
+        "https://www.annecy.fr/"
+      ],
+      "editorial_notes": "Map centre: Palais de l’Île / Pont Perrière, 45.898640, 6.127541, zoom 17. Hero photo: Wikimedia Commons File:Annecy - Palais de l'Isle.jpg, author Tiia Monto, CC BY-SA 4.0, 3434 × 2401 px.",
+      "editorial_summary": "Annecy grew beside the lake where the Thiou River winds through the old town. Lakeshore settlements date back to the Neolithic period, while Roman Boutae stood on a route between Geneva and Italy. The medieval town developed around the castle of the Counts of Geneva and along channels whose water powered mills and workshops. Set between two branches of the Thiou, the Palais de l’Île served as a fortified residence, an administrative building, a courthouse and a prison; today it interprets the town’s architectural heritage. Above the rooftops rises the Château d’Annecy, whose oldest sections recall the Genevan and Savoyard dynasties. Religious change associated with Francis de Sales and Savoy’s later union with France also shaped the town."
     }
   ],
   "version": 1751

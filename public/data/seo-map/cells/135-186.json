@@ -1,0 +1,40 @@
+{
+  "cell_id": "135-186",
+  "bounds": {
+    "minLat": 45,
+    "maxLat": 46,
+    "minLon": 6,
+    "maxLon": 7
+  },
+  "destinations": [
+    {
+      "id": "fr-annecy",
+      "name": "Annecy",
+      "localized_names": {
+        "cs": "Annecy",
+        "de": "Annecy",
+        "en": "Annecy",
+        "es": "Annecy",
+        "fr": "Annecy",
+        "it": "Annecy",
+        "nl": "Annecy"
+      },
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 45.89864,
+        "lon": 6.127541
+      },
+      "route": "/places/france/annecy",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    }
+  ]
+}
