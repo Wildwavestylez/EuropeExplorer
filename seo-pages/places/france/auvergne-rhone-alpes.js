@@ -36,6 +36,10 @@ const LANGS = {
         "/places/france/privas"
       ],
       [
+        "Annonay",
+        "/places/france/annonay"
+      ],
+      [
         "Oyonnax",
         "/places/france/oyonnax"
       ]
@@ -69,6 +73,10 @@ const LANGS = {
       [
         "Privas",
         "/places/france/privas"
+      ],
+      [
+        "Annonay",
+        "/places/france/annonay"
       ],
       [
         "Oyonnax",
@@ -106,6 +114,10 @@ const LANGS = {
         "/places/france/privas"
       ],
       [
+        "Annonay",
+        "/places/france/annonay"
+      ],
+      [
         "Oyonnax",
         "/places/france/oyonnax"
       ]
@@ -139,6 +151,10 @@ const LANGS = {
       [
         "Privas",
         "/places/france/privas"
+      ],
+      [
+        "Annonay",
+        "/places/france/annonay"
       ],
       [
         "Oyonnax",
@@ -176,6 +192,10 @@ const LANGS = {
         "/places/france/privas"
       ],
       [
+        "Annonay",
+        "/places/france/annonay"
+      ],
+      [
         "Oyonnax",
         "/places/france/oyonnax"
       ]
@@ -211,6 +231,10 @@ const LANGS = {
         "/places/france/privas"
       ],
       [
+        "Annonay",
+        "/places/france/annonay"
+      ],
+      [
         "Oyonnax",
         "/places/france/oyonnax"
       ]
@@ -244,6 +268,10 @@ const LANGS = {
       [
         "Privas",
         "/places/france/privas"
+      ],
+      [
+        "Annonay",
+        "/places/france/annonay"
       ],
       [
         "Oyonnax",
