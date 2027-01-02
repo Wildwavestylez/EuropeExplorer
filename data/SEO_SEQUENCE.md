@@ -2798,7 +2798,7 @@ První společně potvrzené destinace v pořadí výroby:
 2766. Poitiers — HOTOVO
 2767. Châtellerault — HOTOVO
 2768. Limoges — HOTOVO
-2769. Saint-Junien
+2769. Saint-Junien — HOTOVO
 
 2770. Auvergne-Rhône-Alpes
 2771. Bourg-en-Bresse
