@@ -24,6 +24,10 @@ const LANGS = {
         "/places/france/bourg-en-bresse"
       ],
       [
+        "Moulins",
+        "/places/france/moulins"
+      ],
+      [
         "Oyonnax",
         "/places/france/oyonnax"
       ]
@@ -45,6 +49,10 @@ const LANGS = {
       [
         "Bourg-en-Bresse",
         "/places/france/bourg-en-bresse"
+      ],
+      [
+        "Moulins",
+        "/places/france/moulins"
       ],
       [
         "Oyonnax",
@@ -70,6 +78,10 @@ const LANGS = {
         "/places/france/bourg-en-bresse"
       ],
       [
+        "Moulins",
+        "/places/france/moulins"
+      ],
+      [
         "Oyonnax",
         "/places/france/oyonnax"
       ]
@@ -91,6 +103,10 @@ const LANGS = {
       [
         "Bourg-en-Bresse",
         "/places/france/bourg-en-bresse"
+      ],
+      [
+        "Moulins",
+        "/places/france/moulins"
       ],
       [
         "Oyonnax",
@@ -116,6 +132,10 @@ const LANGS = {
         "/places/france/bourg-en-bresse"
       ],
       [
+        "Moulins",
+        "/places/france/moulins"
+      ],
+      [
         "Oyonnax",
         "/places/france/oyonnax"
       ]
@@ -137,6 +157,10 @@ const LANGS = {
       [
         "Bourg-en-Bresse",
         "/places/france/bourg-en-bresse"
+      ],
+      [
+        "Moulins",
+        "/places/france/moulins"
       ],
       [
         "Oyonnax",
@@ -162,13 +186,16 @@ const LANGS = {
         "/places/france/bourg-en-bresse"
       ],
       [
+        "Moulins",
+        "/places/france/moulins"
+      ],
+      [
         "Oyonnax",
         "/places/france/oyonnax"
       ]
     ]
   }
 }
-
 function escapeHtml(value = '') {
   return String(value).replace(/[&<>"']/g, char => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[char])
 }
