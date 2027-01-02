@@ -2824,7 +2824,7 @@ První společně potvrzené destinace v pořadí výroby:
 2791. Chambéry — HOTOVO
 2792. Aix-les-Bains — HOTOVO
 2793. Annecy — HOTOVO
-2794. Thonon-les-Bains
+2794. Thonon-les-Bains — HOTOVO
 
 2795. Occitanie
 2796. Foix
