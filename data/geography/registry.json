@@ -1,5 +1,5 @@
 {
-  "registry_version": 2095,
+  "registry_version": 2096,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2027-01-02",
   "supported_languages": [
@@ -112946,6 +112946,60 @@
       ],
       "editorial_notes": "Map centre: historic centre of Le Puy-en-Velay, 45.0433, 3.8858, zoom 16. Hero photo: Wikimedia Commons File:Cathédrale Notre-Dame-de-l'Annonciation, Le Puy en Velay.jpg, author Clément Bardot, CC BY-SA 4.0, 5251 × 3493 px.",
       "editorial_summary": "Le Puy-en-Velay grew on the slopes of Mont Anis in a landscape shaped by ancient volcanic activity. Notre-Dame Cathedral was built mainly during the eleventh and twelfth centuries, and its unusual position on a steep slope is reached by terraces and a monumental staircase. In 1998 it became part of the UNESCO World Heritage listing for the Routes of Santiago de Compostela in France. The cathedral cloister is a major Romanesque ensemble, with carved capitals and medieval paintings. Nearby, the basalt pinnacle of Saint-Michel d’Aiguilhe carries a chapel founded in the tenth century on an isolated volcanic plug. Above the town stands the cast-iron statue of Notre-Dame de France, made from metal from 213 captured cannons and inaugurated in 1860; it is closed for restoration from September 2026 to May 2028."
+    },
+    {
+      "id": "fr-yssingeaux",
+      "name": "Yssingeaux",
+      "country_code": "FR",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/yssingeaux",
+      "source_file": "seo-pages/places/france/yssingeaux.js",
+      "coordinates": {
+        "lat": 45.1422,
+        "lon": 4.1236
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Yssingeaux",
+        "de": "Yssingeaux",
+        "en": "Yssingeaux",
+        "es": "Yssingeaux",
+        "fr": "Yssingeaux",
+        "it": "Yssingeaux",
+        "nl": "Yssingeaux"
+      },
+      "aliases": [
+        "Yssingeaux",
+        "Yssingeaux, France",
+        "Yssingeaux, Haute-Loire",
+        "Yssingeaux, Auvergne-Rhône-Alpes"
+      ],
+      "sources": [
+        "https://www.insee.fr/fr/metadonnees/geographie/commune/43268-yssingeaux",
+        "https://commons.wikimedia.org/wiki/File:Yssingeaux%20(50126166922).jpg",
+        "https://www.yssingeaux.fr/"
+      ],
+      "official_sources": [
+        "https://www.yssingeaux.fr/",
+        "https://www.yssingeaux.fr/"
+      ],
+      "editorial_notes": "Map centre: historic centre of Yssingeaux, 45.1422, 4.1236, zoom 16. Hero photo: Wikimedia Commons File:Yssingeaux (50126166922).jpg, author Jeanne Menjoulet, CC BY, 4608 × 3072 px.",
+      "editorial_summary": "Yssingeaux developed as a market and administrative town on the Velay plateau, between the Loire valley and the uplands of Mézenc. Its historic core gathers around Place Foch, where traditional houses, shops and civic buildings shape a compact townscape. Saint-Pierre Church reflects the settlement’s long religious history, while the surrounding streets retain the close scale of a regional market centre. Its position made Yssingeaux a natural meeting place for farmers and craftspeople from nearby villages. The Haute-Loire landscape alternates between high pastures, forests and volcanic forms; on clear days, views open towards the Mézenc massif. The town’s present identity is also linked to the École Nationale Supérieure de Pâtisserie, which carries forward French pastry traditions and brings students and professionals to the area."
     }
   ],
   "version": 1751
