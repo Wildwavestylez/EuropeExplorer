@@ -1,5 +1,5 @@
 {
-  "registry_version": 2104,
+  "registry_version": 2105,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2027-01-02",
   "supported_languages": [
@@ -113452,6 +113452,64 @@
       ],
       "editorial_notes": "Map centre: Hôtel de Ville / Place de l’Hôtel-de-Ville, 46.373200, 6.478240, zoom 17. Hero photo: Wikimedia Commons File:Thonon-les-Bains. Château de Ripaille. (3). 2015-06-21.JPG, author Espirat, CC BY-SA 4.0, 4000 × 3000 px. Château de Ripaille is a heritage landmark on Lake Geneva; town-centre map view intentionally centres the historic upper town and civic core.",
       "editorial_summary": "Thonon-les-Bains rises above Lake Geneva in the historic Chablais region, where Savoyard and Alpine influences have met for centuries. Its mineral springs made the town a spa destination, continuing a tradition associated with Roman times. Above the harbour at Rives, the old centre gathers around the Basilica of Saint-François-de-Sales and the Chablais Museum, while a historic funicular links the upper town with the waterfront. The landmark is Château de Ripaille beside the lake. Once a residence of the Dukes of Savoy, the estate became a Carthusian monastery before being transformed into a country residence. Its four towers now stand among vineyards, woodland and gardens. Thonon brings together a lively town, the lake and Alpine peaks across the horizon."
+    },
+    {
+      "id": "fr-foix",
+      "name": "Foix",
+      "country_code": "FR",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/foix",
+      "source_file": "seo-pages/places/france/foix.js",
+      "coordinates": {
+        "lat": 42.965747,
+        "lon": 1.605181
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Foix",
+        "de": "Foix",
+        "en": "Foix",
+        "es": "Foix",
+        "fr": "Foix",
+        "it": "Foix",
+        "nl": "Foix"
+      },
+      "aliases": [
+        "Foix",
+        "Fois",
+        "Foix, Ariège",
+        "Foix, Occitanie",
+        "Foix, France"
+      ],
+      "sources": [
+        "https://www.mairie-foix.fr/D%C3%A9couvrir-Foix/33/",
+        "https://www.foix-tourisme.com/en/decouvrir/chateau-de-foix/",
+        "https://www.foix-tourisme.com/en/decouvrir/visiter-la-ville-de-foix/",
+        "https://www.ariegepyrenees.com/en/decouvrir/incontournables/les-plus-beaux-villages/foix/",
+        "https://commons.wikimedia.org/wiki/File:France_Occitanie_09_Foix_01.jpg"
+      ],
+      "official_sources": [
+        "https://www.mairie-foix.fr/D%C3%A9couvrir-Foix/33/",
+        "https://www.foix-tourisme.com/en/decouvrir/chateau-de-foix/",
+        "https://www.foix-tourisme.com/en/decouvrir/visiter-la-ville-de-foix/"
+      ],
+      "editorial_notes": "Samostatná historická městská destinace a správní centrum departementu Ariège v regionu Occitanie. Město se rozvíjelo pod hradem hrabat z Foix nad soutokem Ariège a Arget; hrad je písemně doložen kolem roku 1000, opatství Saint-Volusien má počátky v 9. století. Výraznou postavou dějin hrabství byl Gaston Fébus. Historické jádro zachovává hrázděné domy, úzké ulice a středověké průchody. Reprezentativní mapový bod: Château de Foix, 42.965747,1.605181, zoom 16. Hero fotografie: France Occitanie 09 Foix 01.jpg, Calips, Wikimedia Commons, CC BY-SA 3.0, 6016×4016. Foix je zařazeno do regionálního rozcestníku Occitanie a do globální sítě Nearest 8.",
+      "created_from": "SEO_SEQUENCE.md item 2796; seven-language city landing page"
     }
   ],
   "version": 1751

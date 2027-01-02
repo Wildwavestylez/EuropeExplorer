@@ -1,0 +1,42 @@
+{
+  "cell_id": "132-181",
+  "bounds": {
+    "minLat": 42,
+    "maxLat": 43,
+    "minLon": 1,
+    "maxLon": 2
+  },
+  "destinations": [
+    {
+      "id": "fr-foix",
+      "name": "Foix",
+      "route": "/places/france/foix",
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 42.965747,
+        "lon": 1.605181
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Foix",
+        "de": "Foix",
+        "en": "Foix",
+        "es": "Foix",
+        "fr": "Foix",
+        "it": "Foix",
+        "nl": "Foix"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}
