@@ -2834,7 +2834,7 @@ První společně potvrzené destinace v pořadí výroby:
 2800. Nîmes — HOTOVO
 2801. Alès — HOTOVO
 2802. Toulouse — HOTOVO
-2803. Colomiers
+2803. Colomiers — HOTOVO
 2804. Auch
 2805. Condom
 2806. Montpellier
