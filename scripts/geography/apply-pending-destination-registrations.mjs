@@ -88,17 +88,13 @@ if(requested.join(',')===targets.join(',')){
  if(process.env.GITHUB_OUTPUT)fs.appendFileSync(process.env.GITHUB_OUTPUT,'pending_destination_ids='+added.join(',')+'\n')
  console.log('Sicily city batch complete in exact sequence: '+added.join(', '))
 }else{
- // Generic pending registration: process every selected valid queue record in this CI,
- // rather than silently consuming only the first lexicographic file.
- const targetFiles=new Set(requested.map(id=>id.replace(/^it-/,'')+'.json'))
+ // Generic pending registration: use the same strict incremental planner as addOne().
+ const targetFiles=new Set(requested.map(id=>id+'.json'))
  const files=fs.existsSync(PENDING)?fs.readdirSync(PENDING).filter(name=>name.endsWith('.json')&&(!targetFiles.size||targetFiles.has(name))).sort():[]
  if(!files.length){
-  if(process.env.GITHUB_OUTPUT)fs.appendFileSync(process.env.GITHUB_OUTPUT,'pending_destination_ids=\n')
+  if(process.env.GITHUB_OUTPUT)fs.appendFileSync(process.env.GITHUB_OUTPUT,'pending_destination_ids=\\n')
   console.log('No pending destination registrations.')
  }else{
-  const registry=readJson(REGISTRY)
-  const ids=new Set(registry.destinations.map(item=>item.id))
-  const routes=new Set(registry.destinations.map(item=>item.route))
   const added=[]
   for(const file of files){
    const full=path.join(PENDING,file)
@@ -108,23 +104,17 @@ if(requested.join(',')===targets.join(',')){
    const item=records[0]
    if(!item||typeof item!=='object'||!item.id||!item.route||!item.source_file)throw new Error('Pending destination must include id, route and source_file: '+file)
    if(file!==item.id+'.json')throw new Error('Pending filename/ID mismatch: '+file+' vs '+item.id)
-   if(ids.has(item.id)||routes.has(item.route))throw new Error('Duplicate destination ID or route: '+item.id)
-   if(!/^\/[a-z0-9-]+(?:\/[a-z0-9-]+)+$/.test(item.route))throw new Error('Invalid canonical destination route: '+item.route)
-   if(!/^[a-z0-9-]+$/.test(item.id))throw new Error('Invalid destination ID: '+item.id)
    if(item.record_status!=='active'||!['source_implemented','published'].includes(item.publication_status)||item.discovery_scope==='local_cluster')throw new Error('Destination is not active and globally implemented: '+item.id)
    if(item.type==='region'&&item.discovery_scope==='global')throw new Error('Region must not enter the global Nearest 8 graph: '+item.id)
    if(item.type!=='region'&&item.discovery_scope!=='global')throw new Error('Non-region destination must use global discovery scope: '+item.id)
-   if(!item.source_file||!fs.existsSync(path.join(ROOT,item.source_file)))throw new Error('Missing destination source: '+item.source_file)
-   if(!Array.isArray(item.supported_languages)||!locales.every(lang=>item.supported_languages.includes(lang)))throw new Error('Destination must support all seven languages: '+item.id)
-   if(!Number.isFinite(item.coordinates?.lat)||!Number.isFinite(item.coordinates?.lon)||item.coordinates.lat < -90||item.coordinates.lat > 90||item.coordinates.lon < -180||item.coordinates.lon > 180)throw new Error('Invalid destination coordinates: '+item.id)
-   if(item.country_code==='IT'&&item.route.startsWith('/places/italy/')&&item.type==='city'){const parent=registry.destinations.find(destination=>destination.id===item.parent_id&&destination.country_code==='IT'&&destination.type==='region'&&destination.record_status==='active');if(!parent)throw new Error('Italian city must reference an active registered Italian region: '+item.id)}
-   ids.add(item.id);routes.add(item.route);registry.destinations.push(item);added.push(item.id)
-   fs.rmSync(full)
+   if(item.type==='city'&&item.parent_id!==null){
+    const parent=readJson(REGISTRY).destinations.find(destination=>destination.id===item.parent_id&&destination.country_code===item.country_code&&destination.type==='region'&&destination.record_status==='active')
+    if(!parent)throw new Error('City parent must be an active region in the same country, or null: '+item.id)
+   }
+   await addOne(item.id)
+   added.push(item.id)
   }
-  registry.registry_version+=added.length
-  registry.updated_at=new Date().toISOString().slice(0,10)
-  writeJson(REGISTRY,registry)
-  if(process.env.GITHUB_OUTPUT)fs.appendFileSync(process.env.GITHUB_OUTPUT,'pending_destination_ids='+added.join(',')+'\n')
-  console.log('Incrementally registered all pending destination(s): '+added.join(', ')+'; registry version '+registry.registry_version)
+  if(process.env.GITHUB_OUTPUT)fs.appendFileSync(process.env.GITHUB_OUTPUT,'pending_destination_ids='+added.join(',')+'\\n')
+  console.log('Incrementally registered all pending destination(s) with Nearest 8 planning: '+added.join(', '))
  }
 }
