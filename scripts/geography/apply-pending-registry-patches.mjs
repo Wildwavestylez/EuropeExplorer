@@ -48,13 +48,14 @@ for (const filename of patchFiles) {
       }
     }
   } else if (typeof patch.from === 'string' && typeof patch.to === 'string') {
-    if (item.discovery_scope !== patch.from && item.discovery_scope !== patch.to) {
-      throw new Error('Unexpected discovery_scope for ' + patch.id + ': ' + item.discovery_scope)
-    }
-    if (item.discovery_scope === patch.from) {
+    if (item.discovery_scope === patch.to) {
+      console.log('Registry patch already applied ' + patch.id + ': ' + patch.to)
+    } else if (item.discovery_scope === patch.from) {
       item.discovery_scope = patch.to
       changed += 1
       console.log('Applied registry patch ' + patch.id + ': ' + patch.from + ' -> ' + patch.to)
+    } else {
+      throw new Error('Unexpected discovery_scope for ' + patch.id + ': ' + item.discovery_scope + ' (expected ' + patch.from + ' or ' + patch.to + ')')
     }
   } else {
     throw new Error('Unsupported pending registry patch format: ' + filename)
