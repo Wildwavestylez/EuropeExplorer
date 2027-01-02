@@ -8,6 +8,35 @@
   },
   "destinations": [
     {
+      "id": "fr-lourdes",
+      "name": "Lourdes",
+      "localized_names": {
+        "cs": "Lourdes",
+        "de": "Lourdes",
+        "en": "Lourdes",
+        "es": "Lourdes",
+        "fr": "Lourdes",
+        "it": "Lourdes",
+        "nl": "Lourdes"
+      },
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 43.0947,
+        "lon": -0.0458
+      },
+      "route": "/places/france/lourdes",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
       "id": "fr-mont-de-marsan",
       "name": "Mont-de-Marsan",
       "localized_names": {
