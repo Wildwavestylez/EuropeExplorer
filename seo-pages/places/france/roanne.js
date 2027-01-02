@@ -5,7 +5,7 @@ const SLUG='/places/france/roanne'
 const DESTINATION_ID='fr-roanne'
 const CENTER={lat:'46.0362',lon:'4.0683',zoom:'16'}
 const SUPPORTED=["cs","de","en","es","fr","it","nl"]
-const PHOTO={"src":"https://commons.wikimedia.org/wiki/Special:FilePath/Le%20Port%20de%20Roanne%20(1).jpg?width=1600","filePage":"https://commons.wikimedia.org/wiki/File:Le%20Port%20de%20Roanne%20(1).jpg","author":"arneonreloi","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/cc-by-sa 3.0/","width":2592,"height":1944}
+const PHOTO={"src":"https://commons.wikimedia.org/wiki/Special:FilePath/Le%20Port%20de%20Roanne%20(1).jpg?width=1600","filePage":"https://commons.wikimedia.org/wiki/File:Le%20Port%20de%20Roanne%20(1).jpg","author":"arneonreloi","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0/","width":2592,"height":1944}
 const REGION_PATH='/places/france/auvergne-rhone-alpes'
 const COUNTRY_PATH='/places/france'
 const ALIASES=["Roanne","Roanne, France","Roanne, Loire","Roanne, Auvergne-Rhône-Alpes"]
