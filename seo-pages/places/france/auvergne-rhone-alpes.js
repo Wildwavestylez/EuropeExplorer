@@ -66,6 +66,26 @@ const LANGS = {
       [
         "Vienne",
         "/places/france/vienne"
+      ],
+      [
+        "Saint-Étienne",
+        "/places/france/saint-etienne"
+      ],
+      [
+        "Roanne",
+        "/places/france/roanne"
+      ],
+      [
+        "Le Puy-en-Velay",
+        "/places/france/le-puy-en-velay"
+      ],
+      [
+        "Yssingeaux",
+        "/places/france/yssingeaux"
+      ],
+      [
+        "Clermont-Ferrand",
+        "/places/france/clermont-ferrand"
       ]
     ]
   },
