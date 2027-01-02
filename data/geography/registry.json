@@ -1,5 +1,5 @@
 {
-  "registry_version": 2089,
+  "registry_version": 2090,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2027-01-02",
   "supported_languages": [
@@ -112596,6 +112596,65 @@
       ],
       "editorial_notes": "Map centre: Place du Champ de Mars, 44.9334, 4.8924, zoom 16. Hero photo: Rue des Alpes côté Rhône à Valence (mai 2025).JPG by Florian Pépellin, Wikimedia Commons, CC BY-SA 4.0, 3092 × 2352 px.",
       "editorial_summary": "Valence developed around the Roman settlement of Valentia and a strategic Rhône crossing. Its historic centre preserves Saint-Apollinaire Cathedral and the early-sixteenth-century Maison des Têtes. The Champ de Mars promenade and Peynet bandstand, built in its present form in 1890, became a symbol of the town after Raymond Peynet's 1942 drawing; the kiosk was listed as a historic monument in 1982."
+    },
+    {
+      "id": "fr-montelimar",
+      "name": "Montélimar",
+      "country_code": "FR",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/montelimar",
+      "source_file": "seo-pages/places/france/montelimar.js",
+      "coordinates": {
+        "lat": 44.5584,
+        "lon": 4.7504
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Montélimar",
+        "de": "Montélimar",
+        "en": "Montélimar",
+        "es": "Montélimar",
+        "fr": "Montélimar",
+        "it": "Montélimar",
+        "nl": "Montélimar"
+      },
+      "aliases": [
+        "Montélimar",
+        "Montelimar",
+        "Montélimar, France",
+        "Montélimar, Drôme",
+        "Montélimar, Auvergne-Rhône-Alpes"
+      ],
+      "sources": [
+        "https://www.montelimar.fr/montelimar-et-son-histoire/histoire-de-la-ville/",
+        "https://www.montelimar.fr/wp-content/uploads/2023/01/rapport-de-presentation_tome1_compressed.pdf",
+        "https://www.montelimar-tourisme.com/patrimoine-culturel/chateau-des-adhemar/",
+        "https://www.insee.fr/fr/metadonnees/geographie/commune/26198-montelimar",
+        "https://commons.wikimedia.org/wiki/File:Mont%C3%A9limar,_Ch%C3%A2teau_des_Adh%C3%A9mar.jpg"
+      ],
+      "official_sources": [
+        "https://www.montelimar.fr/montelimar-et-son-histoire/histoire-de-la-ville/",
+        "https://www.montelimar.fr/wp-content/uploads/2023/01/rapport-de-presentation_tome1_compressed.pdf",
+        "https://www.montelimar-tourisme.com/patrimoine-culturel/chateau-des-adhemar/",
+        "https://www.insee.fr/fr/metadonnees/geographie/commune/26198-montelimar"
+      ],
+      "editorial_notes": "Map centre: Place du Marché / historic centre, 44.5584, 4.7504, zoom 16. Hero photo: Montélimar, Château des Adhémar.jpg by Celeda, Wikimedia Commons, CC BY-SA 4.0, 3937 × 3671 px.",
+      "editorial_summary": "Montélimar grew beneath the castle of the Adhémar family, whose name evolved from Monteil-Adhémar into the town's name. The castle complex dates from the 11th century and became a Romanesque palace in the 12th; it served as a prison from 1791 to 1926 and now hosts contemporary art exhibitions. The town later developed along the Nationale 7 and became famous for its nougat."
     }
   ],
   "version": 1751

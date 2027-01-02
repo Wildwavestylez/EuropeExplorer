@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "fr-montelimar",
+      "name": "Montélimar",
+      "route": "/places/france/montelimar",
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 44.5584,
+        "lon": 4.7504
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Montélimar",
+        "de": "Montélimar",
+        "en": "Montélimar",
+        "es": "Montélimar",
+        "fr": "Montélimar",
+        "it": "Montélimar",
+        "nl": "Montélimar"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "fr-privas",
       "name": "Privas",
       "route": "/places/france/privas",
