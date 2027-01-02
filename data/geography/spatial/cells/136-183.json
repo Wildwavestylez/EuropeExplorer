@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "fr-moulins",
+      "name": "Moulins",
+      "route": "/places/france/moulins",
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.566667,
+        "lon": 3.331667
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Moulins",
+        "de": "Moulins",
+        "en": "Moulins",
+        "es": "Moulins",
+        "fr": "Moulins",
+        "it": "Moulins",
+        "nl": "Moulins"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "fr-nevers",
       "name": "Nevers",
       "route": "/places/france/nevers",
