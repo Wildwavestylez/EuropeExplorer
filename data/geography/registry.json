@@ -1,5 +1,5 @@
 {
-  "registry_version": 2097,
+  "registry_version": 2098,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2027-01-02",
   "supported_languages": [
@@ -113055,6 +113055,62 @@
       ],
       "editorial_notes": "Map centre: historic centre of Clermont-Ferrand, 45.7772, 3.087, zoom 16. Hero photo: Wikimedia Commons File:Clermont-Ferrand Cathedral.jpg, author Ernesto, CC BY-SA 2.0, 3888 × 2592 px.",
       "editorial_summary": "Clermont-Ferrand emerged from the union of two historic towns: Clermont grew around its bishopric, while Montferrand was founded in the Middle Ages as a separate comital town. Their distinct street patterns still shape the Auvergne capital. The most striking landmark in the centre is Notre-Dame-de-l’Assomption Cathedral, whose construction began in the thirteenth century and continued into the nineteenth. Its dark appearance comes from trachyte, a volcanic stone quarried in the surrounding region. Nearby, Place de Jaude forms the city’s main square, framed by monumental statues and shopping streets. Old Montferrand preserves Renaissance townhouses and a medieval street plan. Modern industry is represented by Michelin, founded in Clermont in 1889. Beyond the city rises the Chaîne des Puys, a volcanic range recognised as a UNESCO World Heritage Site."
+    },
+    {
+      "id": "fr-riom",
+      "name": "Riom",
+      "country_code": "FR",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/riom",
+      "source_file": "seo-pages/places/france/riom.js",
+      "coordinates": {
+        "lat": 45.89385,
+        "lon": 3.11224
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Riom",
+        "de": "Riom",
+        "en": "Riom",
+        "es": "Riom",
+        "fr": "Riom",
+        "it": "Riom",
+        "nl": "Riom"
+      },
+      "aliases": [
+        "Riom",
+        "Riom, France",
+        "Riom, Puy-de-Dôme",
+        "Riom, Auvergne-Rhône-Alpes"
+      ],
+      "sources": [
+        "https://www.ville-riom.fr/culture-loisirs-et-sport/histoire-et-patrimoine/histoire-de-la-ville/",
+        "https://www.ville-riom.fr/basilique-saint-amable-de-riom/",
+        "https://www.terravolcana.com/decouvrir/patrimoine-et-culture/riom-pays-dart-et-dhistoire/",
+        "https://commons.wikimedia.org/wiki/File:%C3%89glise_Saint-Amable_(Riom).jpg"
+      ],
+      "official_sources": [
+        "https://www.ville-riom.fr/culture-loisirs-et-sport/histoire-et-patrimoine/histoire-de-la-ville/",
+        "https://www.ville-riom.fr/basilique-saint-amable-de-riom/",
+        "https://www.terravolcana.com/decouvrir/patrimoine-et-culture/riom-pays-dart-et-dhistoire/"
+      ],
+      "editorial_notes": "Map centre: Saint-Amable Basilica, 45.893850, 3.112240, zoom 16. Hero photo: Wikimedia Commons File:Église Saint-Amable (Riom).jpg, author Paralacre, CC BY-SA 3.0, 2736 × 3648 px.",
+      "editorial_summary": "Riom stands on a rise between the fertile Limagne plain and the first slopes of the Chaîne des Puys. Its Celtic name, Ricomagum, often interpreted as “rich market”, hints at its early role as a trading centre. In the Middle Ages the town grew around the pilgrimage church of Saint Amable, and from the thirteenth century it became the administrative centre of the royal lands of Auvergne. Under Jean de Berry, a ducal palace and the Sainte-Chapelle shaped its civic and religious importance. Later centuries added Renaissance townhouses and carefully composed façades built with dark volcanic stone from nearby Volvic. The Tour de l’Horloge rises above the roofs: a former belfry whose medieval base was given a Renaissance form."
     }
   ],
   "version": 1751

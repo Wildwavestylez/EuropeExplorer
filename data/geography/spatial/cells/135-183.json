@@ -70,6 +70,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "fr-riom",
+      "name": "Riom",
+      "route": "/places/france/riom",
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 45.89385,
+        "lon": 3.11224
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Riom",
+        "de": "Riom",
+        "en": "Riom",
+        "es": "Riom",
+        "fr": "Riom",
+        "it": "Riom",
+        "nl": "Riom"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "fr-saint-flour",
       "name": "Saint-Flour",
       "route": "/places/france/saint-flour",
