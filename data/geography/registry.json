@@ -1,5 +1,5 @@
 {
-  "registry_version": 2110,
+  "registry_version": 2111,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2027-01-02",
   "supported_languages": [
@@ -113786,6 +113786,65 @@
         "https://www.tourismegard.com/fr/fiche/patrimoine-culturel/la-cathedrale-saint-jean-baptiste-d-ales-ales_TFO6308726/"
       ],
       "editorial_notes": "Alès, Gard, Occitanie. Fort Vauban built 1687–1688 after revocation of Edict of Nantes; 350m ramparts, six bastions, forty gun embrasures, prison until 1990. Saint-Jean-Baptiste cathedral built on Carolingian church and Gallo-Roman cult site. Hermitage chapel viewpoint. Hero image public-domain Commons file Fort vauban ales.JPG by Vpe, 3264×2448. Map center 44.125405, 4.074182, zoom 16."
+    },
+    {
+      "id": "fr-toulouse",
+      "name": "Toulouse",
+      "country_code": "FR",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/toulouse",
+      "source_file": "seo-pages/places/france/toulouse.js",
+      "coordinates": {
+        "lat": 43.6045,
+        "lon": 1.444
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Toulouse",
+        "de": "Toulouse",
+        "en": "Toulouse",
+        "es": "Toulouse",
+        "fr": "Toulouse",
+        "it": "Toulouse",
+        "nl": "Toulouse"
+      },
+      "aliases": [
+        "Toulouse",
+        "Tolosa",
+        "Toulouse, Haute-Garonne",
+        "Toulouse, Occitanie",
+        "Toulouse, France",
+        "Ville rose"
+      ],
+      "sources": [
+        "https://www.toulouse-tourisme.com/en/what-to-see-and-do/history-toulouse-monuments/",
+        "https://www.toulouse-tourisme.com/en/unmissables/must-see-basilica-saint-sernin/",
+        "https://www.toulouse-tourisme.com/en/unmissables/must-see-the-jacobins-convent/",
+        "https://www.toulouse-tourisme.com/en/unmissables/",
+        "https://commons.wikimedia.org/wiki/File:Place_du_Capitole,_Toulouse.jpg"
+      ],
+      "official_sources": [
+        "https://www.toulouse-tourisme.com/en/what-to-see-and-do/history-toulouse-monuments/",
+        "https://www.toulouse-tourisme.com/en/unmissables/must-see-basilica-saint-sernin/",
+        "https://www.toulouse-tourisme.com/en/unmissables/must-see-the-jacobins-convent/",
+        "https://www.toulouse-tourisme.com/en/unmissables/"
+      ],
+      "editorial_notes": "Toulouse, Haute-Garonne, Occitanie. Nickname Ville rose from local brick. Capitole common house decision 1190. Basilica Saint-Sernin built 11th–13th c. over Saint Saturnin tomb, UNESCO component of Routes of Santiago de Compostela. Jacobins convent founded by Dominicans in 13th c.; double nave and palm-like vault. Hero photo Place du Capitole, Toulouse.jpg by kallerna, CC BY-SA 4.0, 5300×3675. Map centre Place du Capitole / historic core 43.6045, 1.4440 zoom 16."
     }
   ],
   "version": 1751
