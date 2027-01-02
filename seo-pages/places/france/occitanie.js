@@ -28,6 +28,10 @@ const LANGS = {
         "/places/france/pamiers"
       ],
       [
+        "Condom",
+        "/places/france/condom"
+      ],
+      [
         "Toulouse",
         "/places/france/toulouse"
       ],
@@ -125,6 +129,10 @@ const LANGS = {
       [
         "Pamiers",
         "/places/france/pamiers"
+      ],
+      [
+        "Condom",
+        "/places/france/condom"
       ],
       [
         "Toulouse",
@@ -226,6 +234,10 @@ const LANGS = {
         "/places/france/pamiers"
       ],
       [
+        "Condom",
+        "/places/france/condom"
+      ],
+      [
         "Toulouse",
         "/places/france/toulouse"
       ],
@@ -323,6 +335,10 @@ const LANGS = {
       [
         "Pamiers",
         "/places/france/pamiers"
+      ],
+      [
+        "Condom",
+        "/places/france/condom"
       ],
       [
         "Toulouse",
@@ -424,6 +440,10 @@ const LANGS = {
         "/places/france/pamiers"
       ],
       [
+        "Condom",
+        "/places/france/condom"
+      ],
+      [
         "Toulouse",
         "/places/france/toulouse"
       ],
@@ -523,6 +543,10 @@ const LANGS = {
         "/places/france/pamiers"
       ],
       [
+        "Condom",
+        "/places/france/condom"
+      ],
+      [
         "Toulouse",
         "/places/france/toulouse"
       ],
@@ -620,6 +644,10 @@ const LANGS = {
       [
         "Pamiers",
         "/places/france/pamiers"
+      ],
+      [
+        "Condom",
+        "/places/france/condom"
       ],
       [
         "Toulouse",
