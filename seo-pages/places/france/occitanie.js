@@ -87,10 +87,7 @@ const LANGS = {
         "Marvejols",
         "/places/france/marvejols"
       ],
-      [
-        "Tarbes",
-        "/places/france/tarbes"
-      ],
+      
       [
         "Montauban",
         "/places/france/montauban"
@@ -115,7 +112,8 @@ const LANGS = {
         "Saint-Gaudens",
         "/places/france/saint-gaudens"
       ],
-      [ "Canet-en-Roussillon", "/places/france/canet-en-roussillon" ]
+      [ "Canet-en-Roussillon", "/places/france/canet-en-roussillon" ],
+      [ "Tarbes", "/places/france/tarbes" ]
     ]
   },
   "de": {
@@ -199,10 +197,7 @@ const LANGS = {
         "Marvejols",
         "/places/france/marvejols"
       ],
-      [
-        "Tarbes",
-        "/places/france/tarbes"
-      ],
+      
       [
         "Montauban",
         "/places/france/montauban"
@@ -227,7 +222,8 @@ const LANGS = {
         "Saint-Gaudens",
         "/places/france/saint-gaudens"
       ],
-      [ "Canet-en-Roussillon", "/places/france/canet-en-roussillon" ]
+      [ "Canet-en-Roussillon", "/places/france/canet-en-roussillon" ],
+      [ "Tarbes", "/places/france/tarbes" ]
     ]
   },
   "en": {
@@ -311,10 +307,7 @@ const LANGS = {
         "Marvejols",
         "/places/france/marvejols"
       ],
-      [
-        "Tarbes",
-        "/places/france/tarbes"
-      ],
+      
       [
         "Montauban",
         "/places/france/montauban"
@@ -339,7 +332,8 @@ const LANGS = {
         "Saint-Gaudens",
         "/places/france/saint-gaudens"
       ],
-      [ "Canet-en-Roussillon", "/places/france/canet-en-roussillon" ]
+      [ "Canet-en-Roussillon", "/places/france/canet-en-roussillon" ],
+      [ "Tarbes", "/places/france/tarbes" ]
     ]
   },
   "es": {
@@ -423,10 +417,7 @@ const LANGS = {
         "Marvejols",
         "/places/france/marvejols"
       ],
-      [
-        "Tarbes",
-        "/places/france/tarbes"
-      ],
+      
       [
         "Montauban",
         "/places/france/montauban"
@@ -451,7 +442,8 @@ const LANGS = {
         "Saint-Gaudens",
         "/places/france/saint-gaudens"
       ],
-      [ "Canet-en-Roussillon", "/places/france/canet-en-roussillon" ]
+      [ "Canet-en-Roussillon", "/places/france/canet-en-roussillon" ],
+      [ "Tarbes", "/places/france/tarbes" ]
     ]
   },
   "fr": {
@@ -535,10 +527,7 @@ const LANGS = {
         "Marvejols",
         "/places/france/marvejols"
       ],
-      [
-        "Tarbes",
-        "/places/france/tarbes"
-      ],
+      
       [
         "Montauban",
         "/places/france/montauban"
@@ -563,7 +552,8 @@ const LANGS = {
         "Saint-Gaudens",
         "/places/france/saint-gaudens"
       ],
-      [ "Canet-en-Roussillon", "/places/france/canet-en-roussillon" ]
+      [ "Canet-en-Roussillon", "/places/france/canet-en-roussillon" ],
+      [ "Tarbes", "/places/france/tarbes" ]
     ]
   },
   "it": {
@@ -647,10 +637,7 @@ const LANGS = {
         "Marvejols",
         "/places/france/marvejols"
       ],
-      [
-        "Tarbes",
-        "/places/france/tarbes"
-      ],
+      
       [
         "Montauban",
         "/places/france/montauban"
@@ -675,7 +662,8 @@ const LANGS = {
         "Saint-Gaudens",
         "/places/france/saint-gaudens"
       ],
-      [ "Canet-en-Roussillon", "/places/france/canet-en-roussillon" ]
+      [ "Canet-en-Roussillon", "/places/france/canet-en-roussillon" ],
+      [ "Tarbes", "/places/france/tarbes" ]
     ]
   },
   "nl": {
@@ -759,10 +747,7 @@ const LANGS = {
         "Marvejols",
         "/places/france/marvejols"
       ],
-      [
-        "Tarbes",
-        "/places/france/tarbes"
-      ],
+      
       [
         "Montauban",
         "/places/france/montauban"
@@ -787,7 +772,8 @@ const LANGS = {
         "Saint-Gaudens",
         "/places/france/saint-gaudens"
       ],
-      [ "Canet-en-Roussillon", "/places/france/canet-en-roussillon" ]
+      [ "Canet-en-Roussillon", "/places/france/canet-en-roussillon" ],
+      [ "Tarbes", "/places/france/tarbes" ]
     ]
   }
 }
