@@ -2831,7 +2831,7 @@ První společně potvrzené destinace v pořadí výroby:
 2797. Pamiers — HOTOVO
 2798. Carcassonne — HOTOVO
 2799. Narbonne — HOTOVO
-2800. Nîmes
+2800. Nîmes — HOTOVO
 2801. Alès
 2802. Toulouse
 2803. Colomiers
