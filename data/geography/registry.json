@@ -1,5 +1,5 @@
 {
-  "registry_version": 2086,
+  "registry_version": 2087,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2027-01-02",
   "supported_languages": [
@@ -112415,6 +112415,70 @@
       ],
       "editorial_notes": "Map centre: Place des Cordeliers / plaque commémorative du premier envol, 45.24045, 4.67274, zoom 16. Coordinates from the official Ardèche Grand Air heritage-trail route. Hero photo: Wikimedia Commons File:Annonay Montgolfier 2011-08-01-032.jpg by Sequajectrof - Jacques Forêt, CC BY-SA 3.0; 2736 × 3648 px.",
       "editorial_summary": "Annonay developed at the confluence of the Cance and Deûme rivers and was an important medieval centre of the Haut-Vivarais. The thirteenth-century Pont Valgelas is among its oldest surviving structures. From the seventeenth century, paper-making shaped the town, with innovations from the Montgolfier and Canson families. Annonay is the birthplace of Joseph and Étienne de Montgolfier, whose public hot-air balloon demonstration at Place des Cordeliers opened a new chapter in aviation. The heritage trail also highlights the former tanners' quarter, bridges and remains of the old fortifications."
+    },
+    {
+      "id": "fr-aurillac",
+      "name": "Aurillac",
+      "country_code": "FR",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/aurillac",
+      "source_file": "seo-pages/places/france/aurillac.js",
+      "coordinates": {
+        "lat": 44.9285294,
+        "lon": 2.4441143
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Aurillac",
+        "de": "Aurillac",
+        "en": "Aurillac",
+        "es": "Aurillac",
+        "fr": "Aurillac",
+        "it": "Aurillac",
+        "nl": "Aurillac"
+      },
+      "aliases": [
+        "Aurillac",
+        "Aurillac, France",
+        "Aurillac, Cantal",
+        "Aurillac, Auvergne",
+        "Aurillac, Auvergne-Rhône-Alpes"
+      ],
+      "sources": [
+        "https://www.aurillac.fr/historique-aurillac/",
+        "https://www.aurillac.fr/decouvrir-aurillac/",
+        "https://www.paysaurillactourisme.com/en/explore/welcome-to-the-pays-daurillac/aurillac-and-its-historic-center/",
+        "https://www.paysaurillactourisme.com/en/explore/cultural-heritage/historic-sites-tour-of-aurillacs-historic-center/",
+        "https://www.paysaurillactourisme.com/en/explore/welcome-to-the-pays-daurillac/european-umbrella-capital/",
+        "https://www.insee.fr/fr/metadonnees/geographie/commune/15014-aurillac",
+        "https://archives.aurillac.fr/notices/item/13042-plan-quartier-square",
+        "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_Saint-%C3%89tienne.jpg"
+      ],
+      "official_sources": [
+        "https://www.aurillac.fr/historique-aurillac/",
+        "https://www.aurillac.fr/decouvrir-aurillac/",
+        "https://www.paysaurillactourisme.com/en/explore/welcome-to-the-pays-daurillac/aurillac-and-its-historic-center/",
+        "https://www.paysaurillactourisme.com/en/explore/cultural-heritage/historic-sites-tour-of-aurillacs-historic-center/",
+        "https://www.paysaurillactourisme.com/en/explore/welcome-to-the-pays-daurillac/european-umbrella-capital/",
+        "https://www.insee.fr/fr/metadonnees/geographie/commune/15014-aurillac"
+      ],
+      "editorial_notes": "Map centre: Place du Square, 44.9285294, 2.4441143, zoom 16. Coordinates from the Municipal Archives of Aurillac plan of the Place du Square. Hero photo: Wikimedia Commons File:Château Saint-Étienne.jpg by Michel Ambiehl, CC BY-SA 4.0, 4160 × 2340 px.",
+      "editorial_summary": "Aurillac grew around the Benedictine abbey founded by Count Géraud around 900. Its school was attended by Gerbert, who became Pope Sylvester II in 999, the first pope of French origin. The Saint-Géraud quarter preserves the abbey church and a twelfth-century former abbey hospital; the nearby Maison Consulaire dates from the fourteenth century. Château Saint-Étienne stands on a fortified site dating to the ninth century; its medieval keep survives, while the present château was rebuilt after a fire in 1868. Aurillac became the permanent capital of Cantal in 1790. Umbrella-making developed from Alexandre Périer's workshop opened in 1844 into a distinctive local industry."
     }
   ],
   "version": 1751

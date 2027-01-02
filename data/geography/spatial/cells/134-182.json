@@ -1,0 +1,42 @@
+{
+  "cell_id": "134-182",
+  "bounds": {
+    "minLat": 44,
+    "maxLat": 45,
+    "minLon": 2,
+    "maxLon": 3
+  },
+  "destinations": [
+    {
+      "id": "fr-aurillac",
+      "name": "Aurillac",
+      "route": "/places/france/aurillac",
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 44.9285294,
+        "lon": 2.4441143
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Aurillac",
+        "de": "Aurillac",
+        "en": "Aurillac",
+        "es": "Aurillac",
+        "fr": "Aurillac",
+        "it": "Aurillac",
+        "nl": "Aurillac"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}
