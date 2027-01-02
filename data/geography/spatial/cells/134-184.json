@@ -37,6 +37,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "fr-valence",
+      "name": "Valence",
+      "route": "/places/france/valence",
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 44.9334,
+        "lon": 4.8924
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Valence",
+        "de": "Valence",
+        "en": "Valence",
+        "es": "Valence",
+        "fr": "Valence",
+        "it": "Valence",
+        "nl": "Valence"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
