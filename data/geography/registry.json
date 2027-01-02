@@ -1,5 +1,5 @@
 {
-  "registry_version": 2098,
+  "registry_version": 2099,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2027-01-02",
   "supported_languages": [
@@ -113111,6 +113111,62 @@
       ],
       "editorial_notes": "Map centre: Saint-Amable Basilica, 45.893850, 3.112240, zoom 16. Hero photo: Wikimedia Commons File:Église Saint-Amable (Riom).jpg, author Paralacre, CC BY-SA 3.0, 2736 × 3648 px.",
       "editorial_summary": "Riom stands on a rise between the fertile Limagne plain and the first slopes of the Chaîne des Puys. Its Celtic name, Ricomagum, often interpreted as “rich market”, hints at its early role as a trading centre. In the Middle Ages the town grew around the pilgrimage church of Saint Amable, and from the thirteenth century it became the administrative centre of the royal lands of Auvergne. Under Jean de Berry, a ducal palace and the Sainte-Chapelle shaped its civic and religious importance. Later centuries added Renaissance townhouses and carefully composed façades built with dark volcanic stone from nearby Volvic. The Tour de l’Horloge rises above the roofs: a former belfry whose medieval base was given a Renaissance form."
+    },
+    {
+      "id": "fr-lyon",
+      "name": "Lyon",
+      "country_code": "FR",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/lyon",
+      "source_file": "seo-pages/places/france/lyon.js",
+      "coordinates": {
+        "lat": 45.7578,
+        "lon": 4.832
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lyon",
+        "de": "Lyon",
+        "en": "Lyon",
+        "es": "Lyon",
+        "fr": "Lyon",
+        "it": "Lione",
+        "nl": "Lyon"
+      },
+      "aliases": [
+        "Lyon",
+        "Lyon, France",
+        "Lugdunum",
+        "Lyon, Auvergne-Rhône-Alpes"
+      ],
+      "sources": [
+        "https://whc.unesco.org/en/list/872/",
+        "https://en.visiterlyon.com/discover/heritage-unesco/remarkable-sites-and-monuments/lyon-world-unesco-heritage",
+        "https://en.visiterlyon.com/discover/not-to-be-missed-in-lyon/the-history-of-lyon",
+        "https://commons.wikimedia.org/wiki/File:Ville_de_Lyon.jpg"
+      ],
+      "official_sources": [
+        "https://whc.unesco.org/en/list/872/",
+        "https://en.visiterlyon.com/discover/heritage-unesco/remarkable-sites-and-monuments/lyon-world-unesco-heritage",
+        "https://en.visiterlyon.com/discover/not-to-be-missed-in-lyon/the-history-of-lyon"
+      ],
+      "editorial_notes": "Map centre: Place Bellecour / Presqu’île, 45.7578, 4.8320, zoom 15. Hero photo: Wikimedia Commons File:Ville de Lyon.jpg, author Matthieu BOUCHET, CC BY-SA 4.0, 4624 × 2084 px.",
+      "editorial_summary": "Lyon began as the Roman settlement of Lugdunum, founded on Fourvière Hill in 43 BC, and soon became the administrative centre of Gaul. Its position where the Rhône and Saône meet helped trade, crafts and transport flourish. That long history remains visible in the city’s layout: Roman theatres and the Basilica of Notre-Dame crown Fourvière, while Vieux Lyon stretches along the opposite bank of the Saône with Renaissance lanes, courtyards and the passageways known as traboules. The Presqu’île peninsula links the two rivers and gathers Place Bellecour, Place des Terreaux, the City Hall and the former Hôtel-Dieu hospital complex. On the slopes of Croix-Rousse, the legacy of the silk workers known as canuts recalls the city’s nineteenth-century textile economy and its social movements."
     }
   ],
   "version": 1751
