@@ -23,7 +23,7 @@ const CACHE_MANIFEST = path.join(CACHE_ROOT, 'manifest.json')
 const previousCache = fs.existsSync(CACHE_MANIFEST) ? JSON.parse(fs.readFileSync(CACHE_MANIFEST, 'utf8')) : { entries: {} }
 const cacheEntries = {}
 let renderErrorStackLogged = false
-const sharedSignature = crypto.createHash('sha256').update([
+const sharedSignature = crypto.createHash('sha256').update(['CACHE BASELINE REPAIR 2027-01-02: rebuild complete HTML baseline after 7 missing unaffected locale entries',
   fs.readFileSync(path.join(ROOT, 'scripts/geography/generate-static-seo.mjs'), 'utf8'),
   fs.readFileSync(path.join(ROOT, 'scripts/geography/static-seo-targets.mjs'), 'utf8'),
   fs.readFileSync(path.join(ROOT, 'scripts/geography/static-seo-cache-baseline.mjs'), 'utf8'),
