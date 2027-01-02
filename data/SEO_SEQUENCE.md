@@ -2810,7 +2810,7 @@ První společně potvrzené destinace v pořadí výroby:
 2777. Aurillac — HOTOVO
 2778. Saint-Flour — HOTOVO
 2779. Valence — HOTOVO
-2780. Montélimar
+2780. Montélimar — HOTOVO
 2781. Grenoble
 2782. Vienne
 2783. Saint-Étienne
