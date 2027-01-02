@@ -2826,7 +2826,7 @@ První společně potvrzené destinace v pořadí výroby:
 2793. Annecy — HOTOVO
 2794. Thonon-les-Bains — HOTOVO
 
-2795. Occitanie
+2795. Occitanie — HOTOVO
 2796. Foix
 2797. Pamiers
 2798. Carcassonne
