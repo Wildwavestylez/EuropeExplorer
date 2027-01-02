@@ -1,0 +1,42 @@
+{
+  "cell_id": "133-183",
+  "bounds": {
+    "minLat": 43,
+    "maxLat": 44,
+    "minLon": 3,
+    "maxLon": 4
+  },
+  "destinations": [
+    {
+      "id": "fr-narbonne",
+      "name": "Narbonne",
+      "route": "/places/france/narbonne",
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 43.1833,
+        "lon": 3.0035
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Narbonne",
+        "de": "Narbonne",
+        "en": "Narbonne",
+        "es": "Narbonne",
+        "fr": "Narbonne",
+        "it": "Narbonne",
+        "nl": "Narbonne"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}
