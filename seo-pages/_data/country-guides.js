@@ -1145,7 +1145,8 @@ export const COUNTRY_GUIDES = {
           "fr": "Toulouse, Méditerranée, Pyrénées et héritage romain.",
           "it": "Tolosa, Mediterraneo, Pirenei ed eredità romana.",
           "nl": "Toulouse, de Middellandse Zee, de Pyreneeën en Romeins erfgoed."
-        }
+        },
+        "route": "/places/france/occitanie"
       },
       {
         "names": {

@@ -1,5 +1,5 @@
 {
-  "registry_version": 1017,
+  "registry_version": 1018,
   "purpose": "Curated registry of regional hub pages for Europe Explorer. Separate from destination pages and the interactive map dataset. Membership is explicit and may overlap.",
   "updated_at": "2027-01-02",
   "supported_languages": [
@@ -6126,6 +6126,58 @@
       ],
       "editorial_notes": "Text-only regional hub: no photo, map point, map CTA or Nearest 8. Administrative region in south-western France, created in 2016 from Aquitaine, Limousin and Poitou-Charentes; twelve departments. The page is an editorial directory only.",
       "created_from": "SEO_SEQUENCE item 2745"
+    },
+    {
+      "id": "fr-occitanie",
+      "name": "Occitanie",
+      "country_codes": [
+        "FR"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/occitanie",
+      "source_file": "seo-pages/places/france/occitanie.js",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Occitanie",
+        "de": "Occitanie",
+        "en": "Occitanie",
+        "es": "Occitanie",
+        "fr": "Occitanie",
+        "it": "Occitanie",
+        "nl": "Occitanie"
+      },
+      "aliases": [
+        "Occitanie",
+        "Occitania",
+        "Occitanië",
+        "Occitanie / Pyrénées-Méditerranée",
+        "Languedoc-Roussillon-Midi-Pyrénées"
+      ],
+      "sources": [
+        "https://www.insee.fr/fr/metadonnees/geographie/region/76-occitanie",
+        "https://www.laregion.fr/Notre-territoire",
+        "https://www.laregion.fr/Profil-geographique-et-administratif-du-territoire"
+      ],
+      "official_sources": [
+        "https://www.insee.fr/fr/metadonnees/geographie/region/76-occitanie",
+        "https://www.laregion.fr/Notre-territoire"
+      ],
+      "editorial_notes": "Administrative region created on 1 January 2016 by the merger of Languedoc-Roussillon and Midi-Pyrénées. It comprises 13 departments and Toulouse is its chef-lieu. The region spans the Mediterranean coast, the Pyrenees and the southern Massif Central; no map_scope, map point, photography, map CTA or Nearest 8 membership. destination_ids is currently empty because no Occitanie city landing page is active in the destination registry yet; city cards are deliberately non-clickable until each route is implemented and registered. Foix and Pamiers are the next scheduled city guides.",
+      "created_from": "SEO_SEQUENCE item 2795"
     },
     {
       "id": "fr-auvergne-rhone-alpes",
