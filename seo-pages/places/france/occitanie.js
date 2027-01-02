@@ -86,7 +86,7 @@ const LANGS = {
       [
         "Marvejols",
         "/places/france/marvejols"
-      ]
+      ],
       [
         "Tarbes",
         "/places/france/tarbes"
