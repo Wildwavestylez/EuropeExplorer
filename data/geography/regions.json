@@ -1,5 +1,5 @@
 {
-  "registry_version": 1019,
+  "registry_version": 1020,
   "purpose": "Curated registry of regional hub pages for Europe Explorer. Separate from destination pages and the interactive map dataset. Membership is explicit and may overlap.",
   "updated_at": "2027-01-02",
   "supported_languages": [
@@ -6140,7 +6140,9 @@
       "indexing_status": "unknown",
       "route": "/places/france/occitanie",
       "source_file": "seo-pages/places/france/occitanie.js",
-      "destination_ids": [],
+      "destination_ids": [
+        "fr-cahors"
+      ],
       "child_region_ids": [],
       "supported_languages": [
         "cs",
@@ -6176,7 +6178,7 @@
         "https://www.insee.fr/fr/metadonnees/geographie/region/76-occitanie",
         "https://www.laregion.fr/Notre-territoire"
       ],
-      "editorial_notes": "Administrative region created on 1 January 2016 by the merger of Languedoc-Roussillon and Midi-Pyrénées. It comprises 13 departments and Toulouse is its chef-lieu. The region spans the Mediterranean coast, the Pyrenees and the southern Massif Central; no map_scope, map point, photography, map CTA or Nearest 8 membership. destination_ids is currently empty because no Occitanie city landing page is active in the destination registry yet; city cards are deliberately non-clickable until each route is implemented and registered. Foix and Pamiers are the next scheduled city guides.",
+      "editorial_notes": "Administrative region created on 1 January 2016 by the merger of Languedoc-Roussillon and Midi-Pyrénées. It comprises 13 departments and Toulouse is its chef-lieu. The region spans the Mediterranean coast, the Pyrenees and the southern Massif Central; no map_scope, map point, photography, map CTA or Nearest 8 membership. destination_ids lists active Occitanie city guides that have their own landing pages. Their cards become clickable when their destination routes are active in the registry.",
       "created_from": "SEO_SEQUENCE item 2795"
     },
     {
