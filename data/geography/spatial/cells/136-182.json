@@ -1,0 +1,42 @@
+{
+  "cell_id": "136-182",
+  "bounds": {
+    "minLat": 46,
+    "maxLat": 47,
+    "minLon": 2,
+    "maxLon": 3
+  },
+  "destinations": [
+    {
+      "id": "fr-montlucon",
+      "name": "Montluçon",
+      "route": "/places/france/montlucon",
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.34006,
+        "lon": 2.60355
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Montluçon",
+        "de": "Montluçon",
+        "en": "Montluçon",
+        "es": "Montluçon",
+        "fr": "Montluçon",
+        "it": "Montluçon",
+        "nl": "Montluçon"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}
