@@ -2818,11 +2818,11 @@ První společně potvrzené destinace v pořadí výroby:
 2785. Le Puy-en-Velay — HOTOVO
 2786. Yssingeaux — HOTOVO
 2787. Clermont-Ferrand — HOTOVO
-2788. Riom
-2789. Lyon
-2790. Villeurbanne
-2791. Chambéry
-2792. Aix-les-Bains
+2788. Riom — HOTOVO
+2789. Lyon — HOTOVO
+2790. Villeurbanne — HOTOVO
+2791. Chambéry — HOTOVO
+2792. Aix-les-Bains — HOTOVO
 2793. Annecy
 2794. Thonon-les-Bains
 
