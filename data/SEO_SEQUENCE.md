@@ -2795,7 +2795,7 @@ První společně potvrzené destinace v pořadí výroby:
 2763. Bayonne — HOTOVO
 2764. Niort — HOTOVO
 2765. Bressuire — HOTOVO
-2766. Poitiers
+2766. Poitiers — HOTOVO
 2767. Châtellerault
 2768. Limoges
 2769. Saint-Junien
