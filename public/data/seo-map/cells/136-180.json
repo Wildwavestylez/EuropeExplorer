@@ -8,6 +8,35 @@
   },
   "destinations": [
     {
+      "id": "fr-chatellerault",
+      "name": "Châtellerault",
+      "localized_names": {
+        "cs": "Châtellerault",
+        "de": "Châtellerault",
+        "en": "Châtellerault",
+        "es": "Châtellerault",
+        "fr": "Châtellerault",
+        "it": "Châtellerault",
+        "nl": "Châtellerault"
+      },
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.81645,
+        "lon": 0.53932
+      },
+      "route": "/places/france/chatellerault",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
       "id": "fr-poitiers",
       "name": "Poitiers",
       "localized_names": {

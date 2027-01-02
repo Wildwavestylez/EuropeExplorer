@@ -1,7 +1,7 @@
 {
-  "registry_version": 2077,
+  "registry_version": 2078,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
-  "updated_at": "2027-01-01",
+  "updated_at": "2027-01-02",
   "supported_languages": [
     "cs",
     "de",
@@ -111892,6 +111892,67 @@
       ],
       "editorial_notes": "Map centre: Notre-Dame-la-Grande / Place Charles-de-Gaulle, 46.583333, 0.343889, zoom 16. Hero photo: Wikimedia Commons File:Poitiers - Eglise Notre-Dame-la-Grande - 038.jpg by Antoine Garnier, CC BY-SA 4.0; author and licence verified on Commons.",
       "editorial_summary": "Poitiers occupies a rocky spur above the Clain and Boivre valleys and has more than two thousand years of history. Known as Lemonum under Roman rule, it preserves traces of its amphitheatre and ancient urban layout. The fifth-century Saint-Jean Baptistery is among the oldest surviving Christian buildings in western Europe. Notre-Dame-la-Grande was rebuilt in the eleventh century and enlarged in the early twelfth; its sculpted façade is a Romanesque masterpiece. Saint-Pierre Cathedral was supported by Eleanor of Aquitaine and Henry II Plantagenet in the twelfth century. Saint-Hilaire-le-Grand is part of the UNESCO-listed French Routes of Santiago de Compostela."
+    },
+    {
+      "id": "fr-chatellerault",
+      "name": "Châtellerault",
+      "country_code": "FR",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/chatellerault",
+      "source_file": "seo-pages/places/france/chatellerault.js",
+      "coordinates": {
+        "lat": 46.81645,
+        "lon": 0.53932
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Châtellerault",
+        "de": "Châtellerault",
+        "en": "Châtellerault",
+        "es": "Châtellerault",
+        "fr": "Châtellerault",
+        "it": "Châtellerault",
+        "nl": "Châtellerault"
+      },
+      "aliases": [
+        "Châtellerault",
+        "Chatellerault",
+        "Châtellerault, France",
+        "Châtellerault, Vienne",
+        "Châtellerault, Nouvelle-Aquitaine"
+      ],
+      "sources": [
+        "https://www.tourisme-chatellerault.fr/app/uploads/2023/07/parcours-architectural-de-chatellerault-0-compressed-1-1.pdf#page=9",
+        "https://www.tourisme-chatellerault.fr/app/uploads/2023/07/parcours-architectural-de-chatellerault-0-compressed-1-1.pdf#page=16",
+        "https://www.tourisme-chatellerault.fr/patrimoine-culturel/le-grand-atelier-musee-dart-et-dindustrie/",
+        "https://pop.culture.gouv.fr/notice/merimee/PA00105404",
+        "https://pop.culture.gouv.fr/notice/merimee/PA00105790",
+        "https://commons.wikimedia.org/wiki/File:Pont_Henri-IV_(Ch%C3%A2tellerault).jpg"
+      ],
+      "official_sources": [
+        "https://www.tourisme-chatellerault.fr/app/uploads/2023/07/parcours-architectural-de-chatellerault-0-compressed-1-1.pdf#page=9",
+        "https://www.tourisme-chatellerault.fr/app/uploads/2023/07/parcours-architectural-de-chatellerault-0-compressed-1-1.pdf#page=16",
+        "https://www.tourisme-chatellerault.fr/patrimoine-culturel/le-grand-atelier-musee-dart-et-dindustrie/",
+        "https://pop.culture.gouv.fr/notice/merimee/PA00105404",
+        "https://pop.culture.gouv.fr/notice/merimee/PA00105790"
+      ],
+      "editorial_notes": "Map centre: Pont Henri IV over the Vienne, 46.816450, 0.539320, zoom 16. Hero photo: Wikimedia Commons File:Pont Henri-IV (Châtellerault).jpg by Juliofsanguino, CC BY-SA 4.0; author and licence verified on Commons.",
+      "editorial_summary": "Châtellerault grew on both banks of the Vienne. The earlier Romanesque bridge was damaged during the Hundred Years’ War; a new stone bridge was ordered in 1564 and completed in 1609. Pont Henri IV has eight arches over 144 metres and two surviving gate towers on the left bank; it has been a protected historic monument since 1913. River trade in flat-bottomed gabares flourished from the late Middle Ages until 1912, when railway competition ended commercial navigation. The La Manu arms manufactory was established by royal ordinance in 1819, first producing edged weapons and later firearms and other equipment. It closed in 1968; part of the site now houses Le Grand Atelier museum."
     }
   ],
   "version": 1751
