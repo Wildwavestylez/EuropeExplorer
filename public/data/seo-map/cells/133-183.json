@@ -8,6 +8,35 @@
   },
   "destinations": [
     {
+      "id": "fr-montpellier",
+      "name": "Montpellier",
+      "localized_names": {
+        "cs": "Montpellier",
+        "de": "Montpellier",
+        "en": "Montpellier",
+        "es": "Montpellier",
+        "fr": "Montpellier",
+        "it": "Montpellier",
+        "nl": "Montpellier"
+      },
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 43.60919,
+        "lon": 3.88152
+      },
+      "route": "/places/france/montpellier",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
       "id": "fr-narbonne",
       "name": "Narbonne",
       "localized_names": {
