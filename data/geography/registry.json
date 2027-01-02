@@ -1,5 +1,5 @@
 {
-  "registry_version": 2078,
+  "registry_version": 2079,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2027-01-02",
   "supported_languages": [
@@ -111953,6 +111953,60 @@
       ],
       "editorial_notes": "Map centre: Pont Henri IV over the Vienne, 46.816450, 0.539320, zoom 16. Hero photo: Wikimedia Commons File:Pont Henri-IV (Châtellerault).jpg by Juliofsanguino, CC BY-SA 4.0; author and licence verified on Commons.",
       "editorial_summary": "Châtellerault grew on both banks of the Vienne. The earlier Romanesque bridge was damaged during the Hundred Years’ War; a new stone bridge was ordered in 1564 and completed in 1609. Pont Henri IV has eight arches over 144 metres and two surviving gate towers on the left bank; it has been a protected historic monument since 1913. River trade in flat-bottomed gabares flourished from the late Middle Ages until 1912, when railway competition ended commercial navigation. The La Manu arms manufactory was established by royal ordinance in 1819, first producing edged weapons and later firearms and other equipment. It closed in 1968; part of the site now houses Le Grand Atelier museum."
+    },
+    {
+      "id": "fr-limoges",
+      "name": "Limoges",
+      "country_code": "FR",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/limoges",
+      "source_file": "seo-pages/places/france/limoges.js",
+      "coordinates": {
+        "lat": 45.82982,
+        "lon": 1.25694
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Limoges",
+        "de": "Limoges",
+        "en": "Limoges",
+        "es": "Limoges",
+        "fr": "Limoges",
+        "it": "Limoges",
+        "nl": "Limoges"
+      },
+      "aliases": [
+        "Limoges",
+        "Limoges, France",
+        "Limoges, Haute-Vienne",
+        "Limoges, Nouvelle-Aquitaine"
+      ],
+      "sources": [
+        "https://www.destination-limoges.com/en/la-destination/incontournables/limoges-ville-art-et-histoire/",
+        "https://www.destination-limoges.com/en/la-destination/savoir-faire/porcelaine-de-limoges/",
+        "https://commons.wikimedia.org/wiki/File:Centre_ville_de_Limoges.JPG"
+      ],
+      "official_sources": [
+        "https://www.destination-limoges.com/en/la-destination/incontournables/limoges-ville-art-et-histoire/",
+        "https://www.destination-limoges.com/en/la-destination/savoir-faire/porcelaine-de-limoges/"
+      ],
+      "editorial_notes": "Map centre: Place de la Motte, 45.829820, 1.256940, zoom 15. Hero photo: Wikimedia Commons File:Centre ville de Limoges.JPG by Fonquebure, CC BY-SA 3.0; author, dimensions and licence verified on Commons.",
+      "editorial_summary": "Limoges began as Roman Augustoritum and developed around the Château and episcopal Cité districts. Saint-Étienne Cathedral anchors the latter. The city is internationally known for enamel and porcelain; kaolin was discovered in the Limousin in 1768 and supported the growth of porcelain manufacture in the nineteenth century. Limoges has held the French Ville d’art et d’histoire label since 2008."
     }
   ],
   "version": 1751
