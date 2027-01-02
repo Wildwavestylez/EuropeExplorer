@@ -890,6 +890,12 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
 
   { file: 'france/saint-malo.js', slug: '/places/france/saint-malo', name: 'Saint-Malo', lat: '48.6493', lon: '-2.0257', mapLat: '48.6498', mapLon: '-2.0256', entityType: 'City', storyMinLength: 700, storyMaxLength: 800, photoPolicy: 'required' },
 
+  { file: 'france/saint-etienne.js', slug: '/places/france/saint-etienne', name: 'Saint-Étienne', lat: '45.4397', lon: '4.3872', mapLat: '45.4397', mapLon: '4.3872', entityType: 'City', storyMinLength: 700, storyMaxLength: 800, photoPolicy: 'required' },
+  { file: 'france/roanne.js', slug: '/places/france/roanne', name: 'Roanne', lat: '46.0362', lon: '4.0683', mapLat: '46.0362', mapLon: '4.0683', entityType: 'City', storyMinLength: 700, storyMaxLength: 800, photoPolicy: 'required' },
+  { file: 'france/le-puy-en-velay.js', slug: '/places/france/le-puy-en-velay', name: 'Le Puy-en-Velay', lat: '45.0433', lon: '3.8858', mapLat: '45.0433', mapLon: '3.8858', entityType: 'City', storyMinLength: 700, storyMaxLength: 800, photoPolicy: 'required' },
+  { file: 'france/yssingeaux.js', slug: '/places/france/yssingeaux', name: 'Yssingeaux', lat: '45.1422', lon: '4.1236', mapLat: '45.1422', mapLon: '4.1236', entityType: 'City', storyMinLength: 700, storyMaxLength: 800, photoPolicy: 'required' },
+  { file: 'france/clermont-ferrand.js', slug: '/places/france/clermont-ferrand', name: 'Clermont-Ferrand', lat: '45.7772', lon: '3.0870', mapLat: '45.7772', mapLon: '3.0870', entityType: 'City', storyMinLength: 700, storyMaxLength: 800, photoPolicy: 'required' },
+
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City', photoPolicy = 'required', storyMinLength, storyMaxLength }) {
