@@ -15,7 +15,7 @@ const LANGS = {
     "hook": "Auvergne-Rhône-Alpes spojuje dva někdejší regiony v mimořádně pestrý celek středovýchodní Francie. Na západě se zvedají vyhaslé sopky Auvergne a náhorní plošiny Centrálního masivu, na východě se krajina zvedá přes údolí Rhôny a předalpské hřebeny až k velehorskému světu Mont Blancu. Mezi nimi leží jezera, vinařské svahy, historická města i údolí řek Saôny a Rhôny.",
     "support": "Tento regionální průvodce představuje administrativní region vytvořený v roce 2016 sloučením Auvergne a Rhône-Alpes. Zahrnuje dvanáct departementů a jeho správním centrem je Lyon. Jde o textový rozcestník, nikoli mapovou destinaci.",
     "discoveryHeading": "Města a místa Auvergne-Rhône-Alpes",
-    "discoveryIntro": "Region se čte jako cesta mezi odlišnými krajinami: od historických měst v údolí Saôny a Rhôny přes sopečné vysočiny Auvergne až k jezerům a alpským údolím. Aurillac k této mozaice přidává opatství svatého Gérauda a tradici výroby deštníků; Saint-Flour připomíná čedičové město a duchovní dějiny Haute-Auvergne; Valence doplňuje obraz římským dědictvím a promenádou nad Rhônou; Montélimar přidává hrad Adhémarů a tradici nugátu; Grenoble připomíná někdejší hlavní město Dauphiné a alpskou pevnost Bastille.",
+    "discoveryIntro": "Region se čte jako cesta mezi odlišnými krajinami: od historických měst v údolí Saôny a Rhôny přes sopečné vysočiny Auvergne až k jezerům a alpským údolím. Aurillac k této mozaice přidává opatství svatého Gérauda a tradici výroby deštníků; Saint-Flour připomíná čedičové město a duchovní dějiny Haute-Auvergne; Valence doplňuje obraz římským dědictvím a promenádou nad Rhônou; Montélimar přidává hrad Adhémarů a tradici nugátu; Grenoble připomíná někdejší hlavní město Dauphiné a alpskou pevnost Bastille; Vienne odhaluje římské divadlo, chrám Augusta a Livie i středověkou katedrálu.",
     "back": "Zpět na Francii",
     "tag": "REGIONÁLNÍ PRŮVODCE",
     "cards": [
@@ -62,6 +62,10 @@ const LANGS = {
       [
         "Grenoble",
         "/places/france/grenoble"
+      ],
+      [
+        "Vienne",
+        "/places/france/vienne"
       ]
     ]
   },
@@ -74,7 +78,7 @@ const LANGS = {
     "hook": "Auvergne-Rhône-Alpes vereint zwei frühere Regionen zu einer außergewöhnlich vielfältigen Landschaft im mittleren Osten Frankreichs. Im Westen erheben sich die erloschenen Vulkane der Auvergne und die Hochflächen des Zentralmassivs; im Osten führt der Weg über das Rhônetal und die Voralpen bis in die Hochgebirgswelt des Mont Blanc. Dazwischen liegen Seen, Weinberge, historische Städte und die Täler von Saône und Rhône.",
     "support": "Dieser Regionalführer stellt die 2016 durch den Zusammenschluss von Auvergne und Rhône-Alpes entstandene Verwaltungsregion vor. Sie umfasst zwölf Départements; Verwaltungssitz ist Lyon. Die Seite ist ein redaktioneller Wegweiser und kein eigenes Kartenziel.",
     "discoveryHeading": "Städte und Orte in Auvergne-Rhône-Alpes",
-    "discoveryIntro": "Die Region lässt sich als Reise zwischen sehr unterschiedlichen Landschaften entdecken: von den historischen Städten an Saône und Rhône über die Vulkanhochflächen der Auvergne bis zu Seen und Alpentälern. Aurillac ergänzt dieses Bild mit der Abtei Saint-Géraud und seiner Schirmmachertradition; Saint-Flour steht für Basaltarchitektur und die Kirchengeschichte der Haute-Auvergne; Valence ergänzt das Bild mit römischem Erbe und einer Promenade über der Rhône; Montélimar fügt die Burg der Adhémar und die Nougattradition hinzu; Grenoble erinnert an die einstige Hauptstadt des Dauphiné und die Alpenfestung Bastille.",
+    "discoveryIntro": "Die Region lässt sich als Reise zwischen sehr unterschiedlichen Landschaften entdecken: von den historischen Städten an Saône und Rhône über die Vulkanhochflächen der Auvergne bis zu Seen und Alpentälern. Aurillac ergänzt dieses Bild mit der Abtei Saint-Géraud und seiner Schirmmachertradition; Saint-Flour steht für Basaltarchitektur und die Kirchengeschichte der Haute-Auvergne; Valence ergänzt das Bild mit römischem Erbe und einer Promenade über der Rhône; Montélimar fügt die Burg der Adhémar und die Nougattradition hinzu; Grenoble erinnert an die einstige Hauptstadt des Dauphiné und die Alpenfestung Bastille; Vienne zeigt ein römisches Theater, den Tempel des Augustus und der Livia sowie eine mittelalterliche Kathedrale.",
     "back": "Zurück nach Frankreich",
     "tag": "REGIONALER REISEFÜHRER",
     "cards": [
@@ -121,6 +125,10 @@ const LANGS = {
       [
         "Grenoble",
         "/places/france/grenoble"
+      ],
+      [
+        "Vienne",
+        "/places/france/vienne"
       ]
     ]
   },
@@ -133,7 +141,7 @@ const LANGS = {
     "hook": "Auvergne-Rhône-Alpes brings together two former regions in one remarkably varied part of south-eastern France. In the west, the dormant volcanoes of Auvergne rise above the plateaux of the Massif Central; eastwards, the landscape crosses the Rhône Valley and the Prealps before reaching the high mountain world of Mont Blanc. Between them are lakes, vineyard slopes, historic towns and the valleys of the Saône and Rhône.",
     "support": "This regional guide introduces the administrative region created in 2016 by merging Auvergne and Rhône-Alpes. It comprises twelve departments and has its regional capital in Lyon. This is an editorial directory, not a standalone map destination.",
     "discoveryHeading": "Cities and places in Auvergne-Rhône-Alpes",
-    "discoveryIntro": "The region unfolds as a journey between contrasting landscapes: historic towns along the Saône and Rhône, the volcanic uplands of Auvergne, and the lakes and valleys of the Alps. Aurillac adds the abbey of Saint Géraud and a distinctive umbrella-making heritage; Saint-Flour brings a basalt-built medieval town and the religious history of the Haute-Auvergne; Valence adds Roman heritage and a promenade above the Rhône; Montélimar brings the Adhémar castle and a celebrated nougat tradition; Grenoble adds the former capital of Dauphiné and its Alpine Bastille fortress.",
+    "discoveryIntro": "The region unfolds as a journey between contrasting landscapes: historic towns along the Saône and Rhône, the volcanic uplands of Auvergne, and the lakes and valleys of the Alps. Aurillac adds the abbey of Saint Géraud and a distinctive umbrella-making heritage; Saint-Flour brings a basalt-built medieval town and the religious history of the Haute-Auvergne; Valence adds Roman heritage and a promenade above the Rhône; Montélimar brings the Adhémar castle and a celebrated nougat tradition; Grenoble adds the former capital of Dauphiné and its Alpine Bastille fortress; Vienne reveals a Roman theatre, the Temple of Augustus and Livia, and a medieval cathedral.",
     "back": "Back to France",
     "tag": "REGIONAL GUIDE",
     "cards": [
@@ -180,6 +188,10 @@ const LANGS = {
       [
         "Grenoble",
         "/places/france/grenoble"
+      ],
+      [
+        "Vienne",
+        "/places/france/vienne"
       ]
     ]
   },
@@ -192,7 +204,7 @@ const LANGS = {
     "hook": "Auvernia-Ródano-Alpes reúne dos antiguas regiones en un territorio de gran diversidad en el centro-este de Francia. Al oeste se elevan los volcanes apagados de Auvernia y las mesetas del Macizo Central; hacia el este, el paisaje cruza el valle del Ródano y las estribaciones alpinas hasta alcanzar el mundo de alta montaña del Mont Blanc. Entre ambos extremos aparecen lagos, laderas de viñedos, ciudades históricas y los valles del Saona y del Ródano.",
     "support": "Esta guía presenta la región administrativa creada en 2016 mediante la unión de Auvernia y Ródano-Alpes. Comprende doce departamentos y tiene su capital regional en Lyon. Es un directorio editorial, no un destino cartográfico independiente.",
     "discoveryHeading": "Ciudades y lugares de Auvernia-Ródano-Alpes",
-    "discoveryIntro": "La región se descubre como un recorrido entre paisajes muy distintos: ciudades históricas junto al Saona y el Ródano, las tierras volcánicas de Auvernia y los lagos y valles alpinos. Aurillac añade la abadía de Saint-Géraud y su tradición de fabricar paraguas; Saint-Flour aporta una ciudad medieval de basalto y la historia religiosa de la Haute-Auvergne; Valence añade patrimonio romano y un paseo sobre el Ródano; Montélimar suma el castillo de los Adhémar y la tradición del turrón; Grenoble aporta la antigua capital del Delfinado y la fortaleza alpina de la Bastilla.",
+    "discoveryIntro": "La región se descubre como un recorrido entre paisajes muy distintos: ciudades históricas junto al Saona y el Ródano, las tierras volcánicas de Auvernia y los lagos y valles alpinos. Aurillac añade la abadía de Saint-Géraud y su tradición de fabricar paraguas; Saint-Flour aporta una ciudad medieval de basalto y la historia religiosa de la Haute-Auvergne; Valence añade patrimonio romano y un paseo sobre el Ródano; Montélimar suma el castillo de los Adhémar y la tradición del turrón; Grenoble aporta la antigua capital del Delfinado y la fortaleza alpina de la Bastilla; Vienne muestra un teatro romano, el templo de Augusto y Livia y una catedral medieval.",
     "back": "Volver a Francia",
     "tag": "GUÍA REGIONAL",
     "cards": [
@@ -239,6 +251,10 @@ const LANGS = {
       [
         "Grenoble",
         "/places/france/grenoble"
+      ],
+      [
+        "Vienne",
+        "/places/france/vienne"
       ]
     ]
   },
@@ -251,7 +267,7 @@ const LANGS = {
     "hook": "L’Auvergne-Rhône-Alpes réunit deux anciennes régions dans un vaste territoire aux paysages contrastés, au centre-est de la France. À l’ouest, les volcans endormis d’Auvergne dominent les hauts plateaux du Massif central ; vers l’est, le paysage traverse la vallée du Rhône et les Préalpes avant d’atteindre la haute montagne autour du mont Blanc. Entre les deux se succèdent lacs, coteaux viticoles, villes historiques et vallées de la Saône et du Rhône.",
     "support": "Ce guide présente la région administrative créée en 2016 par la fusion de l’Auvergne et de Rhône-Alpes. Elle comprend douze départements et Lyon en est le chef-lieu. Il s’agit d’un répertoire éditorial, et non d’une destination cartographique autonome.",
     "discoveryHeading": "Villes et lieux d’Auvergne-Rhône-Alpes",
-    "discoveryIntro": "La région se découvre comme un itinéraire entre des paysages contrastés : villes historiques des vallées de la Saône et du Rhône, hauts plateaux volcaniques d’Auvergne, lacs et vallées alpines. Aurillac y apporte l’abbaye Saint-Géraud et sa tradition de fabrication de parapluies ; Saint-Flour évoque une cité médiévale de basalte et l’histoire religieuse de la Haute-Auvergne ; Valence ajoute un héritage romain et une promenade au-dessus du Rhône ; Montélimar apporte le château des Adhémar et la tradition du nougat ; Grenoble ajoute l’ancienne capitale du Dauphiné et le fort alpin de la Bastille.",
+    "discoveryIntro": "La région se découvre comme un itinéraire entre des paysages contrastés : villes historiques des vallées de la Saône et du Rhône, hauts plateaux volcaniques d’Auvergne, lacs et vallées alpines. Aurillac y apporte l’abbaye Saint-Géraud et sa tradition de fabrication de parapluies ; Saint-Flour évoque une cité médiévale de basalte et l’histoire religieuse de la Haute-Auvergne ; Valence ajoute un héritage romain et une promenade au-dessus du Rhône ; Montélimar apporte le château des Adhémar et la tradition du nougat ; Grenoble ajoute l’ancienne capitale du Dauphiné et le fort alpin de la Bastille ; Vienne révèle un théâtre romain, le temple d’Auguste et de Livie et une cathédrale médiévale.",
     "back": "Retour en France",
     "tag": "GUIDE RÉGIONAL",
     "cards": [
@@ -298,6 +314,10 @@ const LANGS = {
       [
         "Grenoble",
         "/places/france/grenoble"
+      ],
+      [
+        "Vienne",
+        "/places/france/vienne"
       ]
     ]
   },
@@ -310,7 +330,7 @@ const LANGS = {
     "hook": "L’Alvernia-Rodano-Alpi riunisce due antiche regioni in un territorio straordinariamente vario nel centro-est della Francia. A ovest si innalzano i vulcani spenti dell’Alvernia e gli altopiani del Massiccio Centrale; verso est il paesaggio attraversa la valle del Rodano e le Prealpi fino all’alta montagna del Monte Bianco. Tra questi ambienti si alternano laghi, pendii vitati, città storiche e le valli della Saona e del Rodano.",
     "support": "Questa guida presenta la regione amministrativa nata nel 2016 dalla fusione di Alvernia e Rodano-Alpi. Comprende dodici dipartimenti e ha Lione come capoluogo regionale. È un repertorio editoriale, non una destinazione cartografica autonoma.",
     "discoveryHeading": "Città e luoghi dell’Alvernia-Rodano-Alpi",
-    "discoveryIntro": "La regione si esplora come un viaggio tra paesaggi diversi: città storiche lungo la Saona e il Rodano, altopiani vulcanici dell’Alvernia, laghi e valli alpine. Aurillac aggiunge l’abbazia di Saint-Géraud e la sua tradizione nella produzione di ombrelli; Saint-Flour racconta una città medievale di basalto e la storia religiosa dell’Alta Alvernia; Valence aggiunge l’eredità romana e una passeggiata sopra il Rodano; Montélimar porta il castello degli Adhémar e la tradizione del torrone; Grenoble aggiunge l’antica capitale del Delfinato e la fortezza alpina della Bastiglia.",
+    "discoveryIntro": "La regione si esplora come un viaggio tra paesaggi diversi: città storiche lungo la Saona e il Rodano, altopiani vulcanici dell’Alvernia, laghi e valli alpine. Aurillac aggiunge l’abbazia di Saint-Géraud e la sua tradizione nella produzione di ombrelli; Saint-Flour racconta una città medievale di basalto e la storia religiosa dell’Alta Alvernia; Valence aggiunge l’eredità romana e una passeggiata sopra il Rodano; Montélimar porta il castello degli Adhémar e la tradizione del torrone; Grenoble aggiunge l’antica capitale del Delfinato e la fortezza alpina della Bastiglia; Vienne rivela un teatro romano, il tempio di Augusto e Livia e una cattedrale medievale.",
     "back": "Torna in Francia",
     "tag": "GUIDA REGIONALE",
     "cards": [
@@ -357,6 +377,10 @@ const LANGS = {
       [
         "Grenoble",
         "/places/france/grenoble"
+      ],
+      [
+        "Vienne",
+        "/places/france/vienne"
       ]
     ]
   },
@@ -369,7 +393,7 @@ const LANGS = {
     "hook": "Auvergne-Rhône-Alpes verenigt twee voormalige regio’s in een bijzonder gevarieerd gebied in het zuidoosten van Frankrijk. In het westen rijzen de uitgedoofde vulkanen van Auvergne boven de hoogvlaktes van het Centraal Massief uit; oostwaarts loopt het landschap via het Rhônedal en de Voor-Alpen naar de hoge bergwereld rond de Mont Blanc. Daartussen liggen meren, wijngaarden, historische steden en de dalen van de Saône en de Rhône.",
     "support": "Deze regionale gids introduceert de administratieve regio die in 2016 ontstond door de samenvoeging van Auvergne en Rhône-Alpes. De regio omvat twaalf departementen en Lyon is de regionale hoofdstad. Dit is een redactionele wegwijzer, geen zelfstandige kaartbestemming.",
     "discoveryHeading": "Steden en plaatsen in Auvergne-Rhône-Alpes",
-    "discoveryIntro": "De regio ontvouwt zich als een reis door uiteenlopende landschappen: historische steden langs de Saône en Rhône, de vulkanische hooglanden van Auvergne en de meren en dalen van de Alpen. Aurillac voegt daar de abdij van Saint-Géraud en een traditie van paraplumaken aan toe; Saint-Flour brengt een middeleeuwse basaltstad en de religieuze geschiedenis van de Haute-Auvergne; Valence voegt Romeins erfgoed en een promenade boven de Rhône toe; Montélimar brengt het kasteel van de Adhémar en de nougattraditie; Grenoble voegt de voormalige hoofdstad van de Dauphiné en het Alpenfort Bastille toe.",
+    "discoveryIntro": "De regio ontvouwt zich als een reis door uiteenlopende landschappen: historische steden langs de Saône en Rhône, de vulkanische hooglanden van Auvergne en de meren en dalen van de Alpen. Aurillac voegt daar de abdij van Saint-Géraud en een traditie van paraplumaken aan toe; Saint-Flour brengt een middeleeuwse basaltstad en de religieuze geschiedenis van de Haute-Auvergne; Valence voegt Romeins erfgoed en een promenade boven de Rhône toe; Montélimar brengt het kasteel van de Adhémar en de nougattraditie; Grenoble voegt de voormalige hoofdstad van de Dauphiné en het Alpenfort Bastille toe; Vienne toont een Romeins theater, de tempel van Augustus en Livia en een middeleeuwse kathedraal.",
     "back": "Terug naar Frankrijk",
     "tag": "REGIONALE GIDS",
     "cards": [
@@ -416,6 +440,10 @@ const LANGS = {
       [
         "Grenoble",
         "/places/france/grenoble"
+      ],
+      [
+        "Vienne",
+        "/places/france/vienne"
       ]
     ]
   }
