@@ -99,7 +99,7 @@ const T={
     "locale": "it_IT",
     "region": "Auvergne-Rhône-Alpes",
     "country": "Francia",
-    "title": "Lione – eredità romana e quartieri rinascimentali | Europe Explorer",
+    "title": "Lyon – eredità romana e quartieri rinascimentali | Europe Explorer",
     "description": "Lione nacque dalla romana Lugdunum alla confluenza di Rodano e Saona. Scopri Fourvière, Vieux Lyon rinascimentale e le traboules.",
     "kicker": "Una città di due fiumi e duemila anni",
     "lead": "Lione unisce eredità romana, quartieri rinascimentali e una vivace cultura alla confluenza di Rodano e Saona.",
