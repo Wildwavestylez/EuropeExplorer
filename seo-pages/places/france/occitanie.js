@@ -32,6 +32,10 @@ const LANGS = {
         "/places/france/toulouse"
       ],
       [
+        "Colomiers",
+        "/places/france/colomiers"
+      ],
+      [
         "Montpellier",
         "/places/france/montpellier"
       ],
@@ -125,6 +129,10 @@ const LANGS = {
       [
         "Toulouse",
         "/places/france/toulouse"
+      ],
+      [
+        "Colomiers",
+        "/places/france/colomiers"
       ],
       [
         "Montpellier",
@@ -222,6 +230,10 @@ const LANGS = {
         "/places/france/toulouse"
       ],
       [
+        "Colomiers",
+        "/places/france/colomiers"
+      ],
+      [
         "Montpellier",
         "/places/france/montpellier"
       ],
@@ -315,6 +327,10 @@ const LANGS = {
       [
         "Toulouse",
         "/places/france/toulouse"
+      ],
+      [
+        "Colomiers",
+        "/places/france/colomiers"
       ],
       [
         "Montpellier",
@@ -412,6 +428,10 @@ const LANGS = {
         "/places/france/toulouse"
       ],
       [
+        "Colomiers",
+        "/places/france/colomiers"
+      ],
+      [
         "Montpellier",
         "/places/france/montpellier"
       ],
@@ -507,6 +527,10 @@ const LANGS = {
         "/places/france/toulouse"
       ],
       [
+        "Colomiers",
+        "/places/france/colomiers"
+      ],
+      [
         "Montpellier",
         "/places/france/montpellier"
       ],
@@ -600,6 +624,10 @@ const LANGS = {
       [
         "Toulouse",
         "/places/france/toulouse"
+      ],
+      [
+        "Colomiers",
+        "/places/france/colomiers"
       ],
       [
         "Montpellier",
