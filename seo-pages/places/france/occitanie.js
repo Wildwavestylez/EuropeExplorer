@@ -81,7 +81,9 @@ const LANGS = {
       ],
       [
         "Mende",
-        "/places/france/mende"
+        "/places/france/mende",
+        "Marvejols",
+        "/places/france/marvejols"
       ],
       [
         "Tarbes",
@@ -188,7 +190,9 @@ const LANGS = {
       ],
       [
         "Mende",
-        "/places/france/mende"
+        "/places/france/mende",
+        "Marvejols",
+        "/places/france/marvejols"
       ],
       [
         "Tarbes",
@@ -295,7 +299,9 @@ const LANGS = {
       ],
       [
         "Mende",
-        "/places/france/mende"
+        "/places/france/mende",
+        "Marvejols",
+        "/places/france/marvejols"
       ],
       [
         "Tarbes",
@@ -402,7 +408,9 @@ const LANGS = {
       ],
       [
         "Mende",
-        "/places/france/mende"
+        "/places/france/mende",
+        "Marvejols",
+        "/places/france/marvejols"
       ],
       [
         "Tarbes",
@@ -509,7 +517,9 @@ const LANGS = {
       ],
       [
         "Mende",
-        "/places/france/mende"
+        "/places/france/mende",
+        "Marvejols",
+        "/places/france/marvejols"
       ],
       [
         "Tarbes",
@@ -616,7 +626,9 @@ const LANGS = {
       ],
       [
         "Mende",
-        "/places/france/mende"
+        "/places/france/mende",
+        "Marvejols",
+        "/places/france/marvejols"
       ],
       [
         "Tarbes",
@@ -723,7 +735,9 @@ const LANGS = {
       ],
       [
         "Mende",
-        "/places/france/mende"
+        "/places/france/mende",
+        "Marvejols",
+        "/places/france/marvejols"
       ],
       [
         "Tarbes",
