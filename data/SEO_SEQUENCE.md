@@ -2805,7 +2805,7 @@ První společně potvrzené destinace v pořadí výroby:
 2772. Oyonnax — HOTOVO
 2773. Moulins — HOTOVO
 2774. Montluçon — HOTOVO
-2775. Privas
+2775. Privas — HOTOVO
 2776. Annonay
 2777. Aurillac
 2778. Saint-Flour
