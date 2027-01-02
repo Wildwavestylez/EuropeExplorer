@@ -1,5 +1,5 @@
 {
-  "registry_version": 2099,
+  "registry_version": 2100,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2027-01-02",
   "supported_languages": [
@@ -113167,6 +113167,62 @@
       ],
       "editorial_notes": "Map centre: Place Bellecour / Presqu’île, 45.7578, 4.8320, zoom 15. Hero photo: Wikimedia Commons File:Ville de Lyon.jpg, author Matthieu BOUCHET, CC BY-SA 4.0, 4624 × 2084 px.",
       "editorial_summary": "Lyon began as the Roman settlement of Lugdunum, founded on Fourvière Hill in 43 BC, and soon became the administrative centre of Gaul. Its position where the Rhône and Saône meet helped trade, crafts and transport flourish. That long history remains visible in the city’s layout: Roman theatres and the Basilica of Notre-Dame crown Fourvière, while Vieux Lyon stretches along the opposite bank of the Saône with Renaissance lanes, courtyards and the passageways known as traboules. The Presqu’île peninsula links the two rivers and gathers Place Bellecour, Place des Terreaux, the City Hall and the former Hôtel-Dieu hospital complex. On the slopes of Croix-Rousse, the legacy of the silk workers known as canuts recalls the city’s nineteenth-century textile economy and its social movements."
+    },
+    {
+      "id": "fr-villeurbanne",
+      "name": "Villeurbanne",
+      "country_code": "FR",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/villeurbanne",
+      "source_file": "seo-pages/places/france/villeurbanne.js",
+      "coordinates": {
+        "lat": 45.766919,
+        "lon": 4.879935
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Villeurbanne",
+        "de": "Villeurbanne",
+        "en": "Villeurbanne",
+        "es": "Villeurbanne",
+        "fr": "Villeurbanne",
+        "it": "Villeurbanne",
+        "nl": "Villeurbanne"
+      },
+      "aliases": [
+        "Villeurbanne",
+        "Villeurbanne, France",
+        "Villeurbanne, Métropole de Lyon",
+        "Villeurbanne, Auvergne-Rhône-Alpes"
+      ],
+      "sources": [
+        "https://www.villeurbanne.fr/ma-ville/histoire-et-patrimoine/le-patrimoine-de-ma-ville",
+        "https://conseilsdequartier.villeurbanne.fr/conseil-de-quartier-gratte-ciel-dedieu-charmettes/",
+        "https://lerizeplus.villeurbanne.fr/decouvertes/ressources-pedagogiques/visitez-les-gratte-ciels/une-visite-du-quartier",
+        "https://commons.wikimedia.org/wiki/File:Villeurbanne_city_hall.jpg"
+      ],
+      "official_sources": [
+        "https://www.villeurbanne.fr/ma-ville/histoire-et-patrimoine/le-patrimoine-de-ma-ville",
+        "https://conseilsdequartier.villeurbanne.fr/conseil-de-quartier-gratte-ciel-dedieu-charmettes/",
+        "https://lerizeplus.villeurbanne.fr/decouvertes/ressources-pedagogiques/visitez-les-gratte-ciels/une-visite-du-quartier"
+      ],
+      "editorial_notes": "Map centre: Place Lazare-Goujon / Gratte-Ciel, 45.766919, 4.879935, zoom 16. Hero photo: Wikimedia Commons File:Villeurbanne city hall.jpg, author SashiRolls, CC BY-SA 4.0, 5120 × 3840 px.",
+      "editorial_summary": "Villeurbanne grew on Lyon’s eastern edge from a community with rural roots into an industrial town shaped by textile factories and rapid population growth. By the early twentieth century, the old centre around Grandclément was poorly placed for the expanding neighbourhoods. Mayor Lazare Goujon therefore championed a new urban centre, designed by architect Morice Leroux. Built between 1928 and 1934, the Gratte-Ciel ensemble combined apartment blocks, a monumental town hall with a 65-metre tower and the Palais du Travail, which provided spaces for culture, public services and community life. The project responded to the need for healthier housing and shared facilities for working families. Place Lazare-Goujon still links the principal buildings and forms the town’s civic heart."
     }
   ],
   "version": 1751

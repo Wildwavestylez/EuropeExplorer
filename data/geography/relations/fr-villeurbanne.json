@@ -1,0 +1,467 @@
+{
+  "destination_id": "fr-villeurbanne",
+  "locales": {
+    "cs": [
+      {
+        "id": "fr-lyon",
+        "name": "Lyon",
+        "route": "/places/france/lyon",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 4
+      },
+      {
+        "id": "fr-vienne",
+        "name": "Vienne",
+        "route": "/places/france/vienne",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "fr-saint-etienne",
+        "name": "Saint-Étienne",
+        "route": "/places/france/saint-etienne",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 53
+      },
+      {
+        "id": "fr-bourg-en-bresse",
+        "name": "Bourg-en-Bresse",
+        "route": "/places/france/bourg-en-bresse",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 56
+      },
+      {
+        "id": "fr-macon",
+        "name": "Mâcon",
+        "route": "/places/france/macon",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 60
+      },
+      {
+        "id": "fr-annonay",
+        "name": "Annonay",
+        "route": "/places/france/annonay",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 61
+      },
+      {
+        "id": "fr-roanne",
+        "name": "Roanne",
+        "route": "/places/france/roanne",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 70
+      },
+      {
+        "id": "fr-oyonnax",
+        "name": "Oyonnax",
+        "route": "/places/france/oyonnax",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 81
+      }
+    ],
+    "de": [
+      {
+        "id": "fr-lyon",
+        "name": "Lyon",
+        "route": "/places/france/lyon",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 4
+      },
+      {
+        "id": "fr-vienne",
+        "name": "Vienne",
+        "route": "/places/france/vienne",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "fr-saint-etienne",
+        "name": "Saint-Étienne",
+        "route": "/places/france/saint-etienne",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 53
+      },
+      {
+        "id": "fr-bourg-en-bresse",
+        "name": "Bourg-en-Bresse",
+        "route": "/places/france/bourg-en-bresse",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 56
+      },
+      {
+        "id": "fr-macon",
+        "name": "Mâcon",
+        "route": "/places/france/macon",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 60
+      },
+      {
+        "id": "fr-annonay",
+        "name": "Annonay",
+        "route": "/places/france/annonay",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 61
+      },
+      {
+        "id": "fr-roanne",
+        "name": "Roanne",
+        "route": "/places/france/roanne",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 70
+      },
+      {
+        "id": "fr-oyonnax",
+        "name": "Oyonnax",
+        "route": "/places/france/oyonnax",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 81
+      }
+    ],
+    "en": [
+      {
+        "id": "fr-lyon",
+        "name": "Lyon",
+        "route": "/places/france/lyon",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 4
+      },
+      {
+        "id": "fr-vienne",
+        "name": "Vienne",
+        "route": "/places/france/vienne",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "fr-saint-etienne",
+        "name": "Saint-Étienne",
+        "route": "/places/france/saint-etienne",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 53
+      },
+      {
+        "id": "fr-bourg-en-bresse",
+        "name": "Bourg-en-Bresse",
+        "route": "/places/france/bourg-en-bresse",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 56
+      },
+      {
+        "id": "fr-macon",
+        "name": "Mâcon",
+        "route": "/places/france/macon",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 60
+      },
+      {
+        "id": "fr-annonay",
+        "name": "Annonay",
+        "route": "/places/france/annonay",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 61
+      },
+      {
+        "id": "fr-roanne",
+        "name": "Roanne",
+        "route": "/places/france/roanne",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 70
+      },
+      {
+        "id": "fr-oyonnax",
+        "name": "Oyonnax",
+        "route": "/places/france/oyonnax",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 81
+      }
+    ],
+    "es": [
+      {
+        "id": "fr-lyon",
+        "name": "Lyon",
+        "route": "/places/france/lyon",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 4
+      },
+      {
+        "id": "fr-vienne",
+        "name": "Vienne",
+        "route": "/places/france/vienne",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "fr-saint-etienne",
+        "name": "Saint-Étienne",
+        "route": "/places/france/saint-etienne",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 53
+      },
+      {
+        "id": "fr-bourg-en-bresse",
+        "name": "Bourg-en-Bresse",
+        "route": "/places/france/bourg-en-bresse",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 56
+      },
+      {
+        "id": "fr-macon",
+        "name": "Mâcon",
+        "route": "/places/france/macon",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 60
+      },
+      {
+        "id": "fr-annonay",
+        "name": "Annonay",
+        "route": "/places/france/annonay",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 61
+      },
+      {
+        "id": "fr-roanne",
+        "name": "Roanne",
+        "route": "/places/france/roanne",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 70
+      },
+      {
+        "id": "fr-oyonnax",
+        "name": "Oyonnax",
+        "route": "/places/france/oyonnax",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 81
+      }
+    ],
+    "fr": [
+      {
+        "id": "fr-lyon",
+        "name": "Lyon",
+        "route": "/places/france/lyon",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 4
+      },
+      {
+        "id": "fr-vienne",
+        "name": "Vienne",
+        "route": "/places/france/vienne",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "fr-saint-etienne",
+        "name": "Saint-Étienne",
+        "route": "/places/france/saint-etienne",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 53
+      },
+      {
+        "id": "fr-bourg-en-bresse",
+        "name": "Bourg-en-Bresse",
+        "route": "/places/france/bourg-en-bresse",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 56
+      },
+      {
+        "id": "fr-macon",
+        "name": "Mâcon",
+        "route": "/places/france/macon",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 60
+      },
+      {
+        "id": "fr-annonay",
+        "name": "Annonay",
+        "route": "/places/france/annonay",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 61
+      },
+      {
+        "id": "fr-roanne",
+        "name": "Roanne",
+        "route": "/places/france/roanne",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 70
+      },
+      {
+        "id": "fr-oyonnax",
+        "name": "Oyonnax",
+        "route": "/places/france/oyonnax",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 81
+      }
+    ],
+    "it": [
+      {
+        "id": "fr-lyon",
+        "name": "Lione",
+        "route": "/places/france/lyon",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 4
+      },
+      {
+        "id": "fr-vienne",
+        "name": "Vienne",
+        "route": "/places/france/vienne",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "fr-saint-etienne",
+        "name": "Saint-Étienne",
+        "route": "/places/france/saint-etienne",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 53
+      },
+      {
+        "id": "fr-bourg-en-bresse",
+        "name": "Bourg-en-Bresse",
+        "route": "/places/france/bourg-en-bresse",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 56
+      },
+      {
+        "id": "fr-macon",
+        "name": "Mâcon",
+        "route": "/places/france/macon",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 60
+      },
+      {
+        "id": "fr-annonay",
+        "name": "Annonay",
+        "route": "/places/france/annonay",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 61
+      },
+      {
+        "id": "fr-roanne",
+        "name": "Roanne",
+        "route": "/places/france/roanne",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 70
+      },
+      {
+        "id": "fr-oyonnax",
+        "name": "Oyonnax",
+        "route": "/places/france/oyonnax",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 81
+      }
+    ],
+    "nl": [
+      {
+        "id": "fr-lyon",
+        "name": "Lyon",
+        "route": "/places/france/lyon",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 4
+      },
+      {
+        "id": "fr-vienne",
+        "name": "Vienne",
+        "route": "/places/france/vienne",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "fr-saint-etienne",
+        "name": "Saint-Étienne",
+        "route": "/places/france/saint-etienne",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 53
+      },
+      {
+        "id": "fr-bourg-en-bresse",
+        "name": "Bourg-en-Bresse",
+        "route": "/places/france/bourg-en-bresse",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 56
+      },
+      {
+        "id": "fr-macon",
+        "name": "Mâcon",
+        "route": "/places/france/macon",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 60
+      },
+      {
+        "id": "fr-annonay",
+        "name": "Annonay",
+        "route": "/places/france/annonay",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 61
+      },
+      {
+        "id": "fr-roanne",
+        "name": "Roanne",
+        "route": "/places/france/roanne",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 70
+      },
+      {
+        "id": "fr-oyonnax",
+        "name": "Oyonnax",
+        "route": "/places/france/oyonnax",
+        "country_code": "FR",
+        "type": "city",
+        "distance_km": 81
+      }
+    ]
+  }
+}
