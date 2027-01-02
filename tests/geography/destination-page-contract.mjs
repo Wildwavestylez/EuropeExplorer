@@ -904,6 +904,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
 
   { file: 'france/canet-en-roussillon.js', slug: '/places/france/canet-en-roussillon', name: 'Canet-en-Roussillon', lat: '42.7057751', lon: '3.0088109', mapLat: '42.7057751', mapLon: '3.0088109', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'france/tarbes.js', slug: '/places/france/tarbes', name: 'Tarbes', lat: '43.2329', lon: '0.0781', mapLat: '43.2329', mapLon: '0.0781', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
+  { file: 'france/lourdes.js', slug: '/places/france/lourdes', name: 'Lourdes', lat: '43.0947', lon: '-0.0458', mapLat: '43.0947', mapLon: '-0.0458', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City', photoPolicy = 'required', storyMinLength, storyMaxLength }) {

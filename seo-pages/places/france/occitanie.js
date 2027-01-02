@@ -113,7 +113,8 @@ const LANGS = {
         "/places/france/saint-gaudens"
       ],
       [ "Canet-en-Roussillon", "/places/france/canet-en-roussillon" ],
-      [ "Tarbes", "/places/france/tarbes" ]
+      [ "Tarbes", "/places/france/tarbes" ],
+      [ "Lourdes", "/places/france/lourdes" ]
     ]
   },
   "de": {
@@ -223,7 +224,8 @@ const LANGS = {
         "/places/france/saint-gaudens"
       ],
       [ "Canet-en-Roussillon", "/places/france/canet-en-roussillon" ],
-      [ "Tarbes", "/places/france/tarbes" ]
+      [ "Tarbes", "/places/france/tarbes" ],
+      [ "Lourdes", "/places/france/lourdes" ]
     ]
   },
   "en": {
@@ -333,7 +335,8 @@ const LANGS = {
         "/places/france/saint-gaudens"
       ],
       [ "Canet-en-Roussillon", "/places/france/canet-en-roussillon" ],
-      [ "Tarbes", "/places/france/tarbes" ]
+      [ "Tarbes", "/places/france/tarbes" ],
+      [ "Lourdes", "/places/france/lourdes" ]
     ]
   },
   "es": {
@@ -443,7 +446,8 @@ const LANGS = {
         "/places/france/saint-gaudens"
       ],
       [ "Canet-en-Roussillon", "/places/france/canet-en-roussillon" ],
-      [ "Tarbes", "/places/france/tarbes" ]
+      [ "Tarbes", "/places/france/tarbes" ],
+      [ "Lourdes", "/places/france/lourdes" ]
     ]
   },
   "fr": {
@@ -553,7 +557,8 @@ const LANGS = {
         "/places/france/saint-gaudens"
       ],
       [ "Canet-en-Roussillon", "/places/france/canet-en-roussillon" ],
-      [ "Tarbes", "/places/france/tarbes" ]
+      [ "Tarbes", "/places/france/tarbes" ],
+      [ "Lourdes", "/places/france/lourdes" ]
     ]
   },
   "it": {
@@ -663,7 +668,8 @@ const LANGS = {
         "/places/france/saint-gaudens"
       ],
       [ "Canet-en-Roussillon", "/places/france/canet-en-roussillon" ],
-      [ "Tarbes", "/places/france/tarbes" ]
+      [ "Tarbes", "/places/france/tarbes" ],
+      [ "Lourdes", "/places/france/lourdes" ]
     ]
   },
   "nl": {
@@ -773,7 +779,8 @@ const LANGS = {
         "/places/france/saint-gaudens"
       ],
       [ "Canet-en-Roussillon", "/places/france/canet-en-roussillon" ],
-      [ "Tarbes", "/places/france/tarbes" ]
+      [ "Tarbes", "/places/france/tarbes" ],
+      [ "Lourdes", "/places/france/lourdes" ]
     ]
   }
 }
