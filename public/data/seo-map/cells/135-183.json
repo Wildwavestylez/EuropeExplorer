@@ -8,6 +8,35 @@
   },
   "destinations": [
     {
+      "id": "fr-le-puy-en-velay",
+      "name": "Le Puy-en-Velay",
+      "localized_names": {
+        "cs": "Le Puy-en-Velay",
+        "de": "Le Puy-en-Velay",
+        "en": "Le Puy-en-Velay",
+        "es": "Le Puy-en-Velay",
+        "fr": "Le Puy-en-Velay",
+        "it": "Le Puy-en-Velay",
+        "nl": "Le Puy-en-Velay"
+      },
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 45.0433,
+        "lon": 3.8858
+      },
+      "route": "/places/france/le-puy-en-velay",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
       "id": "fr-saint-flour",
       "name": "Saint-Flour",
       "localized_names": {
