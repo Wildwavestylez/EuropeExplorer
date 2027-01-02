@@ -1,0 +1,40 @@
+{
+  "cell_id": "135-185",
+  "bounds": {
+    "minLat": 45,
+    "maxLat": 46,
+    "minLon": 5,
+    "maxLon": 6
+  },
+  "destinations": [
+    {
+      "id": "fr-grenoble",
+      "name": "Grenoble",
+      "localized_names": {
+        "cs": "Grenoble",
+        "de": "Grenoble",
+        "en": "Grenoble",
+        "es": "Grenoble",
+        "fr": "Grenoble",
+        "it": "Grenoble",
+        "nl": "Grenoble"
+      },
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 45.1914,
+        "lon": 5.7261
+      },
+      "route": "/places/france/grenoble",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    }
+  ]
+}
