@@ -5,7 +5,7 @@ const SLUG='/places/france/saint-etienne'
 const DESTINATION_ID='fr-saint-etienne'
 const CENTER={lat:'45.4397',lon:'4.3872',zoom:'16'}
 const SUPPORTED=["cs","de","en","es","fr","it","nl"]
-const PHOTO={"src":"https://commons.wikimedia.org/wiki/Special:FilePath/St%20Etienne%20Hotel%20de%20Ville.jpg?width=1600","filePage":"https://commons.wikimedia.org/wiki/File:St%20Etienne%20Hotel%20de%20Ville.jpg","author":"©ville de St Etienne (Christian Bruchet)","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/cc-by-sa 4.0/","width":1080,"height":720}
+const PHOTO={"src":"https://commons.wikimedia.org/wiki/Special:FilePath/St%20Etienne%20Hotel%20de%20Ville.jpg?width=1600","filePage":"https://commons.wikimedia.org/wiki/File:St%20Etienne%20Hotel%20de%20Ville.jpg","author":"©ville de St Etienne (Christian Bruchet)","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","width":1080,"height":720}
 const REGION_PATH='/places/france/auvergne-rhone-alpes'
 const COUNTRY_PATH='/places/france'
 const ALIASES=["Saint-Étienne","Saint-Étienne, France","Saint-Étienne, Loire","Saint-Étienne, Auvergne-Rhône-Alpes"]
