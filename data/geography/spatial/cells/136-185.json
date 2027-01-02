@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "fr-bourg-en-bresse",
+      "name": "Bourg-en-Bresse",
+      "route": "/places/france/bourg-en-bresse",
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.20518,
+        "lon": 5.22503
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bourg-en-Bresse",
+        "de": "Bourg-en-Bresse",
+        "en": "Bourg-en-Bresse",
+        "es": "Bourg-en-Bresse",
+        "fr": "Bourg-en-Bresse",
+        "it": "Bourg-en-Bresse",
+        "nl": "Bourg-en-Bresse"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "fr-lons-le-saunier",
       "name": "Lons-le-Saunier",
       "route": "/places/france/lons-le-saunier",

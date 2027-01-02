@@ -1,5 +1,5 @@
 {
-  "registry_version": 2080,
+  "registry_version": 2081,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2027-01-02",
   "supported_languages": [
@@ -112064,6 +112064,63 @@
       ],
       "editorial_notes": "Map centre: Collégiale Saint-Junien, 45.887300, 0.902400, zoom 16. Hero photo: Wikimedia Commons File:Saint-Junien - Abbaye de Saint-Amand.jpg by Rslr22, CC BY-SA 4.0; author, dimensions and licence verified on Commons.",
       "editorial_summary": "Saint-Junien developed around the abbey and hermitage associated with Junien and Amand. After Junien's death in 540, Bishop Rorice II established an oratory and church at his grave; by around 1000, canons settled outside the abbey and helped form the town. The Romanesque collegiate church was built in stages from the eleventh to thirteenth centuries and houses a monumental twelfth-century tomb. Glove makers, tanners and paper workers shaped the town's later economy and identity."
+    },
+    {
+      "id": "fr-bourg-en-bresse",
+      "name": "Bourg-en-Bresse",
+      "country_code": "FR",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/bourg-en-bresse",
+      "source_file": "seo-pages/places/france/bourg-en-bresse.js",
+      "coordinates": {
+        "lat": 46.20518,
+        "lon": 5.22503
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bourg-en-Bresse",
+        "de": "Bourg-en-Bresse",
+        "en": "Bourg-en-Bresse",
+        "es": "Bourg-en-Bresse",
+        "fr": "Bourg-en-Bresse",
+        "it": "Bourg-en-Bresse",
+        "nl": "Bourg-en-Bresse"
+      },
+      "aliases": [
+        "Bourg-en-Bresse",
+        "Bourg en Bresse",
+        "Bourg-en-Bresse, France",
+        "Bourg-en-Bresse, Ain",
+        "Bourg-en-Bresse, Auvergne-Rhône-Alpes"
+      ],
+      "sources": [
+        "https://www.bourgenbresse.fr/209-histoire.htm",
+        "https://www.monastere-de-brou.fr/decouvrir/histoire-du-monument",
+        "https://www.insee.fr/fr/metadonnees/geographie/commune/01053-bourg-en-bresse",
+        "https://commons.wikimedia.org/wiki/File:Monast%C3%A8re_Royal_de_Brou_119.jpg"
+      ],
+      "official_sources": [
+        "https://www.bourgenbresse.fr/209-histoire.htm",
+        "https://www.monastere-de-brou.fr/decouvrir/histoire-du-monument",
+        "https://www.insee.fr/fr/metadonnees/geographie/commune/01053-bourg-en-bresse"
+      ],
+      "editorial_notes": "Map centre: Place de l’Hôtel-de-Ville, 46.205180, 5.225030, zoom 16. Hero photo: Wikimedia Commons File:Monastère Royal de Brou 119.jpg by Christophe.Finot, CC BY-SA 3.0; author, dimensions and licence verified on Commons.",
+      "editorial_summary": "Bourg-en-Bresse developed as a medieval market and frontier town in the Bresse region under the House of Savoy from 1272. Its defining monument is the Royal Monastery of Brou, commissioned by Margaret of Austria after the death of Philibert the Handsome. The first stone was laid in 1506; construction of the church began in 1512 and the complex was completed in 1532. Its three cloisters, tombs, stone sculpture, stained glass and glazed-tile roof combine Flemish and French late-Gothic influences. The town became part of France during the sixteenth century and is now the administrative centre of Ain."
     }
   ],
   "version": 1751
