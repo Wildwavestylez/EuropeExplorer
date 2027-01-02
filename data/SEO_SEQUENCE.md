@@ -2828,7 +2828,7 @@ První společně potvrzené destinace v pořadí výroby:
 
 2795. Occitanie — HOTOVO
 2796. Foix — HOTOVO
-2797. Pamiers
+2797. Pamiers — HOTOVO
 2798. Carcassonne
 2799. Narbonne
 2800. Nîmes
