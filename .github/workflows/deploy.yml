@@ -150,19 +150,19 @@ jobs:
             return !shard.destinations.some(item => item.id === destination.id)
           })
 
-          // A registry-only regional hub is not part of the spatial network.
-          // Keep the existing relation/spatial shards and advance only manifest
-          // versions when the eligible destination set is unchanged.
+          // A registry metadata patch can change per-destination fields consumed
+          // by spatial cells (for example publication_status) without adding a
+          // new eligible destination. Rebuild spatial/source-index shards so
+          // their complete contents match the registry; nearest-eight relations
+          // remain valid because coordinates, locales and eligible IDs did not change.
           if (
             missing.length === 0
             && spatial.destination_count === eligible.length
             && sourceIndex.source_count === eligible.length
           ) {
-            spatial.source_registry_version = registry.registry_version
-            sourceIndex.source_registry_version = registry.registry_version
-            fs.writeFileSync('data/geography/spatial/manifest.json', JSON.stringify(spatial, null, 2) + '\n')
-            fs.writeFileSync('data/geography/spatial/source-index/manifest.json', JSON.stringify(sourceIndex, null, 2) + '\n')
-            console.log('Registry changed without adding eligible destinations; advanced spatial/source-index manifest versions only. No relation rebuild.')
+            execFileSync('npm', ['run', 'geography:spatial:build'], {stdio: 'inherit'})
+            execFileSync('npm', ['run', 'geography:source-index:build'], {stdio: 'inherit'})
+            console.log('Registry metadata changed without adding eligible destinations; rebuilt spatial/source-index cells. Nearest-eight relations remain unchanged.')
             setIncremental('true')
             process.exit(0)
           }
@@ -196,7 +196,7 @@ jobs:
           NODE
 
       - name: Verify spatial and source-index shard data
-        if: steps.plan.outputs.run_spatial == 'true' || steps.plan.outputs.run_full_geography == 'true' || (github.event_name == 'push' && github.ref != 'refs/heads/main')
+        if: steps.plan.outputs.run_spatial == 'true' || steps.registry_patch.outputs.registry_changed == 'true' || steps.plan.outputs.run_full_geography == 'true' || (github.event_name == 'push' && github.ref != 'refs/heads/main')
         run: npm run geography:spatial:check && npm run geography:source-index:check
 
       - name: Regenerate full nearest-eight network from spatial shards
