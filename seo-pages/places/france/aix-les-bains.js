@@ -9,7 +9,7 @@ const PHOTO={"src":"https://commons.wikimedia.org/wiki/Special:FilePath/H%C3%B4t
 const REGION_PATH='/places/france/auvergne-rhone-alpes'
 const COUNTRY_PATH='/places/france'
 const ALIASES=["Aix-les-Bains","Aix les Bains","Aix-les-Bains, France","Aix-les-Bains, Savoie","Aix-les-Bains, Auvergne-Rhône-Alpes"]
-const T=const T={
+const T={
   "cs": {
     "locale": "cs_CZ",
     "region": "Auvergne-Rhône-Alpes",

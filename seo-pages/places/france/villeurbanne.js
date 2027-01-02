@@ -9,7 +9,7 @@ const PHOTO={"src":"https://commons.wikimedia.org/wiki/Special:FilePath/Villeurb
 const REGION_PATH='/places/france/auvergne-rhone-alpes'
 const COUNTRY_PATH='/places/france'
 const ALIASES=["Villeurbanne","Villeurbanne, France","Villeurbanne, Métropole de Lyon","Villeurbanne, Auvergne-Rhône-Alpes"]
-const T=const T={
+const T={
   "cs": {
     "locale": "cs_CZ",
     "region": "Auvergne-Rhône-Alpes",

@@ -9,7 +9,7 @@ const PHOTO={"src":"https://commons.wikimedia.org/wiki/Special:FilePath/Toits_ce
 const REGION_PATH='/places/france/auvergne-rhone-alpes'
 const COUNTRY_PATH='/places/france'
 const ALIASES=["Chambéry","Chambery","Chambéry, France","Chambéry, Savoie","Chambéry, Auvergne-Rhône-Alpes"]
-const T=const T={
+const T={
   "cs": {
     "locale": "cs_CZ",
     "region": "Auvergne-Rhône-Alpes",
