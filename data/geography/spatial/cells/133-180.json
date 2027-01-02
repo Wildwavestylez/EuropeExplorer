@@ -1,0 +1,42 @@
+{
+  "cell_id": "133-180",
+  "bounds": {
+    "minLat": 43,
+    "maxLat": 44,
+    "minLon": 0,
+    "maxLon": 1
+  },
+  "destinations": [
+    {
+      "id": "fr-auch",
+      "name": "Auch",
+      "route": "/places/france/auch",
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 43.645973,
+        "lon": 0.584502
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Auch",
+        "de": "Auch",
+        "en": "Auch",
+        "es": "Auch",
+        "fr": "Auch",
+        "it": "Auch",
+        "nl": "Auch"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}

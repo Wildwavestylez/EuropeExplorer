@@ -1,5 +1,5 @@
 {
-  "registry_version": 2112,
+  "registry_version": 2113,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2027-01-02",
   "supported_languages": [
@@ -113900,6 +113900,62 @@
         "https://paroissecolomiers.org/sainte-radegonde/"
       ],
       "editorial_notes": "Colomiers, Haute-Garonne, Occitanie. Settlement developed around chapel founded in 1080 by abbot of Saint-Sernin, later Sainte-Radegonde church; shared seigneurie from 13th c. Gothic church, square pink-brick belltower with lantern pinnacle, repairs 16th c, rebuilt after collapse 1783. Grew from agricultural/viticultural village into modern Toulouse metro municipality, tied to aerospace. Hero photo Colomiers - Esplanade des Ramassiers 1.jpg by Olybrius, CC0 1.0, 4000×3000. Map centre Colomiers Hôtel de Ville, 43.6139,1.3367 zoom 16."
+    },
+    {
+      "id": "fr-auch",
+      "name": "Auch",
+      "country_code": "FR",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/auch",
+      "source_file": "seo-pages/places/france/auch.js",
+      "coordinates": {
+        "lat": 43.645973,
+        "lon": 0.584502
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Auch",
+        "de": "Auch",
+        "en": "Auch",
+        "es": "Auch",
+        "fr": "Auch",
+        "it": "Auch",
+        "nl": "Auch"
+      },
+      "aliases": [
+        "Auch",
+        "Auch, Gers",
+        "Auch, Occitanie",
+        "Auch, France",
+        "Auch, Gascony"
+      ],
+      "sources": [
+        "https://www.auch-tourisme.com/patrimoine-culturel/cathedrale-sainte-marie/",
+        "https://www.auch-tourisme.com/patrimoine-culturel/escalier-monumental/",
+        "https://www.tourisme-gers.com/en/destinations/auch/que-voir-a-auch/visiter-la-cathedrale-sainte-marie/",
+        "https://commons.wikimedia.org/wiki/File:Auch_-_Cath%C3%A9drale_Sainte-Marie_87.jpg"
+      ],
+      "official_sources": [
+        "https://www.auch-tourisme.com/patrimoine-culturel/cathedrale-sainte-marie/",
+        "https://www.auch-tourisme.com/patrimoine-culturel/escalier-monumental/",
+        "https://www.tourisme-gers.com/en/destinations/auch/que-voir-a-auch/visiter-la-cathedrale-sainte-marie/"
+      ],
+      "editorial_notes": "Auch, Gers, Occitanie. Sainte-Marie Cathedral constructed 1489–1680 on earlier Romanesque site; UNESCO property as Routes of Santiago de Compostela; late Gothic, Renaissance façade with 44m towers; stained glass by Arnaud de Moles, oak choir with >1500 sculpted figures. Monumental staircase completed 1863, rises 35m with 374 steps incl. double flights; Jaume Plensa's Observatory of Time added 1992, recalls 1977 floods. Hero image Auch - Cathédrale Sainte-Marie 87.jpg by Renhour48, CC0 1.0, 4896×3672. Map center cathedral 43.645973, 0.584502 zoom 16."
     }
   ],
   "version": 1751
