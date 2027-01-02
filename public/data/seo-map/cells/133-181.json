@@ -8,6 +8,35 @@
   },
   "destinations": [
     {
+      "id": "fr-colomiers",
+      "name": "Colomiers",
+      "localized_names": {
+        "cs": "Colomiers",
+        "de": "Colomiers",
+        "en": "Colomiers",
+        "es": "Colomiers",
+        "fr": "Colomiers",
+        "it": "Colomiers",
+        "nl": "Colomiers"
+      },
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 43.6139,
+        "lon": 1.3367
+      },
+      "route": "/places/france/colomiers",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
       "id": "fr-pamiers",
       "name": "Pamiers",
       "localized_names": {

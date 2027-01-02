@@ -1,5 +1,5 @@
 {
-  "registry_version": 2111,
+  "registry_version": 2112,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2027-01-02",
   "supported_languages": [
@@ -113845,6 +113845,61 @@
         "https://www.toulouse-tourisme.com/en/unmissables/"
       ],
       "editorial_notes": "Toulouse, Haute-Garonne, Occitanie. Nickname Ville rose from local brick. Capitole common house decision 1190. Basilica Saint-Sernin built 11th–13th c. over Saint Saturnin tomb, UNESCO component of Routes of Santiago de Compostela. Jacobins convent founded by Dominicans in 13th c.; double nave and palm-like vault. Hero photo Place du Capitole, Toulouse.jpg by kallerna, CC BY-SA 4.0, 5300×3675. Map centre Place du Capitole / historic core 43.6045, 1.4440 zoom 16."
+    },
+    {
+      "id": "fr-colomiers",
+      "name": "Colomiers",
+      "country_code": "FR",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/colomiers",
+      "source_file": "seo-pages/places/france/colomiers.js",
+      "coordinates": {
+        "lat": 43.6139,
+        "lon": 1.3367
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Colomiers",
+        "de": "Colomiers",
+        "en": "Colomiers",
+        "es": "Colomiers",
+        "fr": "Colomiers",
+        "it": "Colomiers",
+        "nl": "Colomiers"
+      },
+      "aliases": [
+        "Colomiers",
+        "Colomiers, Haute-Garonne",
+        "Colomiers, Occitanie",
+        "Colomiers, France"
+      ],
+      "sources": [
+        "https://www.ville-colomiers.fr/1/ma-ville/decouvrir-colomiers/histoire-locale",
+        "https://www.ville-colomiers.fr/1/ma-ville/decouvrir-colomiers/patrimoine",
+        "https://paroissecolomiers.org/sainte-radegonde/",
+        "https://commons.wikimedia.org/wiki/File:Colomiers_-_Esplanade_des_Ramassiers_1.jpg"
+      ],
+      "official_sources": [
+        "https://www.ville-colomiers.fr/1/ma-ville/decouvrir-colomiers/histoire-locale",
+        "https://www.ville-colomiers.fr/1/ma-ville/decouvrir-colomiers/patrimoine",
+        "https://paroissecolomiers.org/sainte-radegonde/"
+      ],
+      "editorial_notes": "Colomiers, Haute-Garonne, Occitanie. Settlement developed around chapel founded in 1080 by abbot of Saint-Sernin, later Sainte-Radegonde church; shared seigneurie from 13th c. Gothic church, square pink-brick belltower with lantern pinnacle, repairs 16th c, rebuilt after collapse 1783. Grew from agricultural/viticultural village into modern Toulouse metro municipality, tied to aerospace. Hero photo Colomiers - Esplanade des Ramassiers 1.jpg by Olybrius, CC0 1.0, 4000×3000. Map centre Colomiers Hôtel de Ville, 43.6139,1.3367 zoom 16."
     }
   ],
   "version": 1751
