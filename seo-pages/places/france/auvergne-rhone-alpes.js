@@ -28,6 +28,10 @@ const LANGS = {
         "/places/france/moulins"
       ],
       [
+        "Montluçon",
+        "/places/france/montlucon"
+      ],
+      [
         "Oyonnax",
         "/places/france/oyonnax"
       ]
@@ -53,6 +57,10 @@ const LANGS = {
       [
         "Moulins",
         "/places/france/moulins"
+      ],
+      [
+        "Montluçon",
+        "/places/france/montlucon"
       ],
       [
         "Oyonnax",
@@ -82,6 +90,10 @@ const LANGS = {
         "/places/france/moulins"
       ],
       [
+        "Montluçon",
+        "/places/france/montlucon"
+      ],
+      [
         "Oyonnax",
         "/places/france/oyonnax"
       ]
@@ -107,6 +119,10 @@ const LANGS = {
       [
         "Moulins",
         "/places/france/moulins"
+      ],
+      [
+        "Montluçon",
+        "/places/france/montlucon"
       ],
       [
         "Oyonnax",
@@ -136,6 +152,10 @@ const LANGS = {
         "/places/france/moulins"
       ],
       [
+        "Montluçon",
+        "/places/france/montlucon"
+      ],
+      [
         "Oyonnax",
         "/places/france/oyonnax"
       ]
@@ -163,6 +183,10 @@ const LANGS = {
         "/places/france/moulins"
       ],
       [
+        "Montluçon",
+        "/places/france/montlucon"
+      ],
+      [
         "Oyonnax",
         "/places/france/oyonnax"
       ]
@@ -188,6 +212,10 @@ const LANGS = {
       [
         "Moulins",
         "/places/france/moulins"
+      ],
+      [
+        "Montluçon",
+        "/places/france/montlucon"
       ],
       [
         "Oyonnax",
