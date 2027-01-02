@@ -19,7 +19,14 @@ test("Occitanie is a directly registered administrative regional hub, not a dest
   assert.equal(region.publication_status, "source_implemented");
   assert.equal(region.route, "/places/france/occitanie");
   assert.equal(region.source_file, "seo-pages/places/france/occitanie.js");
-  assert.deepEqual(region.destination_ids, []);
+  assert.deepEqual(region.destination_ids, ["fr-cahors", "fr-figeac"]);
+  for (const id of region.destination_ids) {
+    const destination = destinations.destinations.find(item => item.id === id);
+    assert.ok(destination, "registered Occitanie destination: " + id);
+    assert.equal(destination.record_status, "active");
+    assert.ok(["source_implemented", "published"].includes(destination.publication_status));
+    assert.equal(destination.discovery_scope, "global");
+  }
   assert.deepEqual(region.child_region_ids, []);
   assert.deepEqual(region.supported_languages, locales);
   assert.equal(region.map_scope, undefined);
