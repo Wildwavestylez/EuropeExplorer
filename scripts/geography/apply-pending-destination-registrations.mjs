@@ -92,7 +92,7 @@ if(requested.join(',')===targets.join(',')){
  const targetFiles=new Set(requested.map(id=>id+'.json'))
  const files=fs.existsSync(PENDING)?fs.readdirSync(PENDING).filter(name=>name.endsWith('.json')&&(!targetFiles.size||targetFiles.has(name))).sort():[]
  if(!files.length){
-  if(process.env.GITHUB_OUTPUT)fs.appendFileSync(process.env.GITHUB_OUTPUT,'pending_destination_ids=\\n')
+  if(process.env.GITHUB_OUTPUT)fs.appendFileSync(process.env.GITHUB_OUTPUT,'pending_destination_ids=\n')
   console.log('No pending destination registrations.')
  }else{
   const added=[]
