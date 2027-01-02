@@ -5,7 +5,7 @@ const SLUG='/places/france/le-puy-en-velay'
 const DESTINATION_ID='fr-le-puy-en-velay'
 const CENTER={lat:'45.0433',lon:'3.8858',zoom:'16'}
 const SUPPORTED=["cs","de","en","es","fr","it","nl"]
-const PHOTO={"src":"https://commons.wikimedia.org/wiki/Special:FilePath/Cath%C3%A9drale%20Notre-Dame-de-l%27Annonciation%2C%20Le%20Puy%20en%20Velay.jpg?width=1600","filePage":"https://commons.wikimedia.org/wiki/File:Cath%C3%A9drale%20Notre-Dame-de-l%27Annonciation%2C%20Le%20Puy%20en%20Velay.jpg","author":"Clément Bardot","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/cc-by-sa 4.0/","width":5251,"height":3493}
+const PHOTO={"src":"https://commons.wikimedia.org/wiki/Special:FilePath/Cath%C3%A9drale%20Notre-Dame-de-l%27Annonciation%2C%20Le%20Puy%20en%20Velay.jpg?width=1600","filePage":"https://commons.wikimedia.org/wiki/File:Cath%C3%A9drale%20Notre-Dame-de-l%27Annonciation%2C%20Le%20Puy%20en%20Velay.jpg","author":"Clément Bardot","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","width":5251,"height":3493}
 const REGION_PATH='/places/france/auvergne-rhone-alpes'
 const COUNTRY_PATH='/places/france'
 const ALIASES=["Le Puy-en-Velay","Le Puy-en-Velay, France","Le Puy, Haute-Loire","Le Puy-en-Velay, Auvergne-Rhône-Alpes"]
