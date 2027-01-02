@@ -8,6 +8,35 @@
   },
   "destinations": [
     {
+      "id": "fr-marvejols",
+      "name": "Marvejols",
+      "localized_names": {
+        "cs": "Marvejols",
+        "de": "Marvejols",
+        "en": "Marvejols",
+        "es": "Marvejols",
+        "fr": "Marvejols",
+        "it": "Marvejols",
+        "nl": "Marvejols"
+      },
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 44.55378,
+        "lon": 3.29137
+      },
+      "route": "/places/france/marvejols",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
       "id": "fr-mende",
       "name": "Mende",
       "localized_names": {
