@@ -76,6 +76,10 @@ const LANGS = {
         "/places/france/cahors"
       ],
       [
+        "Figeac",
+        "/places/france/figeac"
+      ],
+      [
         "Mende",
         "/places/france/mende"
       ],
@@ -177,6 +181,10 @@ const LANGS = {
       [
         "Cahors",
         "/places/france/cahors"
+      ],
+      [
+        "Figeac",
+        "/places/france/figeac"
       ],
       [
         "Mende",
@@ -282,6 +290,10 @@ const LANGS = {
         "/places/france/cahors"
       ],
       [
+        "Figeac",
+        "/places/france/figeac"
+      ],
+      [
         "Mende",
         "/places/france/mende"
       ],
@@ -383,6 +395,10 @@ const LANGS = {
       [
         "Cahors",
         "/places/france/cahors"
+      ],
+      [
+        "Figeac",
+        "/places/france/figeac"
       ],
       [
         "Mende",
@@ -488,6 +504,10 @@ const LANGS = {
         "/places/france/cahors"
       ],
       [
+        "Figeac",
+        "/places/france/figeac"
+      ],
+      [
         "Mende",
         "/places/france/mende"
       ],
@@ -591,6 +611,10 @@ const LANGS = {
         "/places/france/cahors"
       ],
       [
+        "Figeac",
+        "/places/france/figeac"
+      ],
+      [
         "Mende",
         "/places/france/mende"
       ],
@@ -692,6 +716,10 @@ const LANGS = {
       [
         "Cahors",
         "/places/france/cahors"
+      ],
+      [
+        "Figeac",
+        "/places/france/figeac"
       ],
       [
         "Mende",
