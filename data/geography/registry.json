@@ -1,5 +1,5 @@
 {
-  "registry_version": 2117,
+  "registry_version": 2118,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2027-01-02",
   "supported_languages": [
@@ -114129,6 +114129,63 @@
         "https://www.beziers-mediterranee.uk/things-to-see-and-do/the-9-locks-of-fonseranes/history-and-development-of-the-9-locks-at-fonseranes/"
       ],
       "editorial_notes": "Béziers, Hérault, Occitanie. Greek colony c.625 BC; Roman Baeterra founded 36 BC on Via Domitia. Saint-Nazaire Cathedral over Orb and Pont Vieux; Romanesque predecessor destroyed 1209 during Albigensian Crusade, current church retains Romanesque/Gothic layers. Pierre-Paul Riquet born Béziers, designed Canal du Midi. Fonseranes lock staircase built 1678-1680, eight chambers/nine gates, height difference 21.18m. 19th c wine boom shaped Allées Paul Riquet. Hero image Cathédrale Saint-Nazaire Béziers.JPG by Vpe, public domain dedication, 1967×1510. Map centre cathedral at 43.341390,3.210000 zoom16."
+    },
+    {
+      "id": "fr-cahors",
+      "name": "Cahors",
+      "country_code": "FR",
+      "type": "city",
+      "significance_tier": "B",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/cahors",
+      "source_file": "seo-pages/places/france/cahors.js",
+      "coordinates": {
+        "lat": 44.4471,
+        "lon": 1.4405
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Cahors",
+        "de": "Cahors",
+        "en": "Cahors",
+        "es": "Cahors",
+        "fr": "Cahors",
+        "it": "Cahors",
+        "nl": "Cahors"
+      },
+      "aliases": [
+        "Cahors",
+        "Cadurques",
+        "Cahors, Lot",
+        "Cahors, Occitanie",
+        "Cahors, France"
+      ],
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Cahors-Pont_Valentr%C3%A9-France.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Cahors-Pont_Valentr%C3%A9-France.jpg",
+        "author": "Jacquym",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 4608,
+        "height": 3456
+      },
+      "sources": [
+        "https://www.cahorsvalleedulot.com/"
+      ],
+      "editorial_notes": "City landing page for Cahors. Hero: Pont Valentré. Research: Roman Divona Cadurcorum, medieval Caorsini merchants, Cathedral Saint-Étienne and Pont Valentré. Hero photograph authored by Jacquym, CC BY-SA 4.0."
     }
   ],
   "version": 1751

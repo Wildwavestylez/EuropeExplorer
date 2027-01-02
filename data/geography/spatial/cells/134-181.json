@@ -1,0 +1,42 @@
+{
+  "cell_id": "134-181",
+  "bounds": {
+    "minLat": 44,
+    "maxLat": 45,
+    "minLon": 1,
+    "maxLon": 2
+  },
+  "destinations": [
+    {
+      "id": "fr-cahors",
+      "name": "Cahors",
+      "route": "/places/france/cahors",
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 44.4471,
+        "lon": 1.4405
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Cahors",
+        "de": "Cahors",
+        "en": "Cahors",
+        "es": "Cahors",
+        "fr": "Cahors",
+        "it": "Cahors",
+        "nl": "Cahors"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}
