@@ -2817,7 +2817,7 @@ První společně potvrzené destinace v pořadí výroby:
 2784. Roanne — HOTOVO
 2785. Le Puy-en-Velay — HOTOVO
 2786. Yssingeaux — HOTOVO
-2787. Clermont-Ferrand
+2787. Clermont-Ferrand — HOTOVO
 2788. Riom
 2789. Lyon
 2790. Villeurbanne
