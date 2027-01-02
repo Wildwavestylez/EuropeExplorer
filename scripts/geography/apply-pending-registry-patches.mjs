@@ -5,7 +5,7 @@ import { fileURLToPath } from 'node:url'
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..')
 const PATCH_DIR = path.join(ROOT, 'data/geography/pending-registry-patches')
 const REGISTRY_FILE = path.join(ROOT, 'data/geography/registry.json')
-const PATCH_FILES = ['hr-central-dalmatia.json', 'hr-metkovic.json', 'fr-chaumont.json', 'fr-montpellier.json', 'fr-beziers.json', 'fr-cahors.json', 'fr-figeac.json', 'fr-mende.json', 'fr-marvejols.json', 'fr-perpignan.json', 'fr-canet-en-roussillon.json', 'fr-tarbes.json']
+const PATCH_FILES = ['hr-central-dalmatia.json', 'hr-metkovic.json', 'fr-chaumont.json', 'fr-montpellier.json', 'fr-beziers.json', 'fr-cahors.json', 'fr-figeac.json', 'fr-mende.json', 'fr-marvejols.json', 'fr-perpignan.json', 'fr-canet-en-roussillon.json', 'fr-tarbes.json', 'fr-lourdes.json']
 
 if (!fs.existsSync(PATCH_DIR)) {
   console.log('No pending registry patches.')
