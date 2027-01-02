@@ -2801,7 +2801,7 @@ První společně potvrzené destinace v pořadí výroby:
 2769. Saint-Junien — HOTOVO
 
 2770. Auvergne-Rhône-Alpes — HOTOVO
-2771. Bourg-en-Bresse
+2771. Bourg-en-Bresse — HOTOVO
 2772. Oyonnax
 2773. Moulins
 2774. Montluçon
