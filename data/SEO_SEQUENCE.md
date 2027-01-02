@@ -2837,7 +2837,7 @@ První společně potvrzené destinace v pořadí výroby:
 2803. Colomiers — HOTOVO
 2804. Auch — HOTOVO
 2805. Condom — HOTOVO
-2806. Montpellier
+2806. Montpellier — HOTOVO
 2807. Béziers
 2808. Cahors
 2809. Figeac
