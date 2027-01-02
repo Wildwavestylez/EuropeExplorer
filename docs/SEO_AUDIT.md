@@ -4,7 +4,7 @@
 
 Active regional hubs checked: 103 | Map points found: 0 | Own Nearest 8 shards found: 0 | Incoming Nearest 8 references found: 0
 
-Generated: 2027-01-02 | Registry active published/source_implemented pages: 1648 | Expected locale pages: 11536
+Generated: 2027-01-02 | Registry active published/source_implemented pages: 1649 | Expected locale pages: 11543
 
 ## Findings by type
 
@@ -17,8 +17,7 @@ Generated: 2027-01-02 | Registry active published/source_implemented pages: 1648
 | Country / area | Findings |
 |---|---:|
 | CH/ch-kanton-geneve | 7 |
-| CH/— | 7 |
-| FR/Auvergne-Rhône-Alpes | 35 |
+| FR/Auvergne-Rhône-Alpes | 42 |
 
 ## Page-level findings
 
@@ -31,16 +30,6 @@ Generated: 2027-01-02 | Registry active published/source_implemented pages: 1648
 - **ch-geneve — Genève** [fr] nearest8-photo-mismatch — fr-annecy expected indexed image in card
 - **ch-geneve — Genève** [it] nearest8-photo-mismatch — fr-annecy expected indexed image in card
 - **ch-geneve — Genève** [nl] nearest8-photo-mismatch — fr-annecy expected indexed image in card
-
-### CH/—
-
-- **ch-martigny — Martigny** [cs] nearest8-photo-mismatch — fr-annecy expected indexed image in card
-- **ch-martigny — Martigny** [de] nearest8-photo-mismatch — fr-annecy expected indexed image in card
-- **ch-martigny — Martigny** [en] nearest8-photo-mismatch — fr-annecy expected indexed image in card
-- **ch-martigny — Martigny** [es] nearest8-photo-mismatch — fr-annecy expected indexed image in card
-- **ch-martigny — Martigny** [fr] nearest8-photo-mismatch — fr-annecy expected indexed image in card
-- **ch-martigny — Martigny** [it] nearest8-photo-mismatch — fr-annecy expected indexed image in card
-- **ch-martigny — Martigny** [nl] nearest8-photo-mismatch — fr-annecy expected indexed image in card
 
 ### FR/Auvergne-Rhône-Alpes
 
@@ -79,6 +68,13 @@ Generated: 2027-01-02 | Registry active published/source_implemented pages: 1648
 - **fr-aix-les-bains — Aix-les-Bains** [fr] nearest8-photo-mismatch — fr-annecy expected indexed image in card
 - **fr-aix-les-bains — Aix-les-Bains** [it] nearest8-photo-mismatch — fr-annecy expected indexed image in card
 - **fr-aix-les-bains — Aix-les-Bains** [nl] nearest8-photo-mismatch — fr-annecy expected indexed image in card
+- **fr-thonon-les-bains — Thonon-les-Bains** [cs] nearest8-photo-mismatch — fr-annecy expected indexed image in card
+- **fr-thonon-les-bains — Thonon-les-Bains** [de] nearest8-photo-mismatch — fr-annecy expected indexed image in card
+- **fr-thonon-les-bains — Thonon-les-Bains** [en] nearest8-photo-mismatch — fr-annecy expected indexed image in card
+- **fr-thonon-les-bains — Thonon-les-Bains** [es] nearest8-photo-mismatch — fr-annecy expected indexed image in card
+- **fr-thonon-les-bains — Thonon-les-Bains** [fr] nearest8-photo-mismatch — fr-annecy expected indexed image in card
+- **fr-thonon-les-bains — Thonon-les-Bains** [it] nearest8-photo-mismatch — fr-annecy expected indexed image in card
+- **fr-thonon-les-bains — Thonon-les-Bains** [nl] nearest8-photo-mismatch — fr-annecy expected indexed image in card
 
 ## Audit limitations
 
