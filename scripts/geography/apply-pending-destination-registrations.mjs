@@ -114,7 +114,7 @@ if(requested.join(',')===targets.join(',')){
    await addOne(item.id)
    added.push(item.id)
   }
-  if(process.env.GITHUB_OUTPUT)fs.appendFileSync(process.env.GITHUB_OUTPUT,'pending_destination_ids='+added.join(',')+'\\n')
+  if(process.env.GITHUB_OUTPUT)fs.appendFileSync(process.env.GITHUB_OUTPUT,'pending_destination_ids='+added.join(',')+'\n')
   console.log('Incrementally registered all pending destination(s) with Nearest 8 planning: '+added.join(', '))
  }
 }
