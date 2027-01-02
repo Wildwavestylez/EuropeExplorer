@@ -1,5 +1,5 @@
 {
-  "registry_version": 2081,
+  "registry_version": 2082,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2027-01-02",
   "supported_languages": [
@@ -112121,6 +112121,65 @@
       ],
       "editorial_notes": "Map centre: Place de l’Hôtel-de-Ville, 46.205180, 5.225030, zoom 16. Hero photo: Wikimedia Commons File:Monastère Royal de Brou 119.jpg by Christophe.Finot, CC BY-SA 3.0; author, dimensions and licence verified on Commons.",
       "editorial_summary": "Bourg-en-Bresse developed as a medieval market and frontier town in the Bresse region under the House of Savoy from 1272. Its defining monument is the Royal Monastery of Brou, commissioned by Margaret of Austria after the death of Philibert the Handsome. The first stone was laid in 1506; construction of the church began in 1512 and the complex was completed in 1532. Its three cloisters, tombs, stone sculpture, stained glass and glazed-tile roof combine Flemish and French late-Gothic influences. The town became part of France during the sixteenth century and is now the administrative centre of Ain."
+    },
+    {
+      "id": "fr-oyonnax",
+      "name": "Oyonnax",
+      "country_code": "FR",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/oyonnax",
+      "source_file": "seo-pages/places/france/oyonnax.js",
+      "coordinates": {
+        "lat": 46.2576,
+        "lon": 5.6556
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Oyonnax",
+        "de": "Oyonnax",
+        "en": "Oyonnax",
+        "es": "Oyonnax",
+        "fr": "Oyonnax",
+        "it": "Oyonnax",
+        "nl": "Oyonnax"
+      },
+      "aliases": [
+        "Oyonnax",
+        "Oyonnax, France",
+        "Oyonnax, Ain",
+        "Oyonnax, Haut-Bugey",
+        "Oyonnax, Auvergne-Rhône-Alpes"
+      ],
+      "sources": [
+        "https://www.oyonnax.fr/ma-ville/histoire-de-la-ville/",
+        "https://www.oyonnax.fr/tissu-economique/richesses-industrielles/",
+        "https://www.oyonnax.fr/2024/09/24/un-cheque-pour-la-grande-vapeur/",
+        "https://www.oyonnax.fr/images/stories/culture/centre-culturel/ateliers-pedagogiques-MUSEE-OYONNAX.pdf",
+        "https://commons.wikimedia.org/wiki/File:Usine_Grande_Vapeur_-_Oyonnax_%28FR01%29_-_2021-07-03_-_7.jpg"
+      ],
+      "official_sources": [
+        "https://www.oyonnax.fr/ma-ville/histoire-de-la-ville/",
+        "https://www.oyonnax.fr/tissu-economique/richesses-industrielles/",
+        "https://www.oyonnax.fr/2024/09/24/un-cheque-pour-la-grande-vapeur/",
+        "https://www.oyonnax.fr/images/stories/culture/centre-culturel/ateliers-pedagogiques-MUSEE-OYONNAX.pdf"
+      ],
+      "editorial_notes": "Map centre: Hôtel de Ville, 46.257600, 5.655600, zoom 16. Hero photo: Wikimedia Commons File:Usine Grande Vapeur - Oyonnax (FR01) - 2021-07-03 - 7.jpg by Chabe01, CC BY-SA 4.0; author, dimensions and licence verified on Commons.",
+      "editorial_summary": "Oyonnax in Haut-Bugey developed from a local craft tradition of comb making, first in boxwood and later in horn, into a major plastics manufacturing centre. The Grande Vapeur, built in 1905, is a landmark of this industrial transformation and is now protected heritage. The Comb and Plastics Museum documents the town’s evolution from traditional hair ornaments to modern polymers and technical products. Oyonnax is at the heart of the Plastics Vallée in the Ain department."
     }
   ],
   "version": 1751

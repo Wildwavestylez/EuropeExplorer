@@ -68,6 +68,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "fr-oyonnax",
+      "name": "Oyonnax",
+      "route": "/places/france/oyonnax",
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 46.2576,
+        "lon": 5.6556
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Oyonnax",
+        "de": "Oyonnax",
+        "en": "Oyonnax",
+        "es": "Oyonnax",
+        "fr": "Oyonnax",
+        "it": "Oyonnax",
+        "nl": "Oyonnax"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
