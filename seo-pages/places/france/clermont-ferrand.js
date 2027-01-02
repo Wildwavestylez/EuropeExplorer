@@ -5,7 +5,7 @@ const SLUG='/places/france/clermont-ferrand'
 const DESTINATION_ID='fr-clermont-ferrand'
 const CENTER={lat:'45.7772',lon:'3.087',zoom:'16'}
 const SUPPORTED=["cs","de","en","es","fr","it","nl"]
-const PHOTO={"src":"https://commons.wikimedia.org/wiki/Special:FilePath/Clermont-Ferrand%20Cathedral.jpg?width=1600","filePage":"https://commons.wikimedia.org/wiki/File:Clermont-Ferrand%20Cathedral.jpg","author":"Ernesto","license":"CC BY-SA 2.0","licenseUrl":"https://creativecommons.org/licenses/cc-by-sa 2.0/","width":3888,"height":2592}
+const PHOTO={"src":"https://commons.wikimedia.org/wiki/Special:FilePath/Clermont-Ferrand%20Cathedral.jpg?width=1600","filePage":"https://commons.wikimedia.org/wiki/File:Clermont-Ferrand%20Cathedral.jpg","author":"Ernesto","license":"CC BY-SA 2.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/2.0/","width":3888,"height":2592}
 const REGION_PATH='/places/france/auvergne-rhone-alpes'
 const COUNTRY_PATH='/places/france'
 const ALIASES=["Clermont-Ferrand","Clermont-Ferrand, France","Clermont-Ferrand, Puy-de-Dôme","Clermont-Ferrand, Auvergne-Rhône-Alpes"]
