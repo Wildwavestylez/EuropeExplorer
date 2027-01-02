@@ -1,5 +1,5 @@
 {
-  "registry_version": 2087,
+  "registry_version": 2088,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2027-01-02",
   "supported_languages": [
@@ -112479,6 +112479,63 @@
       ],
       "editorial_notes": "Map centre: Place du Square, 44.9285294, 2.4441143, zoom 16. Coordinates from the Municipal Archives of Aurillac plan of the Place du Square. Hero photo: Wikimedia Commons File:Château Saint-Étienne.jpg by Michel Ambiehl, CC BY-SA 4.0, 4160 × 2340 px.",
       "editorial_summary": "Aurillac grew around the Benedictine abbey founded by Count Géraud around 900. Its school was attended by Gerbert, who became Pope Sylvester II in 999, the first pope of French origin. The Saint-Géraud quarter preserves the abbey church and a twelfth-century former abbey hospital; the nearby Maison Consulaire dates from the fourteenth century. Château Saint-Étienne stands on a fortified site dating to the ninth century; its medieval keep survives, while the present château was rebuilt after a fire in 1868. Aurillac became the permanent capital of Cantal in 1790. Umbrella-making developed from Alexandre Périer's workshop opened in 1844 into a distinctive local industry."
+    },
+    {
+      "id": "fr-saint-flour",
+      "name": "Saint-Flour",
+      "country_code": "FR",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/saint-flour",
+      "source_file": "seo-pages/places/france/saint-flour.js",
+      "coordinates": {
+        "lat": 45.033611,
+        "lon": 3.092778
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Saint-Flour",
+        "de": "Saint-Flour",
+        "en": "Saint-Flour",
+        "es": "Saint-Flour",
+        "fr": "Saint-Flour",
+        "it": "Saint-Flour",
+        "nl": "Saint-Flour"
+      },
+      "aliases": [
+        "Saint-Flour",
+        "Saint-Flour, France",
+        "Saint-Flour, Cantal",
+        "Saint-Flour, Auvergne",
+        "Saint-Flour, Auvergne-Rhône-Alpes"
+      ],
+      "sources": [
+        "https://www.pays-saint-flour.fr/en/must-see/saint-flour/",
+        "https://www.saint-flour-communaute.fr/",
+        "https://www.insee.fr/fr/metadonnees/geographie/commune/15187-saint-flour",
+        "https://commons.wikimedia.org/wiki/File:Saint_Flour-Ville_haute.jpg"
+      ],
+      "official_sources": [
+        "https://www.pays-saint-flour.fr/en/must-see/saint-flour/",
+        "https://www.saint-flour-communaute.fr/",
+        "https://www.insee.fr/fr/metadonnees/geographie/commune/15187-saint-flour"
+      ],
+      "editorial_notes": "Map centre: Place d’Armes / upper town, 45.033611, 3.092778, zoom 16. Hero photo: Saint Flour-Ville haute.jpg by Daniel VILLAFRUELA, Wikimedia Commons, CC BY-SA 3.0, 3264 × 2448 px.",
+      "editorial_summary": "Saint-Flour occupies a basalt spur formed by an ancient lava flow above the Ander valley. The upper town became an important religious centre of Haute-Auvergne from the 14th century. Saint-Pierre Cathedral was built between 1398 and 1466; the historic centre retains ramparts, gates, merchant houses and the former Halle aux Bleds market hall."
     }
   ],
   "version": 1751

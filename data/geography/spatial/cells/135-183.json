@@ -1,0 +1,42 @@
+{
+  "cell_id": "135-183",
+  "bounds": {
+    "minLat": 45,
+    "maxLat": 46,
+    "minLon": 3,
+    "maxLon": 4
+  },
+  "destinations": [
+    {
+      "id": "fr-saint-flour",
+      "name": "Saint-Flour",
+      "route": "/places/france/saint-flour",
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 45.033611,
+        "lon": 3.092778
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Saint-Flour",
+        "de": "Saint-Flour",
+        "en": "Saint-Flour",
+        "es": "Saint-Flour",
+        "fr": "Saint-Flour",
+        "it": "Saint-Flour",
+        "nl": "Saint-Flour"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}
