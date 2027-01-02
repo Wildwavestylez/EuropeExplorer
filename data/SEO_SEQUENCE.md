@@ -2806,7 +2806,7 @@ První společně potvrzené destinace v pořadí výroby:
 2773. Moulins — HOTOVO
 2774. Montluçon — HOTOVO
 2775. Privas — HOTOVO
-2776. Annonay
+2776. Annonay — HOTOVO
 2777. Aurillac
 2778. Saint-Flour
 2779. Valence
