@@ -39,6 +39,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "fr-saint-etienne",
+      "name": "Saint-Étienne",
+      "route": "/places/france/saint-etienne",
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 45.4397,
+        "lon": 4.3872
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Saint-Étienne",
+        "de": "Saint-Étienne",
+        "en": "Saint-Étienne",
+        "es": "Saint-Étienne",
+        "fr": "Saint-Étienne",
+        "it": "Saint-Étienne",
+        "nl": "Saint-Étienne"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "fr-vienne",
       "name": "Vienne",
       "route": "/places/france/vienne",
