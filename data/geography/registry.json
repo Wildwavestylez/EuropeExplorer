@@ -1,5 +1,5 @@
 {
-  "registry_version": 2121,
+  "registry_version": 2122,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2027-01-02",
   "supported_languages": [
@@ -114244,6 +114244,64 @@
         "https://ville-figeac.fr/la-place-des-ecritures"
       ],
       "editorial_notes": "Figeac city page. Focus on the medieval Célé valley trading town, Jean-François Champollion's 1790 birthplace, the Musée Champollion and Joseph Kosuth's Place des Écritures. Photo: Bautsch, released worldwide into the public domain by its author; Commons file page records the license."
+    },
+    {
+      "id": "fr-mende",
+      "name": "Mende",
+      "country_code": "FR",
+      "type": "city",
+      "significance_tier": "B",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/mende",
+      "source_file": "seo-pages/places/france/mende.js",
+      "coordinates": {
+        "lat": 44.52063,
+        "lon": 3.4966
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Mende",
+        "de": "Mende",
+        "en": "Mende",
+        "es": "Mende",
+        "fr": "Mende",
+        "it": "Mende",
+        "nl": "Mende"
+      },
+      "aliases": [
+        "Mende",
+        "Mende, Lozère",
+        "Mende, Occitanie",
+        "Mende, France"
+      ],
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/5/52/Cath%C3%A9drale_de_Mende.jpg",
+        "filePage": "https://commons.wikimedia.org/wiki/File:Cath%C3%A9drale_de_Mende.jpg",
+        "author": "Ville de Mende",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 3378,
+        "height": 2250
+      },
+      "sources": [
+        "https://mende.fr/ma-ville/localisation/acces/",
+        "https://www.lozere-tourisme.com/patrimoine-culturel/centre-historique-de-mende/",
+        "https://en.lozere-tourisme.com/discover/natural-regions/mende-lot-valley/"
+      ],
+      "editorial_notes": "Mende city landing page. Focus on the Episcopal city of Gévaudan, Notre-Dame-et-Saint-Privat Cathedral begun in 1369, the Non Pareille bell and the medieval Notre-Dame bridge over the Lot. Photo: Ville de Mende, Wikimedia Commons, CC BY-SA 4.0."
     }
   ],
   "version": 1751

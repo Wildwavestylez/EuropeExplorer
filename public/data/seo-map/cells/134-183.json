@@ -1,0 +1,40 @@
+{
+  "cell_id": "134-183",
+  "bounds": {
+    "minLat": 44,
+    "maxLat": 45,
+    "minLon": 3,
+    "maxLon": 4
+  },
+  "destinations": [
+    {
+      "id": "fr-mende",
+      "name": "Mende",
+      "localized_names": {
+        "cs": "Mende",
+        "de": "Mende",
+        "en": "Mende",
+        "es": "Mende",
+        "fr": "Mende",
+        "it": "Mende",
+        "nl": "Mende"
+      },
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 44.52063,
+        "lon": 3.4966
+      },
+      "route": "/places/france/mende",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    }
+  ]
+}
