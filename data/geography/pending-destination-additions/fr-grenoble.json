@@ -1,0 +1,61 @@
+{
+  "id": "fr-grenoble",
+  "name": "Grenoble",
+  "country_code": "FR",
+  "type": "city",
+  "significance_tier": "tier_1",
+  "record_status": "active",
+  "publication_status": "source_implemented",
+  "deployment_verified": false,
+  "indexing_status": "unknown",
+  "route": "/places/france/grenoble",
+  "source_file": "seo-pages/places/france/grenoble.js",
+  "coordinates": {
+    "lat": 45.1914,
+    "lon": 5.7261
+  },
+  "parent_id": null,
+  "discovery_scope": "global",
+  "supported_languages": [
+    "cs",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "nl"
+  ],
+  "localized_names": {
+    "cs": "Grenoble",
+    "de": "Grenoble",
+    "en": "Grenoble",
+    "es": "Grenoble",
+    "fr": "Grenoble",
+    "it": "Grenoble",
+    "nl": "Grenoble"
+  },
+  "aliases": [
+    "Grenoble",
+    "Grenoble, France",
+    "Grenoble, Isère",
+    "Grenoble, Dauphiné",
+    "Grenoble, Auvergne-Rhône-Alpes"
+  ],
+  "sources": [
+    "https://www.grenoble.fr/326-l-histoire-de-grenoble.htm",
+    "https://www.grenoble-tourisme.com/en/discover/culture-history/grenoble-city-history/grenoble-has-history-too/",
+    "https://www.grenoble-tourisme.com/en/discover/essentials/bastille-fort/",
+    "https://www.grenoble-tourisme.com/en/catalog/detail/telepherique-de-grenoble-bastille-60029/",
+    "https://www.insee.fr/fr/metadonnees/geographie/commune/38185-grenoble",
+    "https://commons.wikimedia.org/wiki/File:Grenoble_depuis_la_Bastille.jpg"
+  ],
+  "official_sources": [
+    "https://www.grenoble.fr/326-l-histoire-de-grenoble.htm",
+    "https://www.grenoble-tourisme.com/en/discover/culture-history/grenoble-city-history/grenoble-has-history-too/",
+    "https://www.grenoble-tourisme.com/en/discover/essentials/bastille-fort/",
+    "https://www.grenoble-tourisme.com/en/catalog/detail/telepherique-de-grenoble-bastille-60029/",
+    "https://www.insee.fr/fr/metadonnees/geographie/commune/38185-grenoble"
+  ],
+  "editorial_notes": "Map centre: Place Grenette / historic centre, 45.1914, 5.7261, zoom 16. Hero photo: Grenoble depuis la Bastille.jpg by Madame Tatillonne, Wikimedia Commons, CC BY-SA 4.0, 4608 × 3456 px.",
+  "editorial_summary": "Grenoble began as the Roman settlement of Cularo and became Gratianopolis in the fourth century. It grew into the centre of Dauphiné, passed to the French crown in 1349, and preserves the former Parliament of Dauphiné in its old town. The Bastille's current fortifications were built between 1823 and 1848; the urban cable car opened in 1934."
+}
