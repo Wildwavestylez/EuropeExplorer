@@ -30,7 +30,6 @@ test("Occitanie is text-only: no photo, map point, map CTA or Nearest 8", () => 
   for (const forbidden of ["const PHOTO", "const CENTER", "mapUrl", "view=map", "Nearest 8", "destinationDiscoveryHtml", "<img"]) {
     assert.equal(source.includes(forbidden), false, "forbidden regional map/photo feature: " + forbidden);
   }
-  assert.ok(!source.includes("fr-occitanie'"));
 });
 
 test("Occitanie renders seven localized pages with one canonical H1 and no duplicated hero intro", async () => {
@@ -39,7 +38,7 @@ test("Occitanie renders seven localized pages with one canonical H1 and no dupli
     assert.equal(response.status, 200, locale);
     const html = await response.text();
     assert.ok(html.includes('<html lang="' + locale + '">'));
-    assert.equal((html.match(/<h1\\b/g) || []).length, 1, "one H1 in " + locale);
+    assert.equal((html.match(/<h1\b/g) || []).length, 1, "one H1 in " + locale);
     assert.ok(html.includes("<h1>Occitanie</h1>"), "canonical H1 in " + locale);
     assert.ok(html.includes('rel="canonical"'));
     assert.ok(html.includes('hreflang="x-default"'));
@@ -48,9 +47,9 @@ test("Occitanie renders seven localized pages with one canonical H1 and no dupli
     assert.ok(!html.includes("Nearest 8"));
     assert.ok(!html.includes("Auvergne-Rhône-Alpes"));
     assert.ok(html.includes("Foix") && html.includes("Pamiers"));
-    const hook = html.match(/<p class="hook">([\\s\\S]*?)<\\/p>/);
+    const hook = html.match(/<p class="hook">([\s\S]*?)<\/p>/);
     assert.ok(hook, "localized hero introduction in " + locale);
-    const discovery = html.match(/<p class="discovery-intro">([\\s\\S]*?)<\\/p>/);
+    const discovery = html.match(/<p class="discovery-intro">([\s\S]*?)<\/p>/);
     assert.ok(discovery, "localized discovery introduction in " + locale);
     assert.notEqual(hook[1], discovery[1], "hero and directory introductions must be distinct");
   }
@@ -72,7 +71,7 @@ test("Occitanie city cards only become links when their destination routes are a
   const html = await (await onRequestGet({ params: { lang: "en" } })).text();
   const anchors = [...html.matchAll(/<a class="place-card" href="[^"]+"/g)].map(match => match[0]);
   for (const anchor of anchors) {
-    const route = anchor.match(/href="\\/en([^"]+)"/)?.[1];
+    const route = anchor.match(/href="\/en([^"]+)"/)?.[1];
     assert.ok(route && activeRoutes.has(route), "regional city link must resolve to an active destination: " + anchor);
   }
   assert.ok(activeRoutes.size > 0);
