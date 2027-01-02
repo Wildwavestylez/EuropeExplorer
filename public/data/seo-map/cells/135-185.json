@@ -8,6 +8,35 @@
   },
   "destinations": [
     {
+      "id": "fr-chambery",
+      "name": "Chambéry",
+      "localized_names": {
+        "cs": "Chambéry",
+        "de": "Chambéry",
+        "en": "Chambéry",
+        "es": "Chambéry",
+        "fr": "Chambéry",
+        "it": "Chambéry",
+        "nl": "Chambéry"
+      },
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 45.5663,
+        "lon": 5.9204
+      },
+      "route": "/places/france/chambery",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ]
+    },
+    {
       "id": "fr-grenoble",
       "name": "Grenoble",
       "localized_names": {
