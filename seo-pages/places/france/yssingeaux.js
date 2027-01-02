@@ -5,7 +5,7 @@ const SLUG='/places/france/yssingeaux'
 const DESTINATION_ID='fr-yssingeaux'
 const CENTER={lat:'45.1422',lon:'4.1236',zoom:'16'}
 const SUPPORTED=["cs","de","en","es","fr","it","nl"]
-const PHOTO={"src":"https://commons.wikimedia.org/wiki/Special:FilePath/Yssingeaux%20(50126166922).jpg?width=1600","filePage":"https://commons.wikimedia.org/wiki/File:Yssingeaux%20(50126166922).jpg","author":"Jeanne Menjoulet","license":"CC BY 2.0","licenseUrl":"https://creativecommons.org/licenses/cc-by 2.0/","width":4608,"height":3072}
+const PHOTO={"src":"https://commons.wikimedia.org/wiki/Special:FilePath/Yssingeaux%20(50126166922).jpg?width=1600","filePage":"https://commons.wikimedia.org/wiki/File:Yssingeaux%20(50126166922).jpg","author":"Jeanne Menjoulet","license":"CC BY 2.0","licenseUrl":"https://creativecommons.org/licenses/by/2.0/","width":4608,"height":3072}
 const REGION_PATH='/places/france/auvergne-rhone-alpes'
 const COUNTRY_PATH='/places/france'
 const ALIASES=["Yssingeaux","Yssingeaux, France","Yssingeaux, Haute-Loire","Yssingeaux, Auvergne-Rhône-Alpes"]
