@@ -65,7 +65,7 @@ const T={
     "locale": "es_ES",
     "region": "Occitanie",
     "country": "Francia",
-    "title": "Carcasona – la ciudadela medieval de las murallas dobles | Europe Explorer",
+    "title": "Carcassonne – la ciudadela medieval de las murallas dobles | Europe Explorer",
     "description": "Explora Carcasona, ciudad fortificada UNESCO con castillo condal, dos recintos amurallados y basílica gótica.",
     "kicker": "Una ciudadela de 52 torres",
     "lead": "Carcasona conserva la imagen de una ciudad fortificada medieval, con dos murallas, torres y un castillo sobre el Aude.",
