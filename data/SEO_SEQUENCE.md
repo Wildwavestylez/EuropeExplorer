@@ -2811,7 +2811,7 @@ První společně potvrzené destinace v pořadí výroby:
 2778. Saint-Flour — HOTOVO
 2779. Valence — HOTOVO
 2780. Montélimar — HOTOVO
-2781. Grenoble
+2781. Grenoble — HOTOVO
 2782. Vienne
 2783. Saint-Étienne
 2784. Roanne
