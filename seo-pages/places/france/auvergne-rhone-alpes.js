@@ -32,6 +32,10 @@ const LANGS = {
         "/places/france/montlucon"
       ],
       [
+        "Privas",
+        "/places/france/privas"
+      ],
+      [
         "Oyonnax",
         "/places/france/oyonnax"
       ]
@@ -61,6 +65,10 @@ const LANGS = {
       [
         "Montluçon",
         "/places/france/montlucon"
+      ],
+      [
+        "Privas",
+        "/places/france/privas"
       ],
       [
         "Oyonnax",
@@ -94,6 +102,10 @@ const LANGS = {
         "/places/france/montlucon"
       ],
       [
+        "Privas",
+        "/places/france/privas"
+      ],
+      [
         "Oyonnax",
         "/places/france/oyonnax"
       ]
@@ -123,6 +135,10 @@ const LANGS = {
       [
         "Montluçon",
         "/places/france/montlucon"
+      ],
+      [
+        "Privas",
+        "/places/france/privas"
       ],
       [
         "Oyonnax",
@@ -156,6 +172,10 @@ const LANGS = {
         "/places/france/montlucon"
       ],
       [
+        "Privas",
+        "/places/france/privas"
+      ],
+      [
         "Oyonnax",
         "/places/france/oyonnax"
       ]
@@ -187,6 +207,10 @@ const LANGS = {
         "/places/france/montlucon"
       ],
       [
+        "Privas",
+        "/places/france/privas"
+      ],
+      [
         "Oyonnax",
         "/places/france/oyonnax"
       ]
@@ -216,6 +240,10 @@ const LANGS = {
       [
         "Montluçon",
         "/places/france/montlucon"
+      ],
+      [
+        "Privas",
+        "/places/france/privas"
       ],
       [
         "Oyonnax",
