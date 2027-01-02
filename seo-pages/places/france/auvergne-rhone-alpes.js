@@ -86,6 +86,26 @@ const LANGS = {
       [
         "Clermont-Ferrand",
         "/places/france/clermont-ferrand"
+      ],
+      [
+        "Riom",
+        "/places/france/riom"
+      ],
+      [
+        "Lyon",
+        "/places/france/lyon"
+      ],
+      [
+        "Villeurbanne",
+        "/places/france/villeurbanne"
+      ],
+      [
+        "Chambéry",
+        "/places/france/chambery"
+      ],
+      [
+        "Aix-les-Bains",
+        "/places/france/aix-les-bains"
       ]
     ]
   },
@@ -149,6 +169,46 @@ const LANGS = {
       [
         "Vienne",
         "/places/france/vienne"
+      ],
+      [
+        "Saint-Étienne",
+        "/places/france/saint-etienne"
+      ],
+      [
+        "Roanne",
+        "/places/france/roanne"
+      ],
+      [
+        "Le Puy-en-Velay",
+        "/places/france/le-puy-en-velay"
+      ],
+      [
+        "Yssingeaux",
+        "/places/france/yssingeaux"
+      ],
+      [
+        "Clermont-Ferrand",
+        "/places/france/clermont-ferrand"
+      ],
+      [
+        "Riom",
+        "/places/france/riom"
+      ],
+      [
+        "Lyon",
+        "/places/france/lyon"
+      ],
+      [
+        "Villeurbanne",
+        "/places/france/villeurbanne"
+      ],
+      [
+        "Chambéry",
+        "/places/france/chambery"
+      ],
+      [
+        "Aix-les-Bains",
+        "/places/france/aix-les-bains"
       ]
     ]
   },
@@ -212,6 +272,46 @@ const LANGS = {
       [
         "Vienne",
         "/places/france/vienne"
+      ],
+      [
+        "Saint-Étienne",
+        "/places/france/saint-etienne"
+      ],
+      [
+        "Roanne",
+        "/places/france/roanne"
+      ],
+      [
+        "Le Puy-en-Velay",
+        "/places/france/le-puy-en-velay"
+      ],
+      [
+        "Yssingeaux",
+        "/places/france/yssingeaux"
+      ],
+      [
+        "Clermont-Ferrand",
+        "/places/france/clermont-ferrand"
+      ],
+      [
+        "Riom",
+        "/places/france/riom"
+      ],
+      [
+        "Lyon",
+        "/places/france/lyon"
+      ],
+      [
+        "Villeurbanne",
+        "/places/france/villeurbanne"
+      ],
+      [
+        "Chambéry",
+        "/places/france/chambery"
+      ],
+      [
+        "Aix-les-Bains",
+        "/places/france/aix-les-bains"
       ]
     ]
   },
@@ -275,6 +375,46 @@ const LANGS = {
       [
         "Vienne",
         "/places/france/vienne"
+      ],
+      [
+        "Saint-Étienne",
+        "/places/france/saint-etienne"
+      ],
+      [
+        "Roanne",
+        "/places/france/roanne"
+      ],
+      [
+        "Le Puy-en-Velay",
+        "/places/france/le-puy-en-velay"
+      ],
+      [
+        "Yssingeaux",
+        "/places/france/yssingeaux"
+      ],
+      [
+        "Clermont-Ferrand",
+        "/places/france/clermont-ferrand"
+      ],
+      [
+        "Riom",
+        "/places/france/riom"
+      ],
+      [
+        "Lyon",
+        "/places/france/lyon"
+      ],
+      [
+        "Villeurbanne",
+        "/places/france/villeurbanne"
+      ],
+      [
+        "Chambéry",
+        "/places/france/chambery"
+      ],
+      [
+        "Aix-les-Bains",
+        "/places/france/aix-les-bains"
       ]
     ]
   },
@@ -338,6 +478,46 @@ const LANGS = {
       [
         "Vienne",
         "/places/france/vienne"
+      ],
+      [
+        "Saint-Étienne",
+        "/places/france/saint-etienne"
+      ],
+      [
+        "Roanne",
+        "/places/france/roanne"
+      ],
+      [
+        "Le Puy-en-Velay",
+        "/places/france/le-puy-en-velay"
+      ],
+      [
+        "Yssingeaux",
+        "/places/france/yssingeaux"
+      ],
+      [
+        "Clermont-Ferrand",
+        "/places/france/clermont-ferrand"
+      ],
+      [
+        "Riom",
+        "/places/france/riom"
+      ],
+      [
+        "Lyon",
+        "/places/france/lyon"
+      ],
+      [
+        "Villeurbanne",
+        "/places/france/villeurbanne"
+      ],
+      [
+        "Chambéry",
+        "/places/france/chambery"
+      ],
+      [
+        "Aix-les-Bains",
+        "/places/france/aix-les-bains"
       ]
     ]
   },
@@ -401,6 +581,46 @@ const LANGS = {
       [
         "Vienne",
         "/places/france/vienne"
+      ],
+      [
+        "Saint-Étienne",
+        "/places/france/saint-etienne"
+      ],
+      [
+        "Roanne",
+        "/places/france/roanne"
+      ],
+      [
+        "Le Puy-en-Velay",
+        "/places/france/le-puy-en-velay"
+      ],
+      [
+        "Yssingeaux",
+        "/places/france/yssingeaux"
+      ],
+      [
+        "Clermont-Ferrand",
+        "/places/france/clermont-ferrand"
+      ],
+      [
+        "Riom",
+        "/places/france/riom"
+      ],
+      [
+        "Lione",
+        "/places/france/lyon"
+      ],
+      [
+        "Villeurbanne",
+        "/places/france/villeurbanne"
+      ],
+      [
+        "Chambéry",
+        "/places/france/chambery"
+      ],
+      [
+        "Aix-les-Bains",
+        "/places/france/aix-les-bains"
       ]
     ]
   },
@@ -464,6 +684,46 @@ const LANGS = {
       [
         "Vienne",
         "/places/france/vienne"
+      ],
+      [
+        "Saint-Étienne",
+        "/places/france/saint-etienne"
+      ],
+      [
+        "Roanne",
+        "/places/france/roanne"
+      ],
+      [
+        "Le Puy-en-Velay",
+        "/places/france/le-puy-en-velay"
+      ],
+      [
+        "Yssingeaux",
+        "/places/france/yssingeaux"
+      ],
+      [
+        "Clermont-Ferrand",
+        "/places/france/clermont-ferrand"
+      ],
+      [
+        "Riom",
+        "/places/france/riom"
+      ],
+      [
+        "Lyon",
+        "/places/france/lyon"
+      ],
+      [
+        "Villeurbanne",
+        "/places/france/villeurbanne"
+      ],
+      [
+        "Chambéry",
+        "/places/france/chambery"
+      ],
+      [
+        "Aix-les-Bains",
+        "/places/france/aix-les-bains"
       ]
     ]
   }
