@@ -15,7 +15,7 @@ const LANGS = {
     "hook": "Occitanie se rozprostírá od pobřeží Středozemního moře přes vinorodá údolí a vápencové plošiny až k Pyrenejím a jižním výběžkům Centrálního masivu. Současný správní region vznikl 1. ledna 2016 spojením někdejších regionů Languedoc-Roussillon a Midi-Pyrénées; jeho správním centrem je Toulouse. Krajinu utvářejí řeky Garonne a Aude, pobřežní laguny, kaňony Cévennes i vysokohorská údolí na hranici se Španělskem. Vedle dvou metropolí Toulouse a Montpellier se zde potkává římské dědictví Nîmes, středověká Carcassonne, katarští hrady a stará města někdejšího Languedocu. Occitanie není jednotná kulisa, ale mozaika středomořských, horských i vnitrozemských světů.",
     "support": "Tento regionální průvodce představuje administrativní oblast třinácti departementů. Je textovým rozcestníkem k samostatným městským průvodcům, nikoli mapovou destinací.",
     "discoveryHeading": "Města a místa Occitanie",
-    "discoveryIntro": "Městská síť Europe Explorer se v Occitanie postupně rozšiřuje. Karty se mění v odkazy až ve chvíli, kdy má dané město vlastní aktivní a sedmijazyčnou landing page; dalšími průvodci v pořadí jsou Foix a Pamiers.",
+    "discoveryIntro": "Foix už má vlastní sedmijazyčný průvodce; dalším městem v pořadí je Pamiers. Karty odkazují pouze na města s aktivní landing page.",
     "back": "Zpět na Francii",
     "tag": "REGIONÁLNÍ PRŮVODCE",
     "cards": [
@@ -110,7 +110,7 @@ const LANGS = {
     "hook": "Occitanie reicht von der Mittelmeerküste über Weinlandschaften und Kalkhochflächen bis zu den Pyrenäen und den südlichen Ausläufern des Zentralmassivs. Die heutige Verwaltungsregion entstand am 1. Januar 2016 aus dem Zusammenschluss von Languedoc-Roussillon und Midi-Pyrénées; Verwaltungssitz ist Toulouse. Garonne und Aude, Lagunen an der Küste, die Schluchten der Cevennen und hochalpine Täler an der spanischen Grenze prägen das Land. Neben den Metropolen Toulouse und Montpellier begegnen sich hier das römische Erbe von Nîmes, die mittelalterliche Festungsstadt Carcassonne, Katharerburgen und alte Städte des Languedoc. Occitanie ist kein einheitlicher Landstrich, sondern ein Mosaik mediterraner, bergiger und kontinentaler Landschaften.",
     "support": "Dieser Regionalführer stellt die Verwaltungsregion mit dreizehn Départements vor. Er ist ein redaktioneller Wegweiser zu eigenständigen Stadtführern und kein Kartenziel.",
     "discoveryHeading": "Städte und Orte in Occitanie",
-    "discoveryIntro": "Das Städteverzeichnis von Europe Explorer wächst in Occitanie schrittweise. Eine Karte wird erst dann zum Link, wenn für die Stadt eine aktive Landingpage in allen sieben Sprachen vorliegt. Als Nächstes folgen die Stadtführer für Foix und Pamiers.",
+    "discoveryIntro": "Für Foix gibt es jetzt einen eigenen Stadtführer in sieben Sprachen; als Nächstes folgt Pamiers. Karten verlinken nur aktive Landingpages.",
     "back": "Zurück nach Frankreich",
     "tag": "REGIONALER REISEFÜHRER",
     "cards": [
@@ -205,7 +205,7 @@ const LANGS = {
     "hook": "Occitanie stretches from the Mediterranean shore across vineyard valleys and limestone plateaux to the Pyrenees and the southern edge of the Massif Central. The present administrative region was formed on 1 January 2016 by merging the former Languedoc-Roussillon and Midi-Pyrénées regions; Toulouse is its capital. The Garonne and Aude rivers, coastal lagoons, the gorges of the Cévennes and high mountain valleys along the Spanish border all shape its character. Alongside the metropolitan centres of Toulouse and Montpellier are the Roman heritage of Nîmes, the medieval fortified city of Carcassonne, Cathar castles and historic towns of Languedoc. Occitanie is not one uniform landscape, but a meeting of Mediterranean, mountain and inland worlds.",
     "support": "This regional guide introduces the administrative region of thirteen departments. It is an editorial directory to individual city guides, not a standalone map destination.",
     "discoveryHeading": "Cities and places in Occitanie",
-    "discoveryIntro": "Europe Explorer’s city network in Occitanie is being built progressively. A card becomes a link only when that city has an active landing page in all seven languages. The next guides in the sequence are Foix and Pamiers.",
+    "discoveryIntro": "Foix now has its own guide in all seven languages; Pamiers is next. Cards link only to cities with active landing pages.",
     "back": "Back to France",
     "tag": "REGIONAL GUIDE",
     "cards": [
@@ -300,7 +300,7 @@ const LANGS = {
     "hook": "Occitanie se extiende desde la costa mediterránea, entre valles de viñedos y mesetas calizas, hasta los Pirineos y las estribaciones meridionales del Macizo Central. La actual región administrativa nació el 1 de enero de 2016 al unir las antiguas regiones de Languedoc-Roussillon y Midi-Pyrénées; Toulouse es su capital. Los ríos Garona y Aude, las lagunas litorales, las gargantas de las Cevenas y los valles de alta montaña junto a la frontera española definen su paisaje. Junto a las metrópolis de Toulouse y Montpellier aparecen el legado romano de Nîmes, la ciudad fortificada medieval de Carcasona, los castillos cátaros y las antiguas ciudades del Languedoc. Occitanie reúne mundos mediterráneos, montañosos e interiores muy distintos.",
     "support": "Esta guía presenta la región administrativa de trece departamentos. Es un directorio editorial hacia guías urbanas independientes, no un destino cartográfico propio.",
     "discoveryHeading": "Ciudades y lugares de Occitanie",
-    "discoveryIntro": "La red de ciudades de Europe Explorer en Occitanie se está ampliando por etapas. Cada tarjeta se convierte en enlace cuando la ciudad dispone de una página activa en los siete idiomas. Los próximos destinos previstos son Foix y Pamiers.",
+    "discoveryIntro": "Foix ya cuenta con una guía propia en los siete idiomas; Pamiers será la siguiente. Las tarjetas solo enlazan páginas activas.",
     "back": "Volver a Francia",
     "tag": "GUÍA REGIONAL",
     "cards": [
@@ -395,7 +395,7 @@ const LANGS = {
     "hook": "L’Occitanie s’étend du littoral méditerranéen, entre vallées viticoles et plateaux calcaires, jusqu’aux Pyrénées et aux contreforts méridionaux du Massif central. La région administrative actuelle est née le 1er janvier 2016 de la fusion du Languedoc-Roussillon et de Midi-Pyrénées ; Toulouse en est le chef-lieu. La Garonne et l’Aude, les lagunes du littoral, les gorges des Cévennes et les vallées de haute montagne près de la frontière espagnole façonnent ses paysages. Aux côtés des métropoles de Toulouse et Montpellier se rencontrent le patrimoine romain de Nîmes, la cité médiévale fortifiée de Carcassonne, les châteaux cathares et les anciennes villes du Languedoc. L’Occitanie rassemble ainsi des mondes méditerranéens, montagnards et intérieurs.",
     "support": "Ce guide présente la région administrative composée de treize départements. Il s’agit d’un répertoire éditorial vers des guides urbains dédiés, et non d’une destination cartographique autonome.",
     "discoveryHeading": "Villes et lieux d’Occitanie",
-    "discoveryIntro": "Le réseau de guides urbains Europe Explorer se développe progressivement en Occitanie. Une carte ne devient un lien que lorsque la ville dispose d’une page active dans les sept langues. Les prochains guides prévus sont ceux de Foix et de Pamiers.",
+    "discoveryIntro": "Foix dispose désormais de son propre guide en sept langues ; Pamiers suivra. Les cartes ne renvoient qu’aux pages actives.",
     "back": "Retour en France",
     "tag": "GUIDE RÉGIONAL",
     "cards": [
@@ -490,7 +490,7 @@ const LANGS = {
     "hook": "Occitanie si estende dalla costa mediterranea, tra vallate vitate e altopiani calcarei, fino ai Pirenei e ai contrafforti meridionali del Massiccio Centrale. L’attuale regione amministrativa è nata il 1º gennaio 2016 dall’unione delle ex regioni Languedoc-Roussillon e Midi-Pyrénées; Tolosa ne è il capoluogo. La Garonna e l’Aude, le lagune costiere, le gole delle Cevenne e le valli d’alta montagna lungo il confine spagnolo ne definiscono il paesaggio. Accanto alle metropoli di Tolosa e Montpellier si incontrano il patrimonio romano di Nîmes, la città fortificata medievale di Carcassonne, i castelli catari e gli antichi centri della Linguadoca. Occitanie riunisce paesaggi mediterranei, montani e dell’entroterra.",
     "support": "Questa guida presenta la regione amministrativa composta da tredici dipartimenti. È un repertorio editoriale che rimanda a guide urbane autonome, non una destinazione cartografica.",
     "discoveryHeading": "Città e luoghi di Occitanie",
-    "discoveryIntro": "La rete di guide urbane Europe Explorer in Occitanie si amplia gradualmente. Una scheda diventa un collegamento solo quando la città dispone di una pagina attiva in tutte e sette le lingue. I prossimi itinerari previsti sono Foix e Pamiers.",
+    "discoveryIntro": "Foix dispone ora di una guida in sette lingue; Pamiers sarà la prossima. Le schede rimandano solo a pagine attive.",
     "back": "Torna in Francia",
     "tag": "GUIDA REGIONALE",
     "cards": [
@@ -585,7 +585,7 @@ const LANGS = {
     "hook": "Occitanie loopt van de Middellandse Zeekust via wijnvalleien en kalksteenplateaus naar de Pyreneeën en de zuidelijke uitlopers van het Centraal Massief. De huidige bestuurlijke regio ontstond op 1 januari 2016 door de samenvoeging van de voormalige regio’s Languedoc-Roussillon en Midi-Pyrénées; Toulouse is de hoofdstad. De Garonne en Aude, kustlagunes, de kloven van de Cevennen en hoge bergdalen langs de Spaanse grens bepalen het landschap. Naast de metropolen Toulouse en Montpellier liggen hier het Romeinse erfgoed van Nîmes, de middeleeuwse vestingstad Carcassonne, katharenkastelen en historische plaatsen van de Languedoc. Occitanie brengt mediterrane, bergachtige en landelijke werelden samen.",
     "support": "Deze regionale gids introduceert de bestuurlijke regio met dertien departementen. Het is een redactionele wegwijzer naar afzonderlijke stadsgidsen, geen zelfstandige kaartbestemming.",
     "discoveryHeading": "Steden en plaatsen in Occitanie",
-    "discoveryIntro": "Het stedennetwerk van Europe Explorer in Occitanie wordt stap voor stap uitgebreid. Een kaart wordt pas een link wanneer de stad een actieve landingspagina in alle zeven talen heeft. De volgende geplande stadsgidsen zijn Foix en Pamiers.",
+    "discoveryIntro": "Foix heeft nu een eigen gids in alle zeven talen; Pamiers volgt hierna. Kaarten linken alleen naar actieve landingspagina’s.",
     "back": "Terug naar Frankrijk",
     "tag": "REGIONALE GIDS",
     "cards": [

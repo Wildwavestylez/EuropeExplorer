@@ -9,6 +9,7 @@ export const SUPPORTED_DESTINATION_LOCALES = Object.freeze(['cs', 'de', 'en', 'e
  */
 // Bratislava landmark cluster includes the standalone Devín Castle page.
 export const CURRENT_DESTINATION_PAGES = Object.freeze([
+  { file: 'france/foix.js', slug: '/places/france/foix', name: 'Foix', lat: '42.965747', lon: '1.605181', mapLat: '42.965747', mapLon: '1.605181', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'malta/mosta.js', slug: '/places/malta/mosta', name: 'Mosta', lat: '35.90953', lon: '14.42585', mapLat: '35.90953', mapLon: '14.42585', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'malta/birkirkara.js', slug: '/places/malta/birkirkara', name: 'Birkirkara', lat: '35.89667', lon: '14.46250', mapLat: '35.89667', mapLon: '14.46250', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
   { file: 'malta/st-pauls-bay.js', slug: '/places/malta/st-pauls-bay', name: 'St. Paul’s Bay', lat: '35.95105', lon: '14.40826', mapLat: '35.95105', mapLon: '14.40826', entityType: 'City', storyMinLength: 700, storyMaxLength: 800 },
