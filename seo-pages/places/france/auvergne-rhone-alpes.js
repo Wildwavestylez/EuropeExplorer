@@ -40,6 +40,10 @@ const LANGS = {
         "/places/france/annonay"
       ],
       [
+        "Aurillac",
+        "/places/france/aurillac"
+      ],
+      [
         "Oyonnax",
         "/places/france/oyonnax"
       ]
@@ -77,6 +81,10 @@ const LANGS = {
       [
         "Annonay",
         "/places/france/annonay"
+      ],
+      [
+        "Aurillac",
+        "/places/france/aurillac"
       ],
       [
         "Oyonnax",
@@ -118,6 +126,10 @@ const LANGS = {
         "/places/france/annonay"
       ],
       [
+        "Aurillac",
+        "/places/france/aurillac"
+      ],
+      [
         "Oyonnax",
         "/places/france/oyonnax"
       ]
@@ -155,6 +167,10 @@ const LANGS = {
       [
         "Annonay",
         "/places/france/annonay"
+      ],
+      [
+        "Aurillac",
+        "/places/france/aurillac"
       ],
       [
         "Oyonnax",
@@ -196,6 +212,10 @@ const LANGS = {
         "/places/france/annonay"
       ],
       [
+        "Aurillac",
+        "/places/france/aurillac"
+      ],
+      [
         "Oyonnax",
         "/places/france/oyonnax"
       ]
@@ -235,6 +255,10 @@ const LANGS = {
         "/places/france/annonay"
       ],
       [
+        "Aurillac",
+        "/places/france/aurillac"
+      ],
+      [
         "Oyonnax",
         "/places/france/oyonnax"
       ]
@@ -272,6 +296,10 @@ const LANGS = {
       [
         "Annonay",
         "/places/france/annonay"
+      ],
+      [
+        "Aurillac",
+        "/places/france/aurillac"
       ],
       [
         "Oyonnax",
