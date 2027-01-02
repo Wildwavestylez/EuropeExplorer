@@ -1,5 +1,5 @@
 {
-  "registry_version": 2106,
+  "registry_version": 2107,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations, including newly implemented pages awaiting relation-shard refresh. This is separate from the wider interactive map dataset.",
   "updated_at": "2027-01-02",
   "supported_languages": [
@@ -113565,6 +113565,51 @@
       ],
       "editorial_notes": "Historické město v departementu Ariège, region Occitanie, na soutoku Ariège a Crieu. Kanály obtékají centrum od 11. století; významné památky zahrnují katedrálu Saint-Antonin, románský kostel Notre-Dame-du-Camp, věž Cordeliers a bývalý karmelitánský klášter. Pamiers je rodištěm skladatele Gabriela Faurého. Mapový bod je u katedrály Saint-Antonin: 43.114083,1.608833, zoom 16. Hero fotografie: Pamiers - Cathédrale Saint-Antonin - 01.jpg, autor Cantepien, Wikimedia Commons, CC BY 4.0, 2567×3850. Městská destinace náleží do globální sítě Nearest 8 a rozcestníku Occitanie.",
       "created_from": "SEO_SEQUENCE.md item 2797; seven-language city landing page"
+    },
+    {
+      "id": "fr-carcassonne",
+      "name": "Carcassonne",
+      "country_code": "FR",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/france/carcassonne",
+      "source_file": "seo-pages/places/france/carcassonne.js",
+      "coordinates": {
+        "lat": 43.213,
+        "lon": 2.3491
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Carcassonne",
+        "de": "Carcassonne",
+        "en": "Carcassonne",
+        "es": "Carcasona",
+        "fr": "Carcassonne",
+        "it": "Carcassonne",
+        "nl": "Carcassonne"
+      },
+      "aliases": [
+        "Carcassonne",
+        "Carcasonne",
+        "Carcassonne, Aude",
+        "Carcassonne, Occitanie",
+        "Carcassonne, France"
+      ],
+      "editorial_notes": "Samostatná městská destinace v departementu Aude, Occitanie. Historická Cité s dvojitými hradbami, věžemi, hradem hrabat Trencavelů z 12. století a bazilikou Saint-Nazaire. Opevněné město bylo zapsáno na seznam UNESCO v roce 1997; obnovu v 19. století vedl Eugène Viollet-le-Duc. Mapa je zaměřena na Cité: 43.2130, 2.3491, zoom 16. Hero fotografie: Ramparts of the historic fortified city of Carcassone 01.jpg, Krzysztof Golik, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://whc.unesco.org/en/list/345/ ; https://www.tourisme-carcassonne.fr/ ; https://www.carcassonne.org/"
     }
   ],
   "version": 1751

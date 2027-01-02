@@ -1,0 +1,42 @@
+{
+  "cell_id": "133-182",
+  "bounds": {
+    "minLat": 43,
+    "maxLat": 44,
+    "minLon": 2,
+    "maxLon": 3
+  },
+  "destinations": [
+    {
+      "id": "fr-carcassonne",
+      "name": "Carcassonne",
+      "route": "/places/france/carcassonne",
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 43.213,
+        "lon": 2.3491
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Carcassonne",
+        "de": "Carcassonne",
+        "en": "Carcassonne",
+        "es": "Carcasona",
+        "fr": "Carcassonne",
+        "it": "Carcassonne",
+        "nl": "Carcassonne"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}
