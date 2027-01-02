@@ -19,7 +19,7 @@ test('Foix has seven localized stories, licensed castle photography, map and exa
     assert.ok(html.includes('/places/france/occitanie'), locale + ' links to Occitanie')
     assert.ok(html.includes('France_Occitanie_09_Foix_01.jpg'), locale + ' uses the Foix castle photograph')
     assert.ok(html.includes('Calips') && html.includes('CC BY-SA 3.0'), locale + ' credits author and license')
-    assert.ok(html.includes('lat=42.965747&lon=1.605181&zoom=16'), locale + ' map deep link targets the castle and old town')
+    assert.ok(html.includes('lat=42.965747&amp;lon=1.605181&amp;zoom=16'), locale + ' map deep link targets the castle and old town')
     assert.ok(html.includes('id="destination-discovery"'), locale + ' renders global discovery')
     assert.equal((html.match(/class="destination-discovery-card"/g) || []).length, 8, locale + ' renders exactly eight nearest cards')
     const hero = html.slice(html.indexOf('<section class="hero"'), html.indexOf('</section>'))
