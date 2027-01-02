@@ -2839,7 +2839,7 @@ První společně potvrzené destinace v pořadí výroby:
 2805. Condom — HOTOVO
 2806. Montpellier — HOTOVO
 2807. Béziers — HOTOVO
-2808. Cahors
+2808. Cahors — HOTOVO
 2809. Figeac
 2810. Mende
 2811. Marvejols
