@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "fr-ales",
+      "name": "Alès",
+      "route": "/places/france/ales",
+      "country_code": "FR",
+      "type": "city",
+      "coordinates": {
+        "lat": 44.125405,
+        "lon": 4.074182
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Alès",
+        "de": "Alès",
+        "en": "Alès",
+        "es": "Alès",
+        "fr": "Alès",
+        "it": "Alès",
+        "nl": "Alès"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "fr-montelimar",
       "name": "Montélimar",
       "route": "/places/france/montelimar",
